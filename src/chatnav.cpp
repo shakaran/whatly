@@ -318,6 +318,15 @@ QString unreadSummaryScript(bool includeMuted, bool includeArchived) {
         var cur = req.result;
         if (!cur) { walked = true; resolve(); return; }
         var c = cur.value || {};
+        // Skip non-conversation records in model-storage (Channels, Status
+        // broadcasts, and Community parent containers) that never appear in
+        // the Chats list or its Unread filter (#135).
+        var cid = String(c.id || '');
+        if (cid === 'status@broadcast' || /@newsletter$/.test(cid) ||
+            c.isParentGroup || c.isNewsletter || c.isBroadcast) {
+          cur.continue();
+          return;
+        }
         // Archived is the pile deliberately put away, and muted is the chat
         // that was told not to interrupt — both still carry a pill in their
         // list, so whether they belong in the total is a matter of how someone

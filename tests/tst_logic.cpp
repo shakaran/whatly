@@ -3418,6 +3418,11 @@ private slots:
     QVERIFY(js.contains(QLatin1String("muteExpiration")));
     // A chat marked unread by hand carries no message count and still counts.
     QVERIFY(js.contains(QLatin1String("markedUnread")));
+    // Non-conversation entries in model-storage (Channels, Status, Community
+    // parent containers) are excluded so they cannot inflate the badge (#135).
+    QVERIFY(js.contains(QLatin1String("@newsletter")));
+    QVERIFY(js.contains(QLatin1String("status@broadcast")));
+    QVERIFY(js.contains(QLatin1String("isParentGroup")));
     // And the list is still there to answer while the first read is in flight,
     // since runJavaScript cannot await a promise.
     QVERIFY(js.contains(QLatin1String("#pane-side")));
