@@ -40,6 +40,7 @@
       <ComponentGroupRef Id="AppFiles" />
       <ComponentRef Id="StartMenuShortcut" />
       <ComponentRef Id="DesktopShortcut" />
+      <ComponentRef Id="ProtocolHandlers" />
     </Feature>
 
     <!-- Harvest every file windeployqt produced (exe + all Qt/WebEngine DLLs,
@@ -67,6 +68,28 @@
                 WorkingDirectory="INSTALLFOLDER" />
       <RegistryValue Root="HKLM" Key="Software\Whatly" Name="DesktopShortcut"
                      Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+
+    <!-- Register whatsapp:// and whatly:// URL protocol handlers (#132). -->
+    <Component Id="ProtocolHandlers" Directory="INSTALLFOLDER" Guid="*">
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatsapp"
+                     Value="URL:WhatsApp Protocol" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatsapp"
+                     Name="URL Protocol" Value="" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatsapp\DefaultIcon"
+                     Value="[INSTALLFOLDER]whatly.exe,0" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatsapp\shell\open\command"
+                     Value="&quot;[INSTALLFOLDER]whatly.exe&quot; &quot;%1&quot;"
+                     Type="string" KeyPath="yes" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatly"
+                     Value="URL:Whatly Protocol" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatly"
+                     Name="URL Protocol" Value="" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatly\DefaultIcon"
+                     Value="[INSTALLFOLDER]whatly.exe,0" Type="string" />
+      <RegistryValue Root="HKLM" Key="Software\Classes\whatly\shell\open\command"
+                     Value="&quot;[INSTALLFOLDER]whatly.exe&quot; &quot;%1&quot;"
+                     Type="string" />
     </Component>
 
   </Package>

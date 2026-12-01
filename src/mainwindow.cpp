@@ -1865,19 +1865,16 @@ void MainWindow::focusChatSearch() {
 // ── Chat / URL helpers ────────────────────────────────────────────────────────
 
 void MainWindow::loadSchemaUrl(const QString &arg) {
-  // A group-invite link (issue #186): open its "Join group" preview. This must
-  // come before the send handling below so an invite is never treated as a send.
-  const QString invite = inviteCodeFromUrl(arg);
-  if (!invite.isEmpty()) {
-    openGroupInvite(invite);
+  const DeepLinkAction action = parseDeepLink(arg);
+  if (action.type == DeepLinkAction::Invite) {
+    openGroupInvite(action.inviteCode);
     return;
   }
-  if (arg.contains("send?") || arg.contains("send/?")) {
-    QString newArg = arg;
-    newArg = newArg.replace("?", "&");
-    QUrlQuery query(newArg);
-    triggerNewChat(query.queryItemValue("phone"),
-                   query.queryItemValue("text"));
+  if (action.type == DeepLinkAction::Send) {
+    show();
+    raise();
+    activateWindow();
+    triggerNewChat(action.phone, action.text);
   }
 }
 

@@ -76,9 +76,22 @@ QString trayTooltipText(const UnreadBreakdown &unread);
 
 // The group-invite code from a link handed to the app: a
 // https://chat.whatsapp.com/<code> web link or a whatsapp://chat?code=<code>
-// deep link (the form the x-scheme-handler delivers). Empty when the URL is not
-// an invite (e.g. a whatsapp://send request). Pure, unit tested (issue #186).
+// (or whatly://chat?code=<code>) deep link (the form the x-scheme-handler
+// delivers). Empty when the URL is not an invite (e.g. a whatsapp://send
+// request). Pure, unit tested (issue #186).
 QString inviteCodeFromUrl(const QString &url);
+
+// Parsed deep link or WhatsApp web share link handed via CLI, IPC, or an OS
+// protocol handler (whatsapp://, whatly://, api.whatsapp.com, wa.me,
+// chat.whatsapp.com). Pure, unit tested (#132).
+struct DeepLinkAction {
+  enum Type { None, Send, Invite };
+  Type type = None;
+  QString phone;
+  QString text;
+  QString inviteCode;
+};
+DeepLinkAction parseDeepLink(const QString &rawUrl);
 
 // The Chrome major version a user agent claims, 0 when it names none. With a
 // user agent claiming a Chrome past kLastChromeWithCalls, WhatsApp Web greys

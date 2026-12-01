@@ -8,6 +8,7 @@
 #include <QRegularExpression>
 #include <QStringList>
 #include <QUrl>
+#include <QUrlQuery>
 
 // Define global variables here to avoid multiple definition errors.
 // NOTE: this is only a fallback. At startup WebEngineProfileManager overrides
@@ -177,10 +178,11 @@ QString inviteCodeFromUrl(const QString &url) {
   QRegularExpressionMatch m = web.match(u);
   if (m.hasMatch())
     return m.captured(1);
-  // The deep link the x-scheme-handler delivers: whatsapp://chat?code=<code>.
-  // Scoped to the "chat" action so a whatsapp://send?...&text=code=... request
-  // can never be mistaken for an invite.
-  if (u.startsWith(QLatin1String("whatsapp://chat"), Qt::CaseInsensitive)) {
+  // The deep link the x-scheme-handler delivers: whatsapp://chat?code=<code>
+  // or whatly://chat?code=<code>. Scoped to the "chat" action so a send
+  // request can never be mistaken for an invite.
+  if (u.startsWith(QLatin1String("whatsapp://chat"), Qt::CaseInsensitive) ||
+      u.startsWith(QLatin1String("whatly://chat"), Qt::CaseInsensitive)) {
     static const QRegularExpression codeParam(
         QStringLiteral("[?&]code=([A-Za-z0-9._-]+)"));
     m = codeParam.match(u);
@@ -188,4 +190,80 @@ QString inviteCodeFromUrl(const QString &url) {
       return m.captured(1);
   }
   return QString();
+}
+
+DeepLinkAction parseDeepLink(const QString &rawUrl) {
+  DeepLinkAction action;
+  const QString u = rawUrl.trimmed();
+  if (u.isEmpty())
+    return action;
+
+  const QString invite = inviteCodeFromUrl(u);
+  if (!invite.isEmpty()) {
+    action.type = DeepLinkAction::Invite;
+    action.inviteCode = invite;
+    return action;
+  }
+
+  const QUrl url(u);
+  if (!url.isValid())
+    return action;
+
+  const QString scheme = url.scheme().toLower();
+  const QString host = url.host().toLower();
+  const QString path = url.path();
+  const QUrlQuery query(url);
+
+  const bool isAppScheme =
+      (scheme == QLatin1String("whatsapp") || scheme == QLatin1String("whatly"));
+  const bool isApiHost =
+      (scheme == QLatin1String("https") || scheme == QLatin1String("http")) &&
+      (host == QLatin1String("api.whatsapp.com") ||
+       host == QLatin1String("wa.me"));
+
+  if (isAppScheme) {
+    // whatsapp://send?phone=...&text=... (Qt parses "send" as host)
+    if (host == QLatin1String("send") ||
+        path.startsWith(QLatin1String("/send"), Qt::CaseInsensitive)) {
+      action.type = DeepLinkAction::Send;
+      action.phone = query.queryItemValue(QStringLiteral("phone"),
+                                          QUrl::FullyDecoded);
+      action.text = query.queryItemValue(QStringLiteral("text"),
+                                         QUrl::FullyDecoded);
+    }
+    return action;
+  }
+
+  if (!isApiHost)
+    return action;
+
+  if (host == QLatin1String("api.whatsapp.com")) {
+    if (path.startsWith(QLatin1String("/send"), Qt::CaseInsensitive)) {
+      action.type = DeepLinkAction::Send;
+      action.phone = query.queryItemValue(QStringLiteral("phone"),
+                                          QUrl::FullyDecoded);
+      action.text = query.queryItemValue(QStringLiteral("text"),
+                                         QUrl::FullyDecoded);
+    }
+    return action;
+  }
+
+  // wa.me/<phone>?text=... or wa.me/send?phone=...&text=...
+  const QString seg = path.mid(1).section(QLatin1Char('/'), 0, 0).trimmed();
+  if (seg.compare(QLatin1String("send"), Qt::CaseInsensitive) == 0) {
+    action.type = DeepLinkAction::Send;
+    action.phone = query.queryItemValue(QStringLiteral("phone"),
+                                        QUrl::FullyDecoded);
+    action.text = query.queryItemValue(QStringLiteral("text"),
+                                       QUrl::FullyDecoded);
+    return action;
+  }
+  static const QRegularExpression phonePath(QStringLiteral("^\\+?\\d{4,20}$"));
+  if (phonePath.match(seg).hasMatch()) {
+    action.type = DeepLinkAction::Send;
+    action.phone = seg;
+    action.text = query.queryItemValue(QStringLiteral("text"),
+                                       QUrl::FullyDecoded);
+  }
+  return action;
 }

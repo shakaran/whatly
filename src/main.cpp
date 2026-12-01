@@ -1382,21 +1382,25 @@ int main(int argc, char *argv[]) {
           return;
         }
 
-        if (messageStr.contains("whatsapp://", Qt::CaseInsensitive)) {
-          QString urlStr =
-              "whatsapp://" + messageStr.split("whatsapp://").last();
-          qInfo() << "cmd:"
-                  << "x-schema-handler";
-          whatly.loadSchemaUrl(urlStr);
-        } else {
+        bool handledDeepLink = false;
+        const QStringList tokens =
+            messageStr.split(QRegularExpression(QStringLiteral("\\s+")),
+                             Qt::SkipEmptyParts);
+        for (const QString &tok : tokens) {
+          if (parseDeepLink(tok).type != DeepLinkAction::None) {
+            qInfo() << "cmd:" << "x-schema-handler";
+            whatly.loadSchemaUrl(tok);
+            handledDeepLink = true;
+          }
+        }
+        if (!handledDeepLink) {
           whatly.alreadyRunning();
         }
       });
 
   foreach (QString argStr, instance.arguments()) {
-    if (argStr.contains("whatsapp://")) {
-      qInfo() << "cmd:"
-              << "x-schema-handler";
+    if (parseDeepLink(argStr).type != DeepLinkAction::None) {
+      qInfo() << "cmd:" << "x-schema-handler";
       whatly.loadSchemaUrl(argStr);
     }
   }

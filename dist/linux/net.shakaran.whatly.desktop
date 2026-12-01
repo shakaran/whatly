@@ -12,7 +12,7 @@ Categories=Chat;Network;InstantMessaging;Qt;
 Keywords=Whatly;WhatsApp;
 StartupWMClass=whatly
 StartupNotify=true
-MimeType=x-scheme-handler/whatsapp;
+MimeType=x-scheme-handler/whatsapp;x-scheme-handler/whatly;
 X-GNOME-UsesNotifications=true
 
 Actions=Chat;Settings;Theme;Lock;About;
