@@ -1,5 +1,8 @@
 ## Unreleased
 
+- **Deep-link and WhatsApp share URL support (#132).** Added unified parsing for `whatsapp://`, `whatly://`, `https://api.whatsapp.com/send`, and `https://wa.me/` URLs across CLI startup, single-instance IPC, Linux `.desktop` (`x-scheme-handler/whatly` alongside `whatsapp`), and the Windows `.msi` installer (`HKLM\Software\Classes\whatsapp` and `whatly`).
+- **Dynamic placeholders in saved replies.** `CannedResponses` now expands `{date}`, `{time}`, `{datetime}`, `{clipboard}`, and `{contact}` (resolved from the active chat header) when inserting a saved reply from the command palette.
+
 ## 7.6.7 (2026-12-01)
 
 - **Unread badge no longer counts non-conversation entries in WhatsApp's local store (#135).** `unreadSummaryScript()` now skips Channels (`@newsletter`), `status@broadcast`, and Community parent containers (`isParentGroup`) when walking `model-storage` in IndexedDB, so entries that never appear in the Chats list or its Unread filter cannot inflate the unread badge.

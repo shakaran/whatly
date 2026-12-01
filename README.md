@@ -123,7 +123,12 @@ On top of upstream WhatSie, this fork adds:
 - **Recurring schedules and reminders** — a scheduled message can repeat daily,
   on weekdays or weekly, and a *remind me* mode notifies you instead of sending.
 - **Saved replies** — keep the texts you send often and insert one from the
-  command palette.
+  command palette, with dynamic placeholders (`{date}`, `{time}`, `{datetime}`,
+  `{clipboard}`, and `{contact}`).
+- **Deep links & protocol handlers** — open `whatsapp://`, `whatly://`,
+  `https://api.whatsapp.com/send`, `https://wa.me/`, and group invite links
+  directly in Whatly (registered in the Linux `.desktop` file and Windows
+  `.msi` installer).
 - **Focus mode** — mask contact names and message previews in the chat list
   (hover to reveal one) while the open conversation stays readable: for screen
   sharing and shoulder-surfing.
