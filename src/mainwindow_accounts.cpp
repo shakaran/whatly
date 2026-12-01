@@ -10,6 +10,7 @@
 #include <QMessageBox>
 #include <QStandardPaths>
 #include <QApplication>
+#include <QClipboard>
 #include <QMenu>
 #include <QStackedWidget>
 #include <QPointer>
@@ -447,9 +448,15 @@ void MainWindow::showCommandPalette() {
   for (const CannedResponses::Response &r : CannedResponses::all()) {
     const QString text = r.text;
     cmds.append({tr("Insert: %1").arg(r.title), [this, text]() {
-                   if (m_webEngine && m_webEngine->page())
+                   if (m_webEngine && m_webEngine->page()) {
+                     const QString clip = QApplication::clipboard()
+                                              ? QApplication::clipboard()->text()
+                                              : QString();
+                     const QString expanded =
+                         CannedResponses::expandVariables(text, QString(), clip);
                      m_webEngine->page()->runJavaScript(
-                         CannedResponses::insertScript(text));
+                         CannedResponses::insertScript(expanded));
+                   }
                  }});
   }
 

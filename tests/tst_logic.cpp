@@ -1691,6 +1691,50 @@ private slots:
     QCOMPARE(inviteCodeFromUrl(QStringLiteral("https://example.com/x")),
              QString());
     QCOMPARE(inviteCodeFromUrl(QString()), QString());
+    QCOMPARE(inviteCodeFromUrl(QStringLiteral("whatly://chat?code=XYZ99")),
+             QStringLiteral("XYZ99"));
+  }
+
+  void deepLinks() {
+    {
+      const DeepLinkAction a = parseDeepLink(QStringLiteral(
+          "whatsapp://send?phone=%2B34600112233&text=Hello%20world"));
+      QCOMPARE(a.type, DeepLinkAction::Send);
+      QCOMPARE(a.phone, QStringLiteral("+34600112233"));
+      QCOMPARE(a.text, QStringLiteral("Hello world"));
+    }
+    {
+      const DeepLinkAction a = parseDeepLink(
+          QStringLiteral("whatly://send?phone=15551234567&text=Hi"));
+      QCOMPARE(a.type, DeepLinkAction::Send);
+      QCOMPARE(a.phone, QStringLiteral("15551234567"));
+      QCOMPARE(a.text, QStringLiteral("Hi"));
+    }
+    {
+      const DeepLinkAction a = parseDeepLink(
+          QStringLiteral("https://api.whatsapp.com/send?text=Hola%20mundo"));
+      QCOMPARE(a.type, DeepLinkAction::Send);
+      QCOMPARE(a.phone, QString());
+      QCOMPARE(a.text, QStringLiteral("Hola mundo"));
+    }
+    {
+      const DeepLinkAction a = parseDeepLink(
+          QStringLiteral("https://wa.me/34600112233?text=Test%20msg"));
+      QCOMPARE(a.type, DeepLinkAction::Send);
+      QCOMPARE(a.phone, QStringLiteral("34600112233"));
+      QCOMPARE(a.text, QStringLiteral("Test msg"));
+    }
+    {
+      const DeepLinkAction a = parseDeepLink(
+          QStringLiteral("https://chat.whatsapp.com/Ia4u47cGotk6AIAc6S0P36"));
+      QCOMPARE(a.type, DeepLinkAction::Invite);
+      QCOMPARE(a.inviteCode, QStringLiteral("Ia4u47cGotk6AIAc6S0P36"));
+    }
+    {
+      const DeepLinkAction a =
+          parseDeepLink(QStringLiteral("https://example.com/send?phone=123"));
+      QCOMPARE(a.type, DeepLinkAction::None);
+    }
   }
 
   // The Chrome version a user agent claims, which decides whether WhatsApp
@@ -4096,6 +4140,23 @@ private slots:
     QVERIFY(js.contains(QLatin1String("\\\"")));
     QVERIFY(js.contains(QLatin1String("\\n")));
     QVERIFY(!js.contains(QLatin1String("say \"hi\"\n")));
+  }
+
+  void expandVariablesReplacesPlaceholders() {
+    const QDateTime fixed(QDate(2026, 12, 1), QTime(14, 35, 0));
+    const QString out = CannedResponses::expandVariables(
+        QStringLiteral("Hi {contact}, today is {date} at {time} ({datetime}). Clip: {clipboard}"),
+        QStringLiteral("Alice"), QStringLiteral("https://example.com"), fixed);
+    QCOMPARE(out, QStringLiteral(
+        "Hi Alice, today is 2026-12-01 at 14:35 (2026-12-01 14:35). Clip: https://example.com"));
+
+    // Without a contact name, {contact} stays so insertScript() can fill it
+    // from the active WhatsApp chat header.
+    const QString deferred = CannedResponses::expandVariables(
+        QStringLiteral("Hello {contact} on {date}"), QString(), QString(), fixed);
+    QCOMPARE(deferred, QStringLiteral("Hello {contact} on 2026-12-01"));
+    QVERIFY(CannedResponses::insertScript(deferred).contains(
+        QLatin1String("#main header")));
   }
 };
 

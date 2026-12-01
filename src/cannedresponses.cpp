@@ -56,12 +56,35 @@ void removeAt(int index) {
   setAll(list);
 }
 
+QString expandVariables(const QString &text, const QString &contactName,
+                        const QString &clipboardText, const QDateTime &now) {
+  QString out = text;
+  out.replace(QLatin1String("{date}"), now.date().toString(Qt::ISODate));
+  out.replace(QLatin1String("{time}"),
+              now.time().toString(QStringLiteral("HH:mm")));
+  out.replace(QLatin1String("{datetime}"),
+              now.toString(QStringLiteral("yyyy-MM-dd HH:mm")));
+  out.replace(QLatin1String("{clipboard}"), clipboardText);
+  if (!contactName.isEmpty())
+    out.replace(QLatin1String("{contact}"), contactName);
+  return out;
+}
+
 QString insertScript(const QString &text) {
   QString js = QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   try {
     var TEXT = __TEXT__;
+    if (TEXT.indexOf('{contact}') !== -1) {
+      var titleEl =
+        document.querySelector('#main header span[dir="auto"]') ||
+        document.querySelector('#main header [title]');
+      var contact = titleEl
+        ? (titleEl.getAttribute('title') || titleEl.textContent || '').trim()
+        : '';
+      TEXT = TEXT.split('{contact}').join(contact);
+    }
     var box =
       document.querySelector('footer [contenteditable="true"]') ||
       document.querySelector('div[data-tab="10"][contenteditable="true"]');

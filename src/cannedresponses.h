@@ -1,6 +1,7 @@
 #ifndef CANNEDRESPONSES_H
 #define CANNEDRESPONSES_H
 
+#include <QDateTime>
 #include <QList>
 #include <QString>
 
@@ -19,6 +20,14 @@ QList<Response> all();
 void setAll(const QList<Response> &responses);
 void add(const QString &title, const QString &text);
 void removeAt(int index);
+
+// Expand dynamic placeholders ({date}, {time}, {datetime}, {clipboard},
+// {contact}) in a saved reply. If `contactName` is empty, {contact} is kept so
+// insertScript() can fill it from the active chat header in the page.
+QString expandVariables(const QString &text,
+                        const QString &contactName = QString(),
+                        const QString &clipboardText = QString(),
+                        const QDateTime &now = QDateTime::currentDateTime());
 
 // JavaScript that inserts `text` at the caret in the message box. Pure, and
 // escaped so any quotes/newlines in the text are safe.
