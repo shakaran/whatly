@@ -1,5 +1,7 @@
 ## Unreleased
 
+## 7.6.7 (2026-12-01)
+
 - **Unread badge no longer counts non-conversation entries in WhatsApp's local store (#135).** `unreadSummaryScript()` now skips Channels (`@newsletter`), `status@broadcast`, and Community parent containers (`isParentGroup`) when walking `model-storage` in IndexedDB, so entries that never appear in the Chats list or its Unread filter cannot inflate the unread badge.
 - **Global shortcuts on KDE Plasma 6.3 no longer open System Settings on every launch (#145).** `GlobalShortcut` now queries `ListShortcuts` on the XDG GlobalShortcuts portal after creating the session and only calls `BindShortcuts` when any of Whatly's shortcuts are missing, avoiding the unconditional `BindShortcuts` call that caused `xdg-desktop-portal-kde` (<= 6.3) to open `systemsettings://kcm_keys/...` on every startup.
 - **Opening the download directory from the Downloads window now works reliably (#143).** `DownloadManagerWidget` ensures the target download directory exists before opening it, and `Utils::desktopOpenUrl()` on Linux now falls back to `QDesktopServices::openUrl(QUrl::fromLocalFile(...))` when `xdg-open` exits with a non-zero status or fails to start.

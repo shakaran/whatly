@@ -108,6 +108,16 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.6.7" date="2026-12-01">
+      <description>
+        <ul>
+          <li>Cap default user agent at Chrome 130 so voice and video calls remain available on Qt 6.11 (#97, #128)</li>
+          <li>Draw every chat-list notice in the collapsed strip, fix the dismiss cross, and keep the scrollbar gutter on short lists (#127, #140, #141)</li>
+          <li>Re-register the tray icon on Cinnamon when forgotten (#125), keep watchdog retrying when reloads stall (#126), and avoid log rotation from secondary instances (#124)</li>
+          <li>Avoid reopening KDE System Settings on launch for already-bound global shortcuts (#145), fix opening the download directory (#143), and exclude non-conversation entries from the unread count (#135)</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.6.6" date="2026-10-10">
       <description>
         <ul>

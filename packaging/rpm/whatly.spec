@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.6.6
+Version:        7.6.7
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,18 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Tue Dec 01 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.6.7-1
+- Cap default user agent at Chrome 130 so calls work on Qt 6.11 (#97, #128).
+- Collapsed chat strip improvements: draw all notices, fix dismiss cross,
+  keep scrollbar gutter on short lists, and measure the chat pane on return
+  from Calls (#127, #140, #141).
+- Re-register tray icon on Cinnamon when forgotten (#125), keep watchdog
+  retrying when a reload stalls (#126), and avoid rotating logs from secondary
+  instances (#124).
+- Query ListShortcuts before BindShortcuts on XDG GlobalShortcuts portal (#145),
+  fix "Open Download directory" fallback (#143), exclude non-conversation
+  entries from unread badge count (#135), and document Snap call permissions (#142).
+
 * Sat Oct 10 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.6.6-1
 - English can be chosen as the interface language; it was missing from the
   picker (#120, by gbmaizol).

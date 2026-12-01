@@ -1,3 +1,19 @@
+whatly (7.6.7) unstable; urgency=medium
+
+  * Cap default user agent at Chrome 130 so calls work on Qt 6.11 (#97, #128).
+  * Collapsed chat strip improvements: draw all notices, fix dismiss cross,
+    keep scrollbar gutter on short lists, and measure the chat pane on return
+    from Calls (#127, #140, #141).
+  * Re-register tray icon on Cinnamon when forgotten (#125), keep watchdog
+    retrying when a reload stalls (#126), and avoid rotating logs from
+    secondary instances (#124).
+  * Query ListShortcuts before BindShortcuts on XDG GlobalShortcuts portal
+    (#145), fix "Open Download directory" fallback (#143), exclude
+    non-conversation entries from unread badge count (#135), and document
+    Snap call permissions (#142).
+
+ -- Ángel Guzmán Maeso <angel@guzmanmaeso.com>  Tue, 01 Dec 2026 22:16:00 +0100
+
 whatly (7.6.6) unstable; urgency=medium
 
   * English can be chosen as the interface language. It was missing from the
