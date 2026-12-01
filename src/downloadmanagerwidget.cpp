@@ -12,16 +12,23 @@ void DownloadManagerWidget::acceptDownload(QWebEngineDownloadItem *download) {
   show();
 }
 
+QString DownloadManagerWidget::downloadLocation() const {
+  const QString fallback =
+      QStandardPaths::writableLocation(QStandardPaths::DownloadLocation) +
+      QLatin1Char('/') + QApplication::applicationDisplayName();
+  const QString configured =
+      SettingsManager::instance()
+          .settings()
+          .value("defaultDownloadLocation", fallback)
+          .toString();
+  return configured.isEmpty() ? fallback : configured;
+}
+
 void DownloadManagerWidget::downloadRequested(
     QWebEngineDownloadItem *download) {
   Q_ASSERT(download &&
            download->state() == QWebEngineDownloadItem::DownloadRequested);
-  QString path =
-      SettingsManager::instance().settings().value("defaultDownloadLocation",
-                 QStandardPaths::writableLocation(
-                     QStandardPaths::DownloadLocation) +
-                     QLatin1Char('/') + QApplication::applicationDisplayName())
-          .toString();
+  QString path = downloadLocation();
 
   QDir().mkpath(path);
 
@@ -75,12 +82,9 @@ void DownloadManagerWidget::remove(DownloadWidget *downloadWidget) {
 }
 
 void DownloadManagerWidget::on_open_download_dir_clicked() {
-  Utils::desktopOpenUrl(SettingsManager::instance().settings().value("defaultDownloadLocation",
-                                   QStandardPaths::writableLocation(
-                                       QStandardPaths::DownloadLocation) +
-                                       QLatin1Char('/') +
-                                       QApplication::applicationDisplayName())
-                            .toString());
+  const QString path = downloadLocation();
+  QDir().mkpath(path);
+  Utils::desktopOpenUrl(path);
 }
 
 void DownloadManagerWidget::keyPressEvent(QKeyEvent *e) {

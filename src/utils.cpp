@@ -593,24 +593,34 @@ void Utils::desktopOpenUrl(const QString &filePathStr) {
 #ifdef Q_OS_LINUX
   qDebug() << "Trying opening file using xdg-open" << filePathStr;
 
+  auto fallbackOpen = [filePathStr]() {
+    QUrl url = QUrl::fromLocalFile(filePathStr);
+    qDebug() << "Opening file using desktop-services" << url.toString();
+    if (!QDesktopServices::openUrl(url)) {
+      qWarning() << "Failed to open URL using desktop-services";
+    }
+  };
+
   QProcess *xdg_open = new QProcess;
   QObject::connect(xdg_open,
                    static_cast<void (QProcess::*)(int, QProcess::ExitStatus)>(
                        &QProcess::finished),
-                   [=](int exitCode, QProcess::ExitStatus exitStatus) {
-                     Q_UNUSED(exitCode);
+                   [xdg_open, fallbackOpen](int exitCode,
+                                            QProcess::ExitStatus exitStatus) {
                      xdg_open->close();
                      xdg_open->deleteLater();
-                     if (exitStatus != QProcess::NormalExit) {
-                       qWarning() << "Failed to open URL using xdg-open";
-
-                       QUrl url = QUrl::fromLocalFile(filePathStr);
-                       qDebug() << "Opening file using desktop-services"
-                                << url.toString();
-                       if (!QDesktopServices::openUrl(url)) {
-                         qWarning()
-                             << "Failed to open URL using desktop-services";
-                       }
+                     if (exitStatus != QProcess::NormalExit || exitCode != 0) {
+                       qWarning() << "Failed to open URL using xdg-open"
+                                  << exitCode;
+                       fallbackOpen();
+                     }
+                   });
+  QObject::connect(xdg_open, &QProcess::errorOccurred,
+                   [xdg_open, fallbackOpen](QProcess::ProcessError error) {
+                     if (error == QProcess::FailedToStart) {
+                       qWarning() << "Failed to start xdg-open";
+                       xdg_open->deleteLater();
+                       fallbackOpen();
                      }
                    });
 

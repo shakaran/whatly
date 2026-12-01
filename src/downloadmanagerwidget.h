@@ -86,6 +86,7 @@ private slots:
   void on_clear_all_downlads_clicked();
 
 private:
+  QString downloadLocation() const;
   void add(DownloadWidget *downloadWidget);
   void remove(DownloadWidget *downloadWidget);
 
