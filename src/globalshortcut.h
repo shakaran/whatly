@@ -41,6 +41,7 @@ signals:
 #if defined(Q_OS_LINUX)
 private slots:
   void onCreateSessionResponse(uint response, const QVariantMap &results);
+  void onListResponse(uint response, const QVariantMap &results);
   void onBindResponse(uint response, const QVariantMap &results);
   void onPortalActivated(const QDBusObjectPath &sessionHandle,
                          const QString &shortcutId, qulonglong timestamp,
@@ -49,6 +50,9 @@ private slots:
 
 private:
   bool tryPortal();
+#if defined(Q_OS_LINUX)
+  void bindPortalShortcuts();
+#endif
   bool tryX11();
   void ungrabX11();
 

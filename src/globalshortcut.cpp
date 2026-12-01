@@ -141,6 +141,51 @@ void GlobalShortcut::onCreateSessionResponse(uint response,
   if (m_sessionHandle.isEmpty())
     return;
 
+  // Query already-bound shortcuts first: xdg-desktop-portal-kde (<= 6.3)
+  // opens System Settings -> Shortcuts on every BindShortcuts call, even when
+  // all shortcuts are already registered.
+  QVariantMap listOpts;
+  listOpts["handle_token"] = QStringLiteral("whatly_gs_list");
+  QDBusMessage msg = QDBusMessage::createMethodCall(
+      kPortalService, kPortalPath, kPortalIface, "ListShortcuts");
+  msg << QVariant::fromValue(QDBusObjectPath(m_sessionHandle)) << listOpts;
+
+  QDBusConnection bus = QDBusConnection::sessionBus();
+  QDBusReply<QDBusObjectPath> reply = bus.call(msg);
+  if (reply.isValid()) {
+    bus.connect(kPortalService, reply.value().path(),
+                "org.freedesktop.portal.Request", "Response", this,
+                SLOT(onListResponse(uint, QVariantMap)));
+  } else {
+    bindPortalShortcuts();
+  }
+}
+
+void GlobalShortcut::onListResponse(uint response, const QVariantMap &results) {
+  if (response == 0) {
+    const QList<PortalShortcut> existing =
+        qdbus_cast<QList<PortalShortcut>>(results.value("shortcuts"));
+    QStringList existingIds;
+    existingIds.reserve(existing.size());
+    for (const PortalShortcut &sc : existing)
+      existingIds << sc.id;
+
+    bool allBound = true;
+    for (const Binding &b : m_bindings) {
+      if (!existingIds.contains(b.id)) {
+        allBound = false;
+        break;
+      }
+    }
+    if (allBound) {
+      qInfo() << "Global shortcuts already bound via the desktop portal.";
+      return;
+    }
+  }
+  bindPortalShortcuts();
+}
+
+void GlobalShortcut::bindPortalShortcuts() {
   QList<PortalShortcut> shortcuts;
   for (const Binding &b : m_bindings) {
     PortalShortcut sc;
