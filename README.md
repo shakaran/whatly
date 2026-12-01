@@ -320,16 +320,23 @@ snap install whatly
 </a>
 
 A few interfaces do not connect automatically. **For voice and video calls**,
-connect the camera and microphone (and, to keep the screen awake during a call,
-the screen-inhibit interface):
+connect the camera, microphone, and device-observation interfaces (and, to keep
+the screen awake during a call, the screen-inhibit interface):
 
 ```bash
 sudo snap connect whatly:camera
 sudo snap connect whatly:audio-record
 sudo snap connect whatly:screen-inhibit-control
+sudo snap connect whatly:hardware-observe
+sudo snap connect whatly:mount-observe
+sudo snap connect whatly:network-observe
 # optional: access removable drives when attaching files
 sudo snap connect whatly:removable-media
 ```
+
+Then open **Settings | Feature Permissions** inside Whatly, enable
+`MediaAudioCapture`, `MediaVideoCapture`, and `MediaAudioVideoCapture`, and
+completely quit Whatly (including from the system tray) before reopening it.
 
 **Flatpak** — a `whatly.flatpak` bundle is attached to each
 [release](https://github.com/shakaran/whatly/releases):
@@ -629,6 +636,7 @@ sudo cmake --install build
 | `notify-qt` submodule missing | `git submodule update --init --recursive` |
 | Permission denied on install | Reconfigure with `-DCMAKE_INSTALL_PREFIX=$HOME/.local` (no sudo) |
 | Can't send MP4 videos ("not supported") | The portable AppImage/`.deb` use a Qt WebEngine without the proprietary H.264/AAC codecs. Photos and WebM/VP9 work; for MP4, build against a codec-enabled system Qt. See [`docs/MEDIA_CODECS.md`](docs/MEDIA_CODECS.md). |
+| Microphone or camera not working for calls (Snap) | Connect the Snap interfaces (`camera`, `audio-record`, `hardware-observe`, `mount-observe`, `network-observe`), enable `MediaAudioCapture`, `MediaVideoCapture`, and `MediaAudioVideoCapture` in **Settings \| Feature Permissions**, then fully quit Whatly (including the tray icon) and reopen it. |
 
 For detailed build instructions, see [`docs/BUILD_QUICK_REFERENCE.md`](docs/BUILD_QUICK_REFERENCE.md)
 and [`docs/CMAKE_MIGRATION.md`](docs/CMAKE_MIGRATION.md).
