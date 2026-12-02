@@ -9,8 +9,8 @@
         <translation>সংস্করণ: </translation>
     </message>
     <message>
-        <location filename="../about.ui" line="220"/>
         <location filename="../about.cpp" line="144"/>
+        <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>একটি বাগ রিপোর্ট করুন</translation>
     </message>
@@ -203,22 +203,22 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>ChatListStrip</name>
     <message>
-        <location filename="../chatliststrip.cpp" line="1240"/>
+        <location filename="../chatliststrip.cpp" line="1377"/>
         <source>Small</source>
         <translation>ছোট</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1242"/>
+        <location filename="../chatliststrip.cpp" line="1379"/>
         <source>Medium</source>
         <translation>মাঝারি</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1244"/>
+        <location filename="../chatliststrip.cpp" line="1381"/>
         <source>Large</source>
         <translation>বড়</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1282"/>
+        <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>খারিজ করুন</translation>
     </message>
@@ -388,12 +388,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>ডাউনলোড ডিরেক্টরি খুলুন</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="36"/>
+        <location filename="../downloadmanagerwidget.cpp" line="43"/>
         <source>File with same name already exist!</source>
         <translation>একই নামের ফাইল ইতিমধ্যে বিদ্যমান!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="37"/>
+        <location filename="../downloadmanagerwidget.cpp" line="44"/>
         <source>Save file with a new name?</source>
         <translation>নতুন নামে ফাইল সংরক্ষণ করবেন?</translation>
     </message>
@@ -537,371 +537,381 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="126"/>
-        <location filename="../mainwindow.cpp" line="1287"/>
-        <location filename="../mainwindow.cpp" line="1383"/>
+        <location filename="../mainwindow.cpp" line="127"/>
+        <location filename="../mainwindow.cpp" line="1310"/>
+        <location filename="../mainwindow.cpp" line="1406"/>
         <source>No WhatsApp window is open</source>
         <translation>কোনো WhatsApp উইন্ডো খোলা নেই</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="131"/>
+        <location filename="../mainwindow.cpp" line="132"/>
         <source>Reminder</source>
         <translation>রিমাইন্ডার</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="131"/>
+        <location filename="../mainwindow.cpp" line="132"/>
         <source>Reminder: %1</source>
         <translation>রিমাইন্ডার: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="243"/>
+        <location filename="../mainwindow.cpp" line="266"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Whatly %1 উপলব্ধ। Flathub বা আপনার সফটওয়্যার সেন্টারের মাধ্যমে এটি আপডেট করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="248"/>
+        <location filename="../mainwindow.cpp" line="271"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Whatly %1 উপলব্ধ। আপনার প্যাকেজ ম্যানেজার দিয়ে এটি আপডেট করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="253"/>
+        <location filename="../mainwindow.cpp" line="276"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Whatly %1 উপলব্ধ। শুধু পরিবর্তিত অংশগুলি আনতে এবং যথাস্থানে আপডেট করতে এখনই আপডেট করুন বেছে নিন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="256"/>
+        <location filename="../mainwindow.cpp" line="279"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Whatly %1 উপলব্ধ। এই AppImage AppImageUpdate দিয়ে যথাস্থানে নিজেকে আপডেট করতে পারে, শুধু পরিবর্তিত অংশগুলি এনে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="263"/>
+        <location filename="../mainwindow.cpp" line="286"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Whatly %1 উপলব্ধ। ডাউনলোড পৃষ্ঠা খুলতে ক্লিক করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="274"/>
-        <location filename="../mainwindow.cpp" line="296"/>
+        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="319"/>
         <source>Update available</source>
         <translation>আপডেট উপলব্ধ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
-        <location filename="../mainwindow.cpp" line="1946"/>
+        <location filename="../mainwindow.cpp" line="300"/>
+        <location filename="../mainwindow.cpp" line="1968"/>
         <source>Open</source>
         <translation>খুলুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="280"/>
+        <location filename="../mainwindow.cpp" line="303"/>
         <source>Update now</source>
         <translation>এখনই আপডেট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="914"/>
-        <location filename="../mainwindow.cpp" line="923"/>
+        <location filename="../mainwindow.cpp" line="937"/>
+        <location filename="../mainwindow.cpp" line="946"/>
         <source>Diagnostics</source>
         <translation>ডায়াগনস্টিক</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="915"/>
+        <location filename="../mainwindow.cpp" line="938"/>
         <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
         <translation>এখনও কোনো স্ক্রল ডায়াগনস্টিক রেকর্ড হয়নি। সংগ্রহ চালু করুন, কয়েক সেকেন্ড একটি চ্যাট স্ক্রল করুন, তারপর কপি করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="924"/>
+        <location filename="../mainwindow.cpp" line="947"/>
         <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>স্ক্রল ডায়াগনস্টিক ক্লিপবোর্ডে কপি করা হয়েছে (এবং লগে যোগ করা হয়েছে)। এগুলো আপনার বাগ রিপোর্টে পেস্ট করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1021"/>
-        <location filename="../mainwindow.cpp" line="1027"/>
+        <location filename="../mainwindow.cpp" line="1044"/>
+        <location filename="../mainwindow.cpp" line="1050"/>
         <location filename="../mainwindow_webengine.cpp" line="1036"/>
         <location filename="../mainwindow_webengine.cpp" line="1039"/>
         <source>| Error</source>
         <translation>| ত্রুটি</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1022"/>
+        <location filename="../mainwindow.cpp" line="1045"/>
         <source>Unlock to access Settings.</source>
         <translation>সেটিংস অ্যাক্সেস করতে আনলক করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1028"/>
+        <location filename="../mainwindow.cpp" line="1051"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1049"/>
+        <location filename="../mainwindow.cpp" line="1072"/>
         <source> | Action required</source>
         <translation> | পদক্ষেপ প্রয়োজন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1073"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>চালিয়ে যেতে পৃষ্ঠাটি পুনরায় লোড করা প্রয়োজন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1229"/>
-        <location filename="../mainwindow.cpp" line="1970"/>
-        <location filename="../mainwindow_webengine.cpp" line="1758"/>
+        <location filename="../mainwindow.cpp" line="1252"/>
+        <location filename="../mainwindow.cpp" line="1992"/>
+        <location filename="../mainwindow_webengine.cpp" line="1765"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly লক করা আছে। বার্তা পাঠাতে এটি আনলক করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1240"/>
+        <location filename="../mainwindow.cpp" line="1263"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Cloud API-এর প্রাপক হিসাবে একটি ফোন নম্বর প্রয়োজন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1245"/>
+        <location filename="../mainwindow.cpp" line="1268"/>
         <source>The Cloud API is not configured.</source>
         <translation>Cloud API কনফিগার করা নেই।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1254"/>
+        <location filename="../mainwindow.cpp" line="1277"/>
         <source>Cloud API send failed: %1</source>
         <translation>Cloud API পাঠানো ব্যর্থ হয়েছে: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow.cpp" line="1302"/>
         <source>Could not understand the recipient: %1</source>
         <translation>প্রাপককে বোঝা যায়নি: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1308"/>
-        <location filename="../mainwindow.cpp" line="1389"/>
+        <location filename="../mainwindow.cpp" line="1331"/>
+        <location filename="../mainwindow.cpp" line="1412"/>
         <source>Could not read the file to send: %1</source>
         <translation>পাঠানোর জন্য ফাইলটি পড়া যায়নি: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1317"/>
-        <location filename="../mainwindow.cpp" line="1399"/>
+        <location filename="../mainwindow.cpp" line="1340"/>
+        <location filename="../mainwindow.cpp" line="1422"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>ওয়েব ব্যাকএন্ডের মাধ্যমে পাঠানোর জন্য ফাইলটি অত্যন্ত বড়।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
+        <location filename="../mainwindow.cpp" line="1365"/>
         <source>Opening the group and sending…</source>
         <translation>গ্রুপটি খোলা হচ্ছে এবং পাঠানো হচ্ছে…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1343"/>
+        <location filename="../mainwindow.cpp" line="1366"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>&quot;%1&quot;-এর সাথে চ্যাট খোলা হচ্ছে এবং পাঠানো হচ্ছে…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1374"/>
+        <location filename="../mainwindow.cpp" line="1397"/>
         <source>The local API could not start: %1</source>
         <translation>লোকাল API শুরু করা যায়নি: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1527"/>
+        <location filename="../mainwindow.cpp" line="1552"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Whatly সর্বশেষ সংস্করণে আছে (সংস্করণ %1)।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1535"/>
+        <location filename="../mainwindow.cpp" line="1560"/>
         <source>Could not check for updates: %1</source>
         <translation>আপডেট পরীক্ষা করা যায়নি: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1555"/>
+        <location filename="../mainwindow.cpp" line="1580"/>
         <source>Updating Whatly…</source>
         <translation>Whatly আপডেট করা হচ্ছে…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1555"/>
-        <location filename="../mainwindow_webengine.cpp" line="1603"/>
+        <location filename="../mainwindow.cpp" line="1580"/>
+        <location filename="../mainwindow_webengine.cpp" line="1610"/>
         <source>Cancel</source>
         <translation>বাতিল করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1526"/>
-        <location filename="../mainwindow.cpp" line="1534"/>
-        <location filename="../mainwindow.cpp" line="1557"/>
-        <location filename="../mainwindow.cpp" line="1598"/>
-        <location filename="../mainwindow.cpp" line="1625"/>
-        <location filename="../mainwindow.cpp" line="1649"/>
-        <location filename="../mainwindow.cpp" line="1660"/>
+        <location filename="../mainwindow.cpp" line="1551"/>
+        <location filename="../mainwindow.cpp" line="1559"/>
+        <location filename="../mainwindow.cpp" line="1582"/>
+        <location filename="../mainwindow.cpp" line="1623"/>
+        <location filename="../mainwindow.cpp" line="1650"/>
+        <location filename="../mainwindow.cpp" line="1674"/>
+        <location filename="../mainwindow.cpp" line="1685"/>
         <source>Software update</source>
         <translation>সফটওয়্যার আপডেট</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1599"/>
+        <location filename="../mainwindow.cpp" line="1624"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>আপডেটটি সম্পন্ন করা যায়নি। পরিবর্তে আপনি রিলিজ পৃষ্ঠা থেকে নতুন সংস্করণটি ডাউনলোড করতে পারেন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1622"/>
+        <location filename="../mainwindow.cpp" line="1647"/>
         <source>The previous version has been restored.</source>
         <translation>পূর্ববর্তী সংস্করণ পুনরুদ্ধার করা হয়েছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1626"/>
+        <location filename="../mainwindow.cpp" line="1651"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>ডাউনলোড করা আপডেটটি স্বাক্ষর যাচাইয়ে ব্যর্থ হয়েছে এবং প্রয়োগ করা হয়নি।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1642"/>
+        <location filename="../mainwindow.cpp" line="1667"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Whatly আপডেট হয়েছে, কিন্তু এর স্বাক্ষর যাচাই করা যায়নি। নতুন সংস্করণ ব্যবহার করতে এখনই পুনরায় চালু করবেন?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1644"/>
+        <location filename="../mainwindow.cpp" line="1669"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Whatly আপডেট করা হয়েছে। নতুন সংস্করণ ব্যবহার করতে এখনই পুনরায় চালু করবেন?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1661"/>
+        <location filename="../mainwindow.cpp" line="1686"/>
         <source>The update tool could not be started.</source>
         <translation>আপডেট টুলটি শুরু করা যায়নি।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1687"/>
+        <location filename="../mainwindow.cpp" line="1712"/>
         <source>Restart</source>
         <translation>পুনরায় চালু করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1688"/>
+        <location filename="../mainwindow.cpp" line="1713"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Whatly একটি নতুন ইনস্ট্যান্স শুরু করতে পারেনি, তাই এটি এটিকে বন্ধ করেনি। অনুগ্রহ করে এটি বন্ধ করে আবার খুলুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1825"/>
+        <location filename="../mainwindow.cpp" line="1850"/>
         <source>Expand the chat list</source>
         <translation>চ্যাট তালিকা প্রসারিত করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1826"/>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow.cpp" line="1851"/>
+        <location filename="../mainwindow_tray.cpp" line="386"/>
         <source>Collapse the chat list</source>
         <translation>চ্যাট তালিকা সংকুচিত করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_tray.cpp" line="29"/>
+        <location filename="../mainwindow.cpp" line="2014"/>
+        <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>নতুন চ্যাট</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1993"/>
+        <location filename="../mainwindow.cpp" line="2015"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>দেশের কোড সহ একটি বৈধ WhatsApp নম্বর লিখুন (উদাহরণ- +91XXXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2023"/>
+        <location filename="../mainwindow.cpp" line="2045"/>
         <source>Rate Application</source>
         <translation>অ্যাপ্লিকেশন রেট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="348"/>
-        <location filename="../mainwindow_accounts.cpp" line="1822"/>
+        <location filename="../mainwindow_accounts.cpp" line="349"/>
+        <location filename="../mainwindow_accounts.cpp" line="1861"/>
         <source>Rename…</source>
         <translation>নাম পরিবর্তন করুন…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="349"/>
-        <location filename="../mainwindow_accounts.cpp" line="1823"/>
+        <location filename="../mainwindow_accounts.cpp" line="350"/>
+        <location filename="../mainwindow_accounts.cpp" line="1862"/>
         <source>Open in own window</source>
         <translation>নিজস্ব উইন্ডোতে খুলুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="353"/>
-        <location filename="../mainwindow_accounts.cpp" line="1826"/>
+        <location filename="../mainwindow_accounts.cpp" line="354"/>
+        <location filename="../mainwindow_accounts.cpp" line="1865"/>
         <source>Remove account</source>
         <translation>অ্যাকাউন্ট সরান</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="440"/>
+        <location filename="../mainwindow_accounts.cpp" line="441"/>
         <source>Switch to account: %1</source>
         <translation>অ্যাকাউন্টে যান: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="443"/>
-        <location filename="../mainwindow_tray.cpp" line="321"/>
+        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>অ্যাকাউন্ট যোগ করুন…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_accounts.cpp" line="445"/>
         <source>Quick message…</source>
         <translation>দ্রুত বার্তা…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="449"/>
+        <location filename="../mainwindow_accounts.cpp" line="450"/>
         <source>Insert: %1</source>
         <translation>সন্নিবেশ করুন: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="757"/>
+        <location filename="../mainwindow_accounts.cpp" line="494"/>
+        <source>Chat: %1 (%2)</source>
+        <translation>চ্যাট: %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="495"/>
+        <source>Chat: %1</source>
+        <translation>চ্যাট: %1</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="796"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2টি অপঠিত</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1563"/>
-        <location filename="../mainwindow_accounts.cpp" line="2225"/>
+        <location filename="../mainwindow_accounts.cpp" line="1602"/>
+        <location filename="../mainwindow_accounts.cpp" line="2264"/>
         <source>Add another account</source>
         <translation>আরেকটি অ্যাকাউন্ট যোগ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1592"/>
-        <location filename="../mainwindow_accounts.cpp" line="1622"/>
+        <location filename="../mainwindow_accounts.cpp" line="1631"/>
+        <location filename="../mainwindow_accounts.cpp" line="1661"/>
         <source>Restore</source>
         <translation>পুনরুদ্ধার করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1593"/>
+        <location filename="../mainwindow_accounts.cpp" line="1632"/>
         <source>chats</source>
         <translation>চ্যাট</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1593"/>
-        <location filename="../mainwindow_webengine.cpp" line="1679"/>
+        <location filename="../mainwindow_accounts.cpp" line="1632"/>
+        <location filename="../mainwindow_webengine.cpp" line="1686"/>
         <source>chat</source>
         <translation>চ্যাট</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1668"/>
+        <location filename="../mainwindow_accounts.cpp" line="1707"/>
         <source>Add account</source>
         <translation>অ্যাকাউন্ট যোগ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1669"/>
+        <location filename="../mainwindow_accounts.cpp" line="1708"/>
         <source>Name for the new account:</source>
         <translation>নতুন অ্যাকাউন্টের নাম:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1670"/>
-        <location filename="../mainwindow_accounts.cpp" line="2563"/>
-        <location filename="../mainwindow_accounts.cpp" line="2568"/>
+        <location filename="../mainwindow_accounts.cpp" line="1709"/>
+        <location filename="../mainwindow_accounts.cpp" line="2602"/>
+        <location filename="../mainwindow_accounts.cpp" line="2607"/>
         <source>Account %1</source>
         <translation>অ্যাকাউন্ট %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1699"/>
+        <location filename="../mainwindow_accounts.cpp" line="1738"/>
         <source>Rename account</source>
         <translation>অ্যাকাউন্টের নাম পরিবর্তন করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1699"/>
+        <location filename="../mainwindow_accounts.cpp" line="1738"/>
         <source>Account name:</source>
         <translation>অ্যাকাউন্টের নাম:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2244"/>
+        <location filename="../mainwindow_accounts.cpp" line="2283"/>
         <source>Tip: give an account its own window</source>
         <translation>টিপ: একটি অ্যাকাউন্টকে নিজস্ব উইন্ডো দিন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2245"/>
+        <location filename="../mainwindow_accounts.cpp" line="2284"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2557"/>
-        <location filename="../mainwindow_accounts.cpp" line="2561"/>
+        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2600"/>
         <source>Account 1</source>
         <translation>অ্যাকাউন্ট ১</translation>
     </message>
@@ -914,316 +924,316 @@ Open Settings now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="34"/>
-        <location filename="../mainwindow_tray.cpp" line="373"/>
+        <location filename="../mainwindow_tray.cpp" line="42"/>
+        <location filename="../mainwindow_tray.cpp" line="381"/>
         <source>Fullscreen</source>
         <translation>পূর্ণস্ক্রিন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="40"/>
+        <location filename="../mainwindow_tray.cpp" line="48"/>
         <source>Mi&amp;nimize to tray</source>
         <translation>ট্রেতে ছোট করুন (&amp;n)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="78"/>
+        <location filename="../mainwindow_tray.cpp" line="86"/>
         <source>&amp;Restore</source>
         <translation>পুনরুদ্ধার করুন (&amp;R)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="85"/>
+        <location filename="../mainwindow_tray.cpp" line="93"/>
         <source>Re&amp;load</source>
         <translation>পুনরায় লোড করুন (&amp;l)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="91"/>
+        <location filename="../mainwindow_tray.cpp" line="99"/>
         <source>Loc&amp;k</source>
         <translation>লক করুন (&amp;k)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="96"/>
+        <location filename="../mainwindow_tray.cpp" line="104"/>
         <source>&amp;Mute audio</source>
         <translation>অডিও নিঃশব্দ করুন (&amp;M)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="105"/>
+        <location filename="../mainwindow_tray.cpp" line="113"/>
         <source>Zoom in</source>
         <translation>বড় করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="111"/>
+        <location filename="../mainwindow_tray.cpp" line="119"/>
         <source>Zoom out</source>
         <translation>ছোট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="116"/>
-        <location filename="../mainwindow_tray.cpp" line="375"/>
+        <location filename="../mainwindow_tray.cpp" line="124"/>
+        <location filename="../mainwindow_tray.cpp" line="383"/>
         <source>Reset zoom</source>
         <translation>জুম রিসেট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="136"/>
+        <location filename="../mainwindow_tray.cpp" line="144"/>
         <source>&amp;Find in chats</source>
         <translation>চ্যাটে খুঁজুন (&amp;F)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="149"/>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="157"/>
+        <location filename="../mainwindow_tray.cpp" line="388"/>
         <source>Spelling: next language</source>
         <translation>বানান: পরবর্তী ভাষা</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="157"/>
+        <location filename="../mainwindow_tray.cpp" line="165"/>
         <source>&amp;Settings</source>
         <translation>সেটিংস (&amp;S)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="163"/>
+        <location filename="../mainwindow_tray.cpp" line="171"/>
         <source>Scheduled &amp;messages…</source>
         <translation>নির্ধারিত বার্তা (&amp;m)…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="170"/>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="178"/>
+        <location filename="../mainwindow_tray.cpp" line="390"/>
         <source>Translate selection</source>
         <translation>নির্বাচন অনুবাদ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="177"/>
-        <location filename="../mainwindow_tray.cpp" line="384"/>
+        <location filename="../mainwindow_tray.cpp" line="185"/>
+        <location filename="../mainwindow_tray.cpp" line="392"/>
         <source>Translate message box</source>
         <translation>বার্তা বাক্স অনুবাদ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="186"/>
+        <location filename="../mainwindow_tray.cpp" line="194"/>
         <source>Export chat…</source>
         <translation>চ্যাট এক্সপোর্ট করুন…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="195"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow_tray.cpp" line="203"/>
+        <location filename="../mainwindow_tray.cpp" line="394"/>
         <source>AI: Summarise chat</source>
         <translation>AI: চ্যাটের সারসংক্ষেপ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="202"/>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="210"/>
+        <location filename="../mainwindow_tray.cpp" line="395"/>
         <source>AI: Improve message</source>
         <translation>AI: বার্তা উন্নত করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="209"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="217"/>
+        <location filename="../mainwindow_tray.cpp" line="396"/>
         <source>AI: Suggest a reply</source>
         <translation>AI: একটি উত্তর প্রস্তাব করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="391"/>
+        <location filename="../mainwindow_tray.cpp" line="225"/>
+        <location filename="../mainwindow_tray.cpp" line="399"/>
         <source>AI: Make it more formal</source>
         <translation>AI: আরও আনুষ্ঠানিক করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="223"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="231"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>AI: Make it friendlier</source>
         <translation>AI: আরও বন্ধুত্বপূর্ণ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="229"/>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
+        <location filename="../mainwindow_tray.cpp" line="237"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>AI: Make it shorter</source>
         <translation>AI: আরও সংক্ষিপ্ত করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="235"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="243"/>
+        <location filename="../mainwindow_tray.cpp" line="398"/>
         <source>AI: Summarise unread chats</source>
         <translation>AI: অপঠিত চ্যাটের সারসংক্ষেপ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="244"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="252"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Do Not Disturb</source>
         <translation>বিরক্ত করবেন না</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="250"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="258"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>বিরক্ত করবেন না: ১ ঘণ্টা</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="255"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="263"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>বিরক্ত করবেন না: ২ ঘণ্টা</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="260"/>
-        <location filename="../mainwindow_tray.cpp" line="397"/>
+        <location filename="../mainwindow_tray.cpp" line="268"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>Do Not Disturb: until morning</source>
         <translation>বিরক্ত করবেন না: সকাল পর্যন্ত</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="269"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="277"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>উত্তর দিতে মনে করিয়ে দিন: ১ ঘণ্টা পর</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="276"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="284"/>
+        <location filename="../mainwindow_tray.cpp" line="407"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>উত্তর দিতে মনে করিয়ে দিন: ৩ ঘণ্টা পর</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="283"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>উত্তর দিতে মনে করিয়ে দিন: আগামীকাল সকালে</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="290"/>
+        <location filename="../mainwindow_tray.cpp" line="298"/>
         <source>&amp;Toggle theme</source>
         <translation>থিম টগল করুন (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="301"/>
+        <location filename="../mainwindow_tray.cpp" line="309"/>
         <source>Tabbed view</source>
         <translation>ট্যাব ভিউ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="308"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="316"/>
+        <location filename="../mainwindow_tray.cpp" line="412"/>
         <source>Grid view</source>
         <translation>গ্রিড ভিউ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="330"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="338"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Command palette</source>
         <translation>কমান্ড প্যালেট</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="347"/>
         <source>&amp;About</source>
         <translation>সম্পর্কে (&amp;A)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="351"/>
+        <location filename="../mainwindow_tray.cpp" line="359"/>
         <source>Check for updates</source>
         <translation>আপডেট পরীক্ষা করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="356"/>
+        <location filename="../mainwindow_tray.cpp" line="364"/>
         <source>&amp;Quit</source>
         <translation>প্রস্থান করুন (&amp;Q)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="369"/>
+        <location filename="../mainwindow_tray.cpp" line="377"/>
         <source>Reload</source>
         <translation>পুনরায় লোড করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="370"/>
+        <location filename="../mainwindow_tray.cpp" line="378"/>
         <source>Minimise to tray</source>
         <translation>ট্রেতে ছোট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="371"/>
+        <location filename="../mainwindow_tray.cpp" line="379"/>
         <source>Lock</source>
         <translation>লক করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="372"/>
+        <location filename="../mainwindow_tray.cpp" line="380"/>
         <source>Mute audio</source>
         <translation>অডিও নিঃশব্দ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="374"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>New chat / open URL</source>
         <translation>নতুন চ্যাট / URL খুলুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>Find in chats</source>
         <translation>চ্যাটে খুঁজুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="385"/>
-        <location filename="../mainwindow_webengine.cpp" line="1587"/>
-        <location filename="../mainwindow_webengine.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1604"/>
-        <location filename="../mainwindow_webengine.cpp" line="1655"/>
-        <location filename="../mainwindow_webengine.cpp" line="1690"/>
-        <location filename="../mainwindow_webengine.cpp" line="1720"/>
-        <location filename="../mainwindow_webengine.cpp" line="1724"/>
+        <location filename="../mainwindow_tray.cpp" line="393"/>
+        <location filename="../mainwindow_webengine.cpp" line="1594"/>
+        <location filename="../mainwindow_webengine.cpp" line="1598"/>
+        <location filename="../mainwindow_webengine.cpp" line="1611"/>
+        <location filename="../mainwindow_webengine.cpp" line="1662"/>
+        <location filename="../mainwindow_webengine.cpp" line="1697"/>
+        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_webengine.cpp" line="1731"/>
         <source>Export chat</source>
         <translation>চ্যাট এক্সপোর্ট করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <location filename="../mainwindow_webengine.cpp" line="329"/>
         <source>Settings</source>
         <translation>সেটিংস</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Toggle theme</source>
         <translation>থিম টগল করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="414"/>
         <source>Quit</source>
         <translation>প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="429"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
         <source>Windows</source>
         <translation>উইন্ডো</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="434"/>
+        <location filename="../mainwindow_tray.cpp" line="442"/>
         <source>Recent unread</source>
         <translation>সাম্প্রতিক অপঠিত</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="451"/>
+        <location filename="../mainwindow_tray.cpp" line="459"/>
         <source>Spelling</source>
         <translation>বানান</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="610"/>
+        <location filename="../mainwindow_tray.cpp" line="683"/>
         <source>hidden</source>
         <translation>লুকানো</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="612"/>
+        <location filename="../mainwindow_tray.cpp" line="685"/>
         <source>minimised</source>
         <translation>ছোট করা</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="649"/>
+        <location filename="../mainwindow_tray.cpp" line="722"/>
         <source>All of them</source>
         <translation>সবগুলো</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="664"/>
+        <location filename="../mainwindow_tray.cpp" line="737"/>
         <source>No spell-check language is installed.</source>
         <translation>কোনো বানান-পরীক্ষার ভাষা ইনস্টল করা নেই।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="665"/>
+        <location filename="../mainwindow_tray.cpp" line="738"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>শুধুমাত্র একটি বানান-পরীক্ষার ভাষা নির্বাচন করা হয়েছে। এগুলোর মধ্যে পরিবর্তন করতে সেটিংসে আরও নির্বাচন করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="688"/>
+        <location filename="../mainwindow_tray.cpp" line="761"/>
         <source>Spelling: every chosen language</source>
         <translation>বানান: নির্বাচিত প্রতিটি ভাষা</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="689"/>
+        <location filename="../mainwindow_tray.cpp" line="762"/>
         <source>Spelling: %1</source>
         <translation>বানান: %1</translation>
     </message>
@@ -1248,216 +1258,216 @@ Open Settings now?</source>
         <translation>নেটওয়ার্কের জন্য অপেক্ষা করা হচ্ছে…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1207"/>
+        <location filename="../mainwindow_webengine.cpp" line="1214"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>এই ইউজার এজেন্ট যে Chrome সংস্করণ (%1) জানায়, তার জন্য WhatsApp ভয়েস ও ভিডিও কল বন্ধ করে দেয়। সেগুলো ফিরে পেতে, সেটিংসে এমন একটি ইউজার এজেন্ট দিন যা Chrome %2 জানায়। (বন্ধ করতে ক্লিক করুন।)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1231"/>
+        <location filename="../mainwindow_webengine.cpp" line="1238"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>এই বিল্ড H.264/MP4 ভিডিও পাঠাতে পারে না: এর ব্রাউজার ইঞ্জিন মালিকানাধীন কোডেক ছাড়া তৈরি করা হয়েছে। ছবি এবং WebM/VP9 ভিডিও কাজ করে। MP4-এর জন্য Flatpak ব্যবহার করুন, যার ইঞ্জিন সেগুলো সহ তৈরি করা হয়েছে। (বাতিল করতে ক্লিক করুন।)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1243"/>
+        <location filename="../mainwindow_webengine.cpp" line="1250"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>এই বিল্ডটি H.264/MP4 ভিডিও পাঠাতে পারে না: এর ব্রাউজার ইঞ্জিন মালিকানাধীন কোডেক ছাড়াই তৈরি হয়েছে, এবং এই প্ল্যাটফর্মের জন্য সেগুলিসহ Whatly-এর কোনো বিল্ড নেই। ছবি এবং WebM/VP9 ভিডিও কাজ করে; MP4 পাঠাতে, প্রথমে এটিকে WebM-এ রূপান্তর করুন বা নথি হিসেবে শেয়ার করুন। (বন্ধ করতে ক্লিক করুন।)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="1262"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>ভয়েস এবং ভিডিও কলের জন্য একই কোডেক প্রয়োজন, তাই এই বিল্ডও সেগুলি করতে পারবে না।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1544"/>
+        <location filename="../mainwindow_webengine.cpp" line="1551"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>ইনলাইন অনুবাদ বন্ধ আছে (সেটিংস → অনুবাদ থেকে চালু করুন)।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1548"/>
+        <location filename="../mainwindow_webengine.cpp" line="1555"/>
         <source>The message box is empty.</source>
         <translation>বার্তা বাক্সটি খালি।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1549"/>
+        <location filename="../mainwindow_webengine.cpp" line="1556"/>
         <source>Select some text to translate first.</source>
         <translation>প্রথমে অনুবাদ করার জন্য কিছু লেখা নির্বাচন করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1587"/>
+        <location filename="../mainwindow_webengine.cpp" line="1594"/>
         <source>No conversation is open.</source>
         <translation>কোনো কথোপকথন খোলা নেই।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1591"/>
+        <location filename="../mainwindow_webengine.cpp" line="1598"/>
         <source>An export is already running.</source>
         <translation>একটি এক্সপোর্ট ইতিমধ্যে চলছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_webengine.cpp" line="1603"/>
         <source>Choose a folder for the exported chat</source>
         <translation>এক্সপোর্ট করা চ্যাটের জন্য একটি ফোল্ডার বাছুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1602"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>বার্তা সংগ্রহ করা হচ্ছে… কথোপকথন স্ক্রল করা হচ্ছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_webengine.cpp" line="1657"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>বার্তা সংগ্রহ করা হচ্ছে… (এখন পর্যন্ত %1টি)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1656"/>
+        <location filename="../mainwindow_webengine.cpp" line="1663"/>
         <source>Could not read the conversation: %1</source>
         <translation>কথোপকথন পড়া যায়নি: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1691"/>
+        <location filename="../mainwindow_webengine.cpp" line="1698"/>
         <source>Could not create the export folder.</source>
         <translation>এক্সপোর্ট ফোল্ডার তৈরি করা যায়নি।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1721"/>
+        <location filename="../mainwindow_webengine.cpp" line="1728"/>
         <source>The export could not be fully written.</source>
         <translation>এক্সপোর্টটি সম্পূর্ণরূপে লেখা যায়নি।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1725"/>
+        <location filename="../mainwindow_webengine.cpp" line="1732"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>%1টি বার্তা এবং %2টি মিডিয়া ফাইল %3-এ সংরক্ষণ করা হয়েছে</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1814"/>
+        <location filename="../mainwindow_webengine.cpp" line="1821"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI সহকারী বন্ধ আছে (সেটিংস → AI সহকারী থেকে চালু করুন)।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1819"/>
+        <location filename="../mainwindow_webengine.cpp" line="1826"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>সহকারীর কাজ করার জন্য কিছু নেই।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1831"/>
+        <location filename="../mainwindow_webengine.cpp" line="1838"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>সহকারীকে জিজ্ঞাসা করা হচ্ছে… (কম মেমরি: %1 MB খালি; একটি লোকাল মডেল ব্যর্থ হতে পারে বা অ্যাপকে ধীর করতে পারে)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1836"/>
+        <location filename="../mainwindow_webengine.cpp" line="1843"/>
         <source>Asking the assistant…</source>
         <translation>সহকারীকে জিজ্ঞাসা করা হচ্ছে…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1864"/>
         <source>AI assistant</source>
         <translation>AI সহকারী</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1872"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>Close</source>
         <translation>বন্ধ করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1882"/>
-        <location filename="../mainwindow_webengine.cpp" line="1896"/>
-        <location filename="../mainwindow_webengine.cpp" line="1919"/>
+        <location filename="../mainwindow_webengine.cpp" line="1889"/>
+        <location filename="../mainwindow_webengine.cpp" line="1903"/>
+        <location filename="../mainwindow_webengine.cpp" line="1926"/>
         <source>AI result</source>
         <translation>AI ফলাফল</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1916"/>
+        <location filename="../mainwindow_webengine.cpp" line="1923"/>
         <source>Message updated.</source>
         <translation>বার্তা আপডেট করা হয়েছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1932"/>
+        <location filename="../mainwindow_webengine.cpp" line="1939"/>
         <source>Chat summary</source>
         <translation>চ্যাটের সারসংক্ষেপ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2002"/>
+        <location filename="../mainwindow_webengine.cpp" line="2009"/>
         <source>Do Not Disturb on.</source>
         <translation>বিরক্ত করবেন না চালু।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2002"/>
+        <location filename="../mainwindow_webengine.cpp" line="2009"/>
         <source>Do Not Disturb off.</source>
         <translation>বিরক্ত করবেন না বন্ধ।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2010"/>
-        <location filename="../mainwindow_webengine.cpp" line="2026"/>
+        <location filename="../mainwindow_webengine.cpp" line="2017"/>
+        <location filename="../mainwindow_webengine.cpp" line="2033"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>%1 পর্যন্ত বিরক্ত করবেন না চালু।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2037"/>
+        <location filename="../mainwindow_webengine.cpp" line="2044"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>উত্তরের অনুস্মারক সেট করতে একটি চ্যাট খুলুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2043"/>
+        <location filename="../mainwindow_webengine.cpp" line="2050"/>
         <source>Time to reply to this chat.</source>
         <translation>এই চ্যাটে উত্তর দেওয়ার সময় হয়েছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2046"/>
+        <location filename="../mainwindow_webengine.cpp" line="2053"/>
         <source>Reply reminder set for %1.</source>
         <translation>%1-এর জন্য উত্তরের অনুস্মারক সেট করা হয়েছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2077"/>
-        <location filename="../mainwindow_webengine.cpp" line="2101"/>
+        <location filename="../mainwindow_webengine.cpp" line="2084"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Low disk space</source>
         <translation>ডিস্কে জায়গা কম</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2078"/>
+        <location filename="../mainwindow_webengine.cpp" line="2085"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatly&apos;র ডেটা ফোল্ডারে মাত্র %1 খালি আছে।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2081"/>
+        <location filename="../mainwindow_webengine.cpp" line="2088"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>এত কম জায়গা থাকলে, একটি অসম্পূর্ণ রাইটের কারণে WhatsApp Web-এর লোকাল ডেটাবেস নষ্ট হতে পারে, যা আপনাকে আবার আপনার ফোন লিঙ্ক করতে বাধ্য করবে। Whatly&apos;র ডেটা ফোল্ডারটি বেশি জায়গা আছে এমন একটি ডিস্কে সরান, অথবা জায়গা খালি করুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_webengine.cpp" line="2092"/>
         <source>Change folder…</source>
         <translation>ফোল্ডার পরিবর্তন করুন…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2086"/>
+        <location filename="../mainwindow_webengine.cpp" line="2093"/>
         <source>Later</source>
         <translation>পরে</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_webengine.cpp" line="2101"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Whatly-র জন্য একটি ডেটা ফোল্ডার বাছুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2109"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>সেই ফোল্ডারেও জায়গা কম (%1 খালি)। অনুগ্রহ করে অন্য একটি বাছুন।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2109"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Restart Whatly</source>
         <translation>Whatly পুনরায় চালু করুন</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2110"/>
+        <location filename="../mainwindow_webengine.cpp" line="2117"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>পুনরায় চালু করার পর Whatly &quot;%1&quot;-কে তার ডেটা ফোল্ডার হিসেবে ব্যবহার করবে। আপনার বর্তমান ডেটা যেখানে আছে সেখানেই থাকবে (আপনি নিজে সেটি সেখানে সরাতে পারেন)। এখনই পুনরায় চালু করবেন?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2137"/>
         <source>No unread chats to summarise.</source>
         <translation>সারসংক্ষেপ করার জন্য কোনো অপঠিত চ্যাট নেই।</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2135"/>
+        <location filename="../mainwindow_webengine.cpp" line="2142"/>
         <source>Unread digest</source>
         <translation>অপঠিত সারসংক্ষেপ</translation>
     </message>
@@ -1653,57 +1663,57 @@ Open Settings now?</source>
         <translation> পুনরায় চালু করার প্রয়োজন হতে পারে। অনুগ্রহ করে ত্রুটিটি ডেভেলপারকে জানান।</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="103"/>
+        <location filename="../common.cpp" line="104"/>
         <source>Nothing unread</source>
         <translation>কোনো অপঠিত বার্তা নেই</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="113"/>
+        <location filename="../common.cpp" line="114"/>
         <source>1 unread message in 1 chat</source>
         <translation>১টি চ্যাটে ১টি অপঠিত বার্তা</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="115"/>
+        <location filename="../common.cpp" line="116"/>
         <source>1 unread message in %1 chats</source>
         <translation>%1টি চ্যাটে ১টি অপঠিত বার্তা</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="117"/>
+        <location filename="../common.cpp" line="118"/>
         <source>%1 unread messages in 1 chat</source>
         <translation>১টি চ্যাটে %1টি অপঠিত বার্তা</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="119"/>
+        <location filename="../common.cpp" line="120"/>
         <source>%1 unread messages in %2 chats</source>
         <translation>%2টি চ্যাটে %1টি অপঠিত বার্তা</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="129"/>
+        <location filename="../common.cpp" line="130"/>
         <source>%1 in 1 muted chat</source>
         <translation>১টি নিঃশব্দ চ্যাটে %1</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="130"/>
+        <location filename="../common.cpp" line="131"/>
         <source>%1 in %2 muted chats</source>
         <translation>%2টি নিঃশব্দ চ্যাটে %1</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="136"/>
+        <location filename="../common.cpp" line="137"/>
         <source>%1 in 1 chat that is not muted</source>
         <translation>১টি চ্যাটে %1 যা নিঃশব্দ নয়</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="138"/>
+        <location filename="../common.cpp" line="139"/>
         <source>%1 in %2 chats that are not muted</source>
         <translation>%2টি চ্যাটে %1 যেগুলো নিঃশব্দ নয়</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="148"/>
+        <location filename="../common.cpp" line="149"/>
         <source>WhatsApp Web %1</source>
         <translation>WhatsApp Web %1</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="150"/>
+        <location filename="../common.cpp" line="151"/>
         <source>Build token: %1</source>
         <translation>বিল্ড টোকেন: %1</translation>
     </message>
@@ -1749,11 +1759,11 @@ Open Settings now?</source>
         <translation>বিন এটি সরিয়ে দেয়; এটি আবার ডাউনলোড করা যায়।</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
         <location filename="../chatwallpaper.cpp" line="150"/>
         <location filename="../customcss.cpp" line="88"/>
         <location filename="../customjs.cpp" line="84"/>
+        <location filename="../backup.cpp" line="48"/>
+        <location filename="../backup.cpp" line="66"/>
         <source>Cannot create %1</source>
         <translation>%1 তৈরি করা যায়নি</translation>
     </message>
@@ -1809,17 +1819,17 @@ Open Settings now?</source>
         <translation>অনুবাদ পরিষেবা কোনো লেখা ফেরত দেয়নি।</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="237"/>
+        <location filename="../translator.cpp" line="246"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>কোনো অনুবাদ এন্ডপয়েন্ট কনফিগার করা নেই (সেটিংস → অনুবাদ)।</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="243"/>
+        <location filename="../translator.cpp" line="252"/>
         <source>Nothing to translate.</source>
         <translation>অনুবাদ করার কিছু নেই।</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="269"/>
+        <location filename="../translator.cpp" line="278"/>
         <source>Translation failed.</source>
         <translation>অনুবাদ ব্যর্থ হয়েছে।</translation>
     </message>
@@ -1938,248 +1948,248 @@ Open Settings now?</source>
         <translation>কপি সম্পাদন করতে --dry-run ছাড়া আবার চালান।</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="680"/>
+        <location filename="../main.cpp" line="684"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Qt WebEngine ভিত্তিক ফিচার-সমৃদ্ধ WhatsApp ওয়েব ক্লায়েন্ট</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="687"/>
+        <location filename="../main.cpp" line="691"/>
         <source>Displays help on commandline options</source>
         <translation>কমান্ডলাইন বিকল্পের উপর সাহায্য প্রদর্শন করে</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="692"/>
+        <location filename="../main.cpp" line="696"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে সেটিংস ডায়ালগ খোলে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="697"/>
+        <location filename="../main.cpp" line="701"/>
         <source>Locks a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্স লক করে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="703"/>
+        <location filename="../main.cpp" line="707"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে অ্যাবাউট ডায়ালগ খোলে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="708"/>
+        <location filename="../main.cpp" line="712"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে নির্ধারিত বার্তার ডায়ালগ খোলে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="715"/>
+        <location filename="../main.cpp" line="719"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে গাঢ় &amp; হালকা থিমের মধ্যে টগল করে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="722"/>
+        <location filename="../main.cpp" line="726"/>
         <source>Reload the app in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে অ্যাপটি পুনরায় লোড করে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="728"/>
+        <location filename="../main.cpp" line="732"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>-এর একটি চলমান ইনস্ট্যান্সে নতুন চ্যাট প্রম্পট খোলে </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="741"/>
+        <location filename="../main.cpp" line="745"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>নিজস্ব সেশন ও সেটিংসসহ একটি পৃথক অ্যাকাউন্ট হিসেবে, নিজস্ব উইন্ডোতে চালান</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="751"/>
+        <location filename="../main.cpp" line="755"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>অভ্যন্তরীণ: শুরু করার আগে এই আইডির প্রক্রিয়াটি শেষ হওয়ার জন্য অপেক্ষা করুন, &quot;এখনই পুনরায় চালু করুন&quot; দ্বারা ব্যবহৃত</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="758"/>
+        <location filename="../main.cpp" line="762"/>
         <source>Show main window of running instance of </source>
         <translation>-এর চলমান ইনস্ট্যান্সের প্রধান উইন্ডো দেখান </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="765"/>
+        <location filename="../main.cpp" line="769"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>পূর্ববর্তী একটি ইনস্টল থেকে সেটিংস ও লগ-ইন সেশন কপি করুন (যেমন পুরনো &quot;whatsie&quot; বিল্ড) এটিতে, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="772"/>
+        <location filename="../main.cpp" line="776"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>--migrate-from সহ, শুধু কী কপি করা হবে তা রিপোর্ট করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="790"/>
+        <location filename="../main.cpp" line="794"/>
         <source>Print the current unread message count and exit</source>
         <translation>বর্তমান অপঠিত বার্তার সংখ্যা প্রিন্ট করুন এবং প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="796"/>
+        <location filename="../main.cpp" line="800"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>চলমান ইনস্ট্যান্সের মাধ্যমে একটি বার্তা পাঠান, তারপর প্রস্থান করুন (--to এবং --message প্রয়োজন)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="804"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>--send-এর প্রাপক: একটি ফোন নম্বর (আন্তর্জাতিক), একটি গ্রুপ আইডি, অথবা একটি পরিচিতির নাম</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="805"/>
+        <location filename="../main.cpp" line="809"/>
         <source>Message text for --send</source>
         <translation>--send-এর জন্য বার্তার লেখা</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="808"/>
+        <location filename="../main.cpp" line="812"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>--send-এর জন্য একটি ফাইল সংযুক্ত করুন (এর --message, যদি থাকে, ক্যাপশন হয়ে যায়)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="813"/>
+        <location filename="../main.cpp" line="817"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>--file সংযুক্তির জন্য ক্যাপশন (--message-এর উপনাম)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="821"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>--send কীভাবে পৌঁছে দেয়: &apos;web&apos; (চলমান WhatsApp Web সেশন) অথবা &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="823"/>
+        <location filename="../main.cpp" line="827"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>এই নামের সংরক্ষিত টেমপ্লেটটি --send বার্তা হিসেবে ব্যবহার করুন (এর {{fields}} --var দিয়ে পূরণ করুন)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="828"/>
+        <location filename="../main.cpp" line="832"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>একটি টেমপ্লেট ফিল্ড পূরণ করুন: key=value (পুনরাবৃত্তিযোগ্য)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="836"/>
         <source>List the saved message templates and exit</source>
         <translation>সংরক্ষিত বার্তার টেমপ্লেটগুলো তালিকাভুক্ত করুন এবং প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="835"/>
+        <location filename="../main.cpp" line="839"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>একটি বার্তার টেমপ্লেট সংরক্ষণ করুন (বা প্রতিস্থাপন করুন), তারপর প্রস্থান করুন: name=body</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="843"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>এই নামের সংরক্ষিত বার্তার টেমপ্লেটটি মুছে ফেলুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="844"/>
+        <location filename="../main.cpp" line="848"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>আগত বার্তায় স্বয়ংক্রিয় উত্তর চালু করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="847"/>
+        <location filename="../main.cpp" line="851"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>স্বয়ংক্রিয় উত্তর বন্ধ করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="850"/>
+        <location filename="../main.cpp" line="854"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>সক্রিয় স্বয়ংক্রিয়-উত্তর নিয়মগুলো তালিকাভুক্ত করুন (স্ট্যাটাসসহ) এবং প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="853"/>
+        <location filename="../main.cpp" line="857"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>এই JSON ফাইলটি স্বয়ংক্রিয়-উত্তর নিয়মের উৎস হিসেবে ব্যবহার করুন, তারপর প্রস্থান করুন (মুছতে খালি রাখুন)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="859"/>
+        <location filename="../main.cpp" line="863"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Cloud API ফোন-নম্বর আইডি সেট করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="867"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Cloud API অ্যাক্সেস টোকেন সেট করুন, তারপর প্রস্থান করুন (অ্যাকাউন্ট কনফিগে সংরক্ষিত)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="868"/>
+        <location filename="../main.cpp" line="872"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Cloud API গ্রাফ সংস্করণ সেট করুন (যেমন v21.0), তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="876"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Cloud API কনফিগার করা আছে কিনা দেখান, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="875"/>
+        <location filename="../main.cpp" line="879"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>--send --backend cloud-এর জন্য: এই Meta-অনুমোদিত টেমপ্লেটটি পাঠান</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>--cloud-template-এর জন্য ভাষা কোড (যেমন es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="887"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>--cloud-template-এর জন্য একটি পজিশনাল বডি প্যারামিটার (পুনরাবৃত্তিযোগ্য)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="888"/>
+        <location filename="../main.cpp" line="892"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>স্থানীয় HTTP API সক্রিয় করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="891"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>স্থানীয় HTTP API নিষ্ক্রিয় করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="894"/>
+        <location filename="../main.cpp" line="898"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>স্থানীয় HTTP API পোর্ট সেট করুন (ডিফল্ট 8590), তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="902"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>স্থানীয় HTTP API বিয়ারার টোকেন সেট করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="906"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>স্থানীয় HTTP API কনফিগারেশন দেখান, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="910"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Cloud API ওয়েবহুক গ্রহণ সক্রিয় করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="909"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Cloud API ওয়েবহুক গ্রহণ নিষ্ক্রিয় করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="912"/>
+        <location filename="../main.cpp" line="916"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Cloud API ওয়েবহুক যাচাই টোকেন সেট করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="920"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>ওয়েবহুক স্বাক্ষর যাচাইয়ের জন্য Meta অ্যাপ সিক্রেট সেট করুন, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="924"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Cloud API ওয়েবহুক কনফিগারেশন দেখান, তারপর প্রস্থান করুন</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1324"/>
+        <location filename="../main.cpp" line="1328"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1422"/>
+        <location filename="../main.cpp" line="1430"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>নিরাপদ রেন্ডারিংয়ে পরিবর্তন করে একটি স্টার্ট-আপ ক্র্যাশ থেকে পুনরুদ্ধার করা হয়েছে। আপনি এটি সেটিংস → পারফরম্যান্স-এ সমন্বয় করতে পারেন।</translation>
     </message>

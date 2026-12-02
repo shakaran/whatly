@@ -71,6 +71,13 @@ CommandPalette::CommandPalette(QList<Command> commands, QWidget *parent)
   refilter();
 }
 
+void CommandPalette::appendCommands(const QList<Command> &extra) {
+  if (extra.isEmpty())
+    return;
+  m_commands.append(extra);
+  refilter();
+}
+
 bool CommandPalette::eventFilter(QObject *watched, QEvent *event) {
   if (watched == m_search && event->type() == QEvent::KeyPress) {
     auto *ke = static_cast<QKeyEvent *>(event);

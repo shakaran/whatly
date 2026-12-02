@@ -9,8 +9,8 @@
         <translation>Versjon: </translation>
     </message>
     <message>
-        <location filename="../about.ui" line="220"/>
         <location filename="../about.cpp" line="144"/>
+        <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Rapporter en feil</translation>
     </message>
@@ -203,22 +203,22 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>ChatListStrip</name>
     <message>
-        <location filename="../chatliststrip.cpp" line="1240"/>
+        <location filename="../chatliststrip.cpp" line="1377"/>
         <source>Small</source>
         <translation>Liten</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1242"/>
+        <location filename="../chatliststrip.cpp" line="1379"/>
         <source>Medium</source>
         <translation>Middels</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1244"/>
+        <location filename="../chatliststrip.cpp" line="1381"/>
         <source>Large</source>
         <translation>Stor</translation>
     </message>
     <message>
-        <location filename="../chatliststrip.cpp" line="1282"/>
+        <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Avvis</translation>
     </message>
@@ -388,12 +388,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Åpne nedlastingsmappen</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="36"/>
+        <location filename="../downloadmanagerwidget.cpp" line="43"/>
         <source>File with same name already exist!</source>
         <translation>En fil med samme navn finnes allerede!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="37"/>
+        <location filename="../downloadmanagerwidget.cpp" line="44"/>
         <source>Save file with a new name?</source>
         <translation>Lagre filen med et nytt navn?</translation>
     </message>
@@ -537,371 +537,381 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="126"/>
-        <location filename="../mainwindow.cpp" line="1287"/>
-        <location filename="../mainwindow.cpp" line="1383"/>
+        <location filename="../mainwindow.cpp" line="127"/>
+        <location filename="../mainwindow.cpp" line="1310"/>
+        <location filename="../mainwindow.cpp" line="1406"/>
         <source>No WhatsApp window is open</source>
         <translation>Ingen WhatsApp-vindu er åpent</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="131"/>
+        <location filename="../mainwindow.cpp" line="132"/>
         <source>Reminder</source>
         <translation>Påminnelse</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="131"/>
+        <location filename="../mainwindow.cpp" line="132"/>
         <source>Reminder: %1</source>
         <translation>Påminnelse: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="243"/>
+        <location filename="../mainwindow.cpp" line="266"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Whatly %1 er tilgjengelig. Oppdater den via Flathub eller programvaresenteret ditt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="248"/>
+        <location filename="../mainwindow.cpp" line="271"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Whatly %1 er tilgjengelig. Oppdater den med pakkebehandleren din.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="253"/>
+        <location filename="../mainwindow.cpp" line="276"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Whatly %1 er tilgjengelig. Velg Oppdater nå for å hente bare delene som er endret, og oppdatere på stedet.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="256"/>
+        <location filename="../mainwindow.cpp" line="279"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Whatly %1 er tilgjengelig. Denne AppImage-en kan oppdatere seg selv på stedet med AppImageUpdate og hente bare delene som er endret.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="263"/>
+        <location filename="../mainwindow.cpp" line="286"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Whatly %1 er tilgjengelig. Klikk for å åpne nedlastingssiden.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="274"/>
-        <location filename="../mainwindow.cpp" line="296"/>
+        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="319"/>
         <source>Update available</source>
         <translation>Oppdatering tilgjengelig</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
-        <location filename="../mainwindow.cpp" line="1946"/>
+        <location filename="../mainwindow.cpp" line="300"/>
+        <location filename="../mainwindow.cpp" line="1968"/>
         <source>Open</source>
         <translation>Åpne</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="280"/>
+        <location filename="../mainwindow.cpp" line="303"/>
         <source>Update now</source>
         <translation>Oppdater nå</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="914"/>
-        <location filename="../mainwindow.cpp" line="923"/>
+        <location filename="../mainwindow.cpp" line="937"/>
+        <location filename="../mainwindow.cpp" line="946"/>
         <source>Diagnostics</source>
         <translation>Diagnostikk</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="915"/>
+        <location filename="../mainwindow.cpp" line="938"/>
         <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
         <translation>Ingen rullediagnostikk er registrert ennå. Slå på innsamling, rull i en chat i noen sekunder, og kopier deretter.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="924"/>
+        <location filename="../mainwindow.cpp" line="947"/>
         <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Rullediagnostikken er kopiert til utklippstavlen (og lagt til i loggen). Lim den inn i feilrapporten din.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1021"/>
-        <location filename="../mainwindow.cpp" line="1027"/>
+        <location filename="../mainwindow.cpp" line="1044"/>
+        <location filename="../mainwindow.cpp" line="1050"/>
         <location filename="../mainwindow_webengine.cpp" line="1036"/>
         <location filename="../mainwindow_webengine.cpp" line="1039"/>
         <source>| Error</source>
         <translation>| Feil</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1022"/>
+        <location filename="../mainwindow.cpp" line="1045"/>
         <source>Unlock to access Settings.</source>
         <translation>Lås opp for å få tilgang til innstillingene.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1028"/>
+        <location filename="../mainwindow.cpp" line="1051"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1049"/>
+        <location filename="../mainwindow.cpp" line="1072"/>
         <source> | Action required</source>
         <translation> | Handling kreves</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1073"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>Siden må lastes inn på nytt for å fortsette.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1229"/>
-        <location filename="../mainwindow.cpp" line="1970"/>
-        <location filename="../mainwindow_webengine.cpp" line="1758"/>
+        <location filename="../mainwindow.cpp" line="1252"/>
+        <location filename="../mainwindow.cpp" line="1992"/>
+        <location filename="../mainwindow_webengine.cpp" line="1765"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly er låst. Lås den opp for å sende meldinger.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1240"/>
+        <location filename="../mainwindow.cpp" line="1263"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Cloud API trenger et telefonnummer som mottaker.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1245"/>
+        <location filename="../mainwindow.cpp" line="1268"/>
         <source>The Cloud API is not configured.</source>
         <translation>Cloud API er ikke konfigurert.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1254"/>
+        <location filename="../mainwindow.cpp" line="1277"/>
         <source>Cloud API send failed: %1</source>
         <translation>Sending via Cloud API mislyktes: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow.cpp" line="1302"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Kunne ikke tolke mottakeren: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1308"/>
-        <location filename="../mainwindow.cpp" line="1389"/>
+        <location filename="../mainwindow.cpp" line="1331"/>
+        <location filename="../mainwindow.cpp" line="1412"/>
         <source>Could not read the file to send: %1</source>
         <translation>Kunne ikke lese filen som skulle sendes: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1317"/>
-        <location filename="../mainwindow.cpp" line="1399"/>
+        <location filename="../mainwindow.cpp" line="1340"/>
+        <location filename="../mainwindow.cpp" line="1422"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>Filen er for stor til å sendes via web-backenden.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
+        <location filename="../mainwindow.cpp" line="1365"/>
         <source>Opening the group and sending…</source>
         <translation>Åpner gruppen og sender…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1343"/>
+        <location filename="../mainwindow.cpp" line="1366"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>Åpner chatten med «%1» og sender…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1374"/>
+        <location filename="../mainwindow.cpp" line="1397"/>
         <source>The local API could not start: %1</source>
         <translation>Det lokale API-et kunne ikke starte: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1526"/>
-        <location filename="../mainwindow.cpp" line="1534"/>
-        <location filename="../mainwindow.cpp" line="1557"/>
-        <location filename="../mainwindow.cpp" line="1598"/>
-        <location filename="../mainwindow.cpp" line="1625"/>
-        <location filename="../mainwindow.cpp" line="1649"/>
-        <location filename="../mainwindow.cpp" line="1660"/>
+        <location filename="../mainwindow.cpp" line="1551"/>
+        <location filename="../mainwindow.cpp" line="1559"/>
+        <location filename="../mainwindow.cpp" line="1582"/>
+        <location filename="../mainwindow.cpp" line="1623"/>
+        <location filename="../mainwindow.cpp" line="1650"/>
+        <location filename="../mainwindow.cpp" line="1674"/>
+        <location filename="../mainwindow.cpp" line="1685"/>
         <source>Software update</source>
         <translation>Programvareoppdatering</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1527"/>
+        <location filename="../mainwindow.cpp" line="1552"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Whatly er oppdatert (versjon %1).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1535"/>
+        <location filename="../mainwindow.cpp" line="1560"/>
         <source>Could not check for updates: %1</source>
         <translation>Kunne ikke se etter oppdateringer: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1555"/>
+        <location filename="../mainwindow.cpp" line="1580"/>
         <source>Updating Whatly…</source>
         <translation>Oppdaterer Whatly…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1555"/>
-        <location filename="../mainwindow_webengine.cpp" line="1603"/>
+        <location filename="../mainwindow.cpp" line="1580"/>
+        <location filename="../mainwindow_webengine.cpp" line="1610"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1599"/>
+        <location filename="../mainwindow.cpp" line="1624"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>Oppdateringen kunne ikke fullføres. Du kan i stedet laste ned den nye versjonen fra utgivelsessiden.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1622"/>
+        <location filename="../mainwindow.cpp" line="1647"/>
         <source>The previous version has been restored.</source>
         <translation>Den forrige versjonen er gjenopprettet.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1626"/>
+        <location filename="../mainwindow.cpp" line="1651"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>Den nedlastede oppdateringen besto ikke signaturverifiseringen og ble ikke tatt i bruk.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1642"/>
+        <location filename="../mainwindow.cpp" line="1667"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Whatly ble oppdatert, men signaturen kunne ikke verifiseres. Starte på nytt nå for å bruke den nye versjonen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1644"/>
+        <location filename="../mainwindow.cpp" line="1669"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Whatly ble oppdatert. Starte på nytt nå for å bruke den nye versjonen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1661"/>
+        <location filename="../mainwindow.cpp" line="1686"/>
         <source>The update tool could not be started.</source>
         <translation>Oppdateringsverktøyet kunne ikke startes.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1687"/>
+        <location filename="../mainwindow.cpp" line="1712"/>
         <source>Restart</source>
         <translation>Start på nytt</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1688"/>
+        <location filename="../mainwindow.cpp" line="1713"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Whatly kunne ikke starte en ny instans, så denne er ikke lukket. Avslutt og åpne den på nytt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1825"/>
+        <location filename="../mainwindow.cpp" line="1850"/>
         <source>Expand the chat list</source>
         <translation>Utvid chatlisten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1826"/>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow.cpp" line="1851"/>
+        <location filename="../mainwindow_tray.cpp" line="386"/>
         <source>Collapse the chat list</source>
         <translation>Skjul chatlisten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_tray.cpp" line="29"/>
+        <location filename="../mainwindow.cpp" line="2014"/>
+        <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Ny chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1993"/>
+        <location filename="../mainwindow.cpp" line="2015"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Skriv inn et gyldig WhatsApp-nummer med landskode (f.eks. +47XXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2023"/>
+        <location filename="../mainwindow.cpp" line="2045"/>
         <source>Rate Application</source>
         <translation>Vurder programmet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="348"/>
-        <location filename="../mainwindow_accounts.cpp" line="1822"/>
+        <location filename="../mainwindow_accounts.cpp" line="349"/>
+        <location filename="../mainwindow_accounts.cpp" line="1861"/>
         <source>Rename…</source>
         <translation>Gi nytt navn…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="349"/>
-        <location filename="../mainwindow_accounts.cpp" line="1823"/>
+        <location filename="../mainwindow_accounts.cpp" line="350"/>
+        <location filename="../mainwindow_accounts.cpp" line="1862"/>
         <source>Open in own window</source>
         <translation>Åpne i eget vindu</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="353"/>
-        <location filename="../mainwindow_accounts.cpp" line="1826"/>
+        <location filename="../mainwindow_accounts.cpp" line="354"/>
+        <location filename="../mainwindow_accounts.cpp" line="1865"/>
         <source>Remove account</source>
         <translation>Fjern konto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="440"/>
+        <location filename="../mainwindow_accounts.cpp" line="441"/>
         <source>Switch to account: %1</source>
         <translation>Bytt til konto: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="443"/>
-        <location filename="../mainwindow_tray.cpp" line="321"/>
+        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>Legg til konto…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_accounts.cpp" line="445"/>
         <source>Quick message…</source>
         <translation>Hurtigmelding…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="449"/>
+        <location filename="../mainwindow_accounts.cpp" line="450"/>
         <source>Insert: %1</source>
         <translation>Sett inn: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="757"/>
+        <location filename="../mainwindow_accounts.cpp" line="494"/>
+        <source>Chat: %1 (%2)</source>
+        <translation>Chat: %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="495"/>
+        <source>Chat: %1</source>
+        <translation>Chat: %1</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="796"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 uleste</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1563"/>
-        <location filename="../mainwindow_accounts.cpp" line="2225"/>
+        <location filename="../mainwindow_accounts.cpp" line="1602"/>
+        <location filename="../mainwindow_accounts.cpp" line="2264"/>
         <source>Add another account</source>
         <translation>Legg til en annen konto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1592"/>
-        <location filename="../mainwindow_accounts.cpp" line="1622"/>
+        <location filename="../mainwindow_accounts.cpp" line="1631"/>
+        <location filename="../mainwindow_accounts.cpp" line="1661"/>
         <source>Restore</source>
         <translation>Gjenopprett</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1593"/>
+        <location filename="../mainwindow_accounts.cpp" line="1632"/>
         <source>chats</source>
         <translation>chatter</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1593"/>
-        <location filename="../mainwindow_webengine.cpp" line="1679"/>
+        <location filename="../mainwindow_accounts.cpp" line="1632"/>
+        <location filename="../mainwindow_webengine.cpp" line="1686"/>
         <source>chat</source>
         <translation>chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1668"/>
+        <location filename="../mainwindow_accounts.cpp" line="1707"/>
         <source>Add account</source>
         <translation>Legg til konto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1669"/>
+        <location filename="../mainwindow_accounts.cpp" line="1708"/>
         <source>Name for the new account:</source>
         <translation>Navn på den nye kontoen:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1670"/>
-        <location filename="../mainwindow_accounts.cpp" line="2563"/>
-        <location filename="../mainwindow_accounts.cpp" line="2568"/>
+        <location filename="../mainwindow_accounts.cpp" line="1709"/>
+        <location filename="../mainwindow_accounts.cpp" line="2602"/>
+        <location filename="../mainwindow_accounts.cpp" line="2607"/>
         <source>Account %1</source>
         <translation>Konto %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1699"/>
+        <location filename="../mainwindow_accounts.cpp" line="1738"/>
         <source>Rename account</source>
         <translation>Gi kontoen nytt navn</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1699"/>
+        <location filename="../mainwindow_accounts.cpp" line="1738"/>
         <source>Account name:</source>
         <translation>Kontonavn:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2244"/>
+        <location filename="../mainwindow_accounts.cpp" line="2283"/>
         <source>Tip: give an account its own window</source>
         <translation>Tips: gi en konto sitt eget vindu</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2245"/>
+        <location filename="../mainwindow_accounts.cpp" line="2284"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2557"/>
-        <location filename="../mainwindow_accounts.cpp" line="2561"/>
+        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2600"/>
         <source>Account 1</source>
         <translation>Konto 1</translation>
     </message>
@@ -914,316 +924,316 @@ Open Settings now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="34"/>
-        <location filename="../mainwindow_tray.cpp" line="373"/>
+        <location filename="../mainwindow_tray.cpp" line="42"/>
+        <location filename="../mainwindow_tray.cpp" line="381"/>
         <source>Fullscreen</source>
         <translation>Fullskjerm</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="40"/>
+        <location filename="../mainwindow_tray.cpp" line="48"/>
         <source>Mi&amp;nimize to tray</source>
         <translation>Mi&amp;nimer til systemkurven</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="78"/>
+        <location filename="../mainwindow_tray.cpp" line="86"/>
         <source>&amp;Restore</source>
         <translation>&amp;Gjenopprett</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="85"/>
+        <location filename="../mainwindow_tray.cpp" line="93"/>
         <source>Re&amp;load</source>
         <translation>Last &amp;inn på nytt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="91"/>
+        <location filename="../mainwindow_tray.cpp" line="99"/>
         <source>Loc&amp;k</source>
         <translation>L&amp;ås</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="96"/>
+        <location filename="../mainwindow_tray.cpp" line="104"/>
         <source>&amp;Mute audio</source>
         <translation>&amp;Demp lyden</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="105"/>
+        <location filename="../mainwindow_tray.cpp" line="113"/>
         <source>Zoom in</source>
         <translation>Zoom inn</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="111"/>
+        <location filename="../mainwindow_tray.cpp" line="119"/>
         <source>Zoom out</source>
         <translation>Zoom ut</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="116"/>
-        <location filename="../mainwindow_tray.cpp" line="375"/>
+        <location filename="../mainwindow_tray.cpp" line="124"/>
+        <location filename="../mainwindow_tray.cpp" line="383"/>
         <source>Reset zoom</source>
         <translation>Tilbakestill zoom</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="136"/>
+        <location filename="../mainwindow_tray.cpp" line="144"/>
         <source>&amp;Find in chats</source>
         <translation>&amp;Finn i chatter</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="149"/>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="157"/>
+        <location filename="../mainwindow_tray.cpp" line="388"/>
         <source>Spelling: next language</source>
         <translation>Staving: neste språk</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="157"/>
+        <location filename="../mainwindow_tray.cpp" line="165"/>
         <source>&amp;Settings</source>
         <translation>&amp;Innstillinger</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="163"/>
+        <location filename="../mainwindow_tray.cpp" line="171"/>
         <source>Scheduled &amp;messages…</source>
         <translation>Planlagte &amp;meldinger…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="170"/>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="178"/>
+        <location filename="../mainwindow_tray.cpp" line="390"/>
         <source>Translate selection</source>
         <translation>Oversett merking</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="177"/>
-        <location filename="../mainwindow_tray.cpp" line="384"/>
+        <location filename="../mainwindow_tray.cpp" line="185"/>
+        <location filename="../mainwindow_tray.cpp" line="392"/>
         <source>Translate message box</source>
         <translation>Oversett meldingsfeltet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="186"/>
+        <location filename="../mainwindow_tray.cpp" line="194"/>
         <source>Export chat…</source>
         <translation>Eksporter chat…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="195"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow_tray.cpp" line="203"/>
+        <location filename="../mainwindow_tray.cpp" line="394"/>
         <source>AI: Summarise chat</source>
         <translation>AI: Oppsummer chatten</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="202"/>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="210"/>
+        <location filename="../mainwindow_tray.cpp" line="395"/>
         <source>AI: Improve message</source>
         <translation>AI: Forbedre meldingen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="209"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="217"/>
+        <location filename="../mainwindow_tray.cpp" line="396"/>
         <source>AI: Suggest a reply</source>
         <translation>AI: Foreslå et svar</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="391"/>
+        <location filename="../mainwindow_tray.cpp" line="225"/>
+        <location filename="../mainwindow_tray.cpp" line="399"/>
         <source>AI: Make it more formal</source>
         <translation>AI: Gjør den mer formell</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="223"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="231"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>AI: Make it friendlier</source>
         <translation>AI: Gjør den vennligere</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="229"/>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
+        <location filename="../mainwindow_tray.cpp" line="237"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>AI: Make it shorter</source>
         <translation>AI: Gjør den kortere</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="235"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="243"/>
+        <location filename="../mainwindow_tray.cpp" line="398"/>
         <source>AI: Summarise unread chats</source>
         <translation>AI: Oppsummer uleste chatter</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="244"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="252"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Do Not Disturb</source>
         <translation>Ikke forstyrr</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="250"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="258"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Ikke forstyrr: 1 time</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="255"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="263"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Ikke forstyrr: 2 timer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="260"/>
-        <location filename="../mainwindow_tray.cpp" line="397"/>
+        <location filename="../mainwindow_tray.cpp" line="268"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Ikke forstyrr: til morgenen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="269"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="277"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Påminn meg om å svare: om 1 time</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="276"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="284"/>
+        <location filename="../mainwindow_tray.cpp" line="407"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Påminn meg om å svare: om 3 timer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="283"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Påminn meg om å svare: i morgen tidlig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="290"/>
+        <location filename="../mainwindow_tray.cpp" line="298"/>
         <source>&amp;Toggle theme</source>
         <translation>By&amp;tt tema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="301"/>
+        <location filename="../mainwindow_tray.cpp" line="309"/>
         <source>Tabbed view</source>
         <translation>Fanevisning</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="308"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="316"/>
+        <location filename="../mainwindow_tray.cpp" line="412"/>
         <source>Grid view</source>
         <translation>Rutenettvisning</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="330"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="338"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Command palette</source>
         <translation>Kommandopalett</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="347"/>
         <source>&amp;About</source>
         <translation>&amp;Om</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="351"/>
+        <location filename="../mainwindow_tray.cpp" line="359"/>
         <source>Check for updates</source>
         <translation>Se etter oppdateringer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="356"/>
+        <location filename="../mainwindow_tray.cpp" line="364"/>
         <source>&amp;Quit</source>
         <translation>&amp;Avslutt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="369"/>
+        <location filename="../mainwindow_tray.cpp" line="377"/>
         <source>Reload</source>
         <translation>Last inn på nytt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="370"/>
+        <location filename="../mainwindow_tray.cpp" line="378"/>
         <source>Minimise to tray</source>
         <translation>Minimer til systemkurven</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="371"/>
+        <location filename="../mainwindow_tray.cpp" line="379"/>
         <source>Lock</source>
         <translation>Lås</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="372"/>
+        <location filename="../mainwindow_tray.cpp" line="380"/>
         <source>Mute audio</source>
         <translation>Demp lyden</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="374"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>New chat / open URL</source>
         <translation>Ny chat / åpne URL</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>Find in chats</source>
         <translation>Finn i chatter</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="385"/>
-        <location filename="../mainwindow_webengine.cpp" line="1587"/>
-        <location filename="../mainwindow_webengine.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1604"/>
-        <location filename="../mainwindow_webengine.cpp" line="1655"/>
-        <location filename="../mainwindow_webengine.cpp" line="1690"/>
-        <location filename="../mainwindow_webengine.cpp" line="1720"/>
-        <location filename="../mainwindow_webengine.cpp" line="1724"/>
+        <location filename="../mainwindow_tray.cpp" line="393"/>
+        <location filename="../mainwindow_webengine.cpp" line="1594"/>
+        <location filename="../mainwindow_webengine.cpp" line="1598"/>
+        <location filename="../mainwindow_webengine.cpp" line="1611"/>
+        <location filename="../mainwindow_webengine.cpp" line="1662"/>
+        <location filename="../mainwindow_webengine.cpp" line="1697"/>
+        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_webengine.cpp" line="1731"/>
         <source>Export chat</source>
         <translation>Eksporter chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <location filename="../mainwindow_webengine.cpp" line="329"/>
         <source>Settings</source>
         <translation>Innstillinger</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Toggle theme</source>
         <translation>Bytt tema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="414"/>
         <source>Quit</source>
         <translation>Avslutt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="429"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
         <source>Windows</source>
         <translation>Vinduer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="434"/>
+        <location filename="../mainwindow_tray.cpp" line="442"/>
         <source>Recent unread</source>
         <translation>Nylig uleste</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="451"/>
+        <location filename="../mainwindow_tray.cpp" line="459"/>
         <source>Spelling</source>
         <translation>Staving</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="610"/>
+        <location filename="../mainwindow_tray.cpp" line="683"/>
         <source>hidden</source>
         <translation>skjult</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="612"/>
+        <location filename="../mainwindow_tray.cpp" line="685"/>
         <source>minimised</source>
         <translation>minimert</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="649"/>
+        <location filename="../mainwindow_tray.cpp" line="722"/>
         <source>All of them</source>
         <translation>Alle</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="664"/>
+        <location filename="../mainwindow_tray.cpp" line="737"/>
         <source>No spell-check language is installed.</source>
         <translation>Det er ikke installert noe stavekontrollspråk.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="665"/>
+        <location filename="../mainwindow_tray.cpp" line="738"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Bare ett stavekontrollspråk er valgt. Velg flere i innstillingene for å bytte mellom dem.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="688"/>
+        <location filename="../mainwindow_tray.cpp" line="761"/>
         <source>Spelling: every chosen language</source>
         <translation>Staving: hvert valgt språk</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="689"/>
+        <location filename="../mainwindow_tray.cpp" line="762"/>
         <source>Spelling: %1</source>
         <translation>Staving: %1</translation>
     </message>
@@ -1248,216 +1258,216 @@ Open Settings now?</source>
         <translation>Venter på nettverk…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1207"/>
+        <location filename="../mainwindow_webengine.cpp" line="1214"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp slår av tale- og videosamtaler for Chrome-versjonen denne brukeragenten oppgir (%1). Angi en brukeragent som oppgir Chrome %2 i Innstillinger for å få dem tilbake. (Klikk for å lukke.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1231"/>
+        <location filename="../mainwindow_webengine.cpp" line="1238"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Denne bygningen kan ikke sende H.264/MP4-videoer: nettlesermotoren ble bygget uten de proprietære kodekene. Bilder og WebM/VP9-videoer fungerer. For MP4, bruk Flatpak-en, hvis motor er bygget med dem. (Klikk for å lukke.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1243"/>
+        <location filename="../mainwindow_webengine.cpp" line="1250"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Denne bygningen kan ikke sende H.264/MP4-videoer: nettlesermotoren ble bygget uten de proprietære kodekene, og det finnes ingen bygning av Whatly med dem for denne plattformen. Bilder og WebM/VP9-videoer fungerer; for å sende en MP4 må du først konvertere den til WebM eller dele den som et dokument. (Klikk for å lukke.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="1262"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Tale- og videosamtaler trenger de samme kodekene, så denne bygningen kan heller ikke foreta dem.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1544"/>
+        <location filename="../mainwindow_webengine.cpp" line="1551"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Innebygd oversettelse er av (slå den på i Innstillinger → Oversettelse).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1548"/>
+        <location filename="../mainwindow_webengine.cpp" line="1555"/>
         <source>The message box is empty.</source>
         <translation>Meldingsfeltet er tomt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1549"/>
+        <location filename="../mainwindow_webengine.cpp" line="1556"/>
         <source>Select some text to translate first.</source>
         <translation>Merk først litt tekst som skal oversettes.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1587"/>
+        <location filename="../mainwindow_webengine.cpp" line="1594"/>
         <source>No conversation is open.</source>
         <translation>Ingen samtale er åpen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1591"/>
+        <location filename="../mainwindow_webengine.cpp" line="1598"/>
         <source>An export is already running.</source>
         <translation>En eksport kjører allerede.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_webengine.cpp" line="1603"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Velg en mappe for den eksporterte chatten</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1602"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Samler inn meldinger… ruller gjennom samtalen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_webengine.cpp" line="1657"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Samler inn meldinger… (%1 så langt)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1656"/>
+        <location filename="../mainwindow_webengine.cpp" line="1663"/>
         <source>Could not read the conversation: %1</source>
         <translation>Kunne ikke lese samtalen: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1691"/>
+        <location filename="../mainwindow_webengine.cpp" line="1698"/>
         <source>Could not create the export folder.</source>
         <translation>Kunne ikke opprette eksportmappen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1721"/>
+        <location filename="../mainwindow_webengine.cpp" line="1728"/>
         <source>The export could not be fully written.</source>
         <translation>Eksporten kunne ikke skrives fullstendig.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1725"/>
+        <location filename="../mainwindow_webengine.cpp" line="1732"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Lagret %1 meldinger og %2 mediefiler i %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1814"/>
+        <location filename="../mainwindow_webengine.cpp" line="1821"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI-assistenten er av (slå den på i Innstillinger → AI-assistent).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1819"/>
+        <location filename="../mainwindow_webengine.cpp" line="1826"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Det er ingenting assistenten kan arbeide med.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1831"/>
+        <location filename="../mainwindow_webengine.cpp" line="1838"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Spør assistenten… (lite minne: %1 MB ledig; en lokal modell kan mislykkes eller gjøre appen treg)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1836"/>
+        <location filename="../mainwindow_webengine.cpp" line="1843"/>
         <source>Asking the assistant…</source>
         <translation>Spør assistenten…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1864"/>
         <source>AI assistant</source>
         <translation>AI-assistent</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1872"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>Close</source>
         <translation>Lukk</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1882"/>
-        <location filename="../mainwindow_webengine.cpp" line="1896"/>
-        <location filename="../mainwindow_webengine.cpp" line="1919"/>
+        <location filename="../mainwindow_webengine.cpp" line="1889"/>
+        <location filename="../mainwindow_webengine.cpp" line="1903"/>
+        <location filename="../mainwindow_webengine.cpp" line="1926"/>
         <source>AI result</source>
         <translation>AI-resultat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1916"/>
+        <location filename="../mainwindow_webengine.cpp" line="1923"/>
         <source>Message updated.</source>
         <translation>Melding oppdatert.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1932"/>
+        <location filename="../mainwindow_webengine.cpp" line="1939"/>
         <source>Chat summary</source>
         <translation>Chatsammendrag</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2002"/>
+        <location filename="../mainwindow_webengine.cpp" line="2009"/>
         <source>Do Not Disturb on.</source>
         <translation>Ikke forstyrr på.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2002"/>
+        <location filename="../mainwindow_webengine.cpp" line="2009"/>
         <source>Do Not Disturb off.</source>
         <translation>Ikke forstyrr av.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2010"/>
-        <location filename="../mainwindow_webengine.cpp" line="2026"/>
+        <location filename="../mainwindow_webengine.cpp" line="2017"/>
+        <location filename="../mainwindow_webengine.cpp" line="2033"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Ikke forstyrr på til %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2037"/>
+        <location filename="../mainwindow_webengine.cpp" line="2044"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Åpne en chat for å angi en svarpåminnelse.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2043"/>
+        <location filename="../mainwindow_webengine.cpp" line="2050"/>
         <source>Time to reply to this chat.</source>
         <translation>På tide å svare på denne chatten.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2046"/>
+        <location filename="../mainwindow_webengine.cpp" line="2053"/>
         <source>Reply reminder set for %1.</source>
         <translation>Svarpåminnelse angitt til %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2077"/>
-        <location filename="../mainwindow_webengine.cpp" line="2101"/>
+        <location filename="../mainwindow_webengine.cpp" line="2084"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Low disk space</source>
         <translation>Lite diskplass</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2078"/>
+        <location filename="../mainwindow_webengine.cpp" line="2085"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatlys datamappe har bare %1 ledig.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2081"/>
+        <location filename="../mainwindow_webengine.cpp" line="2088"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Med så lite plass kan WhatsApp Webs lokale database bli ødelagt av en avkortet skriving, noe som tvinger deg til å koble til telefonen din igjen. Flytt Whatlys datamappe til en disk med mer plass, eller frigjør plass.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_webengine.cpp" line="2092"/>
         <source>Change folder…</source>
         <translation>Bytt mappe…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2086"/>
+        <location filename="../mainwindow_webengine.cpp" line="2093"/>
         <source>Later</source>
         <translation>Senere</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_webengine.cpp" line="2101"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Velg en datamappe for Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2109"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Den mappen har også lite plass (%1 ledig). Velg en annen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2109"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Restart Whatly</source>
         <translation>Start Whatly på nytt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2110"/>
+        <location filename="../mainwindow_webengine.cpp" line="2117"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Whatly vil bruke «%1» som datamappe etter en omstart. De gjeldende dataene dine blir der de er (du kan flytte dem dit selv). Starte på nytt nå?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2137"/>
         <source>No unread chats to summarise.</source>
         <translation>Ingen uleste chatter å oppsummere.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2135"/>
+        <location filename="../mainwindow_webengine.cpp" line="2142"/>
         <source>Unread digest</source>
         <translation>Sammendrag av uleste</translation>
     </message>
@@ -1653,57 +1663,57 @@ Open Settings now?</source>
         <translation> må kanskje startes på nytt. Rapporter feilen til utvikleren.</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="103"/>
+        <location filename="../common.cpp" line="104"/>
         <source>Nothing unread</source>
         <translation>Ingenting ulest</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="113"/>
+        <location filename="../common.cpp" line="114"/>
         <source>1 unread message in 1 chat</source>
         <translation>1 ulest melding i 1 chat</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="115"/>
+        <location filename="../common.cpp" line="116"/>
         <source>1 unread message in %1 chats</source>
         <translation>1 ulest melding i %1 chatter</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="117"/>
+        <location filename="../common.cpp" line="118"/>
         <source>%1 unread messages in 1 chat</source>
         <translation>%1 uleste meldinger i 1 chat</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="119"/>
+        <location filename="../common.cpp" line="120"/>
         <source>%1 unread messages in %2 chats</source>
         <translation>%1 uleste meldinger i %2 chatter</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="129"/>
+        <location filename="../common.cpp" line="130"/>
         <source>%1 in 1 muted chat</source>
         <translation>%1 i 1 dempet chat</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="130"/>
+        <location filename="../common.cpp" line="131"/>
         <source>%1 in %2 muted chats</source>
         <translation>%1 i %2 dempede chatter</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="136"/>
+        <location filename="../common.cpp" line="137"/>
         <source>%1 in 1 chat that is not muted</source>
         <translation>%1 i 1 chat som ikke er dempet</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="138"/>
+        <location filename="../common.cpp" line="139"/>
         <source>%1 in %2 chats that are not muted</source>
         <translation>%1 i %2 chatter som ikke er dempet</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="148"/>
+        <location filename="../common.cpp" line="149"/>
         <source>WhatsApp Web %1</source>
         <translation>WhatsApp Web %1</translation>
     </message>
     <message>
-        <location filename="../common.cpp" line="150"/>
+        <location filename="../common.cpp" line="151"/>
         <source>Build token: %1</source>
         <translation>Byggetoken: %1</translation>
     </message>
@@ -1749,11 +1759,11 @@ Open Settings now?</source>
         <translation>Papirkurven fjerner den; den kan lastes ned igjen.</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
         <location filename="../chatwallpaper.cpp" line="150"/>
         <location filename="../customcss.cpp" line="88"/>
         <location filename="../customjs.cpp" line="84"/>
+        <location filename="../backup.cpp" line="48"/>
+        <location filename="../backup.cpp" line="66"/>
         <source>Cannot create %1</source>
         <translation>Kan ikke opprette %1</translation>
     </message>
@@ -1809,17 +1819,17 @@ Open Settings now?</source>
         <translation>Oversettelsestjenesten returnerte ingen tekst.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="237"/>
+        <location filename="../translator.cpp" line="246"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Det er ikke konfigurert noe oversettelsesendepunkt (Innstillinger → Oversettelse).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="243"/>
+        <location filename="../translator.cpp" line="252"/>
         <source>Nothing to translate.</source>
         <translation>Ingenting å oversette.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="269"/>
+        <location filename="../translator.cpp" line="278"/>
         <source>Translation failed.</source>
         <translation>Oversettelsen mislyktes.</translation>
     </message>
@@ -1938,248 +1948,248 @@ Open Settings now?</source>
         <translation>Kjør igjen uten --dry-run for å utføre kopieringen.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="680"/>
+        <location filename="../main.cpp" line="684"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Funksjonsrik WhatsApp-nettklient basert på Qt WebEngine</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="687"/>
+        <location filename="../main.cpp" line="691"/>
         <source>Displays help on commandline options</source>
         <translation>Viser hjelp om kommandolinjevalg</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="692"/>
+        <location filename="../main.cpp" line="696"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Åpner Innstillinger-dialogen i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="697"/>
+        <location filename="../main.cpp" line="701"/>
         <source>Locks a running instance of </source>
         <translation>Låser en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="703"/>
+        <location filename="../main.cpp" line="707"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Åpner Om-dialogen i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="708"/>
+        <location filename="../main.cpp" line="712"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Åpner dialogen for planlagte meldinger i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="715"/>
+        <location filename="../main.cpp" line="719"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Bytt mellom mørkt og lyst tema i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="722"/>
+        <location filename="../main.cpp" line="726"/>
         <source>Reload the app in a running instance of </source>
         <translation>Last inn appen på nytt i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="728"/>
+        <location filename="../main.cpp" line="732"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Åpne ny chat-ledetekst i en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="741"/>
+        <location filename="../main.cpp" line="745"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>Kjør som en separat konto med sin egen økt og sine egne innstillinger, i sitt eget vindu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="751"/>
+        <location filename="../main.cpp" line="755"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Internt: vent på at prosessen med denne id-en avsluttes før oppstart, brukt av «Start på nytt nå»</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="758"/>
+        <location filename="../main.cpp" line="762"/>
         <source>Show main window of running instance of </source>
         <translation>Vis hovedvinduet til en kjørende instans av </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="765"/>
+        <location filename="../main.cpp" line="769"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Kopier innstillinger og den innloggede økten fra en tidligere installasjon (f.eks. den eldre «whatsie»-bygningen) til denne, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="772"/>
+        <location filename="../main.cpp" line="776"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>Med --migrate-from rapporteres bare hva som ville blitt kopiert</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="790"/>
+        <location filename="../main.cpp" line="794"/>
         <source>Print the current unread message count and exit</source>
         <translation>Skriv ut det gjeldende antallet uleste meldinger, og avslutt</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="796"/>
+        <location filename="../main.cpp" line="800"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Send en melding via den kjørende instansen, og avslutt deretter (krever --to og --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="804"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Mottaker for --send: et telefonnummer (internasjonalt), en gruppe-id eller et kontaktnavn</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="805"/>
+        <location filename="../main.cpp" line="809"/>
         <source>Message text for --send</source>
         <translation>Meldingstekst for --send</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="808"/>
+        <location filename="../main.cpp" line="812"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Legg ved en fil for --send (dens --message, hvis noen, blir bildeteksten)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="813"/>
+        <location filename="../main.cpp" line="817"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Bildetekst for --file-vedlegget (alias for --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="821"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>Hvordan --send leverer: «web» (den kjørende WhatsApp Web-økten) eller «cloud» (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="823"/>
+        <location filename="../main.cpp" line="827"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Bruk den lagrede malen med dette navnet som --send-melding (fyll ut {{feltene}} dens med --var)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="828"/>
+        <location filename="../main.cpp" line="832"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Fyll ut et malfelt: nøkkel=verdi (kan gjentas)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="836"/>
         <source>List the saved message templates and exit</source>
         <translation>List opp de lagrede meldingsmalene, og avslutt</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="835"/>
+        <location filename="../main.cpp" line="839"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Lagre (eller erstatt) en meldingsmal, og avslutt deretter: navn=innhold</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="843"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Slett den lagrede meldingsmalen med dette navnet, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="844"/>
+        <location filename="../main.cpp" line="848"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Slå på autosvar for innkommende meldinger, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="847"/>
+        <location filename="../main.cpp" line="851"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Slå av autosvar, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="850"/>
+        <location filename="../main.cpp" line="854"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>List opp de aktive autosvarreglene (inkludert status), og avslutt</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="853"/>
+        <location filename="../main.cpp" line="857"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Bruk denne JSON-filen som kilde for autosvarregler, og avslutt deretter (tom for å tømme)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="859"/>
+        <location filename="../main.cpp" line="863"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Angi Cloud API-telefonnummer-id-en, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="867"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Angi Cloud API-tilgangstokenet, og avslutt deretter (lagres i kontokonfigurasjonen)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="868"/>
+        <location filename="../main.cpp" line="872"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Angi Cloud API-graphversjonen (f.eks. v21.0), og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="876"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Vis om Cloud API er konfigurert, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="875"/>
+        <location filename="../main.cpp" line="879"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>For --send --backend cloud: send denne Meta-godkjente malen</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Språkkode for --cloud-template (f.eks. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="887"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>En posisjonell body-parameter for --cloud-template (kan gjentas)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="888"/>
+        <location filename="../main.cpp" line="892"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>Aktiver det lokale HTTP-API-et, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="891"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>Deaktiver det lokale HTTP-API-et, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="894"/>
+        <location filename="../main.cpp" line="898"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>Angi porten for det lokale HTTP-API-et (standard 8590), og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="902"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>Angi bearer-tokenet for det lokale HTTP-API-et, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="906"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>Vis konfigurasjonen av det lokale HTTP-API-et, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="910"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Aktiver mottak av Cloud API-webhooker, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="909"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Deaktiver mottak av Cloud API-webhooker, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="912"/>
+        <location filename="../main.cpp" line="916"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Angi verifiseringstokenet for Cloud API-webhook, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="920"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>Angi Meta-apphemmeligheten for kontroll av webhook-signaturer, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="924"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Vis Cloud API-webhookkonfigurasjonen, og avslutt deretter</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1324"/>
+        <location filename="../main.cpp" line="1328"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1422"/>
+        <location filename="../main.cpp" line="1430"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Kom seg etter et oppstartskrasj ved å bytte til trygg rendring. Du kan justere dette i Innstillinger → Ytelse.</translation>
     </message>

@@ -470,6 +470,38 @@ void MainWindow::showCommandPalette() {
   palette->show();
   palette->raise();
   palette->activateWindow();
+
+  // Populate listed chats asynchronously so the palette opens with zero lag.
+  if (m_webEngine && m_webEngine->page()) {
+    QPointer<CommandPalette> palGuard(palette);
+    QPointer<QWebEngineView> viewGuard(m_webEngine);
+    m_webEngine->page()->runJavaScript(
+        ChatNav::listedChatsScript(40), [palGuard, viewGuard](const QVariant &v) {
+          if (!palGuard || !viewGuard || !viewGuard->page())
+            return;
+          const QJsonDocument doc =
+              QJsonDocument::fromJson(v.toString().toUtf8());
+          if (!doc.isArray())
+            return;
+          QList<CommandPalette::Command> chatCmds;
+          for (const QJsonValue &val : doc.array()) {
+            const QJsonObject obj = val.toObject();
+            const QString name = obj.value(QStringLiteral("name")).toString();
+            const int count = obj.value(QStringLiteral("count")).toInt();
+            if (name.isEmpty())
+              continue;
+            const QString label =
+                count > 0 ? tr("Chat: %1 (%2)").arg(name).arg(count)
+                          : tr("Chat: %1").arg(name);
+            chatCmds.append({label, [viewGuard, name]() {
+                               if (viewGuard && viewGuard->page())
+                                 viewGuard->page()->runJavaScript(
+                                     ChatNav::openChatByNameScript(name));
+                             }});
+          }
+          palGuard->appendCommands(chatCmds);
+        });
+  }
 }
 
 // Tear the grid down, first rescuing the account views (which are owned by the

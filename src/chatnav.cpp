@@ -48,6 +48,35 @@ QString unreadChatsScript(int limit) {
 )JS").arg(limit);
 }
 
+QString listedChatsScript(int limit) {
+  if (limit < 1)
+    limit = 1;
+  return QStringLiteral(R"JS(
+(function(){
+  var pane = document.querySelector('#pane-side');
+  if (!pane) return '[]';
+  var rows = pane.querySelectorAll('[role="row"]');
+  var out = [];
+  for (var i = 0; i < rows.length; i++) {
+    var row = rows[i];
+    var nameEl = row.querySelector('span[title]');
+    if (!nameEl) continue;
+    var title = nameEl.getAttribute('title');
+    if (!title) continue;
+    var count = 0;
+    var spans = row.querySelectorAll('span');
+    for (var j = 0; j < spans.length; j++) {
+      var t = (spans[j].textContent || '').trim();
+      if (spans[j].children.length === 0 && /^\d{1,4}$/.test(t)) count = parseInt(t, 10);
+    }
+    out.push({ name: title, count: count });
+    if (out.length >= %1) break;
+  }
+  return JSON.stringify(out);
+})()
+)JS").arg(limit);
+}
+
 QString unreadDigestScript(int limit) {
   if (limit < 1)
     limit = 1;

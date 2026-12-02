@@ -29,6 +29,7 @@ public:
   };
 
   CommandPalette(QList<Command> commands, QWidget *parent = nullptr);
+  void appendCommands(const QList<Command> &extra);
 
 protected:
   bool eventFilter(QObject *watched, QEvent *event) override;

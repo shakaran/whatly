@@ -14,6 +14,11 @@ namespace ChatNav {
 // the numeric count pill on the row, which is locale-independent.
 QString unreadChatsScript(int limit);
 
+// JS that returns a JSON array of the currently-listed chats (both read and
+// unread), most recent first, capped at `limit`: [{"name": "...", "count": N}].
+// Used to populate the command palette chat quick-switcher.
+QString listedChatsScript(int limit);
+
 // JS that returns a JSON array of the currently-listed unread chats with a short
 // preview of their latest message, most recent first, capped at `limit`:
 // [{"name": "...", "count": N, "preview": "..."}]. Same locale-independent badge
