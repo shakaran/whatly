@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Czech (`cs_CZ`) and Finnish (`fi_FI`) interface translations.** Whatly now ships with 32 interface languages.
 - **Non-blocking disconnect banner and draft preservation.** When the connection watchdog detects a stuck WebSocket, a dismissible banner appears above the chat view with a "Retry now" action, and any unsent text in the composer is preserved across automatic watchdog reloads.
 - **Automatic 30-day WebEngine cache retention cleanup.** Added `StorageInfo::pruneCacheOlderThan()` (excluding `IndexedDB`, `Cookies`, `Local Storage`, and `Session Storage`) and a Command Palette toggle (`Enable/Disable 30-day cache auto-cleanup`) that prunes stale cache files on startup.
 - **Built-in screenshot/image annotator before sending.** Added `ImageAnnotatorDialog` (reachable from Command Palette via `Annotate & paste image…`) with blur/pixelate, rectangle, arrow, crop, undo, and reset tools before pasting into a chat.
