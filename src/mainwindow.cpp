@@ -32,6 +32,7 @@
 #include "common.h"
 #include "globalshortcut.h"
 #include "mprisplayer.h"
+#include "storageinfo.h"
 #include "quickcompose.h"
 #include "linkeddevicename.h"
 #include "rateapp.h"
@@ -246,6 +247,16 @@ MainWindow::MainWindow(QWidget *parent)
 
   // Once-a-day update check (opt-out), deferred so it never delays startup.
   m_updateChecker = new UpdateChecker(this);
+
+  if (StorageInfo::autoPruneCacheDays() > 0) {
+    QTimer::singleShot(5000, this, []() {
+      const int days = StorageInfo::autoPruneCacheDays();
+      if (days > 0) {
+        StorageInfo::pruneCacheOlderThan(
+            QWebEngineProfile::defaultProfile()->cachePath(), days);
+      }
+    });
+  }
   connect(m_updateChecker, &UpdateChecker::updateAvailable, this,
           [this](const QString &version, const QString &url) {
             // What to advise depends on who owns the update. Telling someone on

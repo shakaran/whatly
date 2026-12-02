@@ -4379,6 +4379,56 @@ private slots:
     QCOMPARE(StorageInfo::directorySize(QStringLiteral("/no/such/dir")),
              qint64(0));
   }
+
+  void pruneCacheGuardsAndAge() {
+    QVERIFY(!StorageInfo::isSafeCacheSubdir(QString()));
+    QVERIFY(!StorageInfo::isSafeCacheSubdir(QStringLiteral("/")));
+    QVERIFY(!StorageInfo::isSafeCacheSubdir(QDir::homePath()));
+    QVERIFY(!StorageInfo::isSafeCacheSubdir(QStringLiteral("/tmp/IndexedDB")));
+
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    const QString cacheDir = dir.filePath(QStringLiteral("cache"));
+    QVERIFY(QDir().mkpath(cacheDir + QStringLiteral("/IndexedDB")));
+    QVERIFY(StorageInfo::isSafeCacheSubdir(cacheDir));
+
+    auto write = [](const QString &p, int n) {
+      QFile f(p);
+      QVERIFY(f.open(QIODevice::WriteOnly));
+      f.write(QByteArray(n, 'x'));
+    };
+    const QString oldFile = cacheDir + QStringLiteral("/old.bin");
+    const QString newFile = cacheDir + QStringLiteral("/new.bin");
+    const QString idbFile = cacheDir + QStringLiteral("/IndexedDB/keep.bin");
+    write(oldFile, 120);
+    write(newFile, 80);
+    write(idbFile, 50);
+
+    const QDateTime now = QDateTime::currentDateTime();
+    {
+      QFile f(oldFile);
+      QVERIFY(f.open(QIODevice::ReadWrite));
+      QVERIFY(f.setFileTime(now.addDays(-45), QFileDevice::FileModificationTime));
+    }
+    {
+      QFile f(idbFile);
+      QVERIFY(f.open(QIODevice::ReadWrite));
+      QVERIFY(f.setFileTime(now.addDays(-45), QFileDevice::FileModificationTime));
+    }
+
+    const StorageInfo::PruneResult res =
+        StorageInfo::pruneCacheOlderThan(cacheDir, 30, now);
+    QCOMPARE(res.removedFiles, 1);
+    QCOMPARE(res.removedBytes, qint64(120));
+    QVERIFY(!QFileInfo::exists(oldFile));
+    QVERIFY(QFileInfo::exists(newFile));
+    QVERIFY(QFileInfo::exists(idbFile));
+
+    StorageInfo::setAutoPruneCacheDays(30);
+    QCOMPARE(StorageInfo::autoPruneCacheDays(), 30);
+    StorageInfo::setAutoPruneCacheDays(0);
+    QCOMPARE(StorageInfo::autoPruneCacheDays(), 0);
+  }
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
