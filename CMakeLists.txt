@@ -425,12 +425,14 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/ar_SA.ts
             src/i18n/bn_BD.ts
             src/i18n/ca_ES.ts
+            src/i18n/cs_CZ.ts
             src/i18n/da_DK.ts
             src/i18n/de_DE.ts
             src/i18n/el_GR.ts
             src/i18n/eo.ts
             src/i18n/es_ES.ts
             src/i18n/fa_IR.ts
+            src/i18n/fi_FI.ts
             src/i18n/fr_FR.ts
             src/i18n/gl_ES.ts
             src/i18n/hi_IN.ts
