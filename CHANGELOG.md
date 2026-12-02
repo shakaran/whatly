@@ -1,5 +1,7 @@
 ## Unreleased
 
+- **Chat quick-switcher in Command Palette (`Ctrl+K`).** The command palette now asynchronously lists recent and unread chats from `#pane-side` (`Chat: <name>`), allowing keyboard-only jumping to any listed conversation.
+- **Linux MPRIS2 D-Bus media integration.** Whatly now exposes `org.mpris.MediaPlayer2.whatly` on the session bus so hardware media keys (Play/Pause/Stop) and desktop media applets control active WhatsApp Web voice notes and videos, and automatically pauses playback when hiding all windows with the Boss Key (`Ctrl+Alt+H`).
 - **Deep-link and WhatsApp share URL support (#132).** Added unified parsing for `whatsapp://`, `whatly://`, `https://api.whatsapp.com/send`, and `https://wa.me/` URLs across CLI startup, single-instance IPC, Linux `.desktop` (`x-scheme-handler/whatly` alongside `whatsapp`), and the Windows `.msi` installer (`HKLM\Software\Classes\whatsapp` and `whatly`).
 - **Dynamic placeholders in saved replies.** `CannedResponses` now expands `{date}`, `{time}`, `{datetime}`, `{clipboard}`, and `{contact}` (resolved from the active chat header) when inserting a saved reply from the command palette.
 

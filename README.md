@@ -115,6 +115,10 @@ On top of upstream WhatSie, this fork adds:
   `.js` addons (each runs in its own sandbox, toggle them individually), and turn
   on animated scrolling. Custom CSS and addons are stored **per account**.
 - **Command palette** — <kbd>Ctrl</kbd>+<kbd>K</kbd> fuzzy-jumps to any action,
+  setting, account, saved reply, or listed conversation (`Chat: <name>`).
+- **MPRIS2 media controls** *(Linux)* — exposes `org.mpris.MediaPlayer2.whatly`
+  on D-Bus so desktop media keys (Play/Pause/Stop) control voice notes and
+  videos, and pauses playback when activating the Boss Key.
   account or saved reply, then runs it with Enter.
 - **Notification rules** — a daily **Do Not Disturb** window that holds popups
   back (badges still update), plus **highlight keywords** that always break
