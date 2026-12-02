@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Basque (`eu_ES`) and Thai (`th_TH`) interface translations.** Whatly now ships with 36 interface languages.
 - **Added Hebrew (`he_IL`) and Hungarian (`hu_HU`) interface translations.** Whatly now ships with 34 interface languages.
 - **Added Czech (`cs_CZ`) and Finnish (`fi_FI`) interface translations.** Whatly now ships with 32 interface languages.
 - **Non-blocking disconnect banner and draft preservation.** When the connection watchdog detects a stuck WebSocket, a dismissible banner appears above the chat view with a "Retry now" action, and any unsent text in the composer is preserved across automatic watchdog reloads.
