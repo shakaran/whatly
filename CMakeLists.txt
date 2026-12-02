@@ -246,6 +246,7 @@ set(SOURCES
     src/quickcompose.cpp
     src/cannedresponses.cpp
     src/globalshortcut.cpp
+    src/mprisplayer.cpp
     src/privacyblur.cpp
     src/chatliststrip.cpp
     src/performance.cpp

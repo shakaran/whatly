@@ -74,6 +74,7 @@
 #include "customcss.h"
 #include "customjs.h"
 #include "commandpalette.h"
+#include "mprisplayer.h"
 #include "updatechecker.h"
 #include "storageinfo.h"
 #include "shortcuts.h"
@@ -3436,6 +3437,21 @@ private slots:
     QVERIFY(js.contains(QLatin1String(">= 6"))); // the limit was substituted
     QVERIFY(!ChatNav::unreadChatsScript(0).isEmpty()); // clamped, still valid
   }
+  void listedChatsScript() {
+    const QString js = ChatNav::listedChatsScript(15);
+    QVERIFY(js.contains(QLatin1String("#pane-side")));
+    QVERIFY(js.contains(QLatin1String("JSON.stringify")));
+    QVERIFY(js.contains(QLatin1String(">= 15")));
+    QVERIFY(!ChatNav::listedChatsScript(0).isEmpty());
+  }
+  void mprisMediaScripts() {
+    const QString pp = MprisPlayer::playPauseScript();
+    QVERIFY(pp.contains(QLatin1String("audio, video")));
+    QVERIFY(pp.contains(QLatin1String(".pause()")));
+    QVERIFY(pp.contains(QLatin1String(".play()")));
+    QVERIFY(MprisPlayer::pauseAllScript().contains(QLatin1String(".pause()")));
+    QVERIFY(MprisPlayer::playLastScript().contains(QLatin1String(".play()")));
+  }
   void currentChatNameScript() {
     const QString js = ChatNav::currentChatNameScript();
     QVERIFY(js.contains(QLatin1String("#main")));   // reads the open conversation
@@ -5097,6 +5113,10 @@ private slots:
 
     // A query that matches nothing empties the list without crashing.
     CommandPalette empty(cmds);
+    empty.appendCommands({{QStringLiteral("Chat: Alice"), []() {}}});
+    auto *extraList = empty.findChild<QListWidget *>();
+    QVERIFY(extraList != nullptr);
+    QCOMPARE(extraList->count(), cmds.size() + 1);
     empty.findChild<QLineEdit *>()->setText(QStringLiteral("zzzzzzzz"));
     QCOMPARE(empty.findChild<QListWidget *>()->count(), 0);
   }

@@ -55,6 +55,7 @@ add_executable(tst_logic
     ${S}/setupwizard.cpp
     ${S}/lingertip.cpp
     ${S}/accounttabbar.cpp
+    ${S}/mprisplayer.cpp
     ${S}/icons.qrc
 )
 target_include_directories(tst_logic PRIVATE ${S} ${CMAKE_BINARY_DIR})

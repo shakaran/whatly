@@ -31,6 +31,7 @@
 #include "appimagesignature.h"
 #include "common.h"
 #include "globalshortcut.h"
+#include "mprisplayer.h"
 #include "quickcompose.h"
 #include "linkeddevicename.h"
 #include "rateapp.h"
@@ -218,6 +219,28 @@ MainWindow::MainWindow(QWidget *parent)
   } else {
     qInfo() << "No global-shortcut backend available; bind a desktop shortcut "
                "to `whatly -w` to raise the window.";
+  }
+
+  m_mpris = new MprisPlayer(this);
+  if (m_mpris->tryRegister()) {
+    connect(m_mpris, &MprisPlayer::playPauseRequested, this, [this]() {
+      if (m_webEngine && m_webEngine->page())
+        m_webEngine->page()->runJavaScript(MprisPlayer::playPauseScript());
+    });
+    connect(m_mpris, &MprisPlayer::playRequested, this, [this]() {
+      if (m_webEngine && m_webEngine->page())
+        m_webEngine->page()->runJavaScript(MprisPlayer::playLastScript());
+    });
+    auto pauseFn = [this]() {
+      if (m_webEngine && m_webEngine->page())
+        m_webEngine->page()->runJavaScript(MprisPlayer::pauseAllScript());
+    };
+    connect(m_mpris, &MprisPlayer::pauseRequested, this, pauseFn);
+    connect(m_mpris, &MprisPlayer::stopRequested, this, pauseFn);
+    connect(m_mpris, &MprisPlayer::raiseRequested, this, [this]() {
+      m_bossHidden = false;
+      bringForward(frontWindow());
+    });
   }
 #endif
 
@@ -1471,6 +1494,8 @@ void MainWindow::toggleBossHide() {
     // Hide everything and stop message popups until the windows come back, so a
     // toast cannot surface right after the panic hide.
     m_bossHidden = true;
+    if (m_webEngine && m_webEngine->page())
+      m_webEngine->page()->runJavaScript(MprisPlayer::pauseAllScript());
     hideAllWindows();
   } else {
     restoreAllWindows(); // clears m_bossHidden, re-enabling popups

@@ -15,6 +15,7 @@ class QStackedWidget;
 class QScrollArea;
 class QSplitter;
 class GlobalShortcut;
+class MprisPlayer;
 class ScheduledMessages;
 class DetachedAccountWindow;
 class AccountTabBar;
@@ -661,6 +662,7 @@ private:
   // System-wide "raise the window" hotkey (Ctrl+Alt+W). X11 only; null/inactive
   // on Wayland, where a `whatly -w` desktop shortcut is the alternative.
   GlobalShortcut *m_globalShortcut = nullptr;
+  MprisPlayer *m_mpris = nullptr;
 
   // Quick-compose overlay (idea #4), summoned by Ctrl+Alt+N or the tray/command
   // palette. Sends through the existing web path without opening the window.
