@@ -446,6 +446,8 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/it_IT.ts
             src/i18n/ja_JP.ts
             src/i18n/ko_KR.ts
+            src/i18n/lt_LT.ts
+            src/i18n/lv_LV.ts
             src/i18n/ms_MY.ts
             src/i18n/nb_NO.ts
             src/i18n/nl_NL.ts
@@ -456,7 +458,10 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/ru_RU.ts
             src/i18n/sk_SK.ts
             src/i18n/sl_SI.ts
+            src/i18n/sr_RS.ts
             src/i18n/sv_SE.ts
+            src/i18n/sw_KE.ts
+            src/i18n/ta_IN.ts
             src/i18n/th_TH.ts
             src/i18n/tr_TR.ts
             src/i18n/uk_UA.ts
