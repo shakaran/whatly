@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Malay (`ms_MY`) and Slovak (`sk_SK`) interface translations.** Whatly now ships with 38 interface languages.
 - **Added Basque (`eu_ES`) and Thai (`th_TH`) interface translations.** Whatly now ships with 36 interface languages.
 - **Added Hebrew (`he_IL`) and Hungarian (`hu_HU`) interface translations.** Whatly now ships with 34 interface languages.
 - **Added Czech (`cs_CZ`) and Finnish (`fi_FI`) interface translations.** Whatly now ships with 32 interface languages.
