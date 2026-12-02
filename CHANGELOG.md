@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Estonian (`et_EE`) and Slovenian (`sl_SI`) interface translations.** Whatly now ships with 42 interface languages.
 - **Added Bulgarian (`bg_BG`) and Croatian (`hr_HR`) interface translations.** Whatly now ships with 40 interface languages.
 - **Added Malay (`ms_MY`) and Slovak (`sk_SK`) interface translations.** Whatly now ships with 38 interface languages.
 - **Added Basque (`eu_ES`) and Thai (`th_TH`) interface translations.** Whatly now ships with 36 interface languages.
