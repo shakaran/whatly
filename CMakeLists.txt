@@ -443,6 +443,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/it_IT.ts
             src/i18n/ja_JP.ts
             src/i18n/ko_KR.ts
+            src/i18n/ms_MY.ts
             src/i18n/nb_NO.ts
             src/i18n/nl_NL.ts
             src/i18n/pl_PL.ts
@@ -450,6 +451,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/pt_PT.ts
             src/i18n/ro_RO.ts
             src/i18n/ru_RU.ts
+            src/i18n/sk_SK.ts
             src/i18n/sv_SE.ts
             src/i18n/th_TH.ts
             src/i18n/tr_TR.ts
