@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Georgian (`ka_GE`), Armenian (`hy_AM`), Azerbaijani (`az_AZ`), Albanian (`sq_AL`), Macedonian (`mk_MK`), Belarusian (`be_BY`), Icelandic (`is_IS`), Irish (`ga_IE`), Welsh (`cy_GB`), and Maltese (`mt_MT`) interface translations.** Whatly now ships with 57 interface languages.
 - **Added Lithuanian (`lt_LT`), Latvian (`lv_LV`), Serbian (`sr_RS`), Swahili (`sw_KE`), and Tamil (`ta_IN`) interface translations.** Whatly now ships with 47 interface languages.
 - **Added Estonian (`et_EE`) and Slovenian (`sl_SI`) interface translations.** Whatly now ships with 42 interface languages.
 - **Added Bulgarian (`bg_BG`) and Croatian (`hr_HR`) interface translations.** Whatly now ships with 40 interface languages.

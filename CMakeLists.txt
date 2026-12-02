@@ -423,10 +423,13 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
     qt_add_translations(whatly
         TS_FILES
             src/i18n/ar_SA.ts
+            src/i18n/az_AZ.ts
+            src/i18n/be_BY.ts
             src/i18n/bg_BG.ts
             src/i18n/bn_BD.ts
             src/i18n/ca_ES.ts
             src/i18n/cs_CZ.ts
+            src/i18n/cy_GB.ts
             src/i18n/da_DK.ts
             src/i18n/de_DE.ts
             src/i18n/el_GR.ts
@@ -437,18 +440,24 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/fa_IR.ts
             src/i18n/fi_FI.ts
             src/i18n/fr_FR.ts
+            src/i18n/ga_IE.ts
             src/i18n/gl_ES.ts
             src/i18n/he_IL.ts
             src/i18n/hi_IN.ts
             src/i18n/hr_HR.ts
             src/i18n/hu_HU.ts
+            src/i18n/hy_AM.ts
             src/i18n/id_ID.ts
+            src/i18n/is_IS.ts
             src/i18n/it_IT.ts
             src/i18n/ja_JP.ts
+            src/i18n/ka_GE.ts
             src/i18n/ko_KR.ts
             src/i18n/lt_LT.ts
             src/i18n/lv_LV.ts
+            src/i18n/mk_MK.ts
             src/i18n/ms_MY.ts
+            src/i18n/mt_MT.ts
             src/i18n/nb_NO.ts
             src/i18n/nl_NL.ts
             src/i18n/pl_PL.ts
@@ -458,6 +467,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/ru_RU.ts
             src/i18n/sk_SK.ts
             src/i18n/sl_SI.ts
+            src/i18n/sq_AL.ts
             src/i18n/sr_RS.ts
             src/i18n/sv_SE.ts
             src/i18n/sw_KE.ts
