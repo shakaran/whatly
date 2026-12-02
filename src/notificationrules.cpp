@@ -142,6 +142,19 @@ bool manualDndActive(const QDateTime &now) {
   return manualActive(manualDndIndefinite(), manualDndUntil(), now);
 }
 
+static bool s_screenLocked = false;
+
+bool dndOnScreenLock() {
+  return settings()
+      .value(QStringLiteral("notif/dndOnScreenLock"), false)
+      .toBool();
+}
+void setDndOnScreenLock(bool enabled) {
+  settings().setValue(QStringLiteral("notif/dndOnScreenLock"), enabled);
+}
+bool isScreenLocked() { return s_screenLocked; }
+void setScreenLocked(bool locked) { s_screenLocked = locked; }
+
 bool shouldNotify(const QDateTime &now, const QString &title,
                   const QString &body) {
   // A muted contact is always silenced (badge still updates elsewhere); it wins
@@ -154,10 +167,12 @@ bool shouldNotify(const QDateTime &now, const QString &title,
   // A keyword hit always breaks through, even during Do Not Disturb.
   if (matchesKeyword(title, body))
     return true;
-  // Manual DND (on demand) and the daily schedule both suppress the popup.
+  // Manual DND (on demand), daily schedule, and screen-lock DND all suppress.
   if (manualDndActive(now))
     return false;
   if (dndEnabled() && inDndWindow(now))
+    return false;
+  if (dndOnScreenLock() && isScreenLocked())
     return false;
   return true;
 }

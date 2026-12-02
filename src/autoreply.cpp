@@ -195,4 +195,16 @@ QString replyFor(const QString &incoming) {
   return evaluate(incoming, activeRules());
 }
 
+bool autoEnableOnScreenLock() {
+  return settings()
+      .value(QStringLiteral("autoReply/enableOnScreenLock"), false)
+      .toBool();
+}
+void setAutoEnableOnScreenLock(bool on) {
+  settings().setValue(QStringLiteral("autoReply/enableOnScreenLock"), on);
+}
+bool effectiveEnabled(bool manualEnabled, bool autoOnLock, bool screenLocked) {
+  return manualEnabled || (autoOnLock && screenLocked);
+}
+
 } // namespace AutoReply

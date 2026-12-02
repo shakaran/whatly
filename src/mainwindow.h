@@ -455,6 +455,7 @@ private:
   // True while the boss-key hid every window; suppresses message popups so none
   // surfaces while hidden. Cleared whenever the windows are brought back.
   bool m_bossHidden = false;
+  bool m_autoReplyActivatedByLock = false;
   AccountTabBar *m_accountBar = nullptr;
   QStackedWidget *m_accountStack = nullptr;
   // Grid view: a container the account views are re-parented into when the grid

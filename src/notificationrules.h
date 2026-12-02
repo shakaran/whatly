@@ -73,6 +73,13 @@ void dndOff();                               // clear any manual DND
 bool manualDndActive(const QDateTime &now);
 bool manualActive(bool indefinite, const QDateTime &until, const QDateTime &now);
 
+// Screen-lock-linked DND: when enabled, popups are suppressed while the
+// desktop session is locked (VIP contacts and highlight keywords still pass).
+bool dndOnScreenLock();
+void setDndOnScreenLock(bool enabled);
+bool isScreenLocked();
+void setScreenLocked(bool locked);
+
 } // namespace NotificationRules
 
 #endif // NOTIFICATIONRULES_H

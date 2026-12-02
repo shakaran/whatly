@@ -55,6 +55,11 @@ QList<Rule> rulesFromJson(const QByteArray &json, QString *error = nullptr);
 bool isEnabled();
 void setEnabled(bool on);
 
+// Automatically enable auto-reply while the desktop session is locked.
+bool autoEnableOnScreenLock();
+void setAutoEnableOnScreenLock(bool on);
+bool effectiveEnabled(bool manualEnabled, bool autoOnLock, bool screenLocked);
+
 // Rules kept in the account's settings (managed from the CLI/UI).
 QList<Rule> storedRules();
 void setStoredRules(const QList<Rule> &rules);

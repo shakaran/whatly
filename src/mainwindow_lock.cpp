@@ -2,7 +2,9 @@
 #include "mainwindow.h"
 #include "screenlock.h"
 
+#include "autoreply.h"
 #include "common.h"
+#include "notificationrules.h"
 
 // ── Lock initialisation ───────────────────────────────────────────────────────
 
@@ -159,6 +161,15 @@ void MainWindow::lockOnHideIfEnabled() {
 // The session's screensaver/lock became active (or inactive). When it activated
 // and the user opted in with a passcode configured, lock Whatly too.
 void MainWindow::onScreenSaverActiveChanged(bool active) {
+  NotificationRules::setScreenLocked(active);
+  if (active && AutoReply::autoEnableOnScreenLock() && !AutoReply::isEnabled()) {
+    m_autoReplyActivatedByLock = true;
+    AutoReply::setEnabled(true);
+  } else if (!active && m_autoReplyActivatedByLock) {
+    m_autoReplyActivatedByLock = false;
+    AutoReply::setEnabled(false);
+  }
+
   const bool passcodeConfigured =
       SettingsManager::instance().settings().value("asdfg").isValid();
   if (!ScreenLock::shouldLock(active, passcodeConfigured))
