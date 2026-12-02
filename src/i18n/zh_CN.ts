@@ -484,6 +484,49 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>ImageAnnotatorDialog</name>
+    <message>
+        <location filename="../imageannotator.cpp" line="89"/>
+        <source>Annotate image</source>
+        <translation>标注图片</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="95"/>
+        <source>Blur</source>
+        <translation>模糊</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="96"/>
+        <source>Rectangle</source>
+        <translation>矩形</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="97"/>
+        <source>Arrow</source>
+        <translation>箭头</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="98"/>
+        <source>Crop</source>
+        <translation>裁剪</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="105"/>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="107"/>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="124"/>
+        <source>Use image</source>
+        <translation>使用图片</translation>
+    </message>
+</context>
+<context>
     <name>Lock</name>
     <message>
         <location filename="../lock.ui" line="20"/>
@@ -550,248 +593,248 @@ Do you wish to override the security check and continue ?   </source>
         <translation>最近未读</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="940"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply</source>
         <translation>回复</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="941"/>
+        <location filename="../mainwindow_webengine.cpp" line="942"/>
         <source>Reply to %1…</source>
         <translation>回复 %1……</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1091"/>
+        <location filename="../mainwindow_webengine.cpp" line="1092"/>
         <source>Waiting for network…</source>
         <translation>正在等待网络…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1228"/>
+        <location filename="../mainwindow_webengine.cpp" line="1229"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp 会针对此用户代理报告的 Chrome 版本（%1）禁用语音和视频通话。要恢复通话，请在设置中改用报告 Chrome %2 的用户代理。（点击关闭。）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1252"/>
+        <location filename="../mainwindow_webengine.cpp" line="1253"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>此版本无法发送 H.264/MP4 视频：其浏览器引擎在构建时未包含专有编解码器。照片和 WebM/VP9 视频可正常使用。如需发送 MP4，请使用 Flatpak 版本，其引擎已包含这些编解码器。（点击关闭。）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1565"/>
+        <location filename="../mainwindow_webengine.cpp" line="1566"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>内联翻译已关闭（在设置 → 翻译中启用）。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1569"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>The message box is empty.</source>
         <translation>消息框为空。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1570"/>
+        <location filename="../mainwindow_webengine.cpp" line="1571"/>
         <source>Select some text to translate first.</source>
         <translation>请先选择要翻译的文本。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>No conversation is open.</source>
         <translation>没有打开的对话。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
         <source>An export is already running.</source>
         <translation>已有一个导出正在进行。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1617"/>
+        <location filename="../mainwindow_webengine.cpp" line="1618"/>
         <source>Choose a folder for the exported chat</source>
         <translation>为导出的聊天选择一个文件夹</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1623"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>正在收集消息……滚动浏览对话。</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1624"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
         <source>Cancel</source>
         <translation type="unfinished">取消</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1671"/>
+        <location filename="../mainwindow_webengine.cpp" line="1672"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>正在收集消息……（目前 %1 条）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1678"/>
         <source>Could not read the conversation: %1</source>
         <translation>无法读取对话：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb on.</source>
         <translation>勿扰模式已开启。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb off.</source>
         <translation>勿扰模式已关闭。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2031"/>
-        <location filename="../mainwindow_webengine.cpp" line="2047"/>
+        <location filename="../mainwindow_webengine.cpp" line="2032"/>
+        <location filename="../mainwindow_webengine.cpp" line="2048"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>勿扰模式已开启，直到 %1。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
+        <location filename="../mainwindow_webengine.cpp" line="2059"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>请先打开一个聊天以设置回复提醒。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2064"/>
+        <location filename="../mainwindow_webengine.cpp" line="2065"/>
         <source>Time to reply to this chat.</source>
         <translation>该回复这个聊天了。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2067"/>
+        <location filename="../mainwindow_webengine.cpp" line="2068"/>
         <source>Reply reminder set for %1.</source>
         <translation>已设置回复提醒：%1。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2098"/>
-        <location filename="../mainwindow_webengine.cpp" line="2122"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>Low disk space</source>
         <translation>磁盘空间不足</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2100"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatly 的数据文件夹仅剩 %1 可用。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2103"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>空间如此之少时，WhatsApp Web 的本地数据库可能因写入被截断而损坏，从而迫使你重新关联手机。请将 Whatly 的数据文件夹移动到空间更大的磁盘，或释放空间。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2106"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Change folder…</source>
         <translation>更改文件夹…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2107"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Later</source>
         <translation type="unfinished">稍后</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2115"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Choose a data folder for Whatly</source>
         <translation>为 Whatly 选择数据文件夹</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2123"/>
+        <location filename="../mainwindow_webengine.cpp" line="2124"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>该文件夹空间也不足（剩余 %1）。请另选一个。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Restart Whatly</source>
         <translation>重启 Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2131"/>
+        <location filename="../mainwindow_webengine.cpp" line="2132"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>重启后 Whatly 将使用“%1”作为数据文件夹。你当前的数据仍留在原处（你可以自行移动）。现在重启吗？</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2151"/>
+        <location filename="../mainwindow_webengine.cpp" line="2152"/>
         <source>No unread chats to summarise.</source>
         <translation>没有未读聊天可总结。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2156"/>
+        <location filename="../mainwindow_webengine.cpp" line="2157"/>
         <source>Unread digest</source>
         <translation>未读摘要</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
-        <location filename="../mainwindow_webengine.cpp" line="1700"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
+        <location filename="../mainwindow_webengine.cpp" line="1701"/>
         <source>chat</source>
         <translation>聊天</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
         <source>chats</source>
         <translation>聊天</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1713"/>
         <source>Could not create the export folder.</source>
         <translation>无法创建导出文件夹。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1743"/>
         <source>The export could not be fully written.</source>
         <translation>导出未能完整写入。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1746"/>
+        <location filename="../mainwindow_webengine.cpp" line="1747"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>已将 %1 条消息和 %2 个媒体文件保存到 %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1835"/>
+        <location filename="../mainwindow_webengine.cpp" line="1836"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI 助手已关闭（在设置 → AI 助手中启用）。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1840"/>
+        <location filename="../mainwindow_webengine.cpp" line="1841"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>没有可供助手处理的内容。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1852"/>
+        <location filename="../mainwindow_webengine.cpp" line="1853"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>正在询问助手……（内存不足：剩余 %1 MB；本地模型可能失败或拖慢应用）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1858"/>
         <source>Asking the assistant…</source>
         <translation>正在询问助手……</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1878"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>AI assistant</source>
         <translation type="unfinished">AI 助手</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1937"/>
+        <location filename="../mainwindow_webengine.cpp" line="1938"/>
         <source>Message updated.</source>
         <translation>消息已更新。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1917"/>
-        <location filename="../mainwindow_webengine.cpp" line="1940"/>
+        <location filename="../mainwindow_webengine.cpp" line="1904"/>
+        <location filename="../mainwindow_webengine.cpp" line="1918"/>
+        <location filename="../mainwindow_webengine.cpp" line="1941"/>
         <source>AI result</source>
         <translation>AI 结果</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1264"/>
+        <location filename="../mainwindow_webengine.cpp" line="1265"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>此版本无法发送 H.264/MP4 视频：其浏览器引擎在构建时未包含专有编解码器，而且此平台没有包含它们的 Whatly 版本。照片和 WebM/VP9 视频可以正常使用；若要发送 MP4，请先将其转换为 WebM，或作为文档发送。（点击关闭。）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1276"/>
+        <location filename="../mainwindow_webengine.cpp" line="1277"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>语音通话和视频通话需要相同的编解码器，因此此版本同样无法进行这些通话。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1953"/>
+        <location filename="../mainwindow_webengine.cpp" line="1954"/>
         <source>Chat summary</source>
         <translation>聊天摘要</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1893"/>
+        <location filename="../mainwindow_webengine.cpp" line="1894"/>
         <source>Close</source>
         <translation type="unfinished">关闭</translation>
     </message>
@@ -902,8 +945,8 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1053"/>
+        <location filename="../mainwindow_webengine.cpp" line="1051"/>
+        <location filename="../mainwindow_webengine.cpp" line="1054"/>
         <source>| Error</source>
         <translation>| 错误</translation>
     </message>
@@ -932,7 +975,7 @@ WebEngine 未初始化。</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1779"/>
+        <location filename="../mainwindow_webengine.cpp" line="1780"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly 已锁定。请解锁后再发送消息。</translation>
     </message>
@@ -1036,7 +1079,7 @@ WebEngine 未初始化。</translation>
         <translation>为应用评分</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="132"/>
+        <location filename="../mainwindow_lock.cpp" line="134"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1284,19 +1327,19 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
-        <location filename="../mainwindow_webengine.cpp" line="1625"/>
-        <location filename="../mainwindow_webengine.cpp" line="1676"/>
-        <location filename="../mainwindow_webengine.cpp" line="1711"/>
-        <location filename="../mainwindow_webengine.cpp" line="1741"/>
-        <location filename="../mainwindow_webengine.cpp" line="1745"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
+        <location filename="../mainwindow_webengine.cpp" line="1626"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Export chat</source>
         <translation>导出聊天</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="329"/>
+        <location filename="../mainwindow_webengine.cpp" line="330"/>
         <source>Settings</source>
         <translation>设置</translation>
     </message>
@@ -1356,122 +1399,157 @@ Open Settings now?</source>
         <translation>拼写检查：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2635"/>
         <source>Rename…</source>
         <translation>重命名…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2597"/>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
         <source>Open in own window</source>
         <translation>在独立窗口中打开</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2639"/>
         <source>Set accent color…</source>
         <translation>设置强调色…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <location filename="../mainwindow_accounts.cpp" line="2642"/>
         <source>Clear accent color</source>
         <translation>清除强调色</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <location filename="../mainwindow_accounts.cpp" line="2643"/>
         <source>Set notification sound…</source>
         <translation>设置通知声音…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="2646"/>
         <source>Clear notification sound</source>
         <translation>清除通知声音</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2609"/>
+        <location filename="../mainwindow_accounts.cpp" line="2648"/>
         <source>Remove account</source>
         <translation>移除账号</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="413"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Switch to account: %1</source>
         <translation>切换到账户：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="416"/>
+        <location filename="../mainwindow_accounts.cpp" line="420"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>添加账户…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="417"/>
+        <location filename="../mainwindow_accounts.cpp" line="421"/>
         <source>Quick message…</source>
         <translation>快速消息……</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="422"/>
+        <location filename="../mainwindow_accounts.cpp" line="423"/>
+        <source>Disable DND on screen lock</source>
+        <translation>锁屏时禁用免打扰</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="424"/>
+        <source>Enable DND on screen lock</source>
+        <translation>锁屏时启用免打扰</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="430"/>
+        <source>Disable auto-reply on screen lock</source>
+        <translation>锁屏时禁用自动回复</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="431"/>
+        <source>Enable auto-reply on screen lock</source>
+        <translation>锁屏时启用自动回复</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="436"/>
+        <source>Annotate &amp; paste image…</source>
+        <translation>标注并粘贴图片…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="442"/>
+        <source>Choose image to annotate</source>
+        <translation>选择要标注的图片</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="443"/>
+        <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
+        <translation>图片 (*.png *.jpg *.jpeg *.webp *.bmp);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="461"/>
         <source>Insert: %1</source>
         <translation>插入：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="466"/>
+        <location filename="../mainwindow_accounts.cpp" line="505"/>
         <source>Chat: %1 (%2)</source>
         <translation>聊天：%1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="467"/>
+        <location filename="../mainwindow_accounts.cpp" line="506"/>
         <source>Chat: %1</source>
         <translation>聊天：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="768"/>
+        <location filename="../mainwindow_accounts.cpp" line="807"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 条未读</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1576"/>
-        <location filename="../mainwindow_accounts.cpp" line="2213"/>
+        <location filename="../mainwindow_accounts.cpp" line="1615"/>
+        <location filename="../mainwindow_accounts.cpp" line="2252"/>
         <source>Add another account</source>
         <translation>添加另一个账号</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1605"/>
-        <location filename="../mainwindow_accounts.cpp" line="1635"/>
+        <location filename="../mainwindow_accounts.cpp" line="1644"/>
+        <location filename="../mainwindow_accounts.cpp" line="1674"/>
         <source>Restore</source>
         <translation>还原</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1681"/>
+        <location filename="../mainwindow_accounts.cpp" line="1720"/>
         <source>Add account</source>
         <translation>添加账号</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1682"/>
+        <location filename="../mainwindow_accounts.cpp" line="1721"/>
         <source>Name for the new account:</source>
         <translation>新账号的名称：</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1683"/>
-        <location filename="../mainwindow_accounts.cpp" line="2551"/>
-        <location filename="../mainwindow_accounts.cpp" line="2556"/>
+        <location filename="../mainwindow_accounts.cpp" line="1722"/>
+        <location filename="../mainwindow_accounts.cpp" line="2590"/>
+        <location filename="../mainwindow_accounts.cpp" line="2595"/>
         <source>Account %1</source>
         <translation>账号 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Rename account</source>
         <translation>重命名账号</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Account name:</source>
         <translation>账号名称：</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2232"/>
+        <location filename="../mainwindow_accounts.cpp" line="2271"/>
         <source>Tip: give an account its own window</source>
         <translation>提示：让账户拥有自己的窗口</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2233"/>
+        <location filename="../mainwindow_accounts.cpp" line="2272"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -1480,28 +1558,28 @@ You can pull any account out into its own window: right-click its tab and choose
 您可以将任意账户拖到独立窗口中：右键单击其标签页并选择“在独立窗口中打开”。关闭该窗口即可将账户重新停靠为标签页。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2545"/>
-        <location filename="../mainwindow_accounts.cpp" line="2549"/>
+        <location filename="../mainwindow_accounts.cpp" line="2584"/>
+        <location filename="../mainwindow_accounts.cpp" line="2588"/>
         <source>Account 1</source>
         <translation>账号 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <location filename="../mainwindow_accounts.cpp" line="2665"/>
         <source>Choose account accent color</source>
         <translation>选择账号强调色</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <location filename="../mainwindow_accounts.cpp" line="2675"/>
         <source>Choose notification sound</source>
         <translation>选择通知声音</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <location filename="../mainwindow_accounts.cpp" line="2676"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>音频文件 (*.wav *.ogg *.mp3 *.oga);;所有文件 (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1048"/>
+        <location filename="../mainwindow_webengine.cpp" line="1049"/>
         <source>Unlock to Reload the App.</source>
         <translation>请解锁以重新加载应用。</translation>
     </message>
@@ -1800,7 +1878,7 @@ Please setup the password in the Settings first.</source>
 请先在设置中设置密码。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1045"/>
+        <location filename="../mainwindow_webengine.cpp" line="1046"/>
         <source>Reloading...</source>
         <translation>正在重新加载...</translation>
     </message>

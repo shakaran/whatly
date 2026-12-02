@@ -484,6 +484,49 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>ImageAnnotatorDialog</name>
+    <message>
+        <location filename="../imageannotator.cpp" line="89"/>
+        <source>Annotate image</source>
+        <translation>画像に注釈</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="95"/>
+        <source>Blur</source>
+        <translation>ぼかし</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="96"/>
+        <source>Rectangle</source>
+        <translation>四角形</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="97"/>
+        <source>Arrow</source>
+        <translation>矢印</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="98"/>
+        <source>Crop</source>
+        <translation>切り抜き</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="105"/>
+        <source>Undo</source>
+        <translation>元に戻す</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="107"/>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="124"/>
+        <source>Use image</source>
+        <translation>画像を使用</translation>
+    </message>
+</context>
+<context>
     <name>Lock</name>
     <message>
         <location filename="../lock.ui" line="20"/>
@@ -550,248 +593,248 @@ Do you wish to override the security check and continue ?   </source>
         <translation>最近の未読</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="940"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply</source>
         <translation>返信</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="941"/>
+        <location filename="../mainwindow_webengine.cpp" line="942"/>
         <source>Reply to %1…</source>
         <translation>%1 に返信…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1091"/>
+        <location filename="../mainwindow_webengine.cpp" line="1092"/>
         <source>Waiting for network…</source>
         <translation>ネットワークを待っています…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1228"/>
+        <location filename="../mainwindow_webengine.cpp" line="1229"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp は、このユーザーエージェントが報告する Chrome のバージョン（%1）では音声通話とビデオ通話を無効にします。通話を使えるようにするには、設定で Chrome %2 を報告するユーザーエージェントを指定してください。（クリックで閉じる）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1252"/>
+        <location filename="../mainwindow_webengine.cpp" line="1253"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>このビルドは H.264/MP4 動画を送信できません。ブラウザーエンジンが独自コーデックなしでビルドされているためです。写真と WebM/VP9 動画は利用できます。MP4 には、それらを含めてエンジンがビルドされている Flatpak をご利用ください。(クリックで閉じます。)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1565"/>
+        <location filename="../mainwindow_webengine.cpp" line="1566"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>インライン翻訳はオフです（設定 → 翻訳で有効にしてください）。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1569"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>The message box is empty.</source>
         <translation>メッセージ入力欄が空です。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1570"/>
+        <location filename="../mainwindow_webengine.cpp" line="1571"/>
         <source>Select some text to translate first.</source>
         <translation>先に翻訳するテキストを選択してください。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>No conversation is open.</source>
         <translation>開いている会話がありません。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
         <source>An export is already running.</source>
         <translation>すでにエクスポートが実行中です。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1617"/>
+        <location filename="../mainwindow_webengine.cpp" line="1618"/>
         <source>Choose a folder for the exported chat</source>
         <translation>エクスポートするチャットの保存先フォルダーを選択</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1623"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>メッセージを収集中… 会話をスクロールしています。</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1624"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
         <source>Cancel</source>
         <translation type="unfinished">キャンセル</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1671"/>
+        <location filename="../mainwindow_webengine.cpp" line="1672"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>メッセージを収集中…（現在 %1 件）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1678"/>
         <source>Could not read the conversation: %1</source>
         <translation>会話を読み取れませんでした: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb on.</source>
         <translation>おやすみモードをオンにしました。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb off.</source>
         <translation>おやすみモードをオフにしました。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2031"/>
-        <location filename="../mainwindow_webengine.cpp" line="2047"/>
+        <location filename="../mainwindow_webengine.cpp" line="2032"/>
+        <location filename="../mainwindow_webengine.cpp" line="2048"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>おやすみモードをオンにしました（%1 まで）。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
+        <location filename="../mainwindow_webengine.cpp" line="2059"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>返信リマインダーを設定するにはチャットを開いてください。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2064"/>
+        <location filename="../mainwindow_webengine.cpp" line="2065"/>
         <source>Time to reply to this chat.</source>
         <translation>このチャットに返信する時間です。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2067"/>
+        <location filename="../mainwindow_webengine.cpp" line="2068"/>
         <source>Reply reminder set for %1.</source>
         <translation>返信リマインダーを %1 に設定しました。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2098"/>
-        <location filename="../mainwindow_webengine.cpp" line="2122"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>Low disk space</source>
         <translation>ディスクの空き容量が少なくなっています</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2100"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatly のデータフォルダーの空きが %1 しかありません。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2103"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>空き容量がこれほど少ないと、書き込みが途中で切れて WhatsApp Web のローカルデータベースが破損し、端末の再リンクが必要になることがあります。Whatly のデータフォルダーを空きの多いディスクに移動するか、空き容量を確保してください。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2106"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Change folder…</source>
         <translation>フォルダーを変更…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2107"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Later</source>
         <translation type="unfinished">後で</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2115"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Whatly のデータフォルダーを選択</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2123"/>
+        <location filename="../mainwindow_webengine.cpp" line="2124"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>そのフォルダーも空きが少ないです（空き %1）。別のフォルダーを選んでください。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Restart Whatly</source>
         <translation>Whatly を再起動</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2131"/>
+        <location filename="../mainwindow_webengine.cpp" line="2132"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>再起動後、Whatly はデータフォルダーとして「%1」を使用します。現在のデータはそのまま残ります（自分で移動できます）。今すぐ再起動しますか？</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2151"/>
+        <location filename="../mainwindow_webengine.cpp" line="2152"/>
         <source>No unread chats to summarise.</source>
         <translation>要約する未読チャットはありません。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2156"/>
+        <location filename="../mainwindow_webengine.cpp" line="2157"/>
         <source>Unread digest</source>
         <translation>未読の要約</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
-        <location filename="../mainwindow_webengine.cpp" line="1700"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
+        <location filename="../mainwindow_webengine.cpp" line="1701"/>
         <source>chat</source>
         <translation>チャット</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
         <source>chats</source>
         <translation>チャット</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1713"/>
         <source>Could not create the export folder.</source>
         <translation>エクスポート用フォルダーを作成できませんでした。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1743"/>
         <source>The export could not be fully written.</source>
         <translation>エクスポートを完全に書き出せませんでした。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1746"/>
+        <location filename="../mainwindow_webengine.cpp" line="1747"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>%1 件のメッセージと %2 個のメディアファイルを %3 に保存しました</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1835"/>
+        <location filename="../mainwindow_webengine.cpp" line="1836"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI アシスタントはオフです（設定 → AI アシスタントで有効にしてください）。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1840"/>
+        <location filename="../mainwindow_webengine.cpp" line="1841"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>アシスタントが処理できるものがありません。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1852"/>
+        <location filename="../mainwindow_webengine.cpp" line="1853"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>アシスタントに問い合わせ中…（メモリ不足: 空き %1 MB。ローカルモデルは失敗したりアプリが重くなることがあります）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1858"/>
         <source>Asking the assistant…</source>
         <translation>アシスタントに問い合わせ中…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1878"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>AI assistant</source>
         <translation type="unfinished">AI アシスタント</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1937"/>
+        <location filename="../mainwindow_webengine.cpp" line="1938"/>
         <source>Message updated.</source>
         <translation>メッセージを更新しました。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1917"/>
-        <location filename="../mainwindow_webengine.cpp" line="1940"/>
+        <location filename="../mainwindow_webengine.cpp" line="1904"/>
+        <location filename="../mainwindow_webengine.cpp" line="1918"/>
+        <location filename="../mainwindow_webengine.cpp" line="1941"/>
         <source>AI result</source>
         <translation>AI の結果</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1264"/>
+        <location filename="../mainwindow_webengine.cpp" line="1265"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>このビルドは H.264/MP4 動画を送信できません。ブラウザーエンジンが専有コーデックなしでビルドされており、このプラットフォーム向けにそれらを含む Whatly のビルドは存在しません。写真と WebM/VP9 動画は使えます。MP4 を送るには、まず WebM に変換するか、ドキュメントとして共有してください。（クリックで閉じる）</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1276"/>
+        <location filename="../mainwindow_webengine.cpp" line="1277"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>音声通話とビデオ通話は同じコーデックを必要とするため、このビルドではそれらも利用できません。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1953"/>
+        <location filename="../mainwindow_webengine.cpp" line="1954"/>
         <source>Chat summary</source>
         <translation>チャットの要約</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1893"/>
+        <location filename="../mainwindow_webengine.cpp" line="1894"/>
         <source>Close</source>
         <translation type="unfinished">閉じる</translation>
     </message>
@@ -902,8 +945,8 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1053"/>
+        <location filename="../mainwindow_webengine.cpp" line="1051"/>
+        <location filename="../mainwindow_webengine.cpp" line="1054"/>
         <source>| Error</source>
         <translation>| エラー</translation>
     </message>
@@ -932,7 +975,7 @@ WebEngine が初期化されていません。</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1779"/>
+        <location filename="../mainwindow_webengine.cpp" line="1780"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly はロックされています。メッセージを送るにはロックを解除してください。</translation>
     </message>
@@ -1036,7 +1079,7 @@ WebEngine が初期化されていません。</translation>
         <translation>アプリを評価</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="132"/>
+        <location filename="../mainwindow_lock.cpp" line="134"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1284,19 +1327,19 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
-        <location filename="../mainwindow_webengine.cpp" line="1625"/>
-        <location filename="../mainwindow_webengine.cpp" line="1676"/>
-        <location filename="../mainwindow_webengine.cpp" line="1711"/>
-        <location filename="../mainwindow_webengine.cpp" line="1741"/>
-        <location filename="../mainwindow_webengine.cpp" line="1745"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
+        <location filename="../mainwindow_webengine.cpp" line="1626"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Export chat</source>
         <translation>チャットをエクスポート</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="329"/>
+        <location filename="../mainwindow_webengine.cpp" line="330"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
@@ -1356,122 +1399,157 @@ Open Settings now?</source>
         <translation>スペルチェック：%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2635"/>
         <source>Rename…</source>
         <translation>名前を変更…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2597"/>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
         <source>Open in own window</source>
         <translation>独立したウィンドウで開く</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2639"/>
         <source>Set accent color…</source>
         <translation>アクセントカラーを設定…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <location filename="../mainwindow_accounts.cpp" line="2642"/>
         <source>Clear accent color</source>
         <translation>アクセントカラーを消去</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <location filename="../mainwindow_accounts.cpp" line="2643"/>
         <source>Set notification sound…</source>
         <translation>通知音を設定…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="2646"/>
         <source>Clear notification sound</source>
         <translation>通知音を消去</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2609"/>
+        <location filename="../mainwindow_accounts.cpp" line="2648"/>
         <source>Remove account</source>
         <translation>アカウントを削除</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="413"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Switch to account: %1</source>
         <translation>アカウントに切り替え: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="416"/>
+        <location filename="../mainwindow_accounts.cpp" line="420"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>アカウントを追加…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="417"/>
+        <location filename="../mainwindow_accounts.cpp" line="421"/>
         <source>Quick message…</source>
         <translation>クイックメッセージ…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="422"/>
+        <location filename="../mainwindow_accounts.cpp" line="423"/>
+        <source>Disable DND on screen lock</source>
+        <translation>画面ロック時のDNDを無効化</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="424"/>
+        <source>Enable DND on screen lock</source>
+        <translation>画面ロック時のDNDを有効化</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="430"/>
+        <source>Disable auto-reply on screen lock</source>
+        <translation>画面ロック時の自動返信を無効化</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="431"/>
+        <source>Enable auto-reply on screen lock</source>
+        <translation>画面ロック時の自動返信を有効化</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="436"/>
+        <source>Annotate &amp; paste image…</source>
+        <translation>画像に注釈を付けて貼り付け…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="442"/>
+        <source>Choose image to annotate</source>
+        <translation>注釈を付ける画像を選択</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="443"/>
+        <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
+        <translation>画像 (*.png *.jpg *.jpeg *.webp *.bmp);;すべてのファイル (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="461"/>
         <source>Insert: %1</source>
         <translation>挿入: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="466"/>
+        <location filename="../mainwindow_accounts.cpp" line="505"/>
         <source>Chat: %1 (%2)</source>
         <translation>チャット: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="467"/>
+        <location filename="../mainwindow_accounts.cpp" line="506"/>
         <source>Chat: %1</source>
         <translation>チャット: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="768"/>
+        <location filename="../mainwindow_accounts.cpp" line="807"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — 未読 %2 件</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1576"/>
-        <location filename="../mainwindow_accounts.cpp" line="2213"/>
+        <location filename="../mainwindow_accounts.cpp" line="1615"/>
+        <location filename="../mainwindow_accounts.cpp" line="2252"/>
         <source>Add another account</source>
         <translation>別のアカウントを追加</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1605"/>
-        <location filename="../mainwindow_accounts.cpp" line="1635"/>
+        <location filename="../mainwindow_accounts.cpp" line="1644"/>
+        <location filename="../mainwindow_accounts.cpp" line="1674"/>
         <source>Restore</source>
         <translation>元に戻す</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1681"/>
+        <location filename="../mainwindow_accounts.cpp" line="1720"/>
         <source>Add account</source>
         <translation>アカウントを追加</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1682"/>
+        <location filename="../mainwindow_accounts.cpp" line="1721"/>
         <source>Name for the new account:</source>
         <translation>新しいアカウントの名前:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1683"/>
-        <location filename="../mainwindow_accounts.cpp" line="2551"/>
-        <location filename="../mainwindow_accounts.cpp" line="2556"/>
+        <location filename="../mainwindow_accounts.cpp" line="1722"/>
+        <location filename="../mainwindow_accounts.cpp" line="2590"/>
+        <location filename="../mainwindow_accounts.cpp" line="2595"/>
         <source>Account %1</source>
         <translation>アカウント %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Rename account</source>
         <translation>アカウント名を変更</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Account name:</source>
         <translation>アカウント名:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2232"/>
+        <location filename="../mainwindow_accounts.cpp" line="2271"/>
         <source>Tip: give an account its own window</source>
         <translation>ヒント: アカウントに専用のウィンドウを与える</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2233"/>
+        <location filename="../mainwindow_accounts.cpp" line="2272"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -1480,28 +1558,28 @@ You can pull any account out into its own window: right-click its tab and choose
 任意のアカウントを独立したウィンドウに引き出せます。タブを右クリックして「独立したウィンドウで開く」を選択してください。そのウィンドウを閉じると、アカウントは再びタブとして戻ります。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2545"/>
-        <location filename="../mainwindow_accounts.cpp" line="2549"/>
+        <location filename="../mainwindow_accounts.cpp" line="2584"/>
+        <location filename="../mainwindow_accounts.cpp" line="2588"/>
         <source>Account 1</source>
         <translation>アカウント 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <location filename="../mainwindow_accounts.cpp" line="2665"/>
         <source>Choose account accent color</source>
         <translation>アカウントのアクセントカラーを選択</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <location filename="../mainwindow_accounts.cpp" line="2675"/>
         <source>Choose notification sound</source>
         <translation>通知音を選択</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <location filename="../mainwindow_accounts.cpp" line="2676"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>音声ファイル (*.wav *.ogg *.mp3 *.oga);;すべてのファイル (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1048"/>
+        <location filename="../mainwindow_webengine.cpp" line="1049"/>
         <source>Unlock to Reload the App.</source>
         <translation>アプリを再読み込みするにはロックを解除してください。</translation>
     </message>
@@ -1800,7 +1878,7 @@ Please setup the password in the Settings first.</source>
 先に設定でパスワードを登録してください。</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1045"/>
+        <location filename="../mainwindow_webengine.cpp" line="1046"/>
         <source>Reloading...</source>
         <translation>再読み込み中...</translation>
     </message>
@@ -2132,7 +2210,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../undosend.cpp" line="129"/>
         <source>Undo</source>
-        <translation>取り消し</translation>
+        <translation>元に戻す</translation>
     </message>
     <message>
         <location filename="../undosend.cpp" line="131"/>

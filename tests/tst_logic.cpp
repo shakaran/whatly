@@ -74,6 +74,7 @@
 #include "customcss.h"
 #include "customjs.h"
 #include "commandpalette.h"
+#include "imageannotator.h"
 #include "mprisplayer.h"
 #include "updatechecker.h"
 #include "storageinfo.h"
@@ -2125,6 +2126,18 @@ private slots:
     AutoReply::setRulesFilePath(file.fileName());
     QCOMPARE(AutoReply::activeRules().size(), 2); // stored + file
     QCOMPARE(AutoReply::replyFor(QStringLiteral("ping")), QStringLiteral("from-file"));
+  }
+
+  void screenLockAutoEnable() {
+    QVERIFY(!AutoReply::effectiveEnabled(false, false, true));
+    QVERIFY(AutoReply::effectiveEnabled(false, true, true));
+    QVERIFY(!AutoReply::effectiveEnabled(false, true, false));
+    QVERIFY(AutoReply::effectiveEnabled(true, false, false));
+
+    AutoReply::setAutoEnableOnScreenLock(true);
+    QVERIFY(AutoReply::autoEnableOnScreenLock());
+    AutoReply::setAutoEnableOnScreenLock(false);
+    QVERIFY(!AutoReply::autoEnableOnScreenLock());
   }
 };
 
@@ -4592,6 +4605,19 @@ private slots:
     NotificationRules::dndOff();
     QVERIFY(!NotificationRules::manualDndActive(now));
   }
+
+  void screenLockDnd() {
+    const QDateTime now(QDate(2026, 12, 2), QTime(12, 0));
+    NotificationRules::setDndOnScreenLock(true);
+    NotificationRules::setScreenLocked(true);
+    QVERIFY(!NotificationRules::shouldNotify(now, "Bob", "hi"));
+    NotificationRules::setVipContacts({QStringLiteral("Bob")});
+    QVERIFY(NotificationRules::shouldNotify(now, "Bob", "hi"));
+    NotificationRules::setVipContacts({});
+    NotificationRules::setScreenLocked(false);
+    QVERIFY(NotificationRules::shouldNotify(now, "Bob", "hi"));
+    NotificationRules::setDndOnScreenLock(false);
+  }
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -5176,6 +5202,27 @@ private slots:
     QCOMPARE(AccountIdentity::formatNotificationTitle(
                  QStringLiteral("Work"), QStringLiteral("Alice"), false),
              QStringLiteral("Alice"));
+  }
+
+  void imageAnnotatorOps() {
+    QImage img(40, 40, QImage::Format_ARGB32);
+    img.fill(Qt::white);
+    img.setPixelColor(5, 5, Qt::blue);
+    const QImage blurred =
+        ImageAnnotator::pixelateRegion(img, QRect(0, 0, 12, 12), 12);
+    QCOMPARE(blurred.size(), img.size());
+    QCOMPARE(blurred.pixelColor(0, 0), blurred.pixelColor(5, 5));
+
+    QImage drawn = img;
+    ImageAnnotator::drawRectangle(drawn, QRect(4, 4, 20, 20), Qt::red, 2);
+    ImageAnnotator::drawArrow(drawn, QPoint(2, 2), QPoint(30, 30), Qt::red, 2);
+    QVERIFY(drawn != img);
+
+    const QImage cropped = ImageAnnotator::cropImage(img, QRect(10, 10, 15, 20));
+    QCOMPARE(cropped.size(), QSize(15, 20));
+    // Too-small crop is ignored safely.
+    QCOMPARE(ImageAnnotator::cropImage(img, QRect(0, 0, 2, 2)).size(),
+             img.size());
   }
 
   void accountTabBarIsADropTarget() {

@@ -484,6 +484,49 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>ImageAnnotatorDialog</name>
+    <message>
+        <location filename="../imageannotator.cpp" line="89"/>
+        <source>Annotate image</source>
+        <translation>Коментувати зображення</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="95"/>
+        <source>Blur</source>
+        <translation>Розмиття</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="96"/>
+        <source>Rectangle</source>
+        <translation>Прямокутник</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="97"/>
+        <source>Arrow</source>
+        <translation>Стрілка</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="98"/>
+        <source>Crop</source>
+        <translation>Обрізати</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="105"/>
+        <source>Undo</source>
+        <translation>Скасувати</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="107"/>
+        <source>Reset</source>
+        <translation>Скинути</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="124"/>
+        <source>Use image</source>
+        <translation>Використати</translation>
+    </message>
+</context>
+<context>
     <name>Lock</name>
     <message>
         <location filename="../lock.ui" line="20"/>
@@ -616,8 +659,8 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1053"/>
+        <location filename="../mainwindow_webengine.cpp" line="1051"/>
+        <location filename="../mainwindow_webengine.cpp" line="1054"/>
         <source>| Error</source>
         <translation>| Помилка</translation>
     </message>
@@ -646,7 +689,7 @@ WebEngine не ініціалізовано.</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1779"/>
+        <location filename="../mainwindow_webengine.cpp" line="1780"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly заблоковано. Розблокуйте його, щоб надсилати повідомлення.</translation>
     </message>
@@ -797,122 +840,157 @@ WebEngine не ініціалізовано.</translation>
         <translation>Оцінити застосунок</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2635"/>
         <source>Rename…</source>
         <translation>Перейменувати…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2597"/>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
         <source>Open in own window</source>
         <translation>Відкрити в окремому вікні</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2639"/>
         <source>Set accent color…</source>
         <translation>Встановити колір акценту…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <location filename="../mainwindow_accounts.cpp" line="2642"/>
         <source>Clear accent color</source>
         <translation>Очистити колір акценту</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <location filename="../mainwindow_accounts.cpp" line="2643"/>
         <source>Set notification sound…</source>
         <translation>Встановити звук сповіщення…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="2646"/>
         <source>Clear notification sound</source>
         <translation>Очистити звук сповіщення</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2609"/>
+        <location filename="../mainwindow_accounts.cpp" line="2648"/>
         <source>Remove account</source>
         <translation>Вилучити обліковий запис</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="413"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Switch to account: %1</source>
         <translation>Перейти до облікового запису: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="416"/>
+        <location filename="../mainwindow_accounts.cpp" line="420"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>Додати обліковий запис…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="417"/>
+        <location filename="../mainwindow_accounts.cpp" line="421"/>
         <source>Quick message…</source>
         <translation>Швидке повідомлення…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="422"/>
+        <location filename="../mainwindow_accounts.cpp" line="423"/>
+        <source>Disable DND on screen lock</source>
+        <translation>Вимкнути «Не турбувати» при блокуванні</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="424"/>
+        <source>Enable DND on screen lock</source>
+        <translation>Увімкнути «Не турбувати» при блокуванні</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="430"/>
+        <source>Disable auto-reply on screen lock</source>
+        <translation>Вимкнути автовідповідь при блокуванні</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="431"/>
+        <source>Enable auto-reply on screen lock</source>
+        <translation>Увімкнути автовідповідь при блокуванні</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="436"/>
+        <source>Annotate &amp; paste image…</source>
+        <translation>Коментувати і вставити…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="442"/>
+        <source>Choose image to annotate</source>
+        <translation>Виберіть зображення</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="443"/>
+        <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
+        <translation>Зображення (*.png *.jpg *.jpeg *.webp *.bmp);;Усі файли (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="461"/>
         <source>Insert: %1</source>
         <translation>Вставити: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="466"/>
+        <location filename="../mainwindow_accounts.cpp" line="505"/>
         <source>Chat: %1 (%2)</source>
         <translation>Чат: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="467"/>
+        <location filename="../mainwindow_accounts.cpp" line="506"/>
         <source>Chat: %1</source>
         <translation>Чат: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="768"/>
+        <location filename="../mainwindow_accounts.cpp" line="807"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 непрочитаних</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1576"/>
-        <location filename="../mainwindow_accounts.cpp" line="2213"/>
+        <location filename="../mainwindow_accounts.cpp" line="1615"/>
+        <location filename="../mainwindow_accounts.cpp" line="2252"/>
         <source>Add another account</source>
         <translation>Додати ще один обліковий запис</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1605"/>
-        <location filename="../mainwindow_accounts.cpp" line="1635"/>
+        <location filename="../mainwindow_accounts.cpp" line="1644"/>
+        <location filename="../mainwindow_accounts.cpp" line="1674"/>
         <source>Restore</source>
         <translation>Відновити</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1681"/>
+        <location filename="../mainwindow_accounts.cpp" line="1720"/>
         <source>Add account</source>
         <translation>Додати обліковий запис</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1682"/>
+        <location filename="../mainwindow_accounts.cpp" line="1721"/>
         <source>Name for the new account:</source>
         <translation>Назва нового облікового запису:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1683"/>
-        <location filename="../mainwindow_accounts.cpp" line="2551"/>
-        <location filename="../mainwindow_accounts.cpp" line="2556"/>
+        <location filename="../mainwindow_accounts.cpp" line="1722"/>
+        <location filename="../mainwindow_accounts.cpp" line="2590"/>
+        <location filename="../mainwindow_accounts.cpp" line="2595"/>
         <source>Account %1</source>
         <translation>Обліковий запис %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Rename account</source>
         <translation>Перейменувати обліковий запис</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Account name:</source>
         <translation>Назва облікового запису:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2232"/>
+        <location filename="../mainwindow_accounts.cpp" line="2271"/>
         <source>Tip: give an account its own window</source>
         <translation>Порада: надайте обліковому запису власне вікно</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2233"/>
+        <location filename="../mainwindow_accounts.cpp" line="2272"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -921,28 +999,28 @@ You can pull any account out into its own window: right-click its tab and choose
 Ви можете витягнути будь-який обліковий запис в окреме вікно: клацніть правою кнопкою на його вкладці та виберіть «Відкрити в окремому вікні». Закрийте це вікно, щоб знову закріпити обліковий запис як вкладку.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2545"/>
-        <location filename="../mainwindow_accounts.cpp" line="2549"/>
+        <location filename="../mainwindow_accounts.cpp" line="2584"/>
+        <location filename="../mainwindow_accounts.cpp" line="2588"/>
         <source>Account 1</source>
         <translation>Обліковий запис 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <location filename="../mainwindow_accounts.cpp" line="2665"/>
         <source>Choose account accent color</source>
         <translation>Вибрати колір акценту облікового запису</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <location filename="../mainwindow_accounts.cpp" line="2675"/>
         <source>Choose notification sound</source>
         <translation>Вибрати звук сповіщення</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <location filename="../mainwindow_accounts.cpp" line="2676"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Аудіофайли (*.wav *.ogg *.mp3 *.oga);;Усі файли (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="132"/>
+        <location filename="../mainwindow_lock.cpp" line="134"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1190,19 +1268,19 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
-        <location filename="../mainwindow_webengine.cpp" line="1625"/>
-        <location filename="../mainwindow_webengine.cpp" line="1676"/>
-        <location filename="../mainwindow_webengine.cpp" line="1711"/>
-        <location filename="../mainwindow_webengine.cpp" line="1741"/>
-        <location filename="../mainwindow_webengine.cpp" line="1745"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
+        <location filename="../mainwindow_webengine.cpp" line="1626"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Export chat</source>
         <translation>Експортувати чат</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="329"/>
+        <location filename="../mainwindow_webengine.cpp" line="330"/>
         <source>Settings</source>
         <translation>Налаштування</translation>
     </message>
@@ -1267,253 +1345,253 @@ Open Settings now?</source>
         <translation>Правопис: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="940"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply</source>
         <translation>Відповісти</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="941"/>
+        <location filename="../mainwindow_webengine.cpp" line="942"/>
         <source>Reply to %1…</source>
         <translation>Відповісти %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1048"/>
+        <location filename="../mainwindow_webengine.cpp" line="1049"/>
         <source>Unlock to Reload the App.</source>
         <translation>Розблокуйте, щоб перезавантажити застосунок.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1091"/>
+        <location filename="../mainwindow_webengine.cpp" line="1092"/>
         <source>Waiting for network…</source>
         <translation>Очікування мережі…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1228"/>
+        <location filename="../mainwindow_webengine.cpp" line="1229"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp вимикає голосові та відеодзвінки для версії Chrome, яку повідомляє цей user agent (%1). Щоб повернути їх, задайте в налаштуваннях user agent, що повідомляє Chrome %2. (Натисніть, щоб закрити.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1252"/>
+        <location filename="../mainwindow_webengine.cpp" line="1253"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Ця збірка не може надсилати відео H.264/MP4: її рушій браузера зібрано без пропрієтарних кодеків. Фото та відео WebM/VP9 працюють. Для MP4 скористайтеся версією Flatpak, рушій якої зібрано з ними. (Натисніть, щоб закрити.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1565"/>
+        <location filename="../mainwindow_webengine.cpp" line="1566"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Вбудований переклад вимкнено (увімкніть його в Налаштування → Переклад).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1569"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>The message box is empty.</source>
         <translation>Поле повідомлення порожнє.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1570"/>
+        <location filename="../mainwindow_webengine.cpp" line="1571"/>
         <source>Select some text to translate first.</source>
         <translation>Спочатку виділіть текст для перекладу.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>No conversation is open.</source>
         <translation>Немає відкритої розмови.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
         <source>An export is already running.</source>
         <translation>Експорт вже виконується.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1617"/>
+        <location filename="../mainwindow_webengine.cpp" line="1618"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Виберіть теку для експортованого чату</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1623"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Збирання повідомлень… прокручування розмови.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1624"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1264"/>
+        <location filename="../mainwindow_webengine.cpp" line="1265"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Ця збірка не може надсилати відео H.264/MP4: її рушій браузера зібрано без пропрієтарних кодеків, і для цієї платформи немає збірки Whatly з ними. Фото та відео WebM/VP9 працюють; щоб надіслати MP4, спершу перетворіть його на WebM або поділіться ним як документом. (Натисніть, щоб закрити.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1276"/>
+        <location filename="../mainwindow_webengine.cpp" line="1277"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Голосові та відеодзвінки потребують тих самих кодеків, тож ця збірка також не зможе їх здійснювати.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1671"/>
+        <location filename="../mainwindow_webengine.cpp" line="1672"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Збирання повідомлень… (наразі %1)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1678"/>
         <source>Could not read the conversation: %1</source>
         <translation>Не вдалося прочитати розмову: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb on.</source>
         <translation>Не турбувати увімкнено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb off.</source>
         <translation>Не турбувати вимкнено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2031"/>
-        <location filename="../mainwindow_webengine.cpp" line="2047"/>
+        <location filename="../mainwindow_webengine.cpp" line="2032"/>
+        <location filename="../mainwindow_webengine.cpp" line="2048"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Не турбувати увімкнено до %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
+        <location filename="../mainwindow_webengine.cpp" line="2059"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Відкрийте чат, щоб установити нагадування про відповідь.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2064"/>
+        <location filename="../mainwindow_webengine.cpp" line="2065"/>
         <source>Time to reply to this chat.</source>
         <translation>Час відповісти в цьому чаті.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2067"/>
+        <location filename="../mainwindow_webengine.cpp" line="2068"/>
         <source>Reply reminder set for %1.</source>
         <translation>Нагадування про відповідь установлено на %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2098"/>
-        <location filename="../mainwindow_webengine.cpp" line="2122"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>Low disk space</source>
         <translation>Мало місця на диску</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2100"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>У теці даних Whatly вільно лише %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2103"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>За такого малого обсягу локальна база даних WhatsApp Web може пошкодитися через обірваний запис, і доведеться знову прив&apos;язувати телефон. Перемістіть теку даних Whatly на місткіший диск або звільніть місце.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2106"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Change folder…</source>
         <translation>Змінити теку…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2107"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Later</source>
         <translation type="unfinished">Пізніше</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2115"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Виберіть теку даних для Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2123"/>
+        <location filename="../mainwindow_webengine.cpp" line="2124"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>У цій теці теж мало місця (вільно %1). Виберіть іншу.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Restart Whatly</source>
         <translation>Перезапустити Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2131"/>
+        <location filename="../mainwindow_webengine.cpp" line="2132"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Після перезапуску Whatly використовуватиме «%1» як теку даних. Ваші поточні дані залишаться на місці (можете перенести їх самі). Перезапустити зараз?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2151"/>
+        <location filename="../mainwindow_webengine.cpp" line="2152"/>
         <source>No unread chats to summarise.</source>
         <translation>Немає непрочитаних чатів для підсумку.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2156"/>
+        <location filename="../mainwindow_webengine.cpp" line="2157"/>
         <source>Unread digest</source>
         <translation>Підсумок непрочитаного</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
-        <location filename="../mainwindow_webengine.cpp" line="1700"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
+        <location filename="../mainwindow_webengine.cpp" line="1701"/>
         <source>chat</source>
         <translation>чат</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
         <source>chats</source>
         <translation>чати</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1713"/>
         <source>Could not create the export folder.</source>
         <translation>Не вдалося створити теку експорту.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1743"/>
         <source>The export could not be fully written.</source>
         <translation>Не вдалося повністю записати експорт.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1746"/>
+        <location filename="../mainwindow_webengine.cpp" line="1747"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Збережено %1 повідомлень та %2 медіафайлів до %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1835"/>
+        <location filename="../mainwindow_webengine.cpp" line="1836"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Асистент ШІ вимкнено (увімкніть його в Налаштування → Асистент ШІ).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1840"/>
+        <location filename="../mainwindow_webengine.cpp" line="1841"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Асистенту немає з чим працювати.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1852"/>
+        <location filename="../mainwindow_webengine.cpp" line="1853"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Запит до асистента… (мало пам&apos;яті: вільно %1 МБ; локальна модель може дати збій або сповільнити застосунок)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1858"/>
         <source>Asking the assistant…</source>
         <translation>Запит до асистента…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1878"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>AI assistant</source>
         <translation>Асистент ШІ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1893"/>
+        <location filename="../mainwindow_webengine.cpp" line="1894"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1917"/>
-        <location filename="../mainwindow_webengine.cpp" line="1940"/>
+        <location filename="../mainwindow_webengine.cpp" line="1904"/>
+        <location filename="../mainwindow_webengine.cpp" line="1918"/>
+        <location filename="../mainwindow_webengine.cpp" line="1941"/>
         <source>AI result</source>
         <translation>Результат ШІ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1937"/>
+        <location filename="../mainwindow_webengine.cpp" line="1938"/>
         <source>Message updated.</source>
         <translation>Повідомлення оновлено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1953"/>
+        <location filename="../mainwindow_webengine.cpp" line="1954"/>
         <source>Chat summary</source>
         <translation>Підсумок чату</translation>
     </message>
@@ -2020,7 +2098,7 @@ Please setup the password in the Settings first.</source>
         <translation>Відновлено після збою запуску шляхом перемикання на безпечний рендеринг. Це можна налаштувати в Налаштування → Продуктивність.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1045"/>
+        <location filename="../mainwindow_webengine.cpp" line="1046"/>
         <source>Reloading...</source>
         <translation>Перезавантаження...</translation>
     </message>

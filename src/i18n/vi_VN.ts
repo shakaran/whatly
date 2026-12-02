@@ -484,6 +484,49 @@ Bạn có muốn bỏ qua kiểm tra bảo mật và tiếp tục không?   </tr
     </message>
 </context>
 <context>
+    <name>ImageAnnotatorDialog</name>
+    <message>
+        <location filename="../imageannotator.cpp" line="89"/>
+        <source>Annotate image</source>
+        <translation>Chú thích ảnh</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="95"/>
+        <source>Blur</source>
+        <translation>Làm mờ</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="96"/>
+        <source>Rectangle</source>
+        <translation>Hình chữ nhật</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="97"/>
+        <source>Arrow</source>
+        <translation>Mũi tên</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="98"/>
+        <source>Crop</source>
+        <translation>Cắt</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="105"/>
+        <source>Undo</source>
+        <translation>Hoàn tác</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="107"/>
+        <source>Reset</source>
+        <translation>Đặt lại</translation>
+    </message>
+    <message>
+        <location filename="../imageannotator.cpp" line="124"/>
+        <source>Use image</source>
+        <translation>Dùng ảnh</translation>
+    </message>
+</context>
+<context>
     <name>Lock</name>
     <message>
         <location filename="../lock.ui" line="20"/>
@@ -616,8 +659,8 @@ Bạn có muốn bỏ qua kiểm tra bảo mật và tiếp tục không?   </tr
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1053"/>
+        <location filename="../mainwindow_webengine.cpp" line="1051"/>
+        <location filename="../mainwindow_webengine.cpp" line="1054"/>
         <source>| Error</source>
         <translation>| Lỗi</translation>
     </message>
@@ -646,7 +689,7 @@ Webengine chưa được khởi tạo.</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1779"/>
+        <location filename="../mainwindow_webengine.cpp" line="1780"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly đang bị khóa. Mở khóa để gửi tin nhắn.</translation>
     </message>
@@ -797,122 +840,157 @@ Webengine chưa được khởi tạo.</translation>
         <translation>Đánh giá ứng dụng</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
+        <location filename="../mainwindow_accounts.cpp" line="2635"/>
         <source>Rename…</source>
         <translation>Đổi tên…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2597"/>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
         <source>Open in own window</source>
         <translation>Mở trong cửa sổ riêng</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2639"/>
         <source>Set accent color…</source>
         <translation>Đặt màu nhấn…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <location filename="../mainwindow_accounts.cpp" line="2642"/>
         <source>Clear accent color</source>
         <translation>Xóa màu nhấn</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <location filename="../mainwindow_accounts.cpp" line="2643"/>
         <source>Set notification sound…</source>
         <translation>Đặt âm thanh thông báo…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="2646"/>
         <source>Clear notification sound</source>
         <translation>Xóa âm thanh thông báo</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2609"/>
+        <location filename="../mainwindow_accounts.cpp" line="2648"/>
         <source>Remove account</source>
         <translation>Xóa tài khoản</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="413"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Switch to account: %1</source>
         <translation>Chuyển sang tài khoản: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="416"/>
+        <location filename="../mainwindow_accounts.cpp" line="420"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>Thêm tài khoản…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="417"/>
+        <location filename="../mainwindow_accounts.cpp" line="421"/>
         <source>Quick message…</source>
         <translation>Tin nhắn nhanh…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="422"/>
+        <location filename="../mainwindow_accounts.cpp" line="423"/>
+        <source>Disable DND on screen lock</source>
+        <translation>Tắt Không làm phiền khi khóa màn hình</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="424"/>
+        <source>Enable DND on screen lock</source>
+        <translation>Bật Không làm phiền khi khóa màn hình</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="430"/>
+        <source>Disable auto-reply on screen lock</source>
+        <translation>Tắt trả lời tự động khi khóa màn hình</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="431"/>
+        <source>Enable auto-reply on screen lock</source>
+        <translation>Bật trả lời tự động khi khóa màn hình</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="436"/>
+        <source>Annotate &amp; paste image…</source>
+        <translation>Chú thích và dán ảnh…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="442"/>
+        <source>Choose image to annotate</source>
+        <translation>Chọn ảnh để chú thích</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="443"/>
+        <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
+        <translation>Hình ảnh (*.png *.jpg *.jpeg *.webp *.bmp);;Tất cả tệp (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="461"/>
         <source>Insert: %1</source>
         <translation>Chèn: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="466"/>
+        <location filename="../mainwindow_accounts.cpp" line="505"/>
         <source>Chat: %1 (%2)</source>
         <translation>Trò chuyện: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="467"/>
+        <location filename="../mainwindow_accounts.cpp" line="506"/>
         <source>Chat: %1</source>
         <translation>Trò chuyện: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="768"/>
+        <location filename="../mainwindow_accounts.cpp" line="807"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 chưa đọc</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1576"/>
-        <location filename="../mainwindow_accounts.cpp" line="2213"/>
+        <location filename="../mainwindow_accounts.cpp" line="1615"/>
+        <location filename="../mainwindow_accounts.cpp" line="2252"/>
         <source>Add another account</source>
         <translation>Thêm tài khoản khác</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1605"/>
-        <location filename="../mainwindow_accounts.cpp" line="1635"/>
+        <location filename="../mainwindow_accounts.cpp" line="1644"/>
+        <location filename="../mainwindow_accounts.cpp" line="1674"/>
         <source>Restore</source>
         <translation>Khôi phục</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1681"/>
+        <location filename="../mainwindow_accounts.cpp" line="1720"/>
         <source>Add account</source>
         <translation>Thêm tài khoản</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1682"/>
+        <location filename="../mainwindow_accounts.cpp" line="1721"/>
         <source>Name for the new account:</source>
         <translation>Tên cho tài khoản mới:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1683"/>
-        <location filename="../mainwindow_accounts.cpp" line="2551"/>
-        <location filename="../mainwindow_accounts.cpp" line="2556"/>
+        <location filename="../mainwindow_accounts.cpp" line="1722"/>
+        <location filename="../mainwindow_accounts.cpp" line="2590"/>
+        <location filename="../mainwindow_accounts.cpp" line="2595"/>
         <source>Account %1</source>
         <translation>Tài khoản %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Rename account</source>
         <translation>Đổi tên tài khoản</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1712"/>
+        <location filename="../mainwindow_accounts.cpp" line="1751"/>
         <source>Account name:</source>
         <translation>Tên tài khoản:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2232"/>
+        <location filename="../mainwindow_accounts.cpp" line="2271"/>
         <source>Tip: give an account its own window</source>
         <translation>Mẹo: cho tài khoản một cửa sổ riêng</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2233"/>
+        <location filename="../mainwindow_accounts.cpp" line="2272"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -921,28 +999,28 @@ You can pull any account out into its own window: right-click its tab and choose
 Bạn có thể kéo bất kỳ tài khoản nào ra cửa sổ riêng: nhấp chuột phải vào thẻ và chọn &quot;Mở trong cửa sổ riêng&quot;. Đóng cửa sổ đó để gắn tài khoản trở lại thành thẻ.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2545"/>
-        <location filename="../mainwindow_accounts.cpp" line="2549"/>
+        <location filename="../mainwindow_accounts.cpp" line="2584"/>
+        <location filename="../mainwindow_accounts.cpp" line="2588"/>
         <source>Account 1</source>
         <translation>Tài khoản 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <location filename="../mainwindow_accounts.cpp" line="2665"/>
         <source>Choose account accent color</source>
         <translation>Chọn màu nhấn tài khoản</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <location filename="../mainwindow_accounts.cpp" line="2675"/>
         <source>Choose notification sound</source>
         <translation>Chọn âm thanh thông báo</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <location filename="../mainwindow_accounts.cpp" line="2676"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Tệp âm thanh (*.wav *.ogg *.mp3 *.oga);;Tất cả tệp (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="132"/>
+        <location filename="../mainwindow_lock.cpp" line="134"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1190,19 +1268,19 @@ Mở Cài đặt ngay bây giờ?</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
-        <location filename="../mainwindow_webengine.cpp" line="1625"/>
-        <location filename="../mainwindow_webengine.cpp" line="1676"/>
-        <location filename="../mainwindow_webengine.cpp" line="1711"/>
-        <location filename="../mainwindow_webengine.cpp" line="1741"/>
-        <location filename="../mainwindow_webengine.cpp" line="1745"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
+        <location filename="../mainwindow_webengine.cpp" line="1626"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Export chat</source>
         <translation>Xuất cuộc trò chuyện</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="329"/>
+        <location filename="../mainwindow_webengine.cpp" line="330"/>
         <source>Settings</source>
         <translation>Cài đặt</translation>
     </message>
@@ -1267,253 +1345,253 @@ Mở Cài đặt ngay bây giờ?</translation>
         <translation>Chính tả: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="940"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply</source>
         <translation>Trả lời</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="941"/>
+        <location filename="../mainwindow_webengine.cpp" line="942"/>
         <source>Reply to %1…</source>
         <translation>Trả lời %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1048"/>
+        <location filename="../mainwindow_webengine.cpp" line="1049"/>
         <source>Unlock to Reload the App.</source>
         <translation>Mở khóa để tải lại ứng dụng.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1091"/>
+        <location filename="../mainwindow_webengine.cpp" line="1092"/>
         <source>Waiting for network…</source>
         <translation>Đang chờ mạng…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1228"/>
+        <location filename="../mainwindow_webengine.cpp" line="1229"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp tắt cuộc gọi thoại và video đối với phiên bản Chrome mà user agent này báo cáo (%1). Để dùng lại, hãy đặt trong Cài đặt một user agent báo cáo Chrome %2. (Nhấp để đóng.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1252"/>
+        <location filename="../mainwindow_webengine.cpp" line="1253"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Bản dựng này không thể gửi video H.264/MP4: công cụ trình duyệt của nó được biên dịch mà không có các codec độc quyền. Ảnh và video WebM/VP9 vẫn hoạt động. Với MP4, hãy dùng bản Flatpak, có công cụ được biên dịch kèm các codec đó. (Nhấp để đóng.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1565"/>
+        <location filename="../mainwindow_webengine.cpp" line="1566"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Dịch nhanh đang tắt (bật trong Cài đặt → Dịch thuật).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1569"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>The message box is empty.</source>
         <translation>Ô nhập tin nhắn đang trống.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1570"/>
+        <location filename="../mainwindow_webengine.cpp" line="1571"/>
         <source>Select some text to translate first.</source>
         <translation>Hãy chọn một đoạn văn bản để dịch trước.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1609"/>
         <source>No conversation is open.</source>
         <translation>Không có cuộc trò chuyện nào đang mở.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1613"/>
         <source>An export is already running.</source>
         <translation>Một tiến trình xuất đang chạy.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1617"/>
+        <location filename="../mainwindow_webengine.cpp" line="1618"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Chọn thư mục để lưu cuộc trò chuyện đã xuất</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1623"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Đang thu thập tin nhắn… cuộn qua cuộc trò chuyện.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1624"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1264"/>
+        <location filename="../mainwindow_webengine.cpp" line="1265"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Bản dựng này không thể gửi video H.264/MP4: engine trình duyệt của nó được dựng mà không có codec độc quyền, và không có bản dựng Whatly nào kèm chúng cho nền tảng này. Ảnh và video WebM/VP9 vẫn hoạt động; để gửi MP4, hãy chuyển đổi sang WebM trước hoặc chia sẻ dưới dạng tài liệu. (Nhấp để đóng.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1276"/>
+        <location filename="../mainwindow_webengine.cpp" line="1277"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Cuộc gọi thoại và video cần cùng các codec, nên bản dựng này cũng không thể thực hiện chúng.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1671"/>
+        <location filename="../mainwindow_webengine.cpp" line="1672"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Đang thu thập tin nhắn… (%1 cho đến nay)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1677"/>
+        <location filename="../mainwindow_webengine.cpp" line="1678"/>
         <source>Could not read the conversation: %1</source>
         <translation>Không thể đọc cuộc trò chuyện: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb on.</source>
         <translation>Không làm phiền đang bật.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2023"/>
+        <location filename="../mainwindow_webengine.cpp" line="2024"/>
         <source>Do Not Disturb off.</source>
         <translation>Không làm phiền đã tắt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2031"/>
-        <location filename="../mainwindow_webengine.cpp" line="2047"/>
+        <location filename="../mainwindow_webengine.cpp" line="2032"/>
+        <location filename="../mainwindow_webengine.cpp" line="2048"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Không làm phiền bật đến %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
+        <location filename="../mainwindow_webengine.cpp" line="2059"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Mở một cuộc trò chuyện để đặt nhắc trả lời.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2064"/>
+        <location filename="../mainwindow_webengine.cpp" line="2065"/>
         <source>Time to reply to this chat.</source>
         <translation>Đã đến lúc trả lời cuộc trò chuyện này.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2067"/>
+        <location filename="../mainwindow_webengine.cpp" line="2068"/>
         <source>Reply reminder set for %1.</source>
         <translation>Đã đặt nhắc trả lời lúc %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2098"/>
-        <location filename="../mainwindow_webengine.cpp" line="2122"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>Low disk space</source>
         <translation>Sắp hết dung lượng đĩa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2099"/>
+        <location filename="../mainwindow_webengine.cpp" line="2100"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Thư mục dữ liệu của Whatly chỉ còn trống %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2102"/>
+        <location filename="../mainwindow_webengine.cpp" line="2103"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Với dung lượng ít như vậy, cơ sở dữ liệu cục bộ của WhatsApp Web có thể bị hỏng do ghi bị cắt ngang, buộc bạn phải liên kết lại điện thoại. Hãy chuyển thư mục dữ liệu của Whatly sang ổ đĩa rộng hơn, hoặc giải phóng dung lượng.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2106"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Change folder…</source>
         <translation>Đổi thư mục…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2107"/>
+        <location filename="../mainwindow_webengine.cpp" line="2108"/>
         <source>Later</source>
         <translation type="unfinished">Để sau</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2115"/>
+        <location filename="../mainwindow_webengine.cpp" line="2116"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Chọn thư mục dữ liệu cho Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2123"/>
+        <location filename="../mainwindow_webengine.cpp" line="2124"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Thư mục đó cũng sắp hết dung lượng (còn trống %1). Vui lòng chọn thư mục khác.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2130"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Restart Whatly</source>
         <translation>Khởi động lại Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2131"/>
+        <location filename="../mainwindow_webengine.cpp" line="2132"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Sau khi khởi động lại, Whatly sẽ dùng &quot;%1&quot; làm thư mục dữ liệu. Dữ liệu hiện tại của bạn vẫn ở nguyên chỗ (bạn có thể tự chuyển). Khởi động lại ngay?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2151"/>
+        <location filename="../mainwindow_webengine.cpp" line="2152"/>
         <source>No unread chats to summarise.</source>
         <translation>Không có trò chuyện chưa đọc để tóm tắt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2156"/>
+        <location filename="../mainwindow_webengine.cpp" line="2157"/>
         <source>Unread digest</source>
         <translation>Tóm tắt chưa đọc</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
-        <location filename="../mainwindow_webengine.cpp" line="1700"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
+        <location filename="../mainwindow_webengine.cpp" line="1701"/>
         <source>chat</source>
         <translation>cuộc trò chuyện</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_accounts.cpp" line="1645"/>
         <source>chats</source>
         <translation>cuộc trò chuyện</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1712"/>
+        <location filename="../mainwindow_webengine.cpp" line="1713"/>
         <source>Could not create the export folder.</source>
         <translation>Không thể tạo thư mục xuất.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1742"/>
+        <location filename="../mainwindow_webengine.cpp" line="1743"/>
         <source>The export could not be fully written.</source>
         <translation>Không thể ghi đầy đủ dữ liệu xuất.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1746"/>
+        <location filename="../mainwindow_webengine.cpp" line="1747"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Đã lưu %1 tin nhắn và %2 tệp phương tiện vào %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1835"/>
+        <location filename="../mainwindow_webengine.cpp" line="1836"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Trợ lý AI đang tắt (bật trong Cài đặt → Trợ lý AI).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1840"/>
+        <location filename="../mainwindow_webengine.cpp" line="1841"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Không có gì để trợ lý xử lý.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1852"/>
+        <location filename="../mainwindow_webengine.cpp" line="1853"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Đang hỏi trợ lý… (bộ nhớ thấp: còn %1 MB trống; mô hình cục bộ có thể lỗi hoặc làm chậm ứng dụng)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1857"/>
+        <location filename="../mainwindow_webengine.cpp" line="1858"/>
         <source>Asking the assistant…</source>
         <translation>Đang hỏi trợ lý…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1878"/>
+        <location filename="../mainwindow_webengine.cpp" line="1879"/>
         <source>AI assistant</source>
         <translation>Trợ lý AI</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1893"/>
+        <location filename="../mainwindow_webengine.cpp" line="1894"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1917"/>
-        <location filename="../mainwindow_webengine.cpp" line="1940"/>
+        <location filename="../mainwindow_webengine.cpp" line="1904"/>
+        <location filename="../mainwindow_webengine.cpp" line="1918"/>
+        <location filename="../mainwindow_webengine.cpp" line="1941"/>
         <source>AI result</source>
         <translation>Kết quả AI</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1937"/>
+        <location filename="../mainwindow_webengine.cpp" line="1938"/>
         <source>Message updated.</source>
         <translation>Đã cập nhật tin nhắn.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1953"/>
+        <location filename="../mainwindow_webengine.cpp" line="1954"/>
         <source>Chat summary</source>
         <translation>Tóm tắt cuộc trò chuyện</translation>
     </message>
@@ -2020,7 +2098,7 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
         <translation>Đã phục hồi sau sự cố khởi động bằng cách chuyển sang chế độ kết xuất an toàn. Bạn có thể điều chỉnh trong Cài đặt → Hiệu năng.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1045"/>
+        <location filename="../mainwindow_webengine.cpp" line="1046"/>
         <source>Reloading...</source>
         <translation>Đang tải lại...</translation>
     </message>

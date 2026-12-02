@@ -247,6 +247,7 @@ set(SOURCES
     src/cannedresponses.cpp
     src/globalshortcut.cpp
     src/mprisplayer.cpp
+    src/imageannotator.cpp
     src/privacyblur.cpp
     src/chatliststrip.cpp
     src/performance.cpp

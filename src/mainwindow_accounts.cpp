@@ -3,6 +3,10 @@
 // a single-account setup is untouched by any of this.
 #include "mainwindow.h"
 
+#include "imageannotator.h"
+#include "autoreply.h"
+#include "notificationrules.h"
+
 #include <QDebug>
 #include <QEvent>
 #include <QFile>
@@ -415,6 +419,41 @@ void MainWindow::showCommandPalette() {
   }
   cmds.append({tr("Add account…"), [this]() { promptAddAccount(); }});
   cmds.append({tr("Quick message…"), [this]() { showQuickCompose(); }});
+  cmds.append({NotificationRules::dndOnScreenLock()
+                   ? tr("Disable DND on screen lock")
+                   : tr("Enable DND on screen lock"),
+               []() {
+                 NotificationRules::setDndOnScreenLock(
+                     !NotificationRules::dndOnScreenLock());
+               }});
+  cmds.append({AutoReply::autoEnableOnScreenLock()
+                   ? tr("Disable auto-reply on screen lock")
+                   : tr("Enable auto-reply on screen lock"),
+               []() {
+                 AutoReply::setAutoEnableOnScreenLock(
+                     !AutoReply::autoEnableOnScreenLock());
+               }});
+  cmds.append({tr("Annotate & paste image…"), [this]() {
+                 QImage img = QApplication::clipboard()
+                                  ? QApplication::clipboard()->image()
+                                  : QImage();
+                 if (img.isNull()) {
+                   const QString path = QFileDialog::getOpenFileName(
+                       this, tr("Choose image to annotate"), QString(),
+                       tr("Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)"));
+                   if (path.isEmpty())
+                     return;
+                   img.load(path);
+                 }
+                 if (img.isNull())
+                   return;
+                 ImageAnnotatorDialog dlg(img, this);
+                 if (dlg.exec() == QDialog::Accepted && m_webEngine) {
+                   if (QApplication::clipboard())
+                     QApplication::clipboard()->setImage(dlg.resultImage());
+                   m_webEngine->triggerPageAction(QWebEnginePage::Paste);
+                 }
+               }});
 
   // Saved replies: insert the text straight into the message box.
   for (const CannedResponses::Response &r : CannedResponses::all()) {
