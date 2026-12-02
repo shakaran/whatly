@@ -1,5 +1,7 @@
 ## Unreleased
 
+- **Non-blocking disconnect banner and draft preservation.** When the connection watchdog detects a stuck WebSocket, a dismissible banner appears above the chat view with a "Retry now" action, and any unsent text in the composer is preserved across automatic watchdog reloads.
+- **Automatic 30-day WebEngine cache retention cleanup.** Added `StorageInfo::pruneCacheOlderThan()` (excluding `IndexedDB`, `Cookies`, `Local Storage`, and `Session Storage`) and a Command Palette toggle (`Enable/Disable 30-day cache auto-cleanup`) that prunes stale cache files on startup.
 - **Built-in screenshot/image annotator before sending.** Added `ImageAnnotatorDialog` (reachable from Command Palette via `Annotate & paste image…`) with blur/pixelate, rectangle, arrow, crop, undo, and reset tools before pasting into a chat.
 - **Screen-lock-linked Do Not Disturb and Auto-Reply.** Added toggles in Command Palette (`Enable/Disable DND on screen lock` and `Enable/Disable auto-reply on screen lock`) that suppress popups (respecting VIP contacts and highlight keywords) and optionally activate Auto-Reply while the Linux desktop session is locked.
 - **Per-account visual and audio identity.** Right-clicking an account tab (main window or detached window) lets you assign an accent color (shown as a tab dot and on the in-app notification popup) and a custom notification sound. Multi-account notifications also prefix `[AccountName]` in the title.

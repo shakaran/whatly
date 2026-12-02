@@ -183,9 +183,9 @@ On top of upstream WhatSie, this fork adds:
   right-click → *Open*) and not yet validated at runtime; feedback welcome.
 - **Connection watchdog** — WhatsApp Web's WebSocket can die or freeze, leaving
   the app stuck on *"Connecting…"* with messages that never send. A health probe
-  now detects it and reloads the page automatically, capped at 3 attempts per
-  hang so an unfixable cause (no disk space, network down) never turns into a
-  reload loop.
+  now detects it, shows a dismissible banner with a *Retry now* button,
+  preserves any unsent draft text, and reloads the page automatically (capped at
+  3 quick attempts per hang before slowing to every 10 minutes).
 - **Self-updating User-Agent** — the reported Chrome version is derived from the
   bundled Chromium instead of being hardcoded, so it can no longer go stale and
   get the client treated as an outdated browser. It follows Qt WebEngine upgrades
@@ -199,9 +199,11 @@ On top of upstream WhatSie, this fork adds:
 - **It no longer stalls a KDE logout, and Quit actually quits** — the
   minimize-to-tray veto used to cancel the session-end close, so logging out
   waited on the app; a session-end close is now honoured as a real quit.
-- **Safer cache clearing** — the "clear cache" action refuses any path that is
-  not inside the app's own storage, so it can never run a recursive delete on
-  your home directory.
+- **Safer cache clearing & auto-cleanup** — the "clear cache" action refuses
+  any path that is not inside the app's own storage, so it can never run a
+  recursive delete on your home directory. An optional 30-day cache
+  auto-cleanup toggle in Command Palette prunes stale cache files on startup
+  without touching session stores (`IndexedDB`, `Cookies`, `Local Storage`).
 - **Recovers from a start-up crash** — if the browser engine aborts while
   bringing up GPU/GL against an incompatible driver (before WhatsApp Web even
   loads), the next launch automatically falls back to safer software rendering
