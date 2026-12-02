@@ -6,6 +6,7 @@
 #include "imageannotator.h"
 #include "autoreply.h"
 #include "notificationrules.h"
+#include "storageinfo.h"
 
 #include <QDebug>
 #include <QEvent>
@@ -17,6 +18,10 @@
 #include <QClipboard>
 #include <QColorDialog>
 #include <QFileDialog>
+#include <QFrame>
+#include <QHBoxLayout>
+#include <QLabel>
+#include <QPushButton>
 #include <QMenu>
 #include <QStackedWidget>
 #include <QPointer>
@@ -305,6 +310,32 @@ void MainWindow::buildAccountArea() {
   } else {
     layout->addWidget(m_accountBar);
   }
+
+  m_offlineBanner = new QFrame(central);
+  m_offlineBanner->setObjectName(QStringLiteral("offlineBanner"));
+  m_offlineBanner->setStyleSheet(QStringLiteral(
+      "QFrame#offlineBanner{background:#fff3cd;color:#664d03;"
+      "border-bottom:1px solid #ffecb5;}"
+      "QFrame#offlineBanner QPushButton{padding:2px 8px;}"));
+  auto *bannerLayout = new QHBoxLayout(m_offlineBanner);
+  bannerLayout->setContentsMargins(10, 4, 10, 4);
+  auto *bannerLabel = new QLabel(
+      tr("Connection to WhatsApp Web lost. Reconnecting…"), m_offlineBanner);
+  auto *retryBtn = new QPushButton(tr("Retry now"), m_offlineBanner);
+  auto *dismissBtn = new QPushButton(tr("Dismiss"), m_offlineBanner);
+  bannerLayout->addWidget(bannerLabel, 1);
+  bannerLayout->addWidget(retryBtn);
+  bannerLayout->addWidget(dismissBtn);
+  connect(retryBtn, &QPushButton::clicked, this, [this]() {
+    if (m_offlineBanner)
+      m_offlineBanner->hide();
+    if (m_webEngine)
+      m_webEngine->triggerPageAction(QWebEnginePage::ReloadAndBypassCache);
+  });
+  connect(dismissBtn, &QPushButton::clicked, m_offlineBanner, &QWidget::hide);
+  m_offlineBanner->hide();
+  layout->addWidget(m_offlineBanner);
+
   layout->addWidget(m_displayStack);
 
   // In frameless mode there is no native resize edge. This used to be a single
@@ -432,6 +463,18 @@ void MainWindow::showCommandPalette() {
                []() {
                  AutoReply::setAutoEnableOnScreenLock(
                      !AutoReply::autoEnableOnScreenLock());
+               }});
+  cmds.append({StorageInfo::autoPruneCacheDays() > 0
+                   ? tr("Disable 30-day cache auto-cleanup")
+                   : tr("Enable 30-day cache auto-cleanup"),
+               [this]() {
+                 const bool enabling = StorageInfo::autoPruneCacheDays() <= 0;
+                 StorageInfo::setAutoPruneCacheDays(enabling ? 30 : 0);
+                 if (enabling && m_webEngine && m_webEngine->page() &&
+                     m_webEngine->page()->profile()) {
+                   StorageInfo::pruneCacheOlderThan(
+                       m_webEngine->page()->profile()->cachePath(), 30);
+                 }
                }});
   cmds.append({tr("Annotate & paste image…"), [this]() {
                  QImage img = QApplication::clipboard()

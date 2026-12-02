@@ -9,6 +9,7 @@
 #include <QSystemTrayIcon>
 
 #include "accounttabbar.h"
+#include "cannedresponses.h"
 #include "chatnav.h" // a chat picked from the tray, opened once its page is up
 #include "common.h"
 #include "scheduledmessages.h"
@@ -1098,6 +1099,8 @@ void MainWindow::checkConnectionHealth() {
           m_watchdogStrikes = 0;
           m_watchdogReloads = 0;
           m_watchdogGaveUp = false;
+          if (m_offlineBanner && m_offlineBanner->isVisible())
+            m_offlineBanner->hide();
           return;
         }
 
@@ -1113,6 +1116,8 @@ void MainWindow::checkConnectionHealth() {
         if (++m_watchdogStrikes < 2)
           return;
         m_watchdogStrikes = 0;
+        if (m_offlineBanner && !m_offlineBanner->isVisible())
+          m_offlineBanner->show();
 
         // Allow 3 quick reloads per hang episode. If the connection is still
         // stuck after them, the cause is usually not something a reload fixes
@@ -1139,8 +1144,19 @@ void MainWindow::checkConnectionHealth() {
         else
           qWarning() << "Connection watchdog: WhatsApp WebSocket still stuck,"
                      << "slow reload" << m_watchdogReloads - 3;
-        if (m_webEngine)
-          m_webEngine->triggerPageAction(QWebEnginePage::ReloadAndBypassCache);
+        if (m_webEngine && m_webEngine->page()) {
+          m_webEngine->page()->runJavaScript(
+              QStringLiteral("(function(){var b=document.querySelector('footer "
+                             "[contenteditable=\"true\"]');return b?b.innerText:'';})()"),
+              [this](const QVariant &draft) {
+                const QString d = draft.toString();
+                if (!d.trimmed().isEmpty())
+                  m_pendingDraftText = d;
+                if (m_webEngine)
+                  m_webEngine->triggerPageAction(
+                      QWebEnginePage::ReloadAndBypassCache);
+              });
+        }
       });
 }
 
@@ -1151,6 +1167,16 @@ void MainWindow::handleLoadFinished(bool loaded) {
     // rendering recovery level, so a one-off crash does not stick (issue #3).
     Performance::markStartupSucceeded();
     m_watchdogStrikes = 0; // fresh document, start clean
+    if (m_offlineBanner && m_offlineBanner->isVisible())
+      m_offlineBanner->hide();
+    if (!m_pendingDraftText.isEmpty() && m_webEngine && m_webEngine->page()) {
+      const QString draft = m_pendingDraftText;
+      m_pendingDraftText.clear();
+      QTimer::singleShot(1500, this, [this, draft]() {
+        if (m_webEngine && m_webEngine->page())
+          m_webEngine->page()->runJavaScript(CannedResponses::insertScript(draft));
+      });
+    }
     checkLoadedCorrectly();
     // The page that just loaded, which is not necessarily the one on screen —
     // see updatePageTheme(). Falling back to all of them keeps a load that
