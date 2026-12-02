@@ -556,248 +556,248 @@ Desideri ignorare il controllo di sicurezza e continuare?</translation>
         <translation>Non letti recenti</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="928"/>
+        <location filename="../mainwindow_webengine.cpp" line="940"/>
         <source>Reply</source>
         <translation>Rispondi</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="929"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply to %1…</source>
         <translation>Rispondi a %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1077"/>
+        <location filename="../mainwindow_webengine.cpp" line="1091"/>
         <source>Waiting for network…</source>
         <translation>In attesa della rete…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1214"/>
+        <location filename="../mainwindow_webengine.cpp" line="1228"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp disattiva le chiamate vocali e video per la versione di Chrome indicata da questo user agent (%1). Per riaverle, imposta nelle Impostazioni uno user agent che indichi Chrome %2. (Clicca per chiudere.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1238"/>
+        <location filename="../mainwindow_webengine.cpp" line="1252"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Questa build non può inviare video H.264/MP4: il suo motore del browser è stato compilato senza i codec proprietari. Le foto e i video WebM/VP9 funzionano. Per gli MP4 usa il Flatpak, il cui motore è compilato con essi. (Fai clic per chiudere.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1551"/>
+        <location filename="../mainwindow_webengine.cpp" line="1565"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>La traduzione in linea è disattivata (attivala in Impostazioni → Traduzione).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1555"/>
+        <location filename="../mainwindow_webengine.cpp" line="1569"/>
         <source>The message box is empty.</source>
         <translation>La casella del messaggio è vuota.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1556"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>Select some text to translate first.</source>
         <translation>Seleziona prima del testo da tradurre.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
         <source>No conversation is open.</source>
         <translation>Nessuna conversazione aperta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
         <source>An export is already running.</source>
         <translation>Un&apos;esportazione è già in corso.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1603"/>
+        <location filename="../mainwindow_webengine.cpp" line="1617"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Scegli una cartella per la chat esportata</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1623"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Raccolta dei messaggi… scorrimento della conversazione.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1610"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Cancel</source>
         <translation type="unfinished">Annulla</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1657"/>
+        <location filename="../mainwindow_webengine.cpp" line="1671"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Raccolta dei messaggi… (%1 finora)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1663"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
         <source>Could not read the conversation: %1</source>
         <translation>Impossibile leggere la conversazione: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb on.</source>
         <translation>Non disturbare attivato.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb off.</source>
         <translation>Non disturbare disattivato.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2017"/>
-        <location filename="../mainwindow_webengine.cpp" line="2033"/>
+        <location filename="../mainwindow_webengine.cpp" line="2031"/>
+        <location filename="../mainwindow_webengine.cpp" line="2047"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Non disturbare attivato fino alle %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2044"/>
+        <location filename="../mainwindow_webengine.cpp" line="2058"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Apri una chat per impostare un promemoria di risposta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_webengine.cpp" line="2064"/>
         <source>Time to reply to this chat.</source>
         <translation>È ora di rispondere a questa chat.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2053"/>
+        <location filename="../mainwindow_webengine.cpp" line="2067"/>
         <source>Reply reminder set for %1.</source>
         <translation>Promemoria di risposta impostato per %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2084"/>
-        <location filename="../mainwindow_webengine.cpp" line="2108"/>
+        <location filename="../mainwindow_webengine.cpp" line="2098"/>
+        <location filename="../mainwindow_webengine.cpp" line="2122"/>
         <source>Low disk space</source>
         <translation>Spazio su disco insufficiente</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>La cartella dati di Whatly ha solo %1 liberi.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2088"/>
+        <location filename="../mainwindow_webengine.cpp" line="2102"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Con così poco spazio, il database locale di WhatsApp Web può corrompersi per una scrittura troncata, costringendoti a ricollegare il telefono. Sposta la cartella dati di Whatly su un disco più capiente, o libera spazio.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2092"/>
+        <location filename="../mainwindow_webengine.cpp" line="2106"/>
         <source>Change folder…</source>
         <translation>Cambia cartella…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2093"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Later</source>
         <translation type="unfinished">Più tardi</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2101"/>
+        <location filename="../mainwindow_webengine.cpp" line="2115"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Scegli una cartella dati per Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2109"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Anche quella cartella ha poco spazio (%1 liberi). Scegline un&apos;altra.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2116"/>
+        <location filename="../mainwindow_webengine.cpp" line="2130"/>
         <source>Restart Whatly</source>
         <translation>Riavvia Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2117"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Whatly userà «%1» come cartella dati dopo il riavvio. I tuoi dati attuali restano dove sono (puoi spostarli tu). Riavviare ora?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2137"/>
+        <location filename="../mainwindow_webengine.cpp" line="2151"/>
         <source>No unread chats to summarise.</source>
         <translation>Nessuna chat non letta da riassumere.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="2156"/>
         <source>Unread digest</source>
         <translation>Riepilogo non letti</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
-        <location filename="../mainwindow_webengine.cpp" line="1686"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_webengine.cpp" line="1700"/>
         <source>chat</source>
         <translation>chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
         <source>chats</source>
         <translation>chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
         <source>Could not create the export folder.</source>
         <translation>Impossibile creare la cartella di esportazione.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1728"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
         <source>The export could not be fully written.</source>
         <translation>Non è stato possibile scrivere completamente l&apos;esportazione.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1732"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Salvati %1 messaggi e %2 file multimediali in %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1821"/>
+        <location filename="../mainwindow_webengine.cpp" line="1835"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>L&apos;assistente IA è disattivato (attivalo in Impostazioni → Assistente IA).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1826"/>
+        <location filename="../mainwindow_webengine.cpp" line="1840"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Non c&apos;è nulla su cui l&apos;assistente possa lavorare.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1838"/>
+        <location filename="../mainwindow_webengine.cpp" line="1852"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Interrogazione dell&apos;assistente… (memoria scarsa: %1 MB liberi; un modello locale può fallire o rallentare l&apos;app)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1843"/>
+        <location filename="../mainwindow_webengine.cpp" line="1857"/>
         <source>Asking the assistant…</source>
         <translation>Interrogazione dell&apos;assistente…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1864"/>
+        <location filename="../mainwindow_webengine.cpp" line="1878"/>
         <source>AI assistant</source>
         <translation type="unfinished">Assistente IA</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1923"/>
+        <location filename="../mainwindow_webengine.cpp" line="1937"/>
         <source>Message updated.</source>
         <translation>Messaggio aggiornato.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1889"/>
         <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1926"/>
+        <location filename="../mainwindow_webengine.cpp" line="1917"/>
+        <location filename="../mainwindow_webengine.cpp" line="1940"/>
         <source>AI result</source>
         <translation>Risultato IA</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1250"/>
+        <location filename="../mainwindow_webengine.cpp" line="1264"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Questa build non può inviare video H.264/MP4: il suo motore del browser è stato compilato senza i codec proprietari e non esiste alcuna build di Whatly con essi per questa piattaforma. Le foto e i video WebM/VP9 funzionano; per inviare un MP4, convertilo prima in WebM o condividilo come documento. (Clic per ignorare.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1262"/>
+        <location filename="../mainwindow_webengine.cpp" line="1276"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Le chiamate vocali e video richiedono gli stessi codec, quindi nemmeno questa build può effettuarle.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1939"/>
+        <location filename="../mainwindow_webengine.cpp" line="1953"/>
         <source>Chat summary</source>
         <translation>Riepilogo della chat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_webengine.cpp" line="1893"/>
         <source>Close</source>
         <translation type="unfinished">Chiudi</translation>
     </message>
@@ -1060,13 +1060,13 @@ Aprire le Impostazioni ora?</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
-        <location filename="../mainwindow_webengine.cpp" line="1611"/>
-        <location filename="../mainwindow_webengine.cpp" line="1662"/>
-        <location filename="../mainwindow_webengine.cpp" line="1697"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
-        <location filename="../mainwindow_webengine.cpp" line="1731"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
+        <location filename="../mainwindow_webengine.cpp" line="1676"/>
+        <location filename="../mainwindow_webengine.cpp" line="1711"/>
+        <location filename="../mainwindow_webengine.cpp" line="1741"/>
+        <location filename="../mainwindow_webengine.cpp" line="1745"/>
         <source>Export chat</source>
         <translation>Esporta chat</translation>
     </message>
@@ -1132,99 +1132,116 @@ Aprire le Impostazioni ora?</translation>
         <translation>Ortografia: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="349"/>
-        <location filename="../mainwindow_accounts.cpp" line="1861"/>
+        <location filename="../mainwindow_accounts.cpp" line="2596"/>
         <source>Rename…</source>
         <translation>Rinomina…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="350"/>
-        <location filename="../mainwindow_accounts.cpp" line="1862"/>
+        <location filename="../mainwindow_accounts.cpp" line="2597"/>
         <source>Open in own window</source>
         <translation>Apri in una finestra propria</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="354"/>
-        <location filename="../mainwindow_accounts.cpp" line="1865"/>
+        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <source>Set accent color…</source>
+        <translation>Imposta colore di accento…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <source>Clear accent color</source>
+        <translation>Rimuovi colore di accento</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <source>Set notification sound…</source>
+        <translation>Imposta suono di notifica…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <source>Clear notification sound</source>
+        <translation>Rimuovi suono di notifica</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2609"/>
         <source>Remove account</source>
         <translation>Rimuovi account</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="441"/>
+        <location filename="../mainwindow_accounts.cpp" line="413"/>
         <source>Switch to account: %1</source>
         <translation>Passa all&apos;account: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_accounts.cpp" line="416"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>Aggiungi account…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="445"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Quick message…</source>
         <translation>Messaggio rapido…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="450"/>
+        <location filename="../mainwindow_accounts.cpp" line="422"/>
         <source>Insert: %1</source>
         <translation>Inserisci: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="494"/>
+        <location filename="../mainwindow_accounts.cpp" line="466"/>
         <source>Chat: %1 (%2)</source>
         <translation>Chat: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="495"/>
+        <location filename="../mainwindow_accounts.cpp" line="467"/>
         <source>Chat: %1</source>
         <translation>Chat: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="796"/>
+        <location filename="../mainwindow_accounts.cpp" line="768"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 non letti</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2264"/>
+        <location filename="../mainwindow_accounts.cpp" line="1576"/>
+        <location filename="../mainwindow_accounts.cpp" line="2213"/>
         <source>Add another account</source>
         <translation>Aggiungi un altro account</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1707"/>
+        <location filename="../mainwindow_accounts.cpp" line="1681"/>
         <source>Add account</source>
         <translation>Aggiungi account</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1708"/>
+        <location filename="../mainwindow_accounts.cpp" line="1682"/>
         <source>Name for the new account:</source>
         <translation>Nome del nuovo account:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1709"/>
-        <location filename="../mainwindow_accounts.cpp" line="2602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="1683"/>
+        <location filename="../mainwindow_accounts.cpp" line="2551"/>
+        <location filename="../mainwindow_accounts.cpp" line="2556"/>
         <source>Account %1</source>
         <translation>Account %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Rename account</source>
         <translation>Rinomina account</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Account name:</source>
         <translation>Nome account:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2283"/>
+        <location filename="../mainwindow_accounts.cpp" line="2232"/>
         <source>Tip: give an account its own window</source>
         <translation>Suggerimento: dai a un account una finestra propria</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2284"/>
+        <location filename="../mainwindow_accounts.cpp" line="2233"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -1233,14 +1250,29 @@ You can pull any account out into its own window: right-click its tab and choose
 Puoi estrarre qualsiasi account in una finestra propria: fai clic con il tasto destro sulla sua scheda e scegli «Apri in una finestra propria». Chiudi quella finestra per riagganciare l&apos;account come scheda.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2545"/>
+        <location filename="../mainwindow_accounts.cpp" line="2549"/>
         <source>Account 1</source>
         <translation>Account 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1631"/>
-        <location filename="../mainwindow_accounts.cpp" line="1661"/>
+        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <source>Choose account accent color</source>
+        <translation>Scegli colore di accento dell’account</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <source>Choose notification sound</source>
+        <translation>Scegli suono di notifica</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
+        <translation>File audio (*.wav *.ogg *.mp3 *.oga);;Tutti i file (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="1605"/>
+        <location filename="../mainwindow_accounts.cpp" line="1635"/>
         <source>Restore</source>
         <translation>Ripristina</translation>
     </message>
@@ -1351,8 +1383,8 @@ Puoi estrarre qualsiasi account in una finestra propria: fai clic con il tasto d
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1036"/>
-        <location filename="../mainwindow_webengine.cpp" line="1039"/>
+        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="1053"/>
         <source>| Error</source>
         <translation>| Errore</translation>
     </message>
@@ -1376,7 +1408,7 @@ WebEngine non è inizializzato.</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1765"/>
+        <location filename="../mainwindow_webengine.cpp" line="1779"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly è bloccato. Sbloccalo per inviare messaggi.</translation>
     </message>
@@ -1475,7 +1507,7 @@ WebEngine non è inizializzato.</translation>
         <translation>Inserisci un numero WhatsApp valido con prefisso internazionale (es- +39XXXXXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1034"/>
+        <location filename="../mainwindow_webengine.cpp" line="1048"/>
         <source>Unlock to Reload the App.</source>
         <translation>Sblocca per Ricaricare l&apos;App.</translation>
     </message>
@@ -1521,7 +1553,7 @@ WebEngine non è inizializzato.</translation>
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="53"/>
+        <location filename="../notificationpopup.h" line="54"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
@@ -1835,7 +1867,7 @@ Please setup the password in the Settings first.</source>
 Imposta la password nelle Impostazioni.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1031"/>
+        <location filename="../mainwindow_webengine.cpp" line="1045"/>
         <source>Reloading...</source>
         <translation>Caricamento...</translation>
     </message>

@@ -550,248 +550,248 @@ Do you wish to override the security check and continue ?   </source>
         <translation>최근 안 읽음</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="928"/>
+        <location filename="../mainwindow_webengine.cpp" line="940"/>
         <source>Reply</source>
         <translation>답장</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="929"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply to %1…</source>
         <translation>%1에게 답장…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1077"/>
+        <location filename="../mainwindow_webengine.cpp" line="1091"/>
         <source>Waiting for network…</source>
         <translation>네트워크 대기 중…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1214"/>
+        <location filename="../mainwindow_webengine.cpp" line="1228"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp은 이 사용자 에이전트가 보고하는 Chrome 버전(%1)에서 음성 및 영상 통화를 비활성화합니다. 다시 사용하려면 설정에서 Chrome %2을(를) 보고하는 사용자 에이전트로 지정하세요. (클릭하여 닫기)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1238"/>
+        <location filename="../mainwindow_webengine.cpp" line="1252"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>이 빌드는 H.264/MP4 동영상을 보낼 수 없습니다. 브라우저 엔진이 독점 코덱 없이 빌드되었기 때문입니다. 사진과 WebM/VP9 동영상은 정상 작동합니다. MP4의 경우 해당 코덱이 포함되어 엔진이 빌드된 Flatpak을 사용하세요. (클릭하여 닫기.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1551"/>
+        <location filename="../mainwindow_webengine.cpp" line="1565"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>인라인 번역이 꺼져 있습니다 (설정 → 번역에서 켜세요).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1555"/>
+        <location filename="../mainwindow_webengine.cpp" line="1569"/>
         <source>The message box is empty.</source>
         <translation>메시지 입력란이 비어 있습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1556"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>Select some text to translate first.</source>
         <translation>먼저 번역할 텍스트를 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
         <source>No conversation is open.</source>
         <translation>열린 대화가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
         <source>An export is already running.</source>
         <translation>이미 내보내기가 진행 중입니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1603"/>
+        <location filename="../mainwindow_webengine.cpp" line="1617"/>
         <source>Choose a folder for the exported chat</source>
         <translation>내보낼 채팅을 저장할 폴더 선택</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1623"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>메시지 수집 중… 대화를 스크롤하는 중입니다.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1610"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1657"/>
+        <location filename="../mainwindow_webengine.cpp" line="1671"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>메시지 수집 중… (현재 %1개)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1663"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
         <source>Could not read the conversation: %1</source>
         <translation>대화를 읽을 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb on.</source>
         <translation>방해 금지 켜짐.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb off.</source>
         <translation>방해 금지 꺼짐.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2017"/>
-        <location filename="../mainwindow_webengine.cpp" line="2033"/>
+        <location filename="../mainwindow_webengine.cpp" line="2031"/>
+        <location filename="../mainwindow_webengine.cpp" line="2047"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>방해 금지 켜짐 (%1까지).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2044"/>
+        <location filename="../mainwindow_webengine.cpp" line="2058"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>답장 알림을 설정하려면 채팅을 여세요.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_webengine.cpp" line="2064"/>
         <source>Time to reply to this chat.</source>
         <translation>이 채팅에 답장할 시간입니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2053"/>
+        <location filename="../mainwindow_webengine.cpp" line="2067"/>
         <source>Reply reminder set for %1.</source>
         <translation>답장 알림을 %1(으)로 설정했습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2084"/>
-        <location filename="../mainwindow_webengine.cpp" line="2108"/>
+        <location filename="../mainwindow_webengine.cpp" line="2098"/>
+        <location filename="../mainwindow_webengine.cpp" line="2122"/>
         <source>Low disk space</source>
         <translation>디스크 공간 부족</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatly 데이터 폴더에 %1만 남았습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2088"/>
+        <location filename="../mainwindow_webengine.cpp" line="2102"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>공간이 이렇게 적으면 쓰기가 잘려 WhatsApp Web의 로컬 데이터베이스가 손상되어 휴대폰을 다시 연결해야 할 수 있습니다. Whatly 데이터 폴더를 여유 공간이 많은 디스크로 옮기거나 공간을 확보하세요.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2092"/>
+        <location filename="../mainwindow_webengine.cpp" line="2106"/>
         <source>Change folder…</source>
         <translation>폴더 변경…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2093"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Later</source>
         <translation type="unfinished">나중에</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2101"/>
+        <location filename="../mainwindow_webengine.cpp" line="2115"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Whatly 데이터 폴더 선택</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2109"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>그 폴더도 공간이 부족합니다(%1 남음). 다른 폴더를 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2116"/>
+        <location filename="../mainwindow_webengine.cpp" line="2130"/>
         <source>Restart Whatly</source>
         <translation>Whatly 다시 시작</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2117"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>다시 시작하면 Whatly가 &quot;%1&quot;을(를) 데이터 폴더로 사용합니다. 현재 데이터는 그대로 남습니다(직접 옮길 수 있습니다). 지금 다시 시작할까요?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2137"/>
+        <location filename="../mainwindow_webengine.cpp" line="2151"/>
         <source>No unread chats to summarise.</source>
         <translation>요약할 읽지 않은 채팅이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="2156"/>
         <source>Unread digest</source>
         <translation>읽지 않음 요약</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
-        <location filename="../mainwindow_webengine.cpp" line="1686"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_webengine.cpp" line="1700"/>
         <source>chat</source>
         <translation>채팅</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
         <source>chats</source>
         <translation>채팅</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
         <source>Could not create the export folder.</source>
         <translation>내보내기 폴더를 만들 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1728"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
         <source>The export could not be fully written.</source>
         <translation>내보내기를 완전히 저장하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1732"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>메시지 %1개와 미디어 파일 %2개를 %3에 저장했습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1821"/>
+        <location filename="../mainwindow_webengine.cpp" line="1835"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI 어시스턴트가 꺼져 있습니다 (설정 → AI 어시스턴트에서 켜세요).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1826"/>
+        <location filename="../mainwindow_webengine.cpp" line="1840"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>어시스턴트가 처리할 내용이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1838"/>
+        <location filename="../mainwindow_webengine.cpp" line="1852"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>어시스턴트에 요청 중… (메모리 부족: %1 MB 남음; 로컬 모델이 실패하거나 앱이 느려질 수 있습니다)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1843"/>
+        <location filename="../mainwindow_webengine.cpp" line="1857"/>
         <source>Asking the assistant…</source>
         <translation>어시스턴트에 요청 중…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1864"/>
+        <location filename="../mainwindow_webengine.cpp" line="1878"/>
         <source>AI assistant</source>
         <translation type="unfinished">AI 어시스턴트</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1923"/>
+        <location filename="../mainwindow_webengine.cpp" line="1937"/>
         <source>Message updated.</source>
         <translation>메시지가 업데이트되었습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1889"/>
         <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1926"/>
+        <location filename="../mainwindow_webengine.cpp" line="1917"/>
+        <location filename="../mainwindow_webengine.cpp" line="1940"/>
         <source>AI result</source>
         <translation>AI 결과</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1250"/>
+        <location filename="../mainwindow_webengine.cpp" line="1264"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>이 빌드는 H.264/MP4 동영상을 보낼 수 없습니다. 브라우저 엔진이 독점 코덱 없이 빌드되었으며, 이 플랫폼용으로 코덱이 포함된 Whatly 빌드는 없습니다. 사진과 WebM/VP9 동영상은 작동합니다. MP4를 보내려면 먼저 WebM으로 변환하거나 문서로 공유하세요. (클릭하여 닫기)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1262"/>
+        <location filename="../mainwindow_webengine.cpp" line="1276"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>음성 통화와 영상 통화는 동일한 코덱이 필요하므로 이 빌드에서는 이 기능도 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1939"/>
+        <location filename="../mainwindow_webengine.cpp" line="1953"/>
         <source>Chat summary</source>
         <translation>채팅 요약</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_webengine.cpp" line="1893"/>
         <source>Close</source>
         <translation type="unfinished">닫기</translation>
     </message>
@@ -902,8 +902,8 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1036"/>
-        <location filename="../mainwindow_webengine.cpp" line="1039"/>
+        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="1053"/>
         <source>| Error</source>
         <translation>| 오류</translation>
     </message>
@@ -932,7 +932,7 @@ WebEngine이 초기화되지 않았습니다.</translation>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1765"/>
+        <location filename="../mainwindow_webengine.cpp" line="1779"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly가 잠겨 있습니다. 메시지를 보내려면 잠금을 해제하세요.</translation>
     </message>
@@ -1284,13 +1284,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
-        <location filename="../mainwindow_webengine.cpp" line="1611"/>
-        <location filename="../mainwindow_webengine.cpp" line="1662"/>
-        <location filename="../mainwindow_webengine.cpp" line="1697"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
-        <location filename="../mainwindow_webengine.cpp" line="1731"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
+        <location filename="../mainwindow_webengine.cpp" line="1676"/>
+        <location filename="../mainwindow_webengine.cpp" line="1711"/>
+        <location filename="../mainwindow_webengine.cpp" line="1741"/>
+        <location filename="../mainwindow_webengine.cpp" line="1745"/>
         <source>Export chat</source>
         <translation>채팅 내보내기</translation>
     </message>
@@ -1356,105 +1356,122 @@ Open Settings now?</source>
         <translation>맞춤법: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="349"/>
-        <location filename="../mainwindow_accounts.cpp" line="1861"/>
+        <location filename="../mainwindow_accounts.cpp" line="2596"/>
         <source>Rename…</source>
         <translation>이름 바꾸기…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="350"/>
-        <location filename="../mainwindow_accounts.cpp" line="1862"/>
+        <location filename="../mainwindow_accounts.cpp" line="2597"/>
         <source>Open in own window</source>
         <translation>독립 창으로 열기</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="354"/>
-        <location filename="../mainwindow_accounts.cpp" line="1865"/>
+        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <source>Set accent color…</source>
+        <translation>강조 색상 설정…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <source>Clear accent color</source>
+        <translation>강조 색상 지우기</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <source>Set notification sound…</source>
+        <translation>알림 소리 설정…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <source>Clear notification sound</source>
+        <translation>알림 소리 지우기</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2609"/>
         <source>Remove account</source>
         <translation>계정 제거</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="441"/>
+        <location filename="../mainwindow_accounts.cpp" line="413"/>
         <source>Switch to account: %1</source>
         <translation>계정으로 전환: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_accounts.cpp" line="416"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>계정 추가…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="445"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Quick message…</source>
         <translation>빠른 메시지…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="450"/>
+        <location filename="../mainwindow_accounts.cpp" line="422"/>
         <source>Insert: %1</source>
         <translation>삽입: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="494"/>
+        <location filename="../mainwindow_accounts.cpp" line="466"/>
         <source>Chat: %1 (%2)</source>
         <translation>채팅: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="495"/>
+        <location filename="../mainwindow_accounts.cpp" line="467"/>
         <source>Chat: %1</source>
         <translation>채팅: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="796"/>
+        <location filename="../mainwindow_accounts.cpp" line="768"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — 읽지 않음 %2개</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2264"/>
+        <location filename="../mainwindow_accounts.cpp" line="1576"/>
+        <location filename="../mainwindow_accounts.cpp" line="2213"/>
         <source>Add another account</source>
         <translation>다른 계정 추가</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1631"/>
-        <location filename="../mainwindow_accounts.cpp" line="1661"/>
+        <location filename="../mainwindow_accounts.cpp" line="1605"/>
+        <location filename="../mainwindow_accounts.cpp" line="1635"/>
         <source>Restore</source>
         <translation>복원</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1707"/>
+        <location filename="../mainwindow_accounts.cpp" line="1681"/>
         <source>Add account</source>
         <translation>계정 추가</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1708"/>
+        <location filename="../mainwindow_accounts.cpp" line="1682"/>
         <source>Name for the new account:</source>
         <translation>새 계정 이름:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1709"/>
-        <location filename="../mainwindow_accounts.cpp" line="2602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="1683"/>
+        <location filename="../mainwindow_accounts.cpp" line="2551"/>
+        <location filename="../mainwindow_accounts.cpp" line="2556"/>
         <source>Account %1</source>
         <translation>계정 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Rename account</source>
         <translation>계정 이름 바꾸기</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Account name:</source>
         <translation>계정 이름:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2283"/>
+        <location filename="../mainwindow_accounts.cpp" line="2232"/>
         <source>Tip: give an account its own window</source>
         <translation>팁: 계정에 전용 창 주기</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2284"/>
+        <location filename="../mainwindow_accounts.cpp" line="2233"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -1463,13 +1480,28 @@ You can pull any account out into its own window: right-click its tab and choose
 어떤 계정이든 독립 창으로 꺼낼 수 있습니다. 해당 탭을 마우스 오른쪽 버튼으로 클릭하고 “독립 창으로 열기”를 선택하세요. 그 창을 닫으면 계정이 다시 탭으로 도킹됩니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2545"/>
+        <location filename="../mainwindow_accounts.cpp" line="2549"/>
         <source>Account 1</source>
         <translation>계정 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1034"/>
+        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <source>Choose account accent color</source>
+        <translation>계정 강조 색상 선택</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <source>Choose notification sound</source>
+        <translation>알림 소리 선택</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
+        <translation>오디오 파일 (*.wav *.ogg *.mp3 *.oga);;모든 파일 (*)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_webengine.cpp" line="1048"/>
         <source>Unlock to Reload the App.</source>
         <translation>앱을 새로 고치려면 잠금을 해제하세요.</translation>
     </message>
@@ -1515,7 +1547,7 @@ You can pull any account out into its own window: right-click its tab and choose
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="53"/>
+        <location filename="../notificationpopup.h" line="54"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -1768,7 +1800,7 @@ Please setup the password in the Settings first.</source>
 먼저 설정에서 비밀번호를 지정하세요.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1031"/>
+        <location filename="../mainwindow_webengine.cpp" line="1045"/>
         <source>Reloading...</source>
         <translation>새로 고치는 중...</translation>
     </message>

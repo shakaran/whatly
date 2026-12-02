@@ -614,8 +614,8 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../mainwindow.cpp" line="1044"/>
         <location filename="../mainwindow.cpp" line="1050"/>
-        <location filename="../mainwindow_webengine.cpp" line="1036"/>
-        <location filename="../mainwindow_webengine.cpp" line="1039"/>
+        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="1053"/>
         <source>| Error</source>
         <translation>| Fel</translation>
     </message>
@@ -643,7 +643,7 @@ Webengine is not initialized.</source>
     <message>
         <location filename="../mainwindow.cpp" line="1252"/>
         <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow_webengine.cpp" line="1765"/>
+        <location filename="../mainwindow_webengine.cpp" line="1779"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly är låst. Lås upp det för att skicka meddelanden.</translation>
     </message>
@@ -722,7 +722,7 @@ Webengine is not initialized.</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1580"/>
-        <location filename="../mainwindow_webengine.cpp" line="1610"/>
+        <location filename="../mainwindow_webengine.cpp" line="1624"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
@@ -794,126 +794,158 @@ Webengine is not initialized.</source>
         <translation>Betygsätt programmet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="349"/>
-        <location filename="../mainwindow_accounts.cpp" line="1861"/>
+        <location filename="../mainwindow_accounts.cpp" line="2596"/>
         <source>Rename…</source>
         <translation>Byt namn…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="350"/>
-        <location filename="../mainwindow_accounts.cpp" line="1862"/>
+        <location filename="../mainwindow_accounts.cpp" line="2597"/>
         <source>Open in own window</source>
         <translation>Öppna i eget fönster</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="354"/>
-        <location filename="../mainwindow_accounts.cpp" line="1865"/>
+        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <source>Set accent color…</source>
+        <translation>Ange accentfärg…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2603"/>
+        <source>Clear accent color</source>
+        <translation>Rensa accentfärg</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2604"/>
+        <source>Set notification sound…</source>
+        <translation>Ange aviseringsljud…</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <source>Clear notification sound</source>
+        <translation>Rensa aviseringsljud</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2609"/>
         <source>Remove account</source>
         <translation>Ta bort kontot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="441"/>
+        <location filename="../mainwindow_accounts.cpp" line="413"/>
         <source>Switch to account: %1</source>
         <translation>Byt till konto: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="444"/>
+        <location filename="../mainwindow_accounts.cpp" line="416"/>
         <location filename="../mainwindow_tray.cpp" line="329"/>
         <source>Add account…</source>
         <translation>Lägg till konto…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="445"/>
+        <location filename="../mainwindow_accounts.cpp" line="417"/>
         <source>Quick message…</source>
         <translation>Snabbmeddelande…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="450"/>
+        <location filename="../mainwindow_accounts.cpp" line="422"/>
         <source>Insert: %1</source>
         <translation>Infoga: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="494"/>
+        <location filename="../mainwindow_accounts.cpp" line="466"/>
         <source>Chat: %1 (%2)</source>
         <translation>Chatt: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="495"/>
+        <location filename="../mainwindow_accounts.cpp" line="467"/>
         <source>Chat: %1</source>
         <translation>Chatt: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="796"/>
+        <location filename="../mainwindow_accounts.cpp" line="768"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 olästa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2264"/>
+        <location filename="../mainwindow_accounts.cpp" line="1576"/>
+        <location filename="../mainwindow_accounts.cpp" line="2213"/>
         <source>Add another account</source>
         <translation>Lägg till ett annat konto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1631"/>
-        <location filename="../mainwindow_accounts.cpp" line="1661"/>
+        <location filename="../mainwindow_accounts.cpp" line="1605"/>
+        <location filename="../mainwindow_accounts.cpp" line="1635"/>
         <source>Restore</source>
         <translation>Återställ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
         <source>chats</source>
         <translation>chattar</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1632"/>
-        <location filename="../mainwindow_webengine.cpp" line="1686"/>
+        <location filename="../mainwindow_accounts.cpp" line="1606"/>
+        <location filename="../mainwindow_webengine.cpp" line="1700"/>
         <source>chat</source>
         <translation>chatt</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1707"/>
+        <location filename="../mainwindow_accounts.cpp" line="1681"/>
         <source>Add account</source>
         <translation>Lägg till konto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1708"/>
+        <location filename="../mainwindow_accounts.cpp" line="1682"/>
         <source>Name for the new account:</source>
         <translation>Namn på det nya kontot:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1709"/>
-        <location filename="../mainwindow_accounts.cpp" line="2602"/>
-        <location filename="../mainwindow_accounts.cpp" line="2607"/>
+        <location filename="../mainwindow_accounts.cpp" line="1683"/>
+        <location filename="../mainwindow_accounts.cpp" line="2551"/>
+        <location filename="../mainwindow_accounts.cpp" line="2556"/>
         <source>Account %1</source>
         <translation>Konto %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Rename account</source>
         <translation>Byt namn på kontot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1738"/>
+        <location filename="../mainwindow_accounts.cpp" line="1712"/>
         <source>Account name:</source>
         <translation>Kontonamn:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2283"/>
+        <location filename="../mainwindow_accounts.cpp" line="2232"/>
         <source>Tip: give an account its own window</source>
         <translation>Tips: ge ett konto ett eget fönster</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2284"/>
+        <location filename="../mainwindow_accounts.cpp" line="2233"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2596"/>
-        <location filename="../mainwindow_accounts.cpp" line="2600"/>
+        <location filename="../mainwindow_accounts.cpp" line="2545"/>
+        <location filename="../mainwindow_accounts.cpp" line="2549"/>
         <source>Account 1</source>
         <translation>Konto 1</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2626"/>
+        <source>Choose account accent color</source>
+        <translation>Välj kontots accentfärg</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2636"/>
+        <source>Choose notification sound</source>
+        <translation>Välj aviseringsljud</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow_accounts.cpp" line="2637"/>
+        <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
+        <translation>Ljudfiler (*.wav *.ogg *.mp3 *.oga);;Alla filer (*)</translation>
     </message>
     <message>
         <location filename="../mainwindow_lock.cpp" line="132"/>
@@ -1161,13 +1193,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
-        <location filename="../mainwindow_webengine.cpp" line="1611"/>
-        <location filename="../mainwindow_webengine.cpp" line="1662"/>
-        <location filename="../mainwindow_webengine.cpp" line="1697"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
-        <location filename="../mainwindow_webengine.cpp" line="1731"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
+        <location filename="../mainwindow_webengine.cpp" line="1625"/>
+        <location filename="../mainwindow_webengine.cpp" line="1676"/>
+        <location filename="../mainwindow_webengine.cpp" line="1711"/>
+        <location filename="../mainwindow_webengine.cpp" line="1741"/>
+        <location filename="../mainwindow_webengine.cpp" line="1745"/>
         <source>Export chat</source>
         <translation>Exportera chatt</translation>
     </message>
@@ -1238,236 +1270,236 @@ Open Settings now?</source>
         <translation>Stavning: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="928"/>
+        <location filename="../mainwindow_webengine.cpp" line="940"/>
         <source>Reply</source>
         <translation>Svara</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="929"/>
+        <location filename="../mainwindow_webengine.cpp" line="941"/>
         <source>Reply to %1…</source>
         <translation>Svara %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1034"/>
+        <location filename="../mainwindow_webengine.cpp" line="1048"/>
         <source>Unlock to Reload the App.</source>
         <translation>Lås upp för att ladda om appen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1077"/>
+        <location filename="../mainwindow_webengine.cpp" line="1091"/>
         <source>Waiting for network…</source>
         <translation>Väntar på nätverk…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1214"/>
+        <location filename="../mainwindow_webengine.cpp" line="1228"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp stänger av röst- och videosamtal för den Chrome-version som den här användaragenten anger (%1). Ställ in en användaragent som anger Chrome %2 i Inställningar för att få tillbaka dem. (Klicka för att stänga.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1238"/>
+        <location filename="../mainwindow_webengine.cpp" line="1252"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Det här bygget kan inte skicka H.264/MP4-videor: dess webbläsarmotor byggdes utan de proprietära codec-formaten. Foton och WebM/VP9-videor fungerar. För MP4, använd Flatpak-versionen, vars motor är byggd med dem. (Klicka för att stänga.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1250"/>
+        <location filename="../mainwindow_webengine.cpp" line="1264"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Det här bygget kan inte skicka H.264/MP4-videor: dess webbläsarmotor byggdes utan de proprietära codec-formaten, och inget bygge av Whatly med dem finns för den här plattformen. Foton och WebM/VP9-videor fungerar; för att skicka en MP4, konvertera den till WebM först eller dela den som ett dokument. (Klicka för att stänga.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1262"/>
+        <location filename="../mainwindow_webengine.cpp" line="1276"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Röst- och videosamtal behöver samma codec-format, så det här bygget kan inte heller genomföra dem.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1551"/>
+        <location filename="../mainwindow_webengine.cpp" line="1565"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Inline-översättning är av (aktivera den i Inställningar → Översättning).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1555"/>
+        <location filename="../mainwindow_webengine.cpp" line="1569"/>
         <source>The message box is empty.</source>
         <translation>Meddelanderutan är tom.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1556"/>
+        <location filename="../mainwindow_webengine.cpp" line="1570"/>
         <source>Select some text to translate first.</source>
         <translation>Markera först text att översätta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1594"/>
+        <location filename="../mainwindow_webengine.cpp" line="1608"/>
         <source>No conversation is open.</source>
         <translation>Ingen konversation är öppen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1598"/>
+        <location filename="../mainwindow_webengine.cpp" line="1612"/>
         <source>An export is already running.</source>
         <translation>En export pågår redan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1603"/>
+        <location filename="../mainwindow_webengine.cpp" line="1617"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Välj en mapp för den exporterade chatten</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1609"/>
+        <location filename="../mainwindow_webengine.cpp" line="1623"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Samlar in meddelanden… rullar genom konversationen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1657"/>
+        <location filename="../mainwindow_webengine.cpp" line="1671"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Samlar in meddelanden… (%1 hittills)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1663"/>
+        <location filename="../mainwindow_webengine.cpp" line="1677"/>
         <source>Could not read the conversation: %1</source>
         <translation>Det gick inte att läsa konversationen: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_webengine.cpp" line="1712"/>
         <source>Could not create the export folder.</source>
         <translation>Det gick inte att skapa exportmappen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1728"/>
+        <location filename="../mainwindow_webengine.cpp" line="1742"/>
         <source>The export could not be fully written.</source>
         <translation>Exporten kunde inte skrivas fullständigt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1732"/>
+        <location filename="../mainwindow_webengine.cpp" line="1746"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Sparade %1 meddelanden och %2 mediefiler till %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1821"/>
+        <location filename="../mainwindow_webengine.cpp" line="1835"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>AI-assistenten är av (aktivera den i Inställningar → AI-assistent).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1826"/>
+        <location filename="../mainwindow_webengine.cpp" line="1840"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Det finns inget för assistenten att arbeta med.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1838"/>
+        <location filename="../mainwindow_webengine.cpp" line="1852"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Frågar assistenten… (lågt minne: %1 MB ledigt; en lokal modell kan misslyckas eller göra appen långsam)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1843"/>
+        <location filename="../mainwindow_webengine.cpp" line="1857"/>
         <source>Asking the assistant…</source>
         <translation>Frågar assistenten…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1864"/>
+        <location filename="../mainwindow_webengine.cpp" line="1878"/>
         <source>AI assistant</source>
         <translation>AI-assistent</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_webengine.cpp" line="1893"/>
         <source>Close</source>
         <translation>Stäng</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1889"/>
         <location filename="../mainwindow_webengine.cpp" line="1903"/>
-        <location filename="../mainwindow_webengine.cpp" line="1926"/>
+        <location filename="../mainwindow_webengine.cpp" line="1917"/>
+        <location filename="../mainwindow_webengine.cpp" line="1940"/>
         <source>AI result</source>
         <translation>AI-resultat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1923"/>
+        <location filename="../mainwindow_webengine.cpp" line="1937"/>
         <source>Message updated.</source>
         <translation>Meddelandet uppdaterades.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1939"/>
+        <location filename="../mainwindow_webengine.cpp" line="1953"/>
         <source>Chat summary</source>
         <translation>Chattsammanfattning</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb on.</source>
         <translation>Stör ej på.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2009"/>
+        <location filename="../mainwindow_webengine.cpp" line="2023"/>
         <source>Do Not Disturb off.</source>
         <translation>Stör ej av.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2017"/>
-        <location filename="../mainwindow_webengine.cpp" line="2033"/>
+        <location filename="../mainwindow_webengine.cpp" line="2031"/>
+        <location filename="../mainwindow_webengine.cpp" line="2047"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Stör ej på till %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2044"/>
+        <location filename="../mainwindow_webengine.cpp" line="2058"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Öppna en chatt för att ange en svarspåminnelse.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_webengine.cpp" line="2064"/>
         <source>Time to reply to this chat.</source>
         <translation>Dags att svara på den här chatten.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2053"/>
+        <location filename="../mainwindow_webengine.cpp" line="2067"/>
         <source>Reply reminder set for %1.</source>
         <translation>Svarspåminnelse inställd på %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2084"/>
-        <location filename="../mainwindow_webengine.cpp" line="2108"/>
+        <location filename="../mainwindow_webengine.cpp" line="2098"/>
+        <location filename="../mainwindow_webengine.cpp" line="2122"/>
         <source>Low disk space</source>
         <translation>Lågt diskutrymme</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_webengine.cpp" line="2099"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatlys datamapp har bara %1 ledigt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2088"/>
+        <location filename="../mainwindow_webengine.cpp" line="2102"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Med så lite utrymme kan WhatsApp Webs lokala databas skadas av en avbruten skrivning, vilket tvingar dig att länka din telefon igen. Flytta Whatlys datamapp till en disk med mer utrymme, eller frigör utrymme.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2092"/>
+        <location filename="../mainwindow_webengine.cpp" line="2106"/>
         <source>Change folder…</source>
         <translation>Byt mapp…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2093"/>
+        <location filename="../mainwindow_webengine.cpp" line="2107"/>
         <source>Later</source>
         <translation>Senare</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2101"/>
+        <location filename="../mainwindow_webengine.cpp" line="2115"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Välj en datamapp för Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2109"/>
+        <location filename="../mainwindow_webengine.cpp" line="2123"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Den mappen har också lågt utrymme (%1 ledigt). Välj en annan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2116"/>
+        <location filename="../mainwindow_webengine.cpp" line="2130"/>
         <source>Restart Whatly</source>
         <translation>Starta om Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2117"/>
+        <location filename="../mainwindow_webengine.cpp" line="2131"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Whatly kommer att använda ”%1” som datamapp efter en omstart. Dina nuvarande data stannar där de är (du kan flytta dem dit själv). Starta om nu?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2137"/>
+        <location filename="../mainwindow_webengine.cpp" line="2151"/>
         <source>No unread chats to summarise.</source>
         <translation>Inga olästa chattar att sammanfatta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="2156"/>
         <source>Unread digest</source>
         <translation>Sammandrag av olästa</translation>
     </message>
@@ -1501,7 +1533,7 @@ Open Settings now?</source>
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="53"/>
+        <location filename="../notificationpopup.h" line="54"/>
         <source>Close</source>
         <translation>Stäng</translation>
     </message>
@@ -1923,7 +1955,7 @@ Open Settings now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1031"/>
+        <location filename="../mainwindow_webengine.cpp" line="1045"/>
         <source>Reloading...</source>
         <translation>Laddar om...</translation>
     </message>

@@ -279,6 +279,8 @@ private:
   // the focused window for the tray and palette paths.
   void promptAddAccount(DetachedAccountWindow *target = nullptr);
   void renameAccount(int index);
+  void execAccountTabMenu(AccountTabBar *bar, const QPoint &pos,
+                          DetachedAccountWindow *detached);
   void removeAccount(int index);
   // Tear an account off into its own top-level window. An account's `window`
   // field records which window hosts it (null = the main window); the view is
@@ -609,7 +611,8 @@ private:
   // send the reply into the open conversation.
   void handleIncomingMessage(const QString &text);
   void checkConnectionHealth();
-  void setNotificationPresenter(QWebEngineProfile *profile);
+  void setNotificationPresenter(QWebEngineProfile *profile,
+                                const QString &accountId = QString());
 #ifdef Q_OS_LINUX
   Notification::EventPtr notify(const QString& title, const QString& body, qint32 timeout);
   static QVariant notificationImageHint(const QPixmap &pixmap);

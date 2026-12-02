@@ -25,6 +25,7 @@ class NotificationPopup : public QWidget {
 
   QLabel m_icon, m_title;
   ScrollText m_message;
+  QWidget *m_baseLineWidget = nullptr;
   std::unique_ptr<QWebEngineNotification> notification;
 
 public:
@@ -56,12 +57,22 @@ public:
 
     bodyLayout->addWidget(&m_message);
 
-    auto *baseLineWidget = new QWidget(this);
-    baseLineWidget->setFixedHeight(6);
-    baseLineWidget->setStyleSheet("background-color: rgb(6, 207, 156);");
-    baseLayout->addWidget(baseLineWidget);
+    m_baseLineWidget = new QWidget(this);
+    m_baseLineWidget->setFixedHeight(6);
+    m_baseLineWidget->setStyleSheet("background-color: rgb(6, 207, 156);");
+    baseLayout->addWidget(m_baseLineWidget);
 
     this->adjustSize();
+  }
+
+  void setAccentColor(const QColor &color) {
+    if (!m_baseLineWidget)
+      return;
+    const QString cssColor =
+        color.isValid() ? color.name(QColor::HexRgb)
+                        : QStringLiteral("rgb(6, 207, 156)");
+    m_baseLineWidget->setStyleSheet(
+        QStringLiteral("background-color: %1;").arg(cssColor));
   }
 
   void present(QScreen *screen, QString title, QString message,

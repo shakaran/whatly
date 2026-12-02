@@ -1,6 +1,8 @@
 #ifndef ACCOUNTTABBAR_H
 #define ACCOUNTTABBAR_H
 
+#include <QColor>
+#include <QIcon>
 #include <QPixmap>
 #include <QPoint>
 #include <QRect>
@@ -102,5 +104,21 @@ private:
   QPixmap m_pressSprite;
   int m_dropSlot = -1; // insertion slot to paint while a drag hovers, or -1
 };
+
+// Per-account visual & audio identity (accent color on tabs/popups and
+// optional custom notification sound). Stored in SettingsManager per account id
+// ("default" when id is empty). Pure helpers are unit-tested.
+namespace AccountIdentity {
+QColor color(const QString &accountId);
+void setColor(const QString &accountId, const QColor &color);
+
+QString sound(const QString &accountId);
+void setSound(const QString &accountId, const QString &path);
+
+QIcon colorDotIcon(const QColor &color);
+QString formatNotificationTitle(const QString &accountName,
+                                const QString &senderTitle, bool multiAccount);
+void playSound(const QString &soundPath);
+} // namespace AccountIdentity
 
 #endif // ACCOUNTTABBAR_H

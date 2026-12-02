@@ -5153,6 +5153,31 @@ private slots:
                         bar.tabRect(b).center());
   }
 
+  void accountIdentityPersistenceAndFormatting() {
+    AccountIdentity::setColor(QStringLiteral("work"), QColor(QStringLiteral("#336699")));
+    QCOMPARE(AccountIdentity::color(QStringLiteral("work")),
+             QColor(QStringLiteral("#336699")));
+    QVERIFY(!AccountIdentity::colorDotIcon(AccountIdentity::color(QStringLiteral("work")))
+                 .isNull());
+    AccountIdentity::setColor(QStringLiteral("work"), QColor());
+    QVERIFY(!AccountIdentity::color(QStringLiteral("work")).isValid());
+    QVERIFY(AccountIdentity::colorDotIcon(QColor()).isNull());
+
+    AccountIdentity::setSound(QStringLiteral("work"),
+                              QStringLiteral("/tmp/ding.wav"));
+    QCOMPARE(AccountIdentity::sound(QStringLiteral("work")),
+             QStringLiteral("/tmp/ding.wav"));
+    AccountIdentity::setSound(QStringLiteral("work"), QString());
+    QVERIFY(AccountIdentity::sound(QStringLiteral("work")).isEmpty());
+
+    QCOMPARE(AccountIdentity::formatNotificationTitle(
+                 QStringLiteral("Work"), QStringLiteral("Alice"), true),
+             QStringLiteral("[Work] Alice"));
+    QCOMPARE(AccountIdentity::formatNotificationTitle(
+                 QStringLiteral("Work"), QStringLiteral("Alice"), false),
+             QStringLiteral("Alice"));
+  }
+
   void accountTabBarIsADropTarget() {
     const QString mimeType =
         QStringLiteral("application/x-whatly-account-tab");

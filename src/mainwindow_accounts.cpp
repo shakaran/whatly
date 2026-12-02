@@ -11,6 +11,8 @@
 #include <QStandardPaths>
 #include <QApplication>
 #include <QClipboard>
+#include <QColorDialog>
+#include <QFileDialog>
 #include <QMenu>
 #include <QStackedWidget>
 #include <QPointer>
@@ -332,37 +334,7 @@ void MainWindow::buildAccountArea() {
   });
   connect(m_accountBar, &QTabBar::customContextMenuRequested, this,
           [this](const QPoint &pos) {
-            const int tabIndex = m_accountBar->tabAt(pos);
-            if (tabIndex < 0)
-              return;
-            const QVariant data = m_accountBar->tabData(tabIndex);
-            if (!data.isValid())
-              return; // the "+" tab
-            const int index = accountIndexForId(data.toString());
-            if (index < 0)
-              return;
-            int docked = 0;
-            for (const Account &a : m_accounts)
-              if (!a.window)
-                ++docked;
-            QMenu menu;
-            QAction *rename = menu.addAction(tr("Rename…"));
-            QAction *detach = menu.addAction(tr("Open in own window"));
-            // Keep at least one account in the main window.
-            detach->setEnabled(docked > 1);
-            menu.addSeparator();
-            QAction *remove = menu.addAction(tr("Remove account"));
-            // The default account is the app's own session; renamable but not
-            // removable, or there would be nothing to fall back to.
-            remove->setEnabled(!m_accounts[index].id.isEmpty() &&
-                               m_accounts.size() > 1);
-            QAction *chosen = menu.exec(m_accountBar->mapToGlobal(pos));
-            if (chosen == rename)
-              renameAccount(index);
-            else if (chosen == detach)
-              detachAccount(index);
-            else if (chosen == remove)
-              removeAccount(index);
+            execAccountTabMenu(m_accountBar, pos, nullptr);
           });
 
   // A tab drag ended -> route by what it landed on (strip already handled it,
@@ -1591,6 +1563,8 @@ void MainWindow::refreshAccountTabs() {
     if (m_accounts[i].unread > 0)
       label += QStringLiteral("  (%1)").arg(m_accounts[i].unread);
     m_accountBar->setTabText(t, label);
+    m_accountBar->setTabIcon(
+        t, AccountIdentity::colorDotIcon(AccountIdentity::color(m_accounts[i].id)));
     m_accountBar->setTabData(t, m_accounts[i].id); // stable id, drag identity
     m_accountBar->setTabToolTip(t, accountTabTooltip(m_accounts[i]));
     if (i == m_activeAccount)
@@ -1844,34 +1818,7 @@ DetachedAccountWindow *MainWindow::createDetachedWindow() {
   // Right-click a tab in this window: rename / tear out / remove the account.
   connect(bar, &QWidget::customContextMenuRequested, this,
           [this, win](const QPoint &pos) {
-            const int tabIndex = win->bar()->tabAt(pos);
-            if (tabIndex < 0)
-              return;
-            const QVariant d = win->bar()->tabData(tabIndex);
-            if (!d.isValid())
-              return;
-            const int index = accountIndexForId(d.toString());
-            if (index < 0)
-              return;
-            int here = 0;
-            for (const Account &a : m_accounts)
-              if (a.window == win)
-                ++here;
-            QMenu menu;
-            QAction *rename = menu.addAction(tr("Rename…"));
-            QAction *detach = menu.addAction(tr("Open in own window"));
-            detach->setEnabled(here > 1); // else it is already alone here
-            menu.addSeparator();
-            QAction *remove = menu.addAction(tr("Remove account"));
-            remove->setEnabled(!m_accounts[index].id.isEmpty() &&
-                               m_accounts.size() > 1);
-            QAction *chosen = menu.exec(win->bar()->mapToGlobal(pos));
-            if (chosen == rename)
-              renameAccount(index);
-            else if (chosen == detach)
-              tearOutToNewWindow(m_accounts[index].id, QPoint(-1, -1));
-            else if (chosen == remove)
-              removeAccount(index);
+            execAccountTabMenu(win->bar(), pos, win);
           });
   // Becoming active makes this window "main" (front of the focus order).
   connect(win, &DetachedAccountWindow::activated, this,
@@ -2253,6 +2200,8 @@ void MainWindow::refreshDetachedStrips() {
       if (m_accounts[i].unread > 0)
         label += QStringLiteral("  (%1)").arg(m_accounts[i].unread);
       bar->setTabText(t, label);
+      bar->setTabIcon(
+          t, AccountIdentity::colorDotIcon(AccountIdentity::color(m_accounts[i].id)));
       bar->setTabData(t, m_accounts[i].id);
       bar->setTabToolTip(t, accountTabTooltip(m_accounts[i]));
       if (m_accounts[i].view == current)
@@ -2621,4 +2570,76 @@ void MainWindow::loadAccounts() {
       active = found;
   }
   setActiveAccount(active);
+}
+
+void MainWindow::execAccountTabMenu(AccountTabBar *bar, const QPoint &pos,
+                                    DetachedAccountWindow *detached) {
+  if (!bar)
+    return;
+  const int tabIndex = bar->tabAt(pos);
+  if (tabIndex < 0)
+    return;
+  const QVariant data = bar->tabData(tabIndex);
+  if (!data.isValid())
+    return; // the "+" tab
+  const int index = accountIndexForId(data.toString());
+  if (index < 0)
+    return;
+
+  int hostCount = 0;
+  for (const Account &a : m_accounts)
+    if (a.window == detached)
+      ++hostCount;
+
+  const QString accId = m_accounts[index].id;
+  QMenu menu;
+  QAction *rename = menu.addAction(tr("Rename…"));
+  QAction *detach = menu.addAction(tr("Open in own window"));
+  detach->setEnabled(hostCount > 1);
+  menu.addSeparator();
+  QAction *setColor = menu.addAction(tr("Set accent color…"));
+  QAction *clearColor = nullptr;
+  if (AccountIdentity::color(accId).isValid())
+    clearColor = menu.addAction(tr("Clear accent color"));
+  QAction *setSound = menu.addAction(tr("Set notification sound…"));
+  QAction *clearSound = nullptr;
+  if (!AccountIdentity::sound(accId).isEmpty())
+    clearSound = menu.addAction(tr("Clear notification sound"));
+  menu.addSeparator();
+  QAction *remove = menu.addAction(tr("Remove account"));
+  remove->setEnabled(!accId.isEmpty() && m_accounts.size() > 1);
+
+  QAction *chosen = menu.exec(bar->mapToGlobal(pos));
+  if (!chosen)
+    return;
+  if (chosen == rename) {
+    renameAccount(index);
+  } else if (chosen == detach) {
+    if (detached)
+      tearOutToNewWindow(accId, QPoint(-1, -1));
+    else
+      detachAccount(index);
+  } else if (chosen == setColor) {
+    const QColor current = AccountIdentity::color(accId);
+    const QColor picked = QColorDialog::getColor(
+        current.isValid() ? current : QColor(6, 207, 156), bar->window(),
+        tr("Choose account accent color"));
+    if (picked.isValid()) {
+      AccountIdentity::setColor(accId, picked);
+      refreshAccountTabs();
+    }
+  } else if (chosen == clearColor) {
+    AccountIdentity::setColor(accId, QColor());
+    refreshAccountTabs();
+  } else if (chosen == setSound) {
+    const QString path = QFileDialog::getOpenFileName(
+        bar->window(), tr("Choose notification sound"), QString(),
+        tr("Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)"));
+    if (!path.isEmpty())
+      AccountIdentity::setSound(accId, path);
+  } else if (chosen == clearSound) {
+    AccountIdentity::setSound(accId, QString());
+  } else if (chosen == remove) {
+    removeAccount(index);
+  }
 }

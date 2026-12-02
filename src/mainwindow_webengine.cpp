@@ -8,6 +8,7 @@
 #include <QScreen>
 #include <QSystemTrayIcon>
 
+#include "accounttabbar.h"
 #include "chatnav.h" // a chat picked from the tray, opened once its page is up
 #include "common.h"
 #include "scheduledmessages.h"
@@ -123,7 +124,7 @@ void MainWindow::createPageFor(WebView *view, const QString &accountId) {
       WebEngineProfileManager::instance().profileFor(accountId);
   WebEngineProfileManager::instance().applyUserSettings();
 
-  setNotificationPresenter(profile);
+  setNotificationPresenter(profile, accountId);
 
   QWebEnginePage *page = new WebEnginePage(profile, view);
   installPageBridge(page);
@@ -857,7 +858,8 @@ void MainWindow::handleIncomingMessage(const QString &text) {
   m_webEngine->page()->runJavaScript(kTemplate.arg(jsStr));
 }
 
-void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
+void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
+                                          const QString &accountId) {
   if (m_webengine_notifier_popup != nullptr) {
     m_webengine_notifier_popup->close();
     m_webengine_notifier_popup->deleteLater();
@@ -868,7 +870,7 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
           this, [this]() { notificationClicked(); });
 
   profile->setNotificationPresenter(
-      [&](std::unique_ptr<QWebEngineNotification> notification) {
+      [this, accountId](std::unique_ptr<QWebEngineNotification> notification) {
         QSettings &settings = SettingsManager::instance().settings();
         if (settings.value("disableNotificationPopups", false).toBool())
           return;
@@ -888,6 +890,17 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
                                              notification->message()))
           return;
 
+        const int accIdx = accountIndexForId(accountId);
+        const QString accName =
+            (accIdx >= 0 && accIdx < m_accounts.size()) ? m_accounts[accIdx].name
+                                                        : QString();
+        const QString displayTitle =
+            notification
+                ? AccountIdentity::formatNotificationTitle(
+                      accName, notification->title(), m_accounts.size() > 1)
+                : QString();
+        AccountIdentity::playSound(AccountIdentity::sound(accountId));
+
         int notificationCombo = settings.value("notificationCombo", 0).toInt();
         int timeout = settings.value("notificationTimeOut", 9000).toInt();
 
@@ -903,7 +916,7 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
           if (usePortalNotifications() && m_portalNotifier) {
             const QString id =
                 QStringLiteral("whatly-%1").arg(++m_portalNotifSeq);
-            if (m_portalNotifier->send(id, proxy->notif->title(),
+            if (m_portalNotifier->send(id, displayTitle,
                                        proxy->notif->message())) {
               m_portalProxies.insert(id, proxy);
               proxy->invoke(&QWebEngineNotification::show);
@@ -924,7 +937,7 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
           if (ensureInlineReply()) {
             const QString chat = proxy->notif->title();
             const quint32 id = m_notificationReply->notify(
-                QStringLiteral("Whatly"), chat, proxy->notif->message(),
+                QStringLiteral("Whatly"), displayTitle, proxy->notif->message(),
                 Identicons::clipRRect(pix).toImage(), timeout, tr("Reply"),
                 tr("Reply to %1…").arg(chat));
             if (id) {
@@ -934,7 +947,7 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
             }
           }
 
-          auto ntf = notify(proxy->notif->title(), proxy->notif->message(), timeout);
+          auto ntf = notify(displayTitle, proxy->notif->message(), timeout);
           ntf->setHint("image-data", notificationImageHint(
                                         Identicons::clipRRect(pix) /* for eyecandy */));
           connect(ntf.get(), &Notification::Event::actionInvoked, this,
@@ -977,7 +990,7 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
                   this->notificationClicked();
                 });
             m_systemTrayIcon->showMessage(
-                proxy->notif->title(), proxy->notif->message(),
+                displayTitle, proxy->notif->message(),
                 QIcon(Identicons::clipRRect(pix) /* for eyecandy */), timeout);
             proxy->invoke(&QWebEngineNotification::show);
             return;
@@ -1006,6 +1019,8 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile) {
             return;
           }
         }
+        m_webengine_notifier_popup->setAccentColor(
+            AccountIdentity::color(accountId));
         m_webengine_notifier_popup->present(screen, notification);
       });
 }

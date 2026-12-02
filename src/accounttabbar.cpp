@@ -1,9 +1,13 @@
 #include "accounttabbar.h"
 
 #include "lingertip.h"
+#include "settingsmanager.h"
 #include "utils.h"
 
 #include <QApplication>
+#include <QFileInfo>
+#include <QProcess>
+#include <QStandardPaths>
 #include <QCursor>
 #include <QDrag>
 #include <QDragEnterEvent>
@@ -312,3 +316,95 @@ void AccountTabBar::paintEvent(QPaintEvent *event) {
   tri << QPoint(x - 4, top) << QPoint(x + 4, top) << QPoint(x, top + 5);
   p.drawPolygon(tri);
 }
+
+namespace AccountIdentity {
+namespace {
+QString keyFor(const QString &accountId) {
+  return accountId.isEmpty() ? QStringLiteral("default") : accountId;
+}
+} // namespace
+
+QColor color(const QString &accountId) {
+  const QString val =
+      SettingsManager::instance()
+          .settings()
+          .value(QStringLiteral("accounts/colors/") + keyFor(accountId))
+          .toString();
+  const QColor c(val);
+  return c.isValid() ? c : QColor();
+}
+
+void setColor(const QString &accountId, const QColor &color) {
+  QSettings &s = SettingsManager::instance().settings();
+  const QString key = QStringLiteral("accounts/colors/") + keyFor(accountId);
+  if (color.isValid())
+    s.setValue(key, color.name(QColor::HexRgb));
+  else
+    s.remove(key);
+}
+
+QString sound(const QString &accountId) {
+  return SettingsManager::instance()
+      .settings()
+      .value(QStringLiteral("accounts/sounds/") + keyFor(accountId))
+      .toString()
+      .trimmed();
+}
+
+void setSound(const QString &accountId, const QString &path) {
+  QSettings &s = SettingsManager::instance().settings();
+  const QString key = QStringLiteral("accounts/sounds/") + keyFor(accountId);
+  const QString trimmed = path.trimmed();
+  if (!trimmed.isEmpty())
+    s.setValue(key, trimmed);
+  else
+    s.remove(key);
+}
+
+QIcon colorDotIcon(const QColor &color) {
+  if (!color.isValid())
+    return QIcon();
+  QPixmap pm(12, 12);
+  pm.fill(Qt::transparent);
+  QPainter p(&pm);
+  p.setRenderHint(QPainter::Antialiasing);
+  p.setPen(QPen(color.darker(130), 1));
+  p.setBrush(color);
+  p.drawEllipse(1, 1, 10, 10);
+  return QIcon(pm);
+}
+
+QString formatNotificationTitle(const QString &accountName,
+                                const QString &senderTitle, bool multiAccount) {
+  if (!multiAccount || accountName.trimmed().isEmpty())
+    return senderTitle;
+  if (senderTitle.trimmed().isEmpty())
+    return accountName.trimmed();
+  return QStringLiteral("[%1] %2").arg(accountName.trimmed(), senderTitle);
+}
+
+void playSound(const QString &soundPath) {
+  if (soundPath.isEmpty() || !QFileInfo::exists(soundPath))
+    return;
+#if defined(Q_OS_LINUX)
+  for (const char *bin : {"pw-play", "paplay", "aplay"}) {
+    const QString exe = QStandardPaths::findExecutable(QLatin1String(bin));
+    if (!exe.isEmpty()) {
+      QProcess::startDetached(exe, {soundPath});
+      return;
+    }
+  }
+#elif defined(Q_OS_MACOS)
+  QProcess::startDetached(QStringLiteral("afplay"), {soundPath});
+#elif defined(Q_OS_WIN)
+  QString escaped = soundPath;
+  escaped.replace(QLatin1Char('\''), QStringLiteral("''"));
+  QProcess::startDetached(
+      QStringLiteral("powershell"),
+      {QStringLiteral("-NoProfile"), QStringLiteral("-Command"),
+       QStringLiteral("(New-Object Media.SoundPlayer '%1').PlaySync()")
+           .arg(escaped)});
+#endif
+}
+
+} // namespace AccountIdentity
