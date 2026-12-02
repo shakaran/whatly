@@ -117,15 +117,17 @@ On top of upstream WhatSie, this fork adds:
   `.js` addons (each runs in its own sandbox, toggle them individually), and turn
   on animated scrolling. Custom CSS and addons are stored **per account**.
 - **Command palette** — <kbd>Ctrl</kbd>+<kbd>K</kbd> fuzzy-jumps to any action,
-  setting, account, saved reply, or listed conversation (`Chat: <name>`).
+  setting, account, saved reply, listed conversation (`Chat: <name>`), or
+  built-in **image annotator** (`Annotate & paste image…` to blur, crop, or
+  mark up a screenshot before sending).
 - **MPRIS2 media controls** *(Linux)* — exposes `org.mpris.MediaPlayer2.whatly`
   on D-Bus so desktop media keys (Play/Pause/Stop) control voice notes and
   videos, and pauses playback when activating the Boss Key.
-  account or saved reply, then runs it with Enter.
 - **Notification rules** — a daily **Do Not Disturb** window that holds popups
-  back (badges still update), plus **highlight keywords** that always break
-  through. Clicking a notification also focuses the message box, so you can
-  reply by just typing.
+  back (badges still update), **VIP contacts** and **highlight keywords** that
+  always break through, **muted contacts** that stay silent, and
+  **screen-lock DND / auto-reply** toggles. Clicking a notification also focuses
+  the message box, so you can reply by just typing.
 - **Recurring schedules and reminders** — a scheduled message can repeat daily,
   on weekdays or weekly, and a *remind me* mode notifies you instead of sending.
 - **Saved replies** — keep the texts you send often and insert one from the

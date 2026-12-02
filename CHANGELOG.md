@@ -1,5 +1,7 @@
 ## Unreleased
 
+- **Built-in screenshot/image annotator before sending.** Added `ImageAnnotatorDialog` (reachable from Command Palette via `Annotate & paste image…`) with blur/pixelate, rectangle, arrow, crop, undo, and reset tools before pasting into a chat.
+- **Screen-lock-linked Do Not Disturb and Auto-Reply.** Added toggles in Command Palette (`Enable/Disable DND on screen lock` and `Enable/Disable auto-reply on screen lock`) that suppress popups (respecting VIP contacts and highlight keywords) and optionally activate Auto-Reply while the Linux desktop session is locked.
 - **Per-account visual and audio identity.** Right-clicking an account tab (main window or detached window) lets you assign an accent color (shown as a tab dot and on the in-app notification popup) and a custom notification sound. Multi-account notifications also prefix `[AccountName]` in the title.
 - **Chat quick-switcher in Command Palette (`Ctrl+K`).** The command palette now asynchronously lists recent and unread chats from `#pane-side` (`Chat: <name>`), allowing keyboard-only jumping to any listed conversation.
 - **Linux MPRIS2 D-Bus media integration.** Whatly now exposes `org.mpris.MediaPlayer2.whatly` on the session bus so hardware media keys (Play/Pause/Stop) and desktop media applets control active WhatsApp Web voice notes and videos, and automatically pauses playback when hiding all windows with the Boss Key (`Ctrl+Alt+H`).
