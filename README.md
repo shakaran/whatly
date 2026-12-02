@@ -99,9 +99,11 @@ On top of upstream WhatSie, this fork adds:
   `whatly --profile=<name>`, as tabs inside one window, or **all at once in a
   grid** (tray menu → *Grid view*, or <kbd>Ctrl</kbd>+<kbd>G</kbd>). Each account
   is a fully separate session with its own storage; the tray badge sums the
-  unread count across all of them. Add a tab with the **+**, and rename or remove
-  one by right-clicking it. With a single account the tab bar is hidden, so
-  nothing changes if you do not use this.
+  unread count across all of them. Add a tab with the **+**, and rename,
+  assign a custom accent color or notification sound, or remove one by
+  right-clicking it (multi-account notifications also prefix `[Account]`). With
+  a single account the tab bar is hidden, so nothing changes if you do not use
+  this.
 - **Spell checker** — actually works now. Qt WebEngine needs Chromium `.bdic`
   dictionaries, not hunspell's; the fork converts and ships them, so the language
   list is no longer empty. Pick **one or several** languages in Settings and
