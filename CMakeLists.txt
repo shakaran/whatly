@@ -423,6 +423,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
     qt_add_translations(whatly
         TS_FILES
             src/i18n/ar_SA.ts
+            src/i18n/bg_BG.ts
             src/i18n/bn_BD.ts
             src/i18n/ca_ES.ts
             src/i18n/cs_CZ.ts
@@ -438,6 +439,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/gl_ES.ts
             src/i18n/he_IL.ts
             src/i18n/hi_IN.ts
+            src/i18n/hr_HR.ts
             src/i18n/hu_HU.ts
             src/i18n/id_ID.ts
             src/i18n/it_IT.ts
