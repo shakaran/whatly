@@ -435,7 +435,9 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/fi_FI.ts
             src/i18n/fr_FR.ts
             src/i18n/gl_ES.ts
+            src/i18n/he_IL.ts
             src/i18n/hi_IN.ts
+            src/i18n/hu_HU.ts
             src/i18n/id_ID.ts
             src/i18n/it_IT.ts
             src/i18n/ja_JP.ts
