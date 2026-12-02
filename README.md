@@ -58,7 +58,7 @@ experimental **macOS** build.
 | 🔤 **Spell checker** | Actually works — Chromium `.bdic` dictionaries are shipped, and you can check against **several languages at once**. |
 | 🖥️ **Native integration** | System tray with a **monochrome** option and live connection status, desktop notifications, an app lock, a download manager, global shortcuts. |
 | 🌗 **Follows your desktop** | Optionally track the system light/dark preference, live. |
-| 🌍 **38 languages** | The interface is translated, with an in-app language picker. |
+| 🌍 **40 languages** | The interface is translated, with an in-app language picker. |
 | 🤖 **AI & translation** | Optional inline translation (LibreTranslate) and an AI assistant (OpenAI-compatible or a local Ollama) that summarises chats, redrafts your message or suggests a reply — the text never touches WhatsApp Web. |
 | 🪟 **Windows 10+** | One codebase, native toasts and a proper GUI executable. |
 | 🍎 **macOS** *(experimental)* | Builds as an unsigned `.app`/`.dmg`; not yet runtime-validated. |
@@ -512,7 +512,7 @@ Three independent ways to be signed in to more than one account:
 
 The interface follows your system locale and can be changed in
 **Settings → General settings → Interface language** (takes effect after a
-restart). 38 languages ship with the app.
+restart). 40 languages ship with the app.
 
 > **Translation quality varies.** `it_IT` was translated by a human. Portuguese
 > (Portugal) and seven European languages added since — Catalan, Romanian,
