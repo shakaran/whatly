@@ -422,6 +422,8 @@ add_executable(whatly
 if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
     qt_add_translations(whatly
         TS_FILES
+            src/i18n/af_ZA.ts
+            src/i18n/am_ET.ts
             src/i18n/ar_SA.ts
             src/i18n/az_AZ.ts
             src/i18n/be_BY.ts
@@ -442,6 +444,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/fr_FR.ts
             src/i18n/ga_IE.ts
             src/i18n/gl_ES.ts
+            src/i18n/ha_NG.ts
             src/i18n/he_IL.ts
             src/i18n/hi_IN.ts
             src/i18n/hr_HR.ts
@@ -477,8 +480,10 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/uk_UA.ts
             src/i18n/ur_PK.ts
             src/i18n/vi_VN.ts
+            src/i18n/yo_NG.ts
             src/i18n/zh_CN.ts
             src/i18n/zh_TW.ts
+            src/i18n/zu_ZA.ts
         RESOURCE_PREFIX "/i18n"
     )
 else()
