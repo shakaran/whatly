@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.6.7
+Version:        7.8.0
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,15 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Sun Dec 06 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.8.0-1
+- Expand interface translations from 30 to 91 languages.
+- Add non-blocking disconnect banner, draft preservation across watchdog reloads,
+  and 30-day WebEngine cache auto-cleanup.
+- Add built-in screenshot/image annotator, screen-lock-linked DND and Auto-Reply,
+  and per-account accent color and notification sound.
+- Add Command Palette async chat quick-switcher, Linux MPRIS2 D-Bus media
+  controls, dynamic saved-reply placeholders, and deep-link support (#132).
+
 * Tue Dec 01 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.6.7-1
 - Cap default user agent at Chrome 130 so calls work on Qt 6.11 (#97, #128).
 - Collapsed chat strip improvements: draw all notices, fix dismiss cross,

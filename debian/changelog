@@ -1,3 +1,15 @@
+whatly (7.8.0) unstable; urgency=medium
+
+  * Expand interface translations from 30 to 91 languages.
+  * Add non-blocking disconnect banner, draft preservation across watchdog
+    reloads, and 30-day WebEngine cache auto-cleanup.
+  * Add built-in screenshot/image annotator, screen-lock-linked DND and
+    Auto-Reply, and per-account accent color and notification sound.
+  * Add Command Palette async chat quick-switcher, Linux MPRIS2 D-Bus media
+    controls, dynamic saved-reply placeholders, and deep-link support (#132).
+
+ -- Ángel Guzmán Maeso <angel@guzmanmaeso.com>  Sun, 06 Dec 2026 06:20:00 +0100
+
 whatly (7.6.7) unstable; urgency=medium
 
   * Cap default user agent at Chrome 130 so calls work on Qt 6.11 (#97, #128).
