@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Lao (`lo_LA`), Kyrgyz (`ky_KG`), Tajik (`tg_TJ`), Turkmen (`tk_TM`), and Pashto (`ps_AF`) interface translations.** Whatly now ships with 83 interface languages.
 - **Added Bosnian (`bs_BA`), Luxembourgish (`lb_LU`), Scottish Gaelic (`gd_GB`), British English (`en_GB`), Mexican Spanish (`es_MX`), and Canadian French (`fr_CA`) interface translations.** Whatly now ships with 78 interface languages.
 - **Added Igbo (`ig_NG`), Oromo (`om_ET`), Somali (`so_SO`), and Xhosa (`xh_ZA`) interface translations.** Whatly now ships with 72 interface languages.
 - **Added Filipino (`fil_PH`), Burmese (`my_MM`), Khmer (`km_KH`), Kazakh (`kk_KZ`), Uzbek (`uz_UZ`), and Mongolian (`mn_MN`) interface translations.** Whatly now ships with 68 interface languages.
