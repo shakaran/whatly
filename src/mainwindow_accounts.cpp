@@ -956,8 +956,18 @@ void MainWindow::setActiveAccount(int index) {
   if (m_accounts[index].window)
     return; // detached: it lives in its own window, not the main strip/stack
   // The account we are leaving starts its idle clock now.
-  if (m_activeAccount >= 0 && m_activeAccount < m_accounts.size())
+  const QString globalTheme =
+      SettingsManager::instance()
+          .settings()
+          .value(QStringLiteral("windowTheme"), QStringLiteral("light"))
+          .toString();
+  QString prevId;
+  if (m_activeAccount >= 0 && m_activeAccount < m_accounts.size()) {
     m_accounts[m_activeAccount].lastActive = QDateTime::currentDateTime();
+    prevId = m_accounts[m_activeAccount].id;
+  }
+  const QString prevEffective =
+      AccountIdentity::effectiveTheme(prevId, globalTheme);
   m_activeAccount = index;
   m_webEngine = m_accounts[index].view;   // everything current-account flows through this
   m_accounts[index].lastActive = QDateTime::currentDateTime();
@@ -986,6 +996,8 @@ void MainWindow::setActiveAccount(int index) {
   }
   // Re-point the lock overlay and refresh the title to the now-active account.
   setWindowTitle(accountTitle(m_activeAccount));
+  if (AccountIdentity::effectiveTheme(id, globalTheme) != prevEffective)
+    updateWindowTheme();
 }
 
 QString MainWindow::accountTitle(int idx) const {
@@ -2683,6 +2695,17 @@ void MainWindow::execAccountTabMenu(AccountTabBar *bar, const QPoint &pos,
   QAction *clearColor = nullptr;
   if (AccountIdentity::color(accId).isValid())
     clearColor = menu.addAction(tr("Clear accent color"));
+  QMenu *themeMenu = menu.addMenu(tr("Theme"));
+  const QString currentTheme = AccountIdentity::theme(accId);
+  QAction *themeDefault = themeMenu->addAction(tr("Default (follow app)"));
+  themeDefault->setCheckable(true);
+  themeDefault->setChecked(currentTheme.isEmpty());
+  QAction *themeLight = themeMenu->addAction(tr("Light"));
+  themeLight->setCheckable(true);
+  themeLight->setChecked(currentTheme == QLatin1String("light"));
+  QAction *themeDark = themeMenu->addAction(tr("Dark"));
+  themeDark->setCheckable(true);
+  themeDark->setChecked(currentTheme == QLatin1String("dark"));
   QAction *setSound = menu.addAction(tr("Set notification sound…"));
   QAction *clearSound = nullptr;
   if (!AccountIdentity::sound(accId).isEmpty())
@@ -2713,6 +2736,14 @@ void MainWindow::execAccountTabMenu(AccountTabBar *bar, const QPoint &pos,
   } else if (chosen == clearColor) {
     AccountIdentity::setColor(accId, QColor());
     refreshAccountTabs();
+  } else if (chosen == themeDefault || chosen == themeLight ||
+             chosen == themeDark) {
+    const QString nextTheme = (chosen == themeLight)  ? QStringLiteral("light")
+                              : (chosen == themeDark) ? QStringLiteral("dark")
+                                                      : QString();
+    AccountIdentity::setTheme(accId, nextTheme);
+    applyPageTheme(pageOf(m_accounts[index]));
+    updateWindowTheme();
   } else if (chosen == setSound) {
     const QString path = QFileDialog::getOpenFileName(
         bar->window(), tr("Choose notification sound"), QString(),

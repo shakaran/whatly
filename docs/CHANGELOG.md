@@ -1,3 +1,7 @@
+## Unreleased
+
+- **Per-account theme override (#146).** Right-clicking an account tab now includes a `Theme` submenu (`Default (follow app)`, `Light`, `Dark`) that persists per account and updates both the page and window theme when switching accounts.
+
 ## 7.8.0 (2026-12-06)
 
 - **Added Telugu (`te_IN`), Marathi (`mr_IN`), Gujarati (`gu_IN`), Kannada (`kn_IN`), Malayalam (`ml_IN`), Punjabi (`pa_IN`), Sinhala (`si_LK`), and Nepali (`ne_NP`) interface translations.** Whatly now ships with 91 interface languages.

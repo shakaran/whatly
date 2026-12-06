@@ -36,6 +36,7 @@
 #include "quickcompose.h"
 #include "linkeddevicename.h"
 #include "rateapp.h"
+#include "accounttabbar.h"
 #include "theme.h"
 #include "chattheme.h"
 #include "chatwallpaper.h"
@@ -723,19 +724,28 @@ void MainWindow::updateWindowTheme() {
                                            .settings()
                                            .value("widgetStyle", "Fusion")
                                            .toString()));
-  const bool dark = SettingsManager::instance()
-                        .settings()
-                        .value("windowTheme", "light")
-                        .toString() == "dark";
+  const QString globalTheme = SettingsManager::instance()
+                                  .settings()
+                                  .value("windowTheme", "light")
+                                  .toString();
+  const QString activeId =
+      (m_activeAccount >= 0 && m_activeAccount < m_accounts.size())
+          ? m_accounts[m_activeAccount].id
+          : QString();
+  const bool dark =
+      AccountIdentity::effectiveTheme(activeId, globalTheme) == "dark";
   qApp->setPalette(dark ? Theme::getDarkPalette() : Theme::getLightPalette());
-  const QString viewStyle =
-      dark ? QStringLiteral("QWebEngineView{background:rgb(17, 27, 33);}")
-           : QStringLiteral("QWebEngineView{background:#F0F0F0;}");
-  const QColor pageBg = dark ? QColor(17, 27, 33) : QColor(240, 240, 240);
+  auto styleForTheme = [](bool isDark) {
+    return isDark ? QStringLiteral("QWebEngineView{background:rgb(17, 27, 33);}")
+                  : QStringLiteral("QWebEngineView{background:#F0F0F0;}");
+  };
+  auto bgForTheme = [](bool isDark) {
+    return isDark ? QColor(17, 27, 33) : QColor(240, 240, 240);
+  };
 
-  m_webEngine->setStyleSheet(viewStyle);
+  m_webEngine->setStyleSheet(styleForTheme(dark));
   if (m_webEngine->page())
-    m_webEngine->page()->setBackgroundColor(pageBg);
+    m_webEngine->page()->setBackgroundColor(bgForTheme(dark));
 
   // And every other account: in grid view they are all on screen at once, so a
   // theme change that reached only the current one left the rest of the tiles
@@ -743,9 +753,11 @@ void MainWindow::updateWindowTheme() {
   for (const Account &account : m_accounts) {
     if (!account.view || account.view == m_webEngine)
       continue;
-    account.view->setStyleSheet(viewStyle);
+    const bool accDark =
+        AccountIdentity::effectiveTheme(account.id, globalTheme) == "dark";
+    account.view->setStyleSheet(styleForTheme(accDark));
     if (pageOf(account))
-      pageOf(account)->setBackgroundColor(pageBg);
+      pageOf(account)->setBackgroundColor(bgForTheme(accDark));
   }
 
   for (QWidget *w : findChildren<QWidget *>())

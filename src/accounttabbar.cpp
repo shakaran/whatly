@@ -361,6 +361,37 @@ void setSound(const QString &accountId, const QString &path) {
     s.remove(key);
 }
 
+QString theme(const QString &accountId) {
+  const QString val =
+      SettingsManager::instance()
+          .settings()
+          .value(QStringLiteral("accounts/themes/") + keyFor(accountId))
+          .toString()
+          .trimmed()
+          .toLower();
+  if (val == QLatin1String("light") || val == QLatin1String("dark"))
+    return val;
+  return QString();
+}
+
+void setTheme(const QString &accountId, const QString &theme) {
+  QSettings &s = SettingsManager::instance().settings();
+  const QString key = QStringLiteral("accounts/themes/") + keyFor(accountId);
+  const QString norm = theme.trimmed().toLower();
+  if (norm == QLatin1String("light") || norm == QLatin1String("dark"))
+    s.setValue(key, norm);
+  else
+    s.remove(key);
+}
+
+QString effectiveTheme(const QString &accountId, const QString &globalTheme) {
+  const QString own = theme(accountId);
+  if (!own.isEmpty())
+    return own;
+  return globalTheme == QLatin1String("dark") ? QStringLiteral("dark")
+                                              : QStringLiteral("light");
+}
+
 QIcon colorDotIcon(const QColor &color) {
   if (!color.isValid())
     return QIcon();

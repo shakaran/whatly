@@ -5246,6 +5246,19 @@ private slots:
     AccountIdentity::setSound(QStringLiteral("work"), QString());
     QVERIFY(AccountIdentity::sound(QStringLiteral("work")).isEmpty());
 
+    QVERIFY(AccountIdentity::theme(QStringLiteral("work")).isEmpty());
+    QCOMPARE(AccountIdentity::effectiveTheme(QStringLiteral("work"),
+                                             QStringLiteral("dark")),
+             QStringLiteral("dark"));
+    AccountIdentity::setTheme(QStringLiteral("work"), QStringLiteral("light"));
+    QCOMPARE(AccountIdentity::theme(QStringLiteral("work")),
+             QStringLiteral("light"));
+    QCOMPARE(AccountIdentity::effectiveTheme(QStringLiteral("work"),
+                                             QStringLiteral("dark")),
+             QStringLiteral("light"));
+    AccountIdentity::setTheme(QStringLiteral("work"), QStringLiteral("invalid"));
+    QVERIFY(AccountIdentity::theme(QStringLiteral("work")).isEmpty());
+
     QCOMPARE(AccountIdentity::formatNotificationTitle(
                  QStringLiteral("Work"), QStringLiteral("Alice"), true),
              QStringLiteral("[Work] Alice"));

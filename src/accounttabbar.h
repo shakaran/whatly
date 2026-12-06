@@ -115,6 +115,11 @@ void setColor(const QString &accountId, const QColor &color);
 QString sound(const QString &accountId);
 void setSound(const QString &accountId, const QString &path);
 
+// Optional per-account theme override ("light" or "dark"; empty = follow app).
+QString theme(const QString &accountId);
+void setTheme(const QString &accountId, const QString &theme);
+QString effectiveTheme(const QString &accountId, const QString &globalTheme);
+
 QIcon colorDotIcon(const QColor &color);
 QString formatNotificationTitle(const QString &accountName,
                                 const QString &senderTitle, bool multiAccount);

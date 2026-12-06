@@ -129,10 +129,12 @@ void MainWindow::createPageFor(WebView *view, const QString &accountId) {
 
   QWebEnginePage *page = new WebEnginePage(profile, view);
   installPageBridge(page);
-  const bool dark = SettingsManager::instance()
-                        .settings()
-                        .value("windowTheme", "light")
-                        .toString() == "dark";
+  const QString globalTheme = SettingsManager::instance()
+                                  .settings()
+                                  .value("windowTheme", "light")
+                                  .toString();
+  const bool dark =
+      AccountIdentity::effectiveTheme(accountId, globalTheme) == "dark";
   const QColor pageBg = dark ? QColor(17, 27, 33)      // WhatsApp dark bg
                              : QColor(240, 240, 240);  // WhatsApp light bg
   page->setBackgroundColor(pageBg);
@@ -1385,10 +1387,19 @@ void MainWindow::applyPageTheme(QWebEnginePage *page) {
   if (!page)
     return;
 
-  const bool dark = SettingsManager::instance()
-                        .settings()
-                        .value("windowTheme", "light")
-                        .toString() == "dark";
+  const QString globalTheme = SettingsManager::instance()
+                                  .settings()
+                                  .value("windowTheme", "light")
+                                  .toString();
+  QString accId;
+  for (const Account &account : m_accounts) {
+    if (pageOf(account) == page) {
+      accId = account.id;
+      break;
+    }
+  }
+  const bool dark =
+      AccountIdentity::effectiveTheme(accId, globalTheme) == "dark";
 
   // Sequence reverse-engineered from WhatsApp Web's own theme-toggle logic:
   //
