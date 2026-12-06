@@ -452,6 +452,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/hu_HU.ts
             src/i18n/hy_AM.ts
             src/i18n/id_ID.ts
+            src/i18n/ig_NG.ts
             src/i18n/is_IS.ts
             src/i18n/it_IT.ts
             src/i18n/ja_JP.ts
@@ -468,6 +469,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/my_MM.ts
             src/i18n/nb_NO.ts
             src/i18n/nl_NL.ts
+            src/i18n/om_ET.ts
             src/i18n/pl_PL.ts
             src/i18n/pt_BR.ts
             src/i18n/pt_PT.ts
@@ -475,6 +477,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/ru_RU.ts
             src/i18n/sk_SK.ts
             src/i18n/sl_SI.ts
+            src/i18n/so_SO.ts
             src/i18n/sq_AL.ts
             src/i18n/sr_RS.ts
             src/i18n/sv_SE.ts
@@ -486,6 +489,7 @@ if (Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
             src/i18n/ur_PK.ts
             src/i18n/uz_UZ.ts
             src/i18n/vi_VN.ts
+            src/i18n/xh_ZA.ts
             src/i18n/yo_NG.ts
             src/i18n/zh_CN.ts
             src/i18n/zh_TW.ts
