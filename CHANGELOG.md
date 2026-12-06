@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **Added Telugu (`te_IN`), Marathi (`mr_IN`), Gujarati (`gu_IN`), Kannada (`kn_IN`), Malayalam (`ml_IN`), Punjabi (`pa_IN`), Sinhala (`si_LK`), and Nepali (`ne_NP`) interface translations.** Whatly now ships with 91 interface languages.
 - **Added Lao (`lo_LA`), Kyrgyz (`ky_KG`), Tajik (`tg_TJ`), Turkmen (`tk_TM`), and Pashto (`ps_AF`) interface translations.** Whatly now ships with 83 interface languages.
 - **Added Bosnian (`bs_BA`), Luxembourgish (`lb_LU`), Scottish Gaelic (`gd_GB`), British English (`en_GB`), Mexican Spanish (`es_MX`), and Canadian French (`fr_CA`) interface translations.** Whatly now ships with 78 interface languages.
 - **Added Igbo (`ig_NG`), Oromo (`om_ET`), Somali (`so_SO`), and Xhosa (`xh_ZA`) interface translations.** Whatly now ships with 72 interface languages.
