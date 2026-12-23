@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Yuklanmagan hisoblar oxirgi marta bildirgan holatini ko‘rsatadi: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Muvozanatli (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Tez (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Eng aniq, sekin (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Har bir ovozli xabarga tugma qo‘shadi. Audio hech qachon bu kompyuterdan chiqmaydi va suhbatdoshingizga uni tinglaganingiz bildirilmaydi. Faqat model, bir marta, huggingface.co saytidan yuklab olinadi. Matnda xatolar bo‘lishi mumkin.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Bekor qilish</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>O‘chirish</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Yuklab olish</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Yuklab olingan fayl buzilgan. Qayta urinib ko‘ring.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modelni yuklab bo‘lmadi. Qayta urinib ko‘ring.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskda bo‘sh joy yetarli emas.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Bu protsessor yoki Whatly’ning bu versiyasi buni bajara olmaydi.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ovozli xabarlarni shu kompyuterda matnga aylantirish</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ovozli xabarlar matnga</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ovozli xabarni yuklab bo‘lmadi.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ovozli xabarni matnga aylantirib bo‘lmadi.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ovozli xabar %1 daqiqadan uzun.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Nutq aniqlanmadi.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Matnga aylantirish</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Matnga aylantirilmoqda…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Matnga aylantirilmoqda… %1%</translation>
+    </message>
+</context>
 </TS>

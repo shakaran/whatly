@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>حساب‌های بارگذاری‌نشده آخرین وضعیت گزارش‌شده خود را نشان می‌دهند: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>متعادل (190 مگابایت)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>سریع (60 مگابایت)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>دقیق‌ترین، کند (575 مگابایت)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>به هر پیام صوتی یک دکمه اضافه می‌کند. صدا هرگز از این رایانه خارج نمی‌شود و به طرف مقابل اطلاع داده نمی‌شود که آن را شنیده‌اید. فقط مدل، یک بار، از huggingface.co دانلود می‌شود. متن ممکن است اشتباه داشته باشد.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>لغو</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>حذف</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>دانلود</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>مدل</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>فایل دانلودشده آسیب دیده است. دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>مدل دانلود نشد. دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>فضای خالی کافی روی دیسک وجود ندارد.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>این پردازنده یا این نسخهٔ Whatly نمی‌تواند این کار را انجام دهد.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>تبدیل پیام‌های صوتی به متن در این رایانه</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>پیام‌های صوتی به متن</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>دانلود آن ممکن نشد.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>تبدیل آن به متن ممکن نشد.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>طولانی‌تر از %1 دقیقه است.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>هیچ گفتاری تشخیص داده نشد.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>تبدیل به متن</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>در حال تبدیل به متن…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>در حال تبدیل به متن… %1%</translation>
+    </message>
+</context>
 </TS>

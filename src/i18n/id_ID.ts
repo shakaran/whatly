@@ -5248,4 +5248,97 @@ Apakah Anda ingin memuat ulang halaman?</translation>
         <translation>Akun yang tidak dimuat menampilkan laporan terakhirnya: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Seimbang (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Cepat (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Paling akurat, lambat (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Menambahkan tombol pada setiap pesan suara. Audio tidak pernah keluar dari komputer ini, dan orang lain tidak diberi tahu bahwa Anda telah mendengarkannya. Hanya model yang diunduh, satu kali, dari huggingface.co. Teksnya mungkin mengandung kesalahan.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Batal</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Hapus</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Unduh</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Berkas yang diunduh rusak. Coba lagi.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Model tidak dapat diunduh. Coba lagi.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Ruang kosong di disk tidak cukup.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Prosesor ini atau build Whatly ini tidak dapat melakukannya.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkripsikan pesan suara di komputer ini</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Pesan suara ke teks</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Pesan suara tidak dapat diunduh.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Pesan suara tidak dapat ditranskripsikan.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Durasinya lebih dari %1 menit.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Tidak ada ucapan yang dikenali.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkripsikan</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Mentranskripsikan…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Mentranskripsikan… %1%</translation>
+    </message>
+</context>
 </TS>

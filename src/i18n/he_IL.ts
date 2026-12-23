@@ -5226,4 +5226,97 @@ Do you want to reload the page ?</source>
         <translation>חשבונות שלא נטענו מציגים את הנתון האחרון שדיווחו: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>מאוזן (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>מהיר (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>המדויק ביותר, איטי (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>מוסיף כפתור לכל הודעה קולית. השמע לעולם אינו יוצא מהמחשב הזה, והצד השני אינו מקבל הודעה על כך שהאזנת לו. רק המודל יורד, פעם אחת, מ-huggingface.co. הטקסט עלול להכיל טעויות.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ביטול</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>מחיקה</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>הורדה</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>מודל</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>הקובץ שהורד פגום. יש לנסות שוב.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>לא ניתן להוריד את המודל. יש לנסות שוב.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>אין מספיק מקום פנוי בדיסק.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>המעבד הזה או הבנייה הזו של Whatly אינם תומכים בכך.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>תמלול הודעות קוליות במחשב הזה</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>הודעות קוליות לטקסט</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>לא ניתן להוריד אותה.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>לא ניתן לתמלל אותה.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>היא ארוכה מ-%1 דקות.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>לא זוהה דיבור.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>תמלול</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>מתבצע תמלול…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>מתבצע תמלול… %1%</translation>
+    </message>
+</context>
 </TS>

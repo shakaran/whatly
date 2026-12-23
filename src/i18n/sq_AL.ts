@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Llogaritë e pangarkuara tregojnë atë që raportuan për herë të fundit: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>I balancuar (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>I shpejtë (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Më i sakti, i ngadaltë (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Shton një buton te çdo mesazh zanor. Audioja nuk del kurrë nga ky kompjuter dhe personi tjetër nuk njoftohet që e keni dëgjuar. Shkarkohet vetëm modeli, një herë, nga huggingface.co. Teksti mund të përmbajë gabime.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Anulo</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Fshi</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Shkarko</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modeli</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Skedari i shkarkuar është i dëmtuar. Provoni përsëri.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modeli nuk mund të shkarkohej. Provoni përsëri.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Nuk ka hapësirë të lirë të mjaftueshme në disk.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ky procesor ose ky version i Whatly nuk e bën dot këtë.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkripto mesazhet zanore në këtë kompjuter</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Mesazhet zanore në tekst</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Mesazhi zanor nuk mund të shkarkohej.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Mesazhi zanor nuk mund të transkriptohej.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Mesazhi zanor është më i gjatë se %1 minuta.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Nuk u njoh asnjë e folur.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkripto</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Duke transkriptuar…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Duke transkriptuar… %1%</translation>
+    </message>
+</context>
 </TS>

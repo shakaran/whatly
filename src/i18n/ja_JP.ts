@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>読み込まれていないアカウントは最後に報告された内容を表示しています: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>バランス重視 (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>高速 (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>最高精度、低速 (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>各ボイスメッセージにボタンを追加します。音声がこのコンピューターの外に出ることはなく、再生したことが相手に通知されることもありません。ダウンロードされるのはモデルだけで、huggingface.co から一度だけ取得します。テキストには誤りが含まれる場合があります。</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>削除</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ダウンロード</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>モデル</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ダウンロードしたファイルが破損しています。もう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>モデルをダウンロードできませんでした。もう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ディスクの空き容量が不足しています。</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>このプロセッサ、またはこの Whatly のビルドでは利用できません。</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ボイスメッセージをこのコンピューターで文字起こしする</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ボイスメッセージの文字起こし</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ダウンロードできませんでした。</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>文字起こしできませんでした。</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>%1 分を超えています。</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>音声を認識できませんでした。</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>文字起こし</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>文字起こし中…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>文字起こし中… %1%</translation>
+    </message>
+</context>
 </TS>

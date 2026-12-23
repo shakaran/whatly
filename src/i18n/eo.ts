@@ -5256,4 +5256,97 @@ Do you want to reload the page ?</source>
         <translation>Neŝargitaj kontoj montras tion, kion ili laste raportis: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Ekvilibra (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Rapida (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Plej preciza, malrapida (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Aldonas butonon al ĉiu voĉmesaĝo. La sono neniam forlasas ĉi tiun komputilon, kaj la alia persono ne estas informita, ke vi aŭskultis ĝin. Nur la modelo estas elŝutata, unufoje, de huggingface.co. La teksto povas enhavi erarojn.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Nuligi</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Forigi</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Elŝuti</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modelo</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>La elŝutita dosiero estas difektita. Provu denove.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>La modelo ne povis esti elŝutita. Provu denove.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Ne estas sufiĉe da libera spaco sur la disko.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ĉi tiu procesoro aŭ ĉi tiu versio de Whatly ne povas fari tion.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transskribi voĉmesaĝojn en ĉi tiu komputilo</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Voĉmesaĝoj al teksto</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ĝi ne povis esti elŝutita.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ĝi ne povis esti transskribita.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ĝi estas pli longa ol %1 minutoj.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Neniu parolo estis rekonita.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transskribi</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Transskribado…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Transskribado… %1%</translation>
+    </message>
+</context>
 </TS>

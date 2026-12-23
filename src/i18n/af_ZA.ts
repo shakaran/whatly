@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Rekeninge wat nie gelaai is nie, wys wat hulle laas gerapporteer het: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Gebalanseerd (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Vinnig (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Akkuraatste, stadig (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Voeg &apos;n knoppie by elke stemboodskap. Die klank verlaat nooit hierdie rekenaar nie, en die ander persoon word nie laat weet dat jy daarna geluister het nie. Net die model word afgelaai, een keer, van huggingface.co af. Die teks kan foute bevat.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Kanselleer</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Skrap</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Laai af</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Die afgelaaide lêer is beskadig. Probeer weer.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Die model kon nie afgelaai word nie. Probeer weer.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Daar is nie genoeg vrye spasie op die skyf nie.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Hierdie verwerker of hierdie weergawe van Whatly kan dit nie doen nie.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkribeer stemboodskappe op hierdie rekenaar</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Stemboodskappe na teks</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Dit kon nie afgelaai word nie.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Dit kon nie getranskribeer word nie.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Dit is langer as %1 minute.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Geen spraak is herken nie.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribeer</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Transkribeer tans…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Transkribeer tans… %1%</translation>
+    </message>
+</context>
 </TS>

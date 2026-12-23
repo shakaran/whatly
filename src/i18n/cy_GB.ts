@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Mae cyfrifon sydd heb eu llwytho yn dangos yr hyn a adroddwyd ganddynt ddiwethaf: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Cytbwys (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Cyflym (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Mwyaf cywir, araf (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Mae&apos;n ychwanegu botwm at bob neges lais. Nid yw&apos;r sain byth yn gadael y cyfrifiadur hwn, ac ni ddywedir wrth y person arall eich bod wedi gwrando arni. Dim ond y model sy&apos;n cael ei lawrlwytho, unwaith, o huggingface.co. Gall y testun gynnwys camgymeriadau.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Diddymu</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Dileu</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Lawrlwytho</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Mae&apos;r ffeil a lawrlwythwyd wedi&apos;i difrodi. Ceisiwch eto.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Ni ellid lawrlwytho&apos;r model. Ceisiwch eto.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Nid oes digon o le rhydd ar y ddisg.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ni all y prosesydd hwn neu&apos;r adeiladiad hwn o Whatly wneud hyn.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Trawsgrifio negeseuon llais ar y cyfrifiadur hwn</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Negeseuon llais i destun</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ni ellid ei lawrlwytho.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ni ellid ei thrawsgrifio.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Mae&apos;n hirach na %1 munud.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ni chafodd unrhyw leferydd ei adnabod.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Trawsgrifio</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Wrthi&apos;n trawsgrifio…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Wrthi&apos;n trawsgrifio… %1%</translation>
+    </message>
+</context>
 </TS>

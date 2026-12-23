@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ບັນຊີທີ່ບໍ່ໄດ້ໂຫຼດຈະສະແດງຂໍ້ມູນທີ່ລາຍງານຫຼ້າສຸດ: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>ສົມດຸນ (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>ໄວ (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ແມ່ນຍຳທີ່ສຸດ, ຊ້າ (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ເພີ່ມປຸ່ມໃສ່ແຕ່ລະຂໍ້ຄວາມສຽງ. ສຽງຈະບໍ່ອອກຈາກຄອມພິວເຕີເຄື່ອງນີ້ເລີຍ ແລະ ອີກຝ່າຍຈະບໍ່ໄດ້ຮັບແຈ້ງວ່າທ່ານໄດ້ຟັງແລ້ວ. ມີພຽງໂມເດລເທົ່ານັ້ນທີ່ຖືກດາວໂຫຼດ, ຄັ້ງດຽວ, ຈາກ huggingface.co. ຂໍ້ຄວາມທີ່ໄດ້ອາດມີຂໍ້ຜິດພາດ.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ຍົກເລີກ</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ລຶບ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ດາວໂຫຼດ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ໂມເດລ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ໄຟລ໌ທີ່ດາວໂຫຼດມາເສຍຫາຍ. ກະລຸນາລອງໃໝ່.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ບໍ່ສາມາດດາວໂຫຼດໂມເດລໄດ້. ກະລຸນາລອງໃໝ່.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ພື້ນທີ່ຫວ່າງໃນດິສກ໌ບໍ່ພຽງພໍ.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ໂປຣເຊສເຊີນີ້ ຫຼື Whatly ລຸ້ນນີ້ບໍ່ສາມາດເຮັດໄດ້.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ຖອດຂໍ້ຄວາມສຽງເປັນຕົວໜັງສືໃນຄອມພິວເຕີເຄື່ອງນີ້</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ຂໍ້ຄວາມສຽງເປັນຕົວໜັງສື</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ບໍ່ສາມາດດາວໂຫຼດຂໍ້ຄວາມສຽງໄດ້.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ບໍ່ສາມາດຖອດຂໍ້ຄວາມສຽງໄດ້.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ຂໍ້ຄວາມສຽງຍາວກວ່າ %1 ນາທີ.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>ບໍ່ພົບສຽງເວົ້າ.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ຖອດເປັນຕົວໜັງສື</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>ກຳລັງຖອດເປັນຕົວໜັງສື…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>ກຳລັງຖອດເປັນຕົວໜັງສື… %1%</translation>
+    </message>
+</context>
 </TS>

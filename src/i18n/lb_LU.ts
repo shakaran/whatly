@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Net geluede Konte weisen dat, wat se fir d&apos;lescht gemellt hunn: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Ausgeglach (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Séier (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Am genausten, lues (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Setzt bei all Sproochnoriicht e Knäppchen derbäi. Den Audio verléisst dëse Computer ni, an déi aner Persoun kritt net matgedeelt, datt Dir en ugelauschtert hutt. Nëmmen de Modell gëtt erofgelueden, eng eenzeg Kéier, vun huggingface.co. Den Text ka Feeler enthalen.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Ofbriechen</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Läschen</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Eroflueden</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modell</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Den erofgeluedene Fichier ass beschiedegt. Probéiert nach eng Kéier.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>De Modell konnt net erofgeluede ginn. Probéiert nach eng Kéier.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Et ass net genuch fräi Plaz op der Disk.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Dëse Prozessor oder dës Versioun vu Whatly kann dat net.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Sproochnoriichten op dësem Computer transkribéieren</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Sproochnoriichten an Text</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Si konnt net erofgeluede ginn.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Si konnt net transkribéiert ginn.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Si ass méi laang wéi %1 Minutten.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Et gouf keng Sprooch erkannt.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribéieren</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Gëtt transkribéiert…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Gëtt transkribéiert… %1%</translation>
+    </message>
+</context>
 </TS>

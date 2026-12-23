@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ਲੋਡ ਨਾ ਕੀਤੇ ਖਾਤੇ ਉਹ ਦਿਖਾਉਂਦੇ ਹਨ ਜੋ ਉਹਨਾਂ ਨੇ ਆਖਰੀ ਵਾਰ ਦੱਸਿਆ ਸੀ: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>ਸੰਤੁਲਿਤ (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>ਤੇਜ਼ (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ਸਭ ਤੋਂ ਸਹੀ, ਹੌਲੀ (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ਹਰ ਵੌਇਸ ਸੁਨੇਹੇ ਵਿੱਚ ਇੱਕ ਬਟਨ ਜੋੜਦਾ ਹੈ। ਆਡੀਓ ਕਦੇ ਵੀ ਇਸ ਕੰਪਿਊਟਰ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦੀ, ਅਤੇ ਦੂਜੇ ਵਿਅਕਤੀ ਨੂੰ ਨਹੀਂ ਦੱਸਿਆ ਜਾਂਦਾ ਕਿ ਤੁਸੀਂ ਇਸਨੂੰ ਸੁਣ ਲਿਆ ਹੈ। ਸਿਰਫ਼ ਮਾਡਲ ਹੀ huggingface.co ਤੋਂ ਇੱਕ ਵਾਰ ਡਾਊਨਲੋਡ ਹੁੰਦਾ ਹੈ। ਲਿਖਤ ਵਿੱਚ ਗਲਤੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ਰੱਦ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ਮਿਟਾਓ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ਡਾਊਨਲੋਡ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ਮਾਡਲ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ਡਾਊਨਲੋਡ ਕੀਤੀ ਫਾਈਲ ਖਰਾਬ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ਮਾਡਲ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ਡਿਸਕ &apos;ਤੇ ਕਾਫ਼ੀ ਖਾਲੀ ਥਾਂ ਨਹੀਂ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ਇਹ ਪ੍ਰੋਸੈਸਰ ਜਾਂ Whatly ਦਾ ਇਹ ਸੰਸਕਰਣ ਇਹ ਨਹੀਂ ਕਰ ਸਕਦਾ।</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ਇਸ ਕੰਪਿਊਟਰ &apos;ਤੇ ਵੌਇਸ ਸੁਨੇਹਿਆਂ ਨੂੰ ਲਿਖਤ ਵਿੱਚ ਬਦਲੋ</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ਵੌਇਸ ਸੁਨੇਹੇ ਲਿਖਤ ਵਿੱਚ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ਵੌਇਸ ਸੁਨੇਹਾ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ।</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ਵੌਇਸ ਸੁਨੇਹਾ ਲਿਖਤ ਵਿੱਚ ਨਹੀਂ ਬਦਲਿਆ ਜਾ ਸਕਿਆ।</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ਵੌਇਸ ਸੁਨੇਹਾ %1 ਮਿੰਟਾਂ ਤੋਂ ਲੰਬਾ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>ਕੋਈ ਬੋਲੀ ਪਛਾਣੀ ਨਹੀਂ ਗਈ।</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ਲਿਖਤ ਵਿੱਚ ਬਦਲੋ</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>ਲਿਖਤ ਵਿੱਚ ਬਦਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>ਲਿਖਤ ਵਿੱਚ ਬਦਲਿਆ ਜਾ ਰਿਹਾ ਹੈ… %1%</translation>
+    </message>
+</context>
 </TS>

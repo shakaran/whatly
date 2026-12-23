@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>로드되지 않은 계정은 마지막으로 보고된 내용을 표시합니다: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>균형 (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>빠름 (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>가장 정확함, 느림 (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>각 음성 메시지에 버튼을 추가합니다. 오디오는 이 컴퓨터를 절대 벗어나지 않으며, 메시지를 들었다는 사실이 상대방에게 알려지지 않습니다. 모델만 huggingface.co에서 한 번 다운로드합니다. 텍스트에 오류가 있을 수 있습니다.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>삭제</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>다운로드</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>모델</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>다운로드한 파일이 손상되었습니다. 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>모델을 다운로드할 수 없습니다. 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>디스크에 여유 공간이 부족합니다.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>이 프로세서 또는 이 Whatly 빌드에서는 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>이 컴퓨터에서 음성 메시지를 텍스트로 변환</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>음성 메시지 텍스트 변환</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>다운로드할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>텍스트로 변환할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>길이가 %1분을 초과합니다.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>인식된 음성이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>텍스트로 변환</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>텍스트로 변환 중…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>텍스트로 변환 중… %1%</translation>
+    </message>
+</context>
 </TS>

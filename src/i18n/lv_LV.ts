@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Neielādētie konti rāda pēdējos paziņotos datus: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Līdzsvarots (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Ātrs (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Visprecīzākais, lēns (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Pievieno pogu katrai balss ziņai. Audio nekad nepamet šo datoru, un otrai personai netiek paziņots, ka to noklausījāties. Tiek lejupielādēts tikai modelis, vienu reizi, no huggingface.co. Tekstā var būt kļūdas.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Atcelt</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Dzēst</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Lejupielādēt</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modelis</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Lejupielādētais fails ir bojāts. Mēģiniet vēlreiz.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modeli neizdevās lejupielādēt. Mēģiniet vēlreiz.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskā nepietiek brīvas vietas.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Šis procesors vai šī Whatly versija to nevar izdarīt.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkribēt balss ziņas šajā datorā</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Balss ziņas tekstā</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Balss ziņu neizdevās lejupielādēt.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Balss ziņu neizdevās transkribēt.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Balss ziņa ir garāka par %1 min.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Runa netika atpazīta.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribēt</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Notiek transkribēšana…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Notiek transkribēšana… %1%</translation>
+    </message>
+</context>
 </TS>

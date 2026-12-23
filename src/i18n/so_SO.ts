@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Koontooyinka aan la soo rarin waxay muujinayaan wixii ay ugu dambayn soo sheegeen: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Dheellitiran (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Degdeg ah (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Ugu saxsan, gaabis ah (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Wuxuu badhan ku daraa farriin kasta oo cod ah. Codku weligiis kama baxo kombiyuutarkan, qofka kalena looma sheego inaad dhageysatay. Nooca (model) oo keliya ayaa la soo dejiyaa, hal mar, laga soo dejiyo huggingface.co. Qoraalku khaladaad wuu yeelan karaa.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Jooji</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Tirtir</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Soo deji</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Nooca (Model)</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Faylka la soo dejiyay wuu xumaaday. Isku day mar kale.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Nooca (model) lama soo dejin karin. Isku day mar kale.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskiga kuma filna meel banaan.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Processor-kan ama nuqulkan Whatly ma qaban karo tan.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Farriimaha codka qoraal ugu beddel kombiyuutarkan</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Farriimaha codka oo qoraal ah</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Farriinta codka lama soo dejin karin.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Farriinta codka qoraal looma beddeli karin.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Farriinta codku way ka dheer tahay %1 daqiiqo.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Wax hadal ah lama aqoonsan.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Qoraal u beddel</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Qoraal ayaa loo beddelayaa…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Qoraal ayaa loo beddelayaa… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ဖွင့်မထားသော အကောင့်များသည် နောက်ဆုံးတင်ပြခဲ့သည်ကို ပြသည်- %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>မျှတသော (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>မြန်ဆန်သော (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>အတိကျဆုံး၊ နှေးသော (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>အသံမက်ဆေ့ချ်တိုင်းတွင် ခလုတ်တစ်ခု ထည့်ပေးသည်။ အသံသည် ဤကွန်ပျူတာမှ ဘယ်တော့မှ ထွက်မသွားပါ၊ သင်နားထောင်ပြီးကြောင်းကိုလည်း တစ်ဖက်လူအား အသိမပေးပါ။ မော်ဒယ်ကိုသာ huggingface.co မှ တစ်ကြိမ်တည်း ဒေါင်းလုဒ်လုပ်ပါသည်။ စာသားတွင် အမှားများ ပါနိုင်သည်။</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ပယ်ဖျက်ရန်</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ဖျက်ရန်</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ဒေါင်းလုဒ်</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>မော်ဒယ်</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ဒေါင်းလုဒ်လုပ်ထားသော ဖိုင် ပျက်စီးနေသည်။ ထပ်မံကြိုးစားပါ။</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ဒစ်ခ်တွင် နေရာလွတ် မလုံလောက်ပါ။</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ဤပရိုဆက်ဆာ သို့မဟုတ် ဤ Whatly ဗားရှင်းဖြင့် မလုပ်ဆောင်နိုင်ပါ။</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>အသံမက်ဆေ့ချ်များကို ဤကွန်ပျူတာတွင် စာသားပြောင်းရန်</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>အသံမက်ဆေ့ချ်မှ စာသားသို့</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>အသံမက်ဆေ့ချ်ကို ဒေါင်းလုဒ်လုပ်၍ မရပါ။</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>အသံမက်ဆေ့ချ်ကို စာသားပြောင်း၍ မရပါ။</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>အသံမက်ဆေ့ချ်သည် %1 မိနစ်ထက် ပိုရှည်သည်။</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>စကားပြောသံကို မသိရှိနိုင်ပါ။</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>စာသားပြောင်းရန်</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>စာသားပြောင်းနေသည်…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>စာသားပြောင်းနေသည်… %1%</translation>
+    </message>
+</context>
 </TS>

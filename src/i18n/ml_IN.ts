@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ലോഡ് ചെയ്യാത്ത അക്കൗണ്ടുകൾ അവസാനം റിപ്പോർട്ട് ചെയ്ത വിവരം കാണിക്കുന്നു: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>സന്തുലിതം (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>വേഗമേറിയത് (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ഏറ്റവും കൃത്യം, വേഗം കുറവ് (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ഓരോ ശബ്ദ സന്ദേശത്തിലും ഒരു ബട്ടൺ ചേർക്കുന്നു. ഓഡിയോ ഒരിക്കലും ഈ കമ്പ്യൂട്ടറിന് പുറത്തുപോകില്ല, നിങ്ങൾ അത് കേട്ടതായി മറ്റേയാളെ അറിയിക്കുകയുമില്ല. മോഡൽ മാത്രമാണ് huggingface.co-ൽ നിന്ന് ഒരു തവണ ഡൗൺലോഡ് ചെയ്യുന്നത്. ടെക്സ്റ്റിൽ തെറ്റുകൾ ഉണ്ടാകാം.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>റദ്ദാക്കുക</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ഇല്ലാതാക്കുക</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ഡൗൺലോഡ് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>മോഡൽ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ഡൗൺലോഡ് ചെയ്ത ഫയൽ കേടായതാണ്. വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>മോഡൽ ഡൗൺലോഡ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ഡിസ്കിൽ ആവശ്യത്തിന് ഒഴിവുള്ള ഇടമില്ല.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ഈ പ്രോസസറിനോ Whatly-യുടെ ഈ ബിൽഡിനോ ഇത് ചെയ്യാനാകില്ല.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ഈ കമ്പ്യൂട്ടറിൽ ശബ്ദ സന്ദേശങ്ങൾ ടെക്സ്റ്റാക്കുക</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ശബ്ദ സന്ദേശങ്ങൾ ടെക്സ്റ്റിലേക്ക്</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ശബ്ദ സന്ദേശം ഡൗൺലോഡ് ചെയ്യാനായില്ല.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ശബ്ദ സന്ദേശം ടെക്സ്റ്റാക്കാനായില്ല.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ശബ്ദ സന്ദേശത്തിന് %1 മിനിറ്റിലധികം ദൈർഘ്യമുണ്ട്.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>സംസാരമൊന്നും തിരിച്ചറിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ടെക്സ്റ്റാക്കുക</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>ടെക്സ്റ്റാക്കുന്നു…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>ടെക്സ്റ്റാക്കുന്നു… %1%</translation>
+    </message>
+</context>
 </TS>

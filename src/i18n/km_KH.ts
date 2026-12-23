@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>គណនីដែលមិនបានផ្ទុកបង្ហាញអ្វីដែលវាបានរាយការណ៍ចុងក្រោយ៖ %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>មានតុល្យភាព (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>លឿន (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ត្រឹមត្រូវបំផុត យឺត (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>បន្ថែមប៊ូតុងមួយទៅសារជាសំឡេងនីមួយៗ។ សំឡេងមិនដែលចេញពីកុំព្យូទ័រនេះទេ ហើយភាគីម្ខាងទៀតមិនត្រូវបានជូនដំណឹងថាអ្នកបានស្តាប់វាឡើយ។ មានតែម៉ូដែលប៉ុណ្ណោះដែលត្រូវបានទាញយកពី huggingface.co ម្តងគត់។ អត្ថបទអាចមានកំហុស។</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>បោះបង់</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>លុប</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ទាញយក</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ម៉ូដែល</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ឯកសារដែលបានទាញយកខូចហើយ។ សូមព្យាយាមម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>មិនអាចទាញយកម៉ូដែលបានទេ។ សូមព្យាយាមម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>មិនមានទំហំទំនេរគ្រប់គ្រាន់នៅលើថាសទេ។</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>អង្គដំណើរការនេះ ឬកំណែបង្កើតនៃ Whatly នេះមិនអាចធ្វើវាបានទេ។</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>បំប្លែងសារជាសំឡេងទៅជាអត្ថបទនៅលើកុំព្យូទ័រនេះ</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>សារជាសំឡេងទៅជាអត្ថបទ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>មិនអាចទាញយកវាបានទេ។</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>មិនអាចបំប្លែងវាទៅជាអត្ថបទបានទេ។</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>វាវែងជាង %1 នាទី។</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>រកមិនឃើញសំឡេងនិយាយទេ។</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>បំប្លែងទៅជាអត្ថបទ</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>កំពុងបំប្លែងទៅជាអត្ថបទ…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>កំពុងបំប្លែងទៅជាអត្ថបទ… %1%</translation>
+    </message>
+</context>
 </TS>

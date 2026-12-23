@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Računi, ki niso naloženi, prikazujejo zadnje sporočeno stanje: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Uravnoteženo (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Hitro (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Najnatančneje, počasno (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Vsakemu glasovnemu sporočilu doda gumb. Zvok nikoli ne zapusti tega računalnika, druga oseba pa ni obveščena, da ste ga poslušali. Prenese se samo model, enkrat, s strani huggingface.co. Besedilo lahko vsebuje napake.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Prekliči</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Izbriši</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Prenesi</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Prenesena datoteka je poškodovana. Poskusite znova.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modela ni bilo mogoče prenesti. Poskusite znova.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Na disku ni dovolj prostora.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ta procesor ali ta različica programa Whatly tega ne zmore.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Prepisuj glasovna sporočila na tem računalniku</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Glasovna sporočila v besedilo</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Glasovnega sporočila ni bilo mogoče prenesti.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Glasovnega sporočila ni bilo mogoče prepisati.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Glasovno sporočilo je daljše od %1 min.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Govor ni bil prepoznan.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Prepiši</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Prepisovanje…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Prepisovanje… %1 %</translation>
+    </message>
+</context>
 </TS>

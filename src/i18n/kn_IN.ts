@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ಲೋಡ್ ಆಗದ ಖಾತೆಗಳು ಕೊನೆಯದಾಗಿ ವರದಿ ಮಾಡಿದ್ದನ್ನು ತೋರಿಸುತ್ತವೆ: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>ಸಮತೋಲಿತ (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>ವೇಗ (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ಅತ್ಯಂತ ನಿಖರ, ನಿಧಾನ (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ಪ್ರತಿ ಧ್ವನಿ ಸಂದೇಶಕ್ಕೆ ಒಂದು ಬಟನ್ ಸೇರಿಸುತ್ತದೆ. ಆಡಿಯೋ ಎಂದಿಗೂ ಈ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಹೊರಹೋಗುವುದಿಲ್ಲ, ಮತ್ತು ನೀವು ಅದನ್ನು ಕೇಳಿದ್ದೀರಿ ಎಂದು ಇನ್ನೊಬ್ಬ ವ್ಯಕ್ತಿಗೆ ತಿಳಿಸಲಾಗುವುದಿಲ್ಲ. ಮಾದರಿಯನ್ನು ಮಾತ್ರ huggingface.co ನಿಂದ ಒಮ್ಮೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ. ಪಠ್ಯದಲ್ಲಿ ತಪ್ಪುಗಳಿರಬಹುದು.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ರದ್ದುಮಾಡಿ</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ಅಳಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ಮಾದರಿ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಫೈಲ್ ಹಾನಿಗೊಂಡಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ಡಿಸ್ಕ್‌ನಲ್ಲಿ ಸಾಕಷ್ಟು ಖಾಲಿ ಸ್ಥಳವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ಈ ಪ್ರೊಸೆಸರ್ ಅಥವಾ Whatly ನ ಈ ನಿರ್ಮಾಣಕ್ಕೆ ಇದನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ಧ್ವನಿ ಸಂದೇಶಗಳನ್ನು ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ಧ್ವನಿ ಸಂದೇಶಗಳಿಂದ ಪಠ್ಯ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ಅದನ್ನು ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ಅದು %1 ನಿಮಿಷಗಳಿಗಿಂತ ಉದ್ದವಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>ಯಾವುದೇ ಮಾತು ಗುರುತಿಸಲಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>Незавантажені облікові записи показують останні передані дані: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Збалансована (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Швидка (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Найточніша, повільна (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Додає кнопку до кожного голосового повідомлення. Аудіо ніколи не залишає цей комп&apos;ютер, а співрозмовник не дізнається, що ви його прослухали. Завантажується лише модель, один раз, із huggingface.co. Текст може містити помилки.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Скасувати</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Видалити</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Завантажити</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модель</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Завантажений файл пошкоджено. Спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Не вдалося завантажити модель. Спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>На диску недостатньо вільного місця.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Цей процесор або ця збірка Whatly цього не підтримує.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Розшифровувати голосові повідомлення на цьому комп&apos;ютері</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Голосові повідомлення в текст</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Не вдалося завантажити голосове повідомлення.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Не вдалося розшифрувати голосове повідомлення.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Голосове повідомлення довше за %1 хв.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Мовлення не розпізнано.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Розшифрувати</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Розшифрування…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Розшифрування… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Незаредените акаунти показват последно отчетеното от тях: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Балансиран (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Бърз (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Най-точен, бавен (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Добавя бутон към всяко гласово съобщение. Звукът никога не напуска този компютър, а другият човек не се уведомява, че сте го чули. Изтегля се само моделът, еднократно, от huggingface.co. Текстът може да съдържа грешки.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Отказ</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Изтрий</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Изтегли</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модел</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Изтегленият файл е повреден. Опитайте отново.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Моделът не можа да бъде изтеглен. Опитайте отново.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Няма достатъчно свободно място на диска.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Този процесор или тази компилация на Whatly не може да го направи.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Преобразуване на гласовите съобщения в текст на този компютър</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Гласови съобщения в текст</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Не можа да бъде изтеглено.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Не можа да бъде преобразувано в текст.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>По-дълго е от %1 минути.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Не беше разпозната реч.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Преобразувай в текст</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Преобразуване в текст…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Преобразуване в текст… %1%</translation>
+    </message>
+</context>
 </TS>

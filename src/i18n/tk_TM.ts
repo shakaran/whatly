@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Ýüklenmedik hasaplar iň soňky habar beren maglumatlaryny görkezýär: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Deňagramly (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Çalt (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Iň takyk, haýal (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Her ses hatyna düwme goşýar. Ses bu kompýuterden hiç haçan çykmaýar we beýleki adama ony diňländigiňiz habar berilmeýär. Diňe model, bir gezek, huggingface.co saýtyndan göçürilip alynýar. Tekstde ýalňyşlyklar bolup biler.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Ýatyr</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Poz</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Göçürip al</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Göçürilip alnan faýl zaýalanan. Gaýtadan synanyşyň.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modeli göçürip alyp bolmady. Gaýtadan synanyşyň.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskde ýeterlik boş ýer ýok.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Bu prosessor ýa-da Whatly programmasynyň bu wersiýasy muny edip bilmeýär.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ses hatlaryny bu kompýuterde tekste öwür</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ses hatlary tekste</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ses hatyny göçürip alyp bolmady.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ses hatyny tekste öwrüp bolmady.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ses haty %1 minutdan uzyn.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Hiç hili gepleýiş tanalmady.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Tekste öwür</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Tekste öwrülýär…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Tekste öwrülýär… %1%</translation>
+    </message>
+</context>
 </TS>

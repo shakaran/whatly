@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Ii-akhawunti ezingalayishwanga zibonisa oko zikuxele okokugqibela: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Elungeleleneyo (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Ekhawulezayo (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Echane kakhulu, ecothayo (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Yongeza iqhosha kumyalezo ngamnye welizwi. Isandi asiphumi naphakade kule khompyutha, kwaye omnye umntu akaxelelwa ukuba usimamele. Yimodeli kuphela ekhutshelwayo, kube kanye, kwi-huggingface.co. Umbhalo unokuba neempazamo.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Rhoxisa</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Cima</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Khuphela</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Imodeli</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Ifayile ekhutshelweyo yonakele. Zama kwakhona.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Imodeli ayikwazanga ukukhutshelwa. Zama kwakhona.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Akukho ndawo yaneleyo kwidiski.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Le prosesa okanye olu guqulelo lwe-Whatly alukwazi ukuyenza loo nto.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Guqulela imiyalezo yelizwi ibe ngumbhalo kule khompyutha</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Imiyalezo yelizwi ibe ngumbhalo</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Umyalezo welizwi awukwazanga ukukhutshelwa.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Umyalezo welizwi awukwazanga ukuguqulelwa ube ngumbhalo.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Umyalezo welizwi mde kunemizuzu eyi-%1.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Akukho ntetho iqatshelweyo.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Guqulela kumbhalo</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Iguqulela kumbhalo…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Iguqulela kumbhalo… %1%</translation>
+    </message>
+</context>
 </TS>

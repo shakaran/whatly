@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Akaụntụ ndị a na-ebubataghị na-egosi ihe ha kọrọ ikpeazụ: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Nke kwụ n&apos;etiti (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Nke na-eme ngwa ngwa (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Nke kacha zie ezie, na-adị nwayọ (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Ọ na-etinye bọtịnụ na ozi olu ọ bụla. Ụda ahụ anaghị apụ na kọmputa a ma ọlị, a naghịkwa agwa onye nke ọzọ na ị gere ya. Ọ bụ naanị ụdị ahụ ka a na-ebudata, otu ugboro, site na huggingface.co. Ederede ahụ nwere ike ịnwe mmejọ.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Kagbuo</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Hichapụ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Budata</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Ụdị</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Faịlụ ebudatara mebiri emebi. Nwaa ọzọ.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Enweghị ike ibudata ụdị ahụ. Nwaa ọzọ.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Oghere fọdụrụ na diski ezughị.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ihe nhazi a ma ọ bụ ụdị nrụnye Whatly a enweghị ike ime ya.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Gbanwee ozi olu ka ọ bụrụ ederede na kọmputa a</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ozi olu gaa na ederede</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Enweghị ike ibudata ya.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Enweghị ike ịgbanwe ya ka ọ bụrụ ederede.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ọ karịrị nkeji %1.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ọ dịghị okwu a matara.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Gbanwee ka ọ bụrụ ederede</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Na-agbanwe ka ọ bụrụ ederede…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Na-agbanwe ka ọ bụrụ ederede… %1%</translation>
+    </message>
+</context>
 </TS>

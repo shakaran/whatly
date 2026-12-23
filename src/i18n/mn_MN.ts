@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Ачаалаагүй бүртгэлүүд хамгийн сүүлд мэдээлсэн байдлаа харуулна: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Тэнцвэртэй (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Хурдан (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Хамгийн нарийвчлалтай, удаан (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Дуут зурвас бүрд товч нэмнэ. Аудио энэ компьютерээс хэзээ ч гарахгүй бөгөөд таныг сонссоныг нөгөө хүнд мэдэгдэхгүй. Зөвхөн загварыг huggingface.co-оос нэг удаа татна. Текст алдаатай байж болно.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Цуцлах</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Устгах</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Татах</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Загвар</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Татсан файл гэмтсэн байна. Дахин оролдоно уу.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Загварыг татаж чадсангүй. Дахин оролдоно уу.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Дискэнд хангалттай сул зай алга.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Энэ процессор эсвэл Whatly-ийн энэ хувилбар үүнийг хийх боломжгүй.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Дуут зурвасыг энэ компьютер дээр текст болгох</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Дуут зурвасыг текст болгох</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Дуут зурвасыг татаж чадсангүй.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Дуут зурвасыг текст болгож чадсангүй.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Дуут зурвас %1 минутаас урт байна.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Яриа танигдсангүй.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Текст болгох</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Текст болгож байна…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Текст болгож байна… %1%</translation>
+    </message>
+</context>
 </TS>

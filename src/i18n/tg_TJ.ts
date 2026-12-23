@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Ҳисобҳое, ки бор нашудаанд, маълумоти охирини худро нишон медиҳанд: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Мутавозин (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Тез (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Дақиқтарин, суст (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Ба ҳар паёми овозӣ тугма илова мекунад. Садо ҳеҷ гоҳ аз ин компютер берун намеравад ва ба шахси дигар хабар дода намешавад, ки шумо онро гӯш кардед. Танҳо модел, як маротиба, аз huggingface.co боргирӣ мешавад. Матн метавонад хато дошта бошад.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Бекор кардан</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Нест кардан</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Боргирӣ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модел</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Файли боргирифташуда вайрон аст. Аз нав кӯшиш кунед.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Модел боргирӣ нашуд. Аз нав кӯшиш кунед.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Дар диск ҷойи холии кофӣ нест.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ин протсессор ё ин нусхаи Whatly инро иҷро карда наметавонад.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ба матн табдил додани паёмҳои овозӣ дар ин компютер</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Паёмҳои овозӣ ба матн</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Паёми овозӣ боргирӣ нашуд.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Паёми овозӣ ба матн табдил дода нашуд.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Паёми овозӣ аз %1 дақиқа дарозтар аст.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ягон нутқ шинохта нашуд.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Ба матн табдил додан</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Табдил ба матн…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Табдил ба матн… %1%</translation>
+    </message>
+</context>
 </TS>

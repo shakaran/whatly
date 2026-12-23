@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ያልተጫኑ መለያዎች መጨረሻ ላይ ያሳወቁትን ያሳያሉ፦ %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>ሚዛናዊ (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>ፈጣን (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>በጣም ትክክለኛ፣ ቀርፋፋ (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>በእያንዳንዱ የድምጽ መልዕክት ላይ አዝራር ያክላል። ድምጹ ከዚህ ኮምፒውተር ፈጽሞ አይወጣም፣ ሌላኛው ሰውም እንዳዳመጡት አይነገረውም። ሞዴሉ ብቻ አንድ ጊዜ ከ huggingface.co ይወርዳል። ጽሑፉ ስህተቶች ሊኖሩት ይችላል።</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ሰርዝ</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>አጥፋ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>አውርድ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ሞዴል</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>የወረደው ፋይል ተበላሽቷል። እንደገና ይሞክሩ።</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ሞዴሉን ማውረድ አልተቻለም። እንደገና ይሞክሩ።</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>በዲስኩ ላይ በቂ ነፃ ቦታ የለም።</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ይህ ፕሮሰሰር ወይም ይህ የ Whatly ግንባታ ይህን ማድረግ አይችልም።</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>የድምጽ መልዕክቶችን በዚህ ኮምፒውተር ላይ ወደ ጽሑፍ ቀይር</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>የድምጽ መልዕክቶች ወደ ጽሑፍ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ማውረድ አልተቻለም።</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ወደ ጽሑፍ መቀየር አልተቻለም።</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ከ%1 ደቂቃዎች በላይ ይረዝማል።</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>ምንም ንግግር አልታወቀም።</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ወደ ጽሑፍ ቀይር</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>ወደ ጽሑፍ በመቀየር ላይ…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>ወደ ጽሑፍ በመቀየር ላይ… %1%</translation>
+    </message>
+</context>
 </TS>

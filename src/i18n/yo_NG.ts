@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Àwọn àkọọ́lẹ̀ tí a kò tíì kó jáde ń fi ohun tí wọ́n sọ kẹ́yìn hàn: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Oníwọ̀ntúnwọ̀nsì (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Yíyára (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Èyí tó péye jùlọ, ó lọ́ra (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Ó ń fi bọ́tìnì kan kún ìfiranṣẹ́ ohùn kọ̀ọ̀kan. Ohùn náà kì í kúrò lórí kọ̀ǹpútà yìí láé, a kì í sì í sọ fún ẹnì kejì pé o ti gbọ́ ọ. Àwòkọ nìkan ni a ń gbà sílẹ̀, lẹ́ẹ̀kan ṣoṣo, láti huggingface.co. Àṣìṣe lè wà nínú ọ̀rọ̀ náà.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Fagilé</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Pa rẹ́</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Gbà sílẹ̀</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Àwòkọ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Fáìlì tí a gbà sílẹ̀ ti bàjẹ́. Gbìyànjú lẹ́ẹ̀kan sí i.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>A kò lè gba àwòkọ náà sílẹ̀. Gbìyànjú lẹ́ẹ̀kan sí i.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Kò sí ààyè tó pọ̀ tó lórí dísìkì.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ẹ̀rọ ìṣiṣẹ́ (processor) yìí tàbí ẹ̀yà Whatly yìí kò lè ṣe é.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Yí ìfiranṣẹ́ ohùn padà sí ọ̀rọ̀ kíkọ lórí kọ̀ǹpútà yìí</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ìfiranṣẹ́ ohùn sí ọ̀rọ̀ kíkọ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>A kò lè gbà á sílẹ̀.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>A kò lè yí i padà sí ọ̀rọ̀ kíkọ.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ó gùn ju ìṣẹ́jú %1 lọ.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>A kò dá ọ̀rọ̀ sísọ kankan mọ̀.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Yí padà sí ọ̀rọ̀ kíkọ</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Ń yí i padà sí ọ̀rọ̀ kíkọ…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Ń yí i padà sí ọ̀rọ̀ kíkọ… %1%</translation>
+    </message>
+</context>
 </TS>

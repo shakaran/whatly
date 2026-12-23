@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Kargatu gabeko kontuek jakinarazi zuten azkena erakusten dute: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Orekatua (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Azkarra (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Zehatzena, motela (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Botoi bat gehitzen dio ahots-mezu bakoitzari. Audioa ez da inoiz ordenagailu honetatik ateratzen, eta beste pertsonari ez zaio jakinarazten entzun duzunik. Eredua bakarrik deskargatzen da, behin, huggingface.co gunetik. Testuak akatsak izan ditzake.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Utzi</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Ezabatu</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Deskargatu</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Eredua</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Deskargatutako fitxategia hondatuta dago. Saiatu berriro.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Eredua ezin izan da deskargatu. Saiatu berriro.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Ez dago behar adina leku libre diskoan.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Prozesadore honek edo Whatly-ren konpilazio honek ezin du hori egin.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkribatu ahots-mezuak ordenagailu honetan</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ahots-mezuak testura</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ezin izan da deskargatu.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ezin izan da transkribatu.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>%1 minutu baino luzeagoa da.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ez da hizketarik ezagutu.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribatu</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Transkribatzen…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Transkribatzen… %1%</translation>
+    </message>
+</context>
 </TS>

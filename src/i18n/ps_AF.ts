@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>نابار شوي حسابونه هغه څه ښيي چې وروستی ځل یې راپور کړي وو: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>متوازن (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>چټک (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>تر ټولو دقیق، ورو (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>هر غږیز پیغام ته یوه تڼۍ ورزیاتوي. غږ هېڅکله له دې کمپیوټر څخه بهر نه ځي، او بل کس ته نه ویل کېږي چې تاسو اورېدلی دی. یوازې ماډل، یو ځل، له huggingface.co څخه ډاونلوډ کېږي. متن ښايي تېروتنې ولري.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>لغوه کول</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ړنګول</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ډاونلوډ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ماډل</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ډاونلوډ شوې فایل خرابه ده. بیا هڅه وکړئ.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ماډل ډاونلوډ نه شو. بیا هڅه وکړئ.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>په ډیسک کې کافي خالي ځای نشته.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>دا پروسیسر یا د Whatly دا نسخه دا کار نه شي کولی.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>په دې کمپیوټر کې غږیز پیغامونه په متن بدلول</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>غږیز پیغامونه په متن</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>غږیز پیغام ډاونلوډ نه شو.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>غږیز پیغام په متن بدل نه شو.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>غږیز پیغام له %1 دقیقو څخه اوږد دی.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>هېڅ وینا ونه پېژندل شوه.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>په متن بدلول</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>په متن بدلېږي…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>په متن بدلېږي… %1%</translation>
+    </message>
+</context>
 </TS>

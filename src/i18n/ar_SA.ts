@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>الحسابات غير المحمّلة تعرض آخر ما أبلغت عنه: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>متوازن (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>سريع (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>الأكثر دقة، بطيء (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>يضيف زرًا إلى كل رسالة صوتية. لا يغادر الصوت هذا الحاسوب أبدًا، ولا يُبلَّغ الطرف الآخر بأنك استمعت إليها. يُنزَّل النموذج فقط، مرة واحدة، من huggingface.co. قد يحتوي النص على أخطاء.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>إلغاء</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>حذف</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>تنزيل</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>النموذج</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>الملف الذي تم تنزيله تالف. حاول مرة أخرى.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>تعذّر تنزيل النموذج. حاول مرة أخرى.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>لا توجد مساحة خالية كافية على القرص.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>لا يمكن لهذا المعالج أو لهذه النسخة من Whatly القيام بذلك.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>تحويل الرسائل الصوتية إلى نص على هذا الحاسوب</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>الرسائل الصوتية إلى نص</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>تعذّر تنزيلها.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>تعذّر تحويلها إلى نص.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>مدتها أطول من %1 دقيقة.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>لم يتم التعرّف على أي كلام.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>تحويل إلى نص</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>جارٍ التحويل إلى نص…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>جارٍ التحويل إلى نص… %1%</translation>
+    </message>
+</context>
 </TS>

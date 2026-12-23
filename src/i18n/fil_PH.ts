@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Ipinapakita ng mga account na hindi naka-load ang huli nilang iniulat: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Balanse (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Mabilis (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Pinakatumpak, mabagal (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Nagdaragdag ng button sa bawat voice message. Hindi kailanman lumalabas ang audio sa computer na ito, at hindi ipinapaalam sa kausap mo na napakinggan mo ito. Ang modelo lang ang dina-download, isang beses, mula sa huggingface.co. Maaaring may mga mali ang teksto.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Kanselahin</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Burahin</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>I-download</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modelo</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Sira ang na-download na file. Subukang muli.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Hindi ma-download ang modelo. Subukang muli.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Kulang ang libreng espasyo sa disk.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Hindi ito kayang gawin ng processor na ito o ng build na ito ng Whatly.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>I-transcribe ang mga voice message sa computer na ito</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Mga voice message patungong teksto</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Hindi ito ma-download.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Hindi ito ma-transcribe.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Mas mahaba ito sa %1 minuto.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Walang nakilalang pananalita.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>I-transcribe</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Tina-transcribe…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Tina-transcribe… %1%</translation>
+    </message>
+</context>
 </TS>

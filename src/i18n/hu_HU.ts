@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>A be nem töltött fiókok a legutóbb jelentett állapotukat mutatják: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Kiegyensúlyozott (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Gyors (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Legpontosabb, lassú (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Minden hangüzenethez hozzáad egy gombot. A hang soha nem hagyja el ezt a számítógépet, és a másik fél nem kap értesítést arról, hogy meghallgatta. Csak a modell töltődik le, egyetlen alkalommal, a huggingface.co oldalról. A szöveg hibákat tartalmazhat.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Mégse</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Törlés</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Letöltés</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modell</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>A letöltött fájl sérült. Próbálja újra.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>A modellt nem sikerült letölteni. Próbálja újra.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Nincs elég szabad hely a lemezen.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ez a processzor vagy a Whatly ezen verziója erre nem képes.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Hangüzenetek átírása ezen a számítógépen</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Hangüzenetek szöveggé alakítása</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Nem sikerült letölteni.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Nem sikerült átírni.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Hosszabb, mint %1 perc.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Nem sikerült beszédet felismerni.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Átírás</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Átírás folyamatban…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Átírás folyamatban… %1%</translation>
+    </message>
+</context>
 </TS>

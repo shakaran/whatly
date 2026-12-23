@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Lataamattomat tilit näyttävät viimeksi ilmoittamansa tiedot: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Tasapainoinen (190 Mt)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Nopea (60 Mt)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Tarkin, hidas (575 Mt)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Lisää painikkeen jokaiseen ääniviestiin. Ääni ei koskaan poistu tältä tietokoneelta, eikä toiselle henkilölle kerrota, että olet kuunnellut viestin. Vain malli ladataan kerran osoitteesta huggingface.co. Tekstissä voi olla virheitä.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Peruuta</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Poista</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Lataa</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Malli</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Ladattu tiedosto on vioittunut. Yritä uudelleen.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Mallia ei voitu ladata. Yritä uudelleen.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Levyllä ei ole tarpeeksi vapaata tilaa.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Tämä suoritin tai tämä Whatlyn koontiversio ei pysty siihen.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Litteroi ääniviestit tällä tietokoneella</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ääniviestit tekstiksi</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Sitä ei voitu ladata.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Sitä ei voitu litteroida.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Se on pidempi kuin %1 minuuttia.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Puhetta ei tunnistettu.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Litteroi</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Litteroidaan…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Litteroidaan… %1%</translation>
+    </message>
+</context>
 </TS>

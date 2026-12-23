@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Yüklənməmiş hesablar son bildirdiklərini göstərir: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Balanslı (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Sürətli (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Ən dəqiq, yavaş (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Hər səsli mesaja düymə əlavə edir. Səs bu kompüterdən heç vaxt çıxmır və qarşı tərəfə onu dinlədiyiniz bildirilmir. Yalnız model, bir dəfə, huggingface.co saytından yüklənir. Mətndə səhvlər ola bilər.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Ləğv et</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Sil</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Yüklə</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Yüklənmiş fayl zədələnib. Yenidən cəhd edin.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modeli yükləmək mümkün olmadı. Yenidən cəhd edin.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskdə kifayət qədər boş yer yoxdur.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Bu prosessor və ya Whatly tətbiqinin bu yığması bunu edə bilmir.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Səsli mesajları bu kompüterdə mətnə çevir</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Səsli mesajlardan mətnə</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Onu yükləmək mümkün olmadı.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Onu mətnə çevirmək mümkün olmadı.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>O, %1 dəqiqədən uzundur.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Heç bir nitq tanınmadı.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Mətnə çevir</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Mətnə çevrilir…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Mətnə çevrilir… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Il-kontijiet mhux mgħobbija juru l-aħħar li rrappurtaw: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Bilanċjat (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Mgħaġġel (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>L-aktar preċiż, bil-mod (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Iżid buttuna ma&apos; kull messaġġ vokali. L-awdjo qatt ma joħroġ minn dan il-kompjuter, u l-persuna l-oħra ma tiġix infurmata li smajtu. Jitniżżel biss il-mudell, darba, minn huggingface.co. It-test jista&apos; jkun fih żbalji.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Ikkanċella</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Ħassar</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Niżżel</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Mudell</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Il-fajl imniżżel bil-ħsara. Erġa&apos; pprova.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Il-mudell ma setax jitniżżel. Erġa&apos; pprova.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>M&apos;hemmx biżżejjed spazju ħieles fuq id-diska.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Dan il-proċessur jew din il-verżjoni ta&apos; Whatly ma jistgħux jagħmlu dan.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ittraskrivi l-messaġġi vokali fuq dan il-kompjuter</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Messaġġi vokali għal test</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Il-messaġġ vokali ma setax jitniżżel.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Il-messaġġ vokali ma setax jiġi traskritt.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Il-messaġġ vokali huwa itwal minn %1 minuti.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ma ntgħaraf l-ebda diskors.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Ittraskrivi</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Qed jiġi traskritt…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Qed jiġi traskritt… %1%</translation>
+    </message>
+</context>
 </TS>

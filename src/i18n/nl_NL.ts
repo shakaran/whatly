@@ -5248,4 +5248,97 @@ Wilt u de pagina herladen?</translation>
         <translation>Niet-geladen accounts tonen wat ze het laatst hebben gemeld: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Gebalanceerd (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Snel (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Nauwkeurigst, traag (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Voegt een knop toe aan elk spraakbericht. De audio verlaat deze computer nooit en de ander krijgt niet te zien dat je het hebt beluisterd. Alleen het model wordt gedownload, eenmalig, van huggingface.co. De tekst kan fouten bevatten.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuleren</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Verwijderen</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Downloaden</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Het gedownloade bestand is beschadigd. Probeer het opnieuw.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Het model kon niet worden gedownload. Probeer het opnieuw.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Er is niet genoeg vrije ruimte op de schijf.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Deze processor of deze versie van Whatly kan dit niet.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Spraakberichten op deze computer transcriberen</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Spraakberichten naar tekst</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Het spraakbericht kon niet worden gedownload.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Het spraakbericht kon niet worden getranscribeerd.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Het spraakbericht is langer dan %1 minuten.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Er is geen spraak herkend.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transcriberen</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Bezig met transcriberen…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Bezig met transcriberen… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5248,4 +5248,97 @@ Möchten Sie die Seite neu laden?</translation>
         <translation>Nicht geladene Konten zeigen den zuletzt gemeldeten Stand: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Ausgewogen (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Schnell (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Am genauesten, langsam (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Fügt jeder Sprachnachricht eine Schaltfläche hinzu. Der Ton verlässt diesen Computer nie, und die andere Person erfährt nicht, dass Sie die Nachricht angehört haben. Nur das Modell wird einmalig von huggingface.co heruntergeladen. Der Text kann Fehler enthalten.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Abbrechen</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Löschen</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Herunterladen</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modell</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Die heruntergeladene Datei ist beschädigt. Versuchen Sie es erneut.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Das Modell konnte nicht heruntergeladen werden. Versuchen Sie es erneut.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Auf dem Datenträger ist nicht genügend Speicherplatz frei.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Dieser Prozessor oder dieser Build von Whatly unterstützt das nicht.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Sprachnachrichten auf diesem Computer transkribieren</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Sprachnachrichten in Text</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Sie konnte nicht heruntergeladen werden.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Sie konnte nicht transkribiert werden.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Sie ist länger als %1 Minuten.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Es wurde keine Sprache erkannt.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribieren</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Wird transkribiert…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Wird transkribiert… %1%</translation>
+    </message>
+</context>
 </TS>

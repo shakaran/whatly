@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>Для незагруженных аккаунтов показаны последние полученные данные: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Сбалансированная (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Быстрая (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Самая точная, медленная (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Добавляет кнопку к каждому голосовому сообщению. Звук никогда не покидает этот компьютер, а собеседник не узнает, что вы его прослушали. Скачивается только модель, один раз, с huggingface.co. В тексте возможны ошибки.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Отмена</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Удалить</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Скачать</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модель</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Скачанный файл повреждён. Попробуйте ещё раз.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Не удалось скачать модель. Попробуйте ещё раз.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>На диске недостаточно свободного места.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Этот процессор или эта сборка Whatly не поддерживает такую возможность.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Расшифровывать голосовые сообщения на этом компьютере</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Голосовые сообщения в текст</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Не удалось скачать голосовое сообщение.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Не удалось расшифровать голосовое сообщение.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Голосовое сообщение длиннее %1 мин.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Речь не распознана.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Расшифровать</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Расшифровка…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Расшифровка… %1%</translation>
+    </message>
+</context>
 </TS>

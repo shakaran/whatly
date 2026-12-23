@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Налози који нису учитани приказују последње пријављено стање: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Уравнотежен (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Брз (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Најпрецизнији, спор (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Додаје дугме уз сваку гласовну поруку. Звук никада не напушта овај рачунар, а друга особа не добија обавештење да сте је преслушали. Преузима се само модел, једном, са huggingface.co. Текст може да садржи грешке.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Откажи</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Обриши</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Преузми</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модел</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Преузета датотека је оштећена. Покушајте поново.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Преузимање модела није успело. Покушајте поново.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Нема довољно слободног простора на диску.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Овај процесор или ово издање програма Whatly то не подржава.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Претварај гласовне поруке у текст на овом рачунару</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Гласовне поруке у текст</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Преузимање гласовне поруке није успело.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Претварање гласовне поруке у текст није успело.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Гласовна порука је дужа од %1 мин.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Говор није препознат.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Претвори у текст</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Претварање у текст…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Претварање у текст… %1%</translation>
+    </message>
+</context>
 </TS>

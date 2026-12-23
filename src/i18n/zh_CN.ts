@@ -5248,4 +5248,97 @@ Do you want to reload the page ?</source>
         <translation>未加载的账号显示其上次报告的内容：%1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>均衡 (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>快速 (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>最准确，较慢 (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>为每条语音消息添加一个按钮。音频绝不会离开这台电脑，对方也不会得知您已听过。只需从 huggingface.co 下载一次模型。文字可能有误。</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>删除</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>下载</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>模型</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>下载的文件已损坏，请重试。</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>无法下载模型，请重试。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>磁盘可用空间不足。</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>此处理器或此版本的 Whatly 不支持该功能。</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>在这台电脑上将语音消息转为文字</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>语音消息转文字</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>无法下载该语音消息。</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>无法将该语音消息转为文字。</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>该语音消息超过 %1 分钟。</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>未识别到语音内容。</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>转文字</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>正在转文字…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>正在转文字… %1%</translation>
+    </message>
+</context>
 </TS>

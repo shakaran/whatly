@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Tha cunntasan nach deach a luchdadh a&apos; sealltainn na dh&apos;aithris iad mu dheireadh: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Cothromaichte (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Luath (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>As pongaile, slaodach (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Cuiridh seo putan ri gach nòta gutha. Chan fhàg an fhuaim an coimpiutair seo uair sam bith, is chan innsear dhan neach eile gun do dh&apos;èist thu ris. Cha tèid ach am modal a luchdadh a-nuas, aon turas, o huggingface.co. Dh&apos;fhaodadh mearachdan a bhith san teacsa.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Sguir dheth</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Sguab às</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Luchdaich a-nuas</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modal</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Tha am faidhle a chaidh a luchdadh a-nuas air a mhilleadh. Feuch ris a-rithist.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Cha b&apos; urrainn dhuinn am modal a luchdadh a-nuas. Feuch ris a-rithist.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Chan eil àite saor gu leòr air an diosg.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Chan urrainn dhan phròiseasar seo no dhan togail seo de Whatly a dhèanamh.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Tar-sgrìobh nòtaichean gutha air a&apos; choimpiutair seo</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Nòtaichean gutha gu teacsa</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Cha b&apos; urrainn dhuinn a luchdadh a-nuas.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Cha b&apos; urrainn dhuinn a thar-sgrìobhadh.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Tha e nas fhaide na %1 mionaidean.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Cha deach cainnt sam bith aithneachadh.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Tar-sgrìobh</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Ga thar-sgrìobhadh…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Ga thar-sgrìobhadh… %1%</translation>
+    </message>
+</context>
 </TS>

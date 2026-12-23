@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ஏற்றப்படாத கணக்குகள் கடைசியாகத் தெரிவித்ததைக் காட்டுகின்றன: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>சமநிலையானது (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>வேகமானது (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>மிகத் துல்லியமானது, மெதுவானது (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ஒவ்வொரு குரல் செய்தியிலும் ஒரு பொத்தானைச் சேர்க்கிறது. ஒலி இந்தக் கணினியை விட்டு ஒருபோதும் வெளியேறாது, நீங்கள் அதைக் கேட்டது மற்றவருக்குத் தெரிவிக்கப்படாது. மாதிரி மட்டுமே huggingface.co இலிருந்து ஒருமுறை பதிவிறக்கப்படும். உரையில் பிழைகள் இருக்கலாம்.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ரத்து செய்</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>நீக்கு</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>பதிவிறக்கு</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>மாதிரி (Model)</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>பதிவிறக்கிய கோப்பு சேதமடைந்துள்ளது. மீண்டும் முயற்சிக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>மாதிரியைப் பதிவிறக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>வட்டில் போதுமான காலி இடம் இல்லை.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>இந்தச் செயலியாலோ (processor) இந்த Whatly பதிப்பாலோ இதைச் செய்ய முடியாது.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>குரல் செய்திகளை இந்தக் கணினியிலேயே உரையாக்கு</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>குரல் செய்திகள் உரையாக</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>குரல் செய்தியைப் பதிவிறக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>குரல் செய்தியை உரையாக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>குரல் செய்தி %1 நிமிடங்களை விட நீளமானது.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>பேச்சு எதுவும் கண்டறியப்படவில்லை.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>உரையாக்கு</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>உரையாக்குகிறது…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>உரையாக்குகிறது… %1%</translation>
+    </message>
+</context>
 </TS>

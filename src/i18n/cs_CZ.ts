@@ -5226,4 +5226,97 @@ Do you want to reload the page ?</source>
         <translation>Nenačtené účty zobrazují naposledy nahlášený stav: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Vyvážený (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Rychlý (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Nejpřesnější, pomalý (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Přidá tlačítko ke každé hlasové zprávě. Zvuk nikdy neopustí tento počítač a druhá osoba se nedozví, že jste si zprávu poslechli. Stahuje se pouze model, a to jednou, z huggingface.co. Text může obsahovat chyby.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Zrušit</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Smazat</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Stáhnout</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Stažený soubor je poškozený. Zkuste to znovu.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Model se nepodařilo stáhnout. Zkuste to znovu.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Na disku není dostatek volného místa.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Tento procesor nebo toto sestavení Whatly to neumí.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Přepisovat hlasové zprávy na tomto počítači</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Hlasové zprávy na text</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Nepodařilo se ji stáhnout.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Nepodařilo se ji přepsat.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Je delší než %1 min.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Nebyla rozpoznána žádná řeč.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Přepsat</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Přepisování…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Přepisování… %1%</translation>
+    </message>
+</context>
 </TS>

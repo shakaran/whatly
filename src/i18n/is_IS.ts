@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Reikningar sem eru ekki hlaðnir sýna það sem þeir tilkynntu síðast: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Í jafnvægi (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Hratt (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Nákvæmast, hægt (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Bætir hnappi við öll talskilaboð. Hljóðið fer aldrei úr þessari tölvu og hinn aðilinn fær ekki að vita að þú hafir hlustað á það. Aðeins líkanið er sótt, einu sinni, frá huggingface.co. Villur geta verið í textanum.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Hætta við</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Eyða</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Hlaða niður</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Líkan</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Skráin sem var sótt er skemmd. Reyndu aftur.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Ekki tókst að sækja líkanið. Reyndu aftur.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Ekki er nóg laust pláss á disknum.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Þessi örgjörvi eða þessi útgáfa af Whatly ræður ekki við þetta.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Umrita talskilaboð á þessari tölvu</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Talskilaboð í texta</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ekki tókst að sækja þau.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ekki tókst að umrita þau.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Þau eru lengri en %1 mín.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ekkert tal greindist.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Umrita</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Umritar…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Umritar… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>ჩაუტვირთავი ანგარიშები აჩვენებს ბოლოს მოწოდებულ მონაცემებს: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>დაბალანსებული (190 მბ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>სწრაფი (60 მბ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>ყველაზე ზუსტი, ნელი (575 მბ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ყოველ ხმოვან შეტყობინებას ღილაკს უმატებს. ხმა არასოდეს ტოვებს ამ კომპიუტერს და მეორე ადამიანს არ ეცნობება, რომ მას მოუსმინეთ. იტვირთება მხოლოდ მოდელი, ერთხელ, საიტიდან huggingface.co. ტექსტი შეიძლება შეცდომებს შეიცავდეს.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>გაუქმება</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>წაშლა</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ჩამოტვირთვა</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>მოდელი</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ჩამოტვირთული ფაილი დაზიანებულია. სცადეთ ხელახლა.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>მოდელის ჩამოტვირთვა ვერ მოხერხდა. სცადეთ ხელახლა.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>დისკზე საკმარისი თავისუფალი ადგილი არ არის.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ამ პროცესორს ან Whatly-ის ამ ანაწყობს ამის გაკეთება არ შეუძლია.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ხმოვანი შეტყობინებების ტექსტად გადაყვანა ამ კომპიუტერზე</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ხმოვანი შეტყობინებები ტექსტად</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>მისი ჩამოტვირთვა ვერ მოხერხდა.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>მისი ტექსტად გადაყვანა ვერ მოხერხდა.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ის %1 წუთზე გრძელია.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>მეტყველება ვერ ამოიცნო.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ტექსტად გადაყვანა</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>მიმდინარეობს ტექსტად გადაყვანა…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>მიმდინარეობს ტექსტად გადაყვანა… %1%</translation>
+    </message>
+</context>
 </TS>

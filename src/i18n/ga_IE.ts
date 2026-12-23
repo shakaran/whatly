@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Taispeánann cuntais nach bhfuil lódáilte an méid a thuairiscigh siad go deireanach: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Cothromaithe (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Tapa (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Is cruinne, mall (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Cuireann sé seo cnaipe le gach nóta gutha. Ní fhágann an fhuaim an ríomhaire seo choíche, agus ní chuirtear in iúl don duine eile gur éist tú léi. Ní íoslódáiltear ach an múnla, uair amháin, ó huggingface.co. D&apos;fhéadfadh botúin a bheith sa téacs.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cealaigh</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Scrios</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Íoslódáil</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Múnla</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Tá an comhad íoslódáilte damáistithe. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Níorbh fhéidir an múnla a íoslódáil. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Níl go leor spáis saor ar an diosca.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ní féidir leis an bpróiseálaí seo ná leis an tógáil seo de Whatly é a dhéanamh.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Tras-scríobh nótaí gutha ar an ríomhaire seo</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Nótaí gutha go téacs</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Níorbh fhéidir é a íoslódáil.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Níorbh fhéidir é a thras-scríobh.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Tá sé níos faide ná %1 nóiméad.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Níor aithníodh aon chaint.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Tras-scríobh</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Á thras-scríobh…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Á thras-scríobh… %1%</translation>
+    </message>
+</context>
 </TS>

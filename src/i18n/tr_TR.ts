@@ -5248,4 +5248,97 @@ Sayfayı yeniden yüklemek ister misiniz?</translation>
         <translation>Yüklenmemiş hesaplar en son bildirdikleri durumu gösterir: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Dengeli (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Hızlı (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>En doğru, yavaş (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Her sesli mesaja bir düğme ekler. Ses bu bilgisayardan asla çıkmaz ve karşı tarafa dinlediğiniz bildirilmez. Yalnızca model, bir kez, huggingface.co adresinden indirilir. Metinde hatalar olabilir.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>İptal</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Sil</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>İndir</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>İndirilen dosya bozuk. Tekrar deneyin.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Model indirilemedi. Tekrar deneyin.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diskte yeterli boş alan yok.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Bu işlemci veya bu Whatly sürümü bunu yapamıyor.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Sesli mesajları bu bilgisayarda yazıya dök</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Sesli mesajlar yazıya</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Sesli mesaj indirilemedi.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Sesli mesaj yazıya dökülemedi.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Sesli mesaj %1 dakikadan uzun.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Konuşma algılanmadı.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Yazıya dök</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Yazıya dökülüyor…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Yazıya dökülüyor… %%1</translation>
+    </message>
+</context>
 </TS>

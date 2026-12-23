@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>บัญชีที่ยังไม่ได้โหลดจะแสดงข้อมูลที่รายงานล่าสุด: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>สมดุล (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>เร็ว (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>แม่นยำที่สุดแต่ช้า (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>เพิ่มปุ่มให้ข้อความเสียงแต่ละรายการ เสียงจะไม่ออกจากคอมพิวเตอร์เครื่องนี้ และอีกฝ่ายจะไม่ได้รับแจ้งว่าคุณฟังแล้ว ดาวน์โหลดเฉพาะโมเดลเพียงครั้งเดียวจาก huggingface.co ข้อความที่ถอดได้อาจมีข้อผิดพลาด</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>ยกเลิก</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>ลบ</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ดาวน์โหลด</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>โมเดล</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ไฟล์ที่ดาวน์โหลดเสียหาย ลองอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ดาวน์โหลดโมเดลไม่สำเร็จ ลองอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>พื้นที่ว่างในดิสก์ไม่เพียงพอ</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>โปรเซสเซอร์นี้หรือ Whatly รุ่นนี้ไม่รองรับการทำงานนี้</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>ถอดข้อความเสียงบนคอมพิวเตอร์เครื่องนี้</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ข้อความเสียงเป็นตัวอักษร</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>ดาวน์โหลดข้อความเสียงไม่สำเร็จ</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>ถอดข้อความเสียงไม่สำเร็จ</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ข้อความเสียงยาวเกิน %1 นาที</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>ไม่พบเสียงพูด</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>ถอดเสียง</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>กำลังถอดเสียง…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>กำลังถอดเสียง… %1%</translation>
+    </message>
+</context>
 </TS>

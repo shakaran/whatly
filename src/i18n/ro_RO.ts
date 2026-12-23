@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Conturile neîncărcate arată ce au raportat ultima dată: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Echilibrat (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Rapid (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Cel mai precis, lent (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Adaugă un buton la fiecare mesaj vocal. Sunetul nu părăsește niciodată acest computer, iar cealaltă persoană nu este anunțată că l-ați ascultat. Se descarcă doar modelul, o singură dată, de pe huggingface.co. Textul poate conține greșeli.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Anulează</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Șterge</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Descarcă</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Fișierul descărcat este deteriorat. Încercați din nou.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modelul nu a putut fi descărcat. Încercați din nou.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Nu există suficient spațiu liber pe disc.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Acest procesor sau această versiune de Whatly nu poate face acest lucru.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transcrie mesajele vocale pe acest computer</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Mesaje vocale în text</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Mesajul vocal nu a putut fi descărcat.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Mesajul vocal nu a putut fi transcris.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Mesajul vocal depășește %1 min.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Nu a fost recunoscută nicio vorbire.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transcrie</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Se transcrie…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Se transcrie… %1%</translation>
+    </message>
+</context>
 </TS>

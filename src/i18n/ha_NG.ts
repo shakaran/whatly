@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Asusun da ba a loda ba suna nuna abin da suka bayar na ƙarshe: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Daidaitacce (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Mai sauri (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Mafi daidaito, mai jinkiri (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Yana ƙara maɓalli ga kowane saƙon murya. Sautin ba ya taɓa barin wannan kwamfutar, kuma ba a sanar da ɗayan mutumin cewa ka saurara ba. Samfurin kawai ake saukewa, sau ɗaya, daga huggingface.co. Rubutun yana iya ƙunsar kurakurai.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Soke</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Share</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Sauke</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Samfuri</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Fayil ɗin da aka sauke ya lalace. Sake gwadawa.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Ba a iya sauke samfurin ba. Sake gwadawa.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Babu isasshen sarari a kan faifan.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Wannan na&apos;urar sarrafawa ko wannan sigar ta Whatly ba za ta iya yin hakan ba.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Mayar da saƙonnin murya rubutu a wannan kwamfutar</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Saƙonnin murya zuwa rubutu</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ba a iya sauke shi ba.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ba a iya mayar da shi rubutu ba.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ya fi minti %1 tsawo.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Ba a gane wata magana ba.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Mayar da shi rubutu</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Ana mayarwa rubutu…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Ana mayarwa rubutu… %1%</translation>
+    </message>
+</context>
 </TS>

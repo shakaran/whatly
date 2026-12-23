@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Жүктөлбөгөн аккаунттар акыркы кабарлаган маалыматын көрсөтөт: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Тең салмактуу (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Тез (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Эң так, жай (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Ар бир үн билдирүүсүнө баскыч кошот. Аудио бул компьютерден эч качан чыкпайт жана экинчи адамга аны укканыңыз билдирилбейт. Модель гана huggingface.co сайтынан бир жолу жүктөлүп алынат. Текстте каталар болушу мүмкүн.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Жокко чыгаруу</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Өчүрүү</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Жүктөп алуу</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Модель</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Жүктөлүп алынган файл бузулган. Кайра аракет кылыңыз.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Моделди жүктөп алуу мүмкүн болгон жок. Кайра аракет кылыңыз.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Дискте бош орун жетишсиз.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Бул процессор же Whatly колдонмосунун бул курамы муну аткара албайт.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Үн билдирүүлөрүн ушул компьютерде текстке айландыруу</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Үн билдирүүлөрүн текстке айландыруу</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Аны жүктөп алуу мүмкүн болгон жок.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Аны текстке айландыруу мүмкүн болгон жок.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Анын узактыгы %1 мүнөттөн ашат.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Сөз таанылган жок.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Текстке айландыруу</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Текстке айландырылууда…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Текстке айландырылууда… %1%</translation>
+    </message>
+</context>
 </TS>

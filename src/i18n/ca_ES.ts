@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Els comptes no carregats mostren l&apos;última informació que van comunicar: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Equilibrat (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Ràpid (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>El més precís, lent (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Afegeix un botó a cada nota de veu. L&apos;àudio no surt mai d&apos;aquest ordinador i l&apos;altra persona no rep cap avís que l&apos;heu escoltat. Només es baixa el model, una sola vegada, des de huggingface.co. El text pot contenir errors.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel·la</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Suprimeix</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Baixa</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>El fitxer baixat està malmès. Torneu-ho a provar.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>No s&apos;ha pogut baixar el model. Torneu-ho a provar.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>No hi ha prou espai lliure al disc.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Aquest processador o aquesta compilació del Whatly no ho pot fer.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transcriu les notes de veu en aquest ordinador</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Notes de veu a text</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>No s&apos;ha pogut baixar.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>No s&apos;ha pogut transcriure.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Dura més de %1 minuts.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>No s&apos;ha reconegut cap veu.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transcriu</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>S&apos;està transcrivint…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>S&apos;està transcrivint… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>පූරණය නොකළ ගිණුම් අවසන් වරට වාර්තා කළ දේ පෙන්වයි: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>සමබර (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>වේගවත් (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>වඩාත්ම නිවැරදි, මන්දගාමී (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>සෑම හඬ පණිවිඩයකටම බොත්තමක් එක් කරයි. ශ්‍රව්‍යය කිසි විටෙක මෙම පරිගණකයෙන් පිටතට නොයන අතර, ඔබ එයට සවන් දුන් බව අනෙක් පුද්ගලයාට දන්වන්නේ නැත. huggingface.co වෙතින් බාගන්නේ මාදිලිය පමණි, ඒ එක් වරක් පමණි. පෙළෙහි වැරදි තිබිය හැකිය.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>අවලංගු කරන්න</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>මකන්න</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>බාගන්න</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>මාදිලිය</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>බාගත් ගොනුව හානි වී ඇත. නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>මාදිලිය බාගැනීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>තැටියේ ප්‍රමාණවත් නිදහස් ඉඩක් නැත.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>මෙම සකසනයට හෝ Whatly හි මෙම නිකුතුවට එය කළ නොහැකිය.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>මෙම පරිගණකයේදී හඬ පණිවිඩ පෙළට හරවන්න</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>හඬ පණිවිඩ පෙළට</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>හඬ පණිවිඩය බාගැනීමට නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>හඬ පණිවිඩය පෙළට හැරවීමට නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>හඬ පණිවිඩය මිනිත්තු %1 කට වඩා දිගය.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>කිසිදු කථනයක් හඳුනා නොගැනිණි.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>පෙළට හරවන්න</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>පෙළට හරවමින්…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>පෙළට හරවමින්… %1%</translation>
+    </message>
+</context>
 </TS>

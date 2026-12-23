@@ -5248,4 +5248,97 @@ Bạn có muốn tải lại trang không?</translation>
         <translation>Tài khoản chưa tải hiển thị thông tin được báo gần nhất: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Cân bằng (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Nhanh (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Chính xác nhất, chậm (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Thêm một nút vào mỗi tin nhắn thoại. Âm thanh không bao giờ rời khỏi máy tính này và người kia không được báo là bạn đã nghe. Chỉ có mô hình được tải xuống, một lần, từ huggingface.co. Văn bản có thể có lỗi.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Hủy</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Xóa</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Tải xuống</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Mô hình</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Tệp đã tải xuống bị hỏng. Hãy thử lại.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Không thể tải xuống mô hình. Hãy thử lại.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Ổ đĩa không đủ dung lượng trống.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Bộ xử lý này hoặc bản dựng Whatly này không làm được việc đó.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Chép lời tin nhắn thoại trên máy tính này</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Tin nhắn thoại thành văn bản</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Không thể tải xuống tin nhắn thoại.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Không thể chép lời tin nhắn thoại.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Tin nhắn thoại dài hơn %1 phút.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Không nhận dạng được lời nói nào.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Chép lời</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Đang chép lời…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Đang chép lời… %1%</translation>
+    </message>
+</context>
 </TS>

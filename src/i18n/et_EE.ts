@@ -5226,4 +5226,97 @@ Do you want to reload the page ?</source>
         <translation>Laadimata kontod näitavad seda, mida nad viimati teatasid: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Tasakaalustatud (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Kiire (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Kõige täpsem, aeglane (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Lisab igale häälsõnumile nupu. Heli ei lahku kunagi sellest arvutist ja teisele inimesele ei anta teada, et sa seda kuulasid. Alla laaditakse ainult mudel, üks kord, saidilt huggingface.co. Tekstis võib olla vigu.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Loobu</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Kustuta</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Laadi alla</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Mudel</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Allalaaditud fail on kahjustatud. Proovi uuesti.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Mudelit ei õnnestunud alla laadida. Proovi uuesti.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Kettal pole piisavalt vaba ruumi.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>See protsessor või see Whatly järk ei saa seda teha.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkribeeri häälsõnumid selles arvutis</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Häälsõnumid tekstiks</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Seda ei õnnestunud alla laadida.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Seda ei õnnestunud transkribeerida.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>See on pikem kui %1 minutit.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Kõnet ei tuvastatud.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transkribeeri</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Transkribeerimine…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Transkribeerimine… %1%</translation>
+    </message>
+</context>
 </TS>

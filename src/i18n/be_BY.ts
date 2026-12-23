@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Незагружаныя ўліковыя запісы паказваюць апошнія вядомыя звесткі: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Збалансаваная (190 МБ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Хуткая (60 МБ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Самая дакладная, павольная (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Дадае кнопку да кожнага галасавога паведамлення. Гук ніколі не пакідае гэты камп&apos;ютар, а суразмоўцу не паведамляецца, што вы яго праслухалі. Спампоўваецца толькі мадэль, адзін раз, з huggingface.co. У тэксце могуць быць памылкі.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Скасаваць</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Выдаліць</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Спампаваць</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Мадэль</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Спампаваны файл пашкоджаны. Паспрабуйце яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Не ўдалося спампаваць мадэль. Паспрабуйце яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>На дыску недастаткова вольнага месца.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Гэты працэсар або гэтая зборка Whatly не можа гэта зрабіць.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Расшыфроўваць галасавыя паведамленні на гэтым камп&apos;ютары</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Галасавыя паведамленні ў тэкст</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Не ўдалося яго спампаваць.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Не ўдалося яго расшыфраваць.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Яно даўжэйшае за %1 хв.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Маўленне не распазнана.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Расшыфраваць</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Расшыфроўка…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Расшыфроўка… %1%</translation>
+    </message>
+</context>
 </TS>

@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Konti, der ikke er indlæst, viser det, de sidst rapporterede: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Afbalanceret (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Hurtig (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Mest præcis, langsom (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Tilføjer en knap til hver talebesked. Lyden forlader aldrig denne computer, og den anden person får ikke at vide, at du har hørt den. Kun modellen hentes, én gang, fra huggingface.co. Teksten kan indeholde fejl.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuller</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Slet</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Download</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Den hentede fil er beskadiget. Prøv igen.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modellen kunne ikke hentes. Prøv igen.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Der er ikke nok ledig plads på disken.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Denne processor eller denne build af Whatly kan ikke gøre det.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transskriber talebeskeder på denne computer</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Talebeskeder til tekst</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Den kunne ikke hentes.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Den kunne ikke transskriberes.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Den er længere end %1 minutter.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Der blev ikke genkendt nogen tale.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Transskriber</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Transskriberer…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Transskriberer… %1%</translation>
+    </message>
+</context>
 </TS>

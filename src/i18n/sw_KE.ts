@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Akaunti ambazo hazijapakiwa zinaonyesha zilichoripoti mara ya mwisho: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Yenye uwiano (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Ya haraka (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Sahihi zaidi, ya polepole (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Huongeza kitufe kwenye kila ujumbe wa sauti. Sauti haiondoki kamwe kwenye kompyuta hii, na mtu mwingine haambiwi kwamba umeisikiliza. Ni modeli pekee inayopakuliwa, mara moja, kutoka huggingface.co. Maandishi yanaweza kuwa na makosa.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Ghairi</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Futa</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Pakua</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Modeli</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Faili iliyopakuliwa imeharibika. Jaribu tena.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Modeli haikuweza kupakuliwa. Jaribu tena.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Hakuna nafasi ya kutosha kwenye diski.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Kichakataji hiki au toleo hili la Whatly haliwezi kufanya hivyo.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Nukuu ujumbe wa sauti kwenye kompyuta hii</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ujumbe wa sauti kuwa maandishi</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ujumbe wa sauti haukuweza kupakuliwa.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ujumbe wa sauti haukuweza kunukuliwa.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ujumbe wa sauti unazidi dakika %1.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Hakuna usemi uliotambuliwa.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Nukuu</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Inanukuu…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Inanukuu… %1%</translation>
+    </message>
+</context>
 </TS>

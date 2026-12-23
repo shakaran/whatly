@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Herregaawwan hin fe&apos;amne waan yeroo dhumaaf gabaasan agarsiisu: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Madaalawaa (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Saffisaa (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Hunda caalaa sirrii, suuta (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Ergaa sagalee hunda irratti qabduu dabala. Sagaleen kompiitara kana keessaa gonkumaa hin ba&apos;u, namni biraas akka ati dhaggeeffatte itti hin himamu. Moodeela qofatu, yeroo tokko, huggingface.co irraa buufama. Barreeffamichi dogoggora qabaachuu danda&apos;a.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Dhiisi</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Haqi</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Buusi</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Moodeela</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Faayilli buufame miidhameera. Irra deebi&apos;ii yaali.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Moodeela buusuun hin danda&apos;amne. Irra deebi&apos;ii yaali.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Diiskii irra bakki duwwaan gahaan hin jiru.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Pirooseesarri kun yookaan gosti Whatly kun kana gochuu hin danda&apos;u.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ergaa sagalee kompiitara kana irratti gara barreeffamaatti jijjiiri</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ergaa sagalee gara barreeffamaatti</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Ergaa sagalee buusuun hin danda&apos;amne.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Ergaa sagalee gara barreeffamaatti jijjiiruun hin danda&apos;amne.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Ergaan sagalee daqiiqaa %1 caala.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Dubbiin adda baafame hin jiru.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Gara barreeffamaatti jijjiiri</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Gara barreeffamaatti jijjiiraa jira…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Gara barreeffamaatti jijjiiraa jira… %1%</translation>
+    </message>
+</context>
 </TS>

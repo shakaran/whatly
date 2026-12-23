@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>లోడ్ కాని ఖాతాలు అవి చివరిగా తెలిపిన వాటిని చూపుతాయి: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>సమతుల్యం (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>వేగవంతం (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>అత్యంత ఖచ్చితం, నెమ్మది (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ప్రతి వాయిస్ మెసేజ్‌కు ఒక బటన్‌ను జోడిస్తుంది. ఆడియో ఈ కంప్యూటర్‌ను దాటి ఎప్పుడూ బయటకు వెళ్లదు, మీరు విన్నట్లు అవతలి వ్యక్తికి తెలియజేయబడదు. మోడల్ మాత్రమే huggingface.co నుండి ఒక్కసారి డౌన్‌లోడ్ అవుతుంది. టెక్స్ట్‌లో తప్పులు ఉండవచ్చు.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>రద్దు చేయి</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>తొలగించు</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>డౌన్‌లోడ్ చేయి</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>మోడల్</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>డౌన్‌లోడ్ చేసిన ఫైల్ పాడైంది. మళ్లీ ప్రయత్నించండి.</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>మోడల్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>డిస్క్‌లో తగినంత ఖాళీ స్థలం లేదు.</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>ఈ ప్రాసెసర్ లేదా ఈ Whatly వెర్షన్ దీన్ని చేయలేదు.</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>వాయిస్ మెసేజ్‌లను ఈ కంప్యూటర్‌లోనే టెక్స్ట్‌గా మార్చు</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>వాయిస్ మెసేజ్‌లు టెక్స్ట్‌గా</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>దీన్ని డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు.</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>దీన్ని టెక్స్ట్‌గా మార్చడం సాధ్యం కాలేదు.</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>ఇది %1 నిమిషాల కంటే ఎక్కువ నిడివి ఉంది.</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>మాటలేవీ గుర్తించబడలేదు.</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>టెక్స్ట్‌గా మార్చు</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>టెక్స్ట్‌గా మారుస్తోంది…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>టెక్స్ట్‌గా మారుస్తోంది… %1%</translation>
+    </message>
+</context>
 </TS>

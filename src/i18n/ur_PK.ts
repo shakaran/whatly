@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>جو اکاؤنٹس لوڈ نہیں ہوئے وہ اپنی آخری اطلاع دکھاتے ہیں: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>متوازن (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>تیز (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>سب سے درست، سست (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>ہر صوتی پیغام کے ساتھ ایک بٹن شامل کرتا ہے۔ آڈیو کبھی اس کمپیوٹر سے باہر نہیں جاتی، اور دوسرے شخص کو نہیں بتایا جاتا کہ آپ نے اسے سن لیا ہے۔ صرف ماڈل، ایک بار، huggingface.co سے ڈاؤن لوڈ ہوتا ہے۔ متن میں غلطیاں ہو سکتی ہیں۔</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>منسوخ کریں</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>حذف کریں</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ڈاؤن لوڈ</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>ماڈل</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ڈاؤن لوڈ کی گئی فائل خراب ہے۔ دوبارہ کوشش کریں۔</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>ماڈل ڈاؤن لوڈ نہیں ہو سکا۔ دوبارہ کوشش کریں۔</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ڈسک پر کافی خالی جگہ نہیں ہے۔</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>یہ پروسیسر یا Whatly کا یہ ورژن ایسا نہیں کر سکتا۔</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>صوتی پیغامات کو اسی کمپیوٹر پر متن میں بدلیں</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>صوتی پیغامات سے متن</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>صوتی پیغام ڈاؤن لوڈ نہیں ہو سکا۔</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>صوتی پیغام کو متن میں نہیں بدلا جا سکا۔</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>صوتی پیغام %1 منٹ سے زیادہ طویل ہے۔</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>کوئی گفتگو نہیں پہچانی گئی۔</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>متن میں بدلیں</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>متن میں بدلا جا رہا ہے…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>متن میں بدلا جا رہا ہے… %1%</translation>
+    </message>
+</context>
 </TS>

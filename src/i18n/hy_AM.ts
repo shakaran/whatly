@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>Չբեռնված հաշիվները ցույց են տալիս իրենց վերջին հաղորդած տվյալները՝ %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>Հավասարակշռված (190 ՄԲ)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>Արագ (60 ՄԲ)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Ամենաճշգրիտը, դանդաղ (575 ՄԲ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Յուրաքանչյուր ձայնային հաղորդագրության ավելացնում է կոճակ։ Ձայնը երբեք դուրս չի գալիս այս համակարգչից, և մյուս մարդուն չի հայտնվում, որ դուք լսել եք այն։ Ներբեռնվում է միայն մոդելը՝ մեկ անգամ, huggingface.co կայքից։ Տեքստը կարող է սխալներ պարունակել։</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Չեղարկել</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Ջնջել</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Ներբեռնել</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>Մոդել</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Ներբեռնված ֆայլը վնասված է։ Փորձեք կրկին։</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Մոդելը չհաջողվեց ներբեռնել։ Փորձեք կրկին։</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Սկավառակի վրա բավարար ազատ տեղ չկա։</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Այս պրոցեսորը կամ Whatly-ի այս տարբերակը չի կարող դա անել։</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Ձայնային հաղորդագրությունները տեքստի վերածել այս համակարգչում</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>Ձայնային հաղորդագրություններից տեքստ</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>Չհաջողվեց ներբեռնել այն։</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>Չհաջողվեց այն վերածել տեքստի։</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Այն %1 րոպեից երկար է։</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>Խոսք չի ճանաչվել։</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>Վերածել տեքստի</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>Վերածվում է տեքստի…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>Վերածվում է տեքստի… %1%</translation>
+    </message>
+</context>
 </TS>

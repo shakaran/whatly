@@ -5227,4 +5227,97 @@ Do you want to reload the page ?</source>
         <translation>লোড না হওয়া অ্যাকাউন্টগুলো তাদের সর্বশেষ জানানো তথ্য দেখায়: %1</translation>
     </message>
 </context>
+<context>
+    <name>Speech</name>
+    <message>
+        <source>Balanced (190 MB)</source>
+        <translation>ভারসাম্যপূর্ণ (190 MB)</translation>
+    </message>
+    <message>
+        <source>Fast (60 MB)</source>
+        <translation>দ্রুত (60 MB)</translation>
+    </message>
+    <message>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>সবচেয়ে নির্ভুল, ধীর (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>প্রতিটি ভয়েস মেসেজে একটি বোতাম যোগ করে। অডিও কখনোই এই কম্পিউটারের বাইরে যায় না, এবং আপনি যে এটি শুনেছেন তা অন্য ব্যক্তিকে জানানো হয় না। শুধু মডেলটি একবার huggingface.co থেকে ডাউনলোড করা হয়। লেখায় ভুল থাকতে পারে।</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>বাতিল করুন</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>মুছুন</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>ডাউনলোড</translation>
+    </message>
+    <message>
+        <source>Model</source>
+        <translation>মডেল</translation>
+    </message>
+    <message>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>ডাউনলোড করা ফাইলটি ক্ষতিগ্রস্ত। আবার চেষ্টা করুন।</translation>
+    </message>
+    <message>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>মডেলটি ডাউনলোড করা যায়নি। আবার চেষ্টা করুন।</translation>
+    </message>
+    <message>
+        <source>There is not enough free space on the disk.</source>
+        <translation>ডিস্কে যথেষ্ট খালি জায়গা নেই।</translation>
+    </message>
+    <message>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>এই প্রসেসর বা Whatly-এর এই বিল্ড এটি করতে পারে না।</translation>
+    </message>
+    <message>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>এই কম্পিউটারে ভয়েস মেসেজ লেখায় রূপান্তর করুন</translation>
+    </message>
+    <message>
+        <source>Voice notes to text</source>
+        <translation>ভয়েস মেসেজ থেকে লেখা</translation>
+    </message>
+</context>
+<context>
+    <name>VoiceNotes</name>
+    <message>
+        <source>It could not be downloaded.</source>
+        <translation>এটি ডাউনলোড করা যায়নি।</translation>
+    </message>
+    <message>
+        <source>It could not be transcribed.</source>
+        <translation>এটি লেখায় রূপান্তর করা যায়নি।</translation>
+    </message>
+    <message>
+        <source>It is longer than %1 minutes.</source>
+        <translation>এটি %1 মিনিটের চেয়ে দীর্ঘ।</translation>
+    </message>
+    <message>
+        <source>No speech was recognised.</source>
+        <translation>কোনো কথা শনাক্ত করা যায়নি।</translation>
+    </message>
+    <message>
+        <source>Transcribe</source>
+        <translation>লেখায় রূপান্তর করুন</translation>
+    </message>
+    <message>
+        <source>Transcribing…</source>
+        <translation>লেখায় রূপান্তর করা হচ্ছে…</translation>
+    </message>
+    <message>
+        <source>Transcribing… %1%</source>
+        <translation>লেখায় রূপান্তর করা হচ্ছে… %1%</translation>
+    </message>
+</context>
 </TS>
