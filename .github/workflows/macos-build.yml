@@ -23,7 +23,9 @@ jobs:
   macos:
     permissions:
       contents: write
-    runs-on: macos-14
+    # Pinned, not macos-latest, so a new image is a deliberate change. GitHub drops
+    # old ones: macos-14 went away and 7.6.7 and 7.8.0 shipped without a .dmg.
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

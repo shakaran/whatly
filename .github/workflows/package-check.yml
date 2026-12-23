@@ -1,0 +1,115 @@
+name: Package check
+
+# After a release is built: are all its files there, and does each package start
+# on a clean system? 7.6.7 and 7.8.0 went out without a macOS build and nobody
+# was told. Each package is installed as a user would and run with --self-test,
+# which loads WhatsApp Web's page and exits 0 only if that worked.
+on:
+  workflow_run:
+    workflows: ['Release Artifacts']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release to check (e.g. v7.9.0). 7.8.0 and older have no --self-test'
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  TAG: ${{ github.event.inputs.tag || github.event.workflow_run.head_branch }}
+
+jobs:
+  files:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.head_branch, 'v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every expected file is in the release
+        run: |
+          ver="${TAG#v}"
+          expected="Whatly-$ver-x86_64.AppImage Whatly-$ver-x86_64.AppImage.zsync
+            Whatly-$ver-macos.dmg whatly-$ver-windows-x64.zip whatly-$ver-x64.msi
+            whatly.flatpak whatly_${ver}_amd64.deb whatly-$ver-0.x86_64.rpm
+            whatly-bundle-$ver-1.x86_64.rpm"
+          # The macOS build is a workflow of its own and may still be running.
+          for _ in $(seq 30); do
+            have=$(gh release view "$TAG" --json assets --jq '.assets[].name')
+            missing=""
+            for f in $expected; do
+              grep -qxF "$f" <<<"$have" || missing="$missing $f"
+            done
+            [ -z "$missing" ] && { echo "All files are there."; exit 0; }
+            sleep 60
+          done
+          echo "::error::$TAG is missing:$missing"
+          exit 1
+
+  linux:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.head_branch, 'v')
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [appimage, deb, flatpak]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PACKAGE: ${{ matrix.package }}
+    steps:
+      - name: Install and start
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb dbus-x11
+          case "$PACKAGE" in
+            appimage)
+              gh release download "$TAG" --pattern 'Whatly-*-x86_64.AppImage'
+              chmod +x Whatly-*.AppImage
+              sudo apt-get install -y -qq libfuse2t64
+              run=(./Whatly-*.AppImage) ;;
+            deb)
+              gh release download "$TAG" --pattern 'whatly_*_amd64.deb'
+              sudo apt-get install -y ./whatly_*_amd64.deb
+              run=(whatly) ;;
+            flatpak)
+              gh release download "$TAG" --pattern 'whatly.flatpak'
+              sudo apt-get install -y -qq flatpak
+              flatpak --user remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+              flatpak --user install -y --noninteractive ./whatly.flatpak
+              run=(flatpak run net.shakaran.whatly) ;;
+          esac
+          timeout 180 xvfb-run -a dbus-run-session -- "${run[@]}" --self-test
+
+  fedora:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.head_branch, 'v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Download the bundled rpm
+        run: gh release download "$TAG" --pattern 'whatly-bundle-*.x86_64.rpm'
+      - name: Install and start it on Fedora
+        run: |
+          docker run --rm --shm-size=1g -v "$PWD:/pkg:ro" fedora:latest bash -c '
+            dnf install -y -q /pkg/whatly-bundle-*.rpm xorg-x11-server-Xvfb dbus-daemon &&
+            useradd tester &&
+            runuser -u tester -- timeout 180 xvfb-run -a dbus-run-session -- whatly --self-test'
+
+  windows:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.head_branch, 'v')
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - name: Install the MSI and start it
+        shell: pwsh
+        run: |
+          gh release download $env:TAG --pattern 'whatly-*-x64.msi'
+          $msi = (Get-Item whatly-*-x64.msi).FullName
+          $p = Start-Process msiexec -ArgumentList '/i', "`"$msi`"", '/qn', '/norestart' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "msiexec failed: $($p.ExitCode)" }
+          $exe = Get-ChildItem "$env:ProgramFiles", "$env:LOCALAPPDATA\Programs" -Recurse -Filter whatly.exe -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $exe) { throw 'whatly.exe was not installed' }
+          # A GUI program: the exit code is the result, it has no console.
+          $p = Start-Process $exe.FullName -ArgumentList '--self-test' -PassThru
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); throw 'it did not finish' }
+          if ($p.ExitCode -ne 0) { throw "self-test failed: $($p.ExitCode)" }
