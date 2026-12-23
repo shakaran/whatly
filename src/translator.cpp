@@ -1,4 +1,5 @@
 #include "translator.h"
+#include "waselectors.h"
 #include "settingsmanager.h"
 
 #include <QJsonArray>
@@ -134,21 +135,18 @@ QString readSelectionScript() {
 }
 
 QString readComposerScript() {
-  return QStringLiteral(
-      "(function(){try{var b=document.querySelector("
-      "'footer [contenteditable=\"true\"]')||document.querySelector("
-      "'div[data-tab=\"10\"][contenteditable=\"true\"]');"
-      "return b?(b.innerText||''):'';}catch(e){return '';}})();");
+  return WaSelectors::withPage(QStringLiteral(
+      "(function(){try{var b=__WA__.composer();"
+      "return b?(b.innerText||''):'';}catch(e){return '';}})();"));
 }
 
 QString replaceComposerScript(const QString &text) {
-  QString js = QString::fromLatin1(R"JS(
+  QString js = WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   try {
     var TEXT = __TEXT__;
-    var box = document.querySelector('footer [contenteditable="true"]') ||
-              document.querySelector('div[data-tab="10"][contenteditable="true"]');
+    var box = __WA__.composer();
     if (!box) return;
     box.focus();
     // Select the whole draft explicitly (execCommand('selectAll') does not
@@ -163,7 +161,7 @@ QString replaceComposerScript(const QString &text) {
     document.execCommand('insertText', false, TEXT);
   } catch (e) { /* never break the page */ }
 })();
-)JS");
+)JS"));
   js.replace(QLatin1String("__TEXT__"), jsString(text));
   return js;
 }

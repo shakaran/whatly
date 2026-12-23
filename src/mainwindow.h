@@ -22,6 +22,7 @@ class AccountTabBar;
 class LocalApiServer;
 class ChatReader;
 
+#include "waselectors.h"
 #include "messaging.h"
 
 #include "autolockeventfilter.h"
@@ -613,6 +614,7 @@ private:
   // send the reply into the open conversation.
   void handleIncomingMessage(const QString &text);
   void checkConnectionHealth();
+  void checkPageParts();
   void setNotificationPresenter(QWebEngineProfile *profile,
                                 const QString &accountId = QString());
 #ifdef Q_OS_LINUX
@@ -718,6 +720,7 @@ private:
   ScheduledMessages *m_scheduledMessages = nullptr;
   LocalApiServer *m_localApi = nullptr;
   ChatReader *m_chatReader = nullptr;
+  WaSelectors::PageCheck m_pageCheck;
   SettingsWidget *m_settingsWidget = nullptr;
   Lock *m_lockWidget = nullptr;
   AutoLockEventFilter *m_autoLockEventFilter = nullptr;

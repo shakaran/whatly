@@ -1,4 +1,5 @@
 // WebEngine page/profile lifecycle, reload, download, and page-theme handling.
+#include "waselectors.h"
 #include "mainwindow.h"
 
 #include <QWebEngineScript>
@@ -369,65 +370,16 @@ QString MainWindow::settingsAffordanceScript() {
 // path attaches the image but loses the caption), which opens the media editor
 // with the caption already set; then click Send with a full pointer sequence.
 QString MainWindow::attachmentSenderScriptSource() {
-  return QString::fromLatin1(R"JS(
+  return WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   if (window.__whatlyAttachReady) return;
   window.__whatlyAttachReady = true;
   var KEY = 'whatlyAttachJob';
 
-  function vis(e) {
-    var r = e.getBoundingClientRect();
-    return r.width > 0 && r.height > 0;
-  }
-  function composer() {
-    var b = [].slice.call(document.querySelectorAll(
-      'footer div[contenteditable="true"][role="textbox"],'
-      + 'div[contenteditable="true"][data-tab]')).filter(vis);
-    return b.length ? b[b.length - 1] : null;
-  }
-  // The preview's Send is a <button aria-label="Send"> whose icon is
-  // 'wds-ic-send-filled' on current WhatsApp Web (older builds used 'send').
-  function sendButton() {
-    var icon = document.querySelector('[data-icon="wds-ic-send-filled"]')
-      || document.querySelector('span[data-icon="send"]');
-    if (icon) return icon.closest('button,[role="button"]') || icon;
-    var cands = [].slice.call(document.querySelectorAll(
-      'button[aria-label],[role="button"][aria-label]')).filter(function (x) {
-        return /^(send|enviar)/i.test(x.getAttribute('aria-label') || '') && vis(x);
-      });
-    return cands.length ? cands[cands.length - 1] : null;
-  }
-  // The media preview's Send, or null while no preview is open. The composer's
-  // Send lives in the chat <footer> and the preview's does not, whatever
-  // the file type; the crop icon, for one, only makes sense for images. The
-  // icon check stays as a fallback for a preview drawn inside the footer.
-  function editorSendButton() {
-    var found = [].slice.call(document.querySelectorAll(
-      '[data-icon="wds-ic-send-filled"], span[data-icon="send"],'
-      + 'button[aria-label], [role="button"][aria-label]')).filter(function (x) {
-        if (x.closest('footer') || !vis(x)) return false;
-        return x.hasAttribute('data-icon')
-          || /^(send|enviar)( \d.*)?$/i.test((x.getAttribute('aria-label') || '').trim());
-      });
-    if (found.length)
-      return found[0].closest('button,[role="button"]') || found[0];
-    return document.querySelector('[data-icon="scissors"], [data-icon="x-alt"]')
-      ? sendButton() : null;
-  }
-  // WhatsApp Web's send button ignores a bare click(); it needs the full
-  // pointer/mouse sequence (verified live over the remote debugger).
-  function press(btn) {
-    var r = btn.getBoundingClientRect();
-    var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-    ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(function (type) {
-      var Ev = type.indexOf('pointer') === 0 ? PointerEvent : MouseEvent;
-      try {
-        btn.dispatchEvent(new Ev(type, { bubbles: true, cancelable: true,
-          clientX: cx, clientY: cy, button: 0 }));
-      } catch (e) {}
-    });
-  }
+  var wa = __WA__;
+  var composer = function () { return wa.lastBox(); };
+  var editorSendButton = wa.previewSendButton, press = wa.press;
   function toFile(b64, name, mime) {
     var bin = atob(b64);
     var arr = new Uint8Array(bin.length);
@@ -512,7 +464,7 @@ QString MainWindow::attachmentSenderScriptSource() {
   }, 500);
   setTimeout(function () { try { clearInterval(boot); } catch (e) {} }, 20000);
 })();
-)JS");
+)JS"));
 }
 
 // The page-side automation for `--send` to a contact/group by name (or a group
@@ -523,7 +475,7 @@ QString MainWindow::attachmentSenderScriptSource() {
 // NOTE: written against current WhatsApp Web selectors but NOT yet verified
 // live; treat as work-in-progress.
 QString MainWindow::nameSenderScriptSource() {
-  return QString::fromLatin1(R"JS(
+  return WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   if (window.__whatlyNameReady) return;
@@ -536,21 +488,12 @@ QString MainWindow::nameSenderScriptSource() {
         window.__whatlyBridge.scheduledMessageResult('name', !!ok, String(err || ''));
     } catch (e) { /* bridge not ready; C++ falls back to an optimistic notice */ }
   }
-  function vis(e) {
-    var r = e.getBoundingClientRect();
-    return r.width > 0 && r.height > 0;
-  }
+  var wa = __WA__;
+  var composer = function () { return wa.lastBox(); };
+  var vis = wa.vis, searchBox = wa.searchBox, sendButton = wa.sendButton;
+  var editorSendButton = wa.previewSendButton, press = wa.press;
   function norm(s) { return (s || '').replace(/\s+/g, ' ').trim().toLowerCase(); }
 
-  function searchBox() {
-    // The chat-list search field (not the composer). Current WhatsApp Web uses a
-    // plain <input> (data-tab="3"); older builds used a contenteditable div, so
-    // fall back to that. Verified live: it is an <input aria-label="Search…">.
-    return document.querySelector('input[aria-label*="Search" i]')
-      || document.querySelector('input[aria-label*="Buscar" i]')
-      || document.querySelector('input[data-tab="3"]')
-      || document.querySelector('div[contenteditable="true"][data-tab="3"]');
-  }
   function setText(el, text) {
     el.focus();
     // A React-controlled <input> ignores execCommand; drive its native value
@@ -589,52 +532,6 @@ QString MainWindow::nameSenderScriptSource() {
       var Ev = type.indexOf('pointer') === 0 ? PointerEvent : MouseEvent;
       try {
         target.dispatchEvent(new Ev(type, { bubbles: true, cancelable: true,
-          clientX: cx, clientY: cy, button: 0 }));
-      } catch (e) {}
-    });
-  }
-  function composer() {
-    var b = [].slice.call(document.querySelectorAll(
-      'footer div[contenteditable="true"][role="textbox"],'
-      + 'div[contenteditable="true"][data-tab]')).filter(vis);
-    return b.length ? b[b.length - 1] : null;
-  }
-  // Works for both the composer's Send and the media editor's Send (the editor
-  // is not inside <footer>), so the attachment path can reuse it.
-  function sendButton() {
-    var icon = document.querySelector('[data-icon="wds-ic-send-filled"]')
-      || document.querySelector('span[data-icon="send"]');
-    if (icon) return icon.closest('button,[role="button"]') || icon;
-    var cands = [].slice.call(document.querySelectorAll(
-      'button[aria-label],[role="button"][aria-label]')).filter(function (x) {
-        return /^(send|enviar)/i.test(x.getAttribute('aria-label') || '') && vis(x);
-      });
-    return cands.length ? cands[cands.length - 1] : null;
-  }
-  // The media preview's Send, or null while no preview is open. The composer's
-  // Send lives in the chat <footer> and the preview's does not, whatever
-  // the file type; the crop icon, for one, only makes sense for images. The
-  // icon check stays as a fallback for a preview drawn inside the footer.
-  function editorSendButton() {
-    var found = [].slice.call(document.querySelectorAll(
-      '[data-icon="wds-ic-send-filled"], span[data-icon="send"],'
-      + 'button[aria-label], [role="button"][aria-label]')).filter(function (x) {
-        if (x.closest('footer') || !vis(x)) return false;
-        return x.hasAttribute('data-icon')
-          || /^(send|enviar)( \d.*)?$/i.test((x.getAttribute('aria-label') || '').trim());
-      });
-    if (found.length)
-      return found[0].closest('button,[role="button"]') || found[0];
-    return document.querySelector('[data-icon="scissors"], [data-icon="x-alt"]')
-      ? sendButton() : null;
-  }
-  function press(btn) {
-    var r = btn.getBoundingClientRect();
-    var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-    ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach(function (type) {
-      var Ev = type.indexOf('pointer') === 0 ? PointerEvent : MouseEvent;
-      try {
-        btn.dispatchEvent(new Ev(type, { bubbles: true, cancelable: true,
           clientX: cx, clientY: cy, button: 0 }));
       } catch (e) {}
     });
@@ -723,6 +620,12 @@ QString MainWindow::nameSenderScriptSource() {
         var comp = composer();
         // The attachment preview may cover it, so not required after the paste.
         if (!comp && !pasted) return;
+        // The chat that was open before stays up for a moment after the click,
+        // with a composer of its own: never type into that one.
+        if (!typed && !captioned && !pasted) {
+          var shown = norm(wa.chatName());
+          if (shown ? shown !== query : job.exact) return;
+        }
 
         // B2: attachment. Same caption-first, paste-as-File, send-from-the-media
         // -EDITOR choreography as the attachment sender (verified live there): a
@@ -786,7 +689,7 @@ QString MainWindow::nameSenderScriptSource() {
     } catch (e) {}
   }, 500);
 })();
-)JS");
+)JS"));
 }
 
 // Watches the open conversation for NEW incoming messages and reports each over
@@ -876,32 +779,22 @@ void MainWindow::handleIncomingMessage(const QString &text) {
     return;
   // Type the reply into the open conversation's composer and press Send. Reuses
   // the same composer-insert + pointer-press technique as the other senders.
-  static const QString kTemplate = QString::fromLatin1(R"JS(
+  static const QString kTemplate = WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   try {
     var TEXT = %1;
-    function vis(e){var r=e.getBoundingClientRect();return r.width>0&&r.height>0;}
-    var box = [].slice.call(document.querySelectorAll(
-      'footer div[contenteditable="true"][role="textbox"],'
-      + 'div[contenteditable="true"][data-tab]')).filter(vis).pop();
+    var wa = __WA__, box = wa.lastBox();
     if (!box) return;
     box.focus();
     document.execCommand('insertText', false, TEXT);
     setTimeout(function () {
-      var icon = document.querySelector('[data-icon="wds-ic-send-filled"]')
-        || document.querySelector('span[data-icon="send"]');
-      var btn = icon ? (icon.closest('button,[role="button"]') || icon) : null;
-      if (!btn) return;
-      var r = btn.getBoundingClientRect(), cx = r.left + r.width/2, cy = r.top + r.height/2;
-      ['pointerdown','mousedown','pointerup','mouseup','click'].forEach(function (t) {
-        var Ev = t.indexOf('pointer') === 0 ? PointerEvent : MouseEvent;
-        try { btn.dispatchEvent(new Ev(t, { bubbles:true, cancelable:true, clientX:cx, clientY:cy, button:0 })); } catch (e) {}
-      });
+      var btn = wa.sendButton();
+      if (btn) wa.press(btn);
     }, 250);
   } catch (e) { /* never break the page */ }
 })();
-)JS");
+)JS"));
   // Encode the reply as a safe JS string literal via JSON.
   const QString literal = QString::fromUtf8(
       QJsonDocument(QJsonArray{reply}).toJson(QJsonDocument::Compact));
@@ -1114,6 +1007,21 @@ void MainWindow::doReload(bool byPassCache, bool isAskedByCLI,
                                  byPassCache);
 }
 
+// WhatsApp changes its page without notice, and what Whatly does on it then
+// stops working silently. Say so in the log and in the bug report.
+void MainWindow::checkPageParts() {
+  m_webEngine->page()->runJavaScript(
+      WaSelectors::checkScript(), [this](const QVariant &result) {
+        const QStringList missing = m_pageCheck.update(
+            QJsonDocument::fromJson(result.toString().toUtf8()).object());
+        if (!missing.isEmpty())
+          qWarning().noquote()
+              << "WhatsApp Web's page has changed; Whatly cannot find its"
+              << missing.join(QStringLiteral(", "));
+        WaSelectors::setLastSummary(m_pageCheck.summary());
+      });
+}
+
 void MainWindow::checkConnectionHealth() {
   if (!m_webEngine || !m_webEngine->page())
     return;
@@ -1153,6 +1061,7 @@ void MainWindow::checkConnectionHealth() {
           m_watchdogGaveUp = false;
           if (m_offlineBanner && m_offlineBanner->isVisible())
             m_offlineBanner->hide();
+          checkPageParts();
           return;
         }
 

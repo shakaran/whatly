@@ -1,4 +1,5 @@
 #include "scheduledmessages.h"
+#include "waselectors.h"
 #include "appprofile.h"
 
 #include <QCoreApplication>
@@ -352,7 +353,7 @@ QString ScheduledMessages::statusLabel(Status status) {
 // and, once the chat has opened, clicks Send. It reports the outcome over the
 // existing PageBridge (window.__whatlyBridge.scheduledMessageResult).
 QString ScheduledMessages::senderScriptSource() {
-  return QString::fromLatin1(R"JS(
+  return WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   if (window.__whatlyScheduledReady) return;
@@ -365,26 +366,8 @@ QString ScheduledMessages::senderScriptSource() {
         window.__whatlyBridge.scheduledMessageResult(String(id), !!ok, String(err || ''));
     } catch (e) { /* bridge not ready yet; the C++ side times out */ }
   }
-  function composer() {
-    var b = document.querySelectorAll(
-      'footer div[contenteditable="true"][role="textbox"],'
-      + 'div[contenteditable="true"][data-tab]');
-    return b.length ? b[b.length - 1] : null;
-  }
-  function sendButton() {
-    // 'wds-ic-send-filled' on current WhatsApp Web; 'send' was the older name
-    // and is no longer on the page at all. The two aria-labels are a last
-    // resort and only cover English and Spanish, so without the current icon
-    // name this found nothing and the job failed on its own deadline with
-    // "timeout waiting for the chat to open".
-    var icon = document.querySelector('footer [data-icon="wds-ic-send-filled"]')
-      || document.querySelector('[data-icon="wds-ic-send-filled"]')
-      || document.querySelector('footer span[data-icon="send"]')
-      || document.querySelector('span[data-icon="send"]')
-      || document.querySelector('button[aria-label="Send"],button[aria-label="Enviar"]');
-    if (!icon) return null;
-    return icon.closest('button,[role="button"]') || icon;
-  }
+  var wa = __WA__, sendButton = wa.sendButton;
+  function composer() { return wa.lastBox(true); }
 
   function process() {
     var raw;
@@ -440,7 +423,7 @@ QString ScheduledMessages::senderScriptSource() {
   if (document.readyState === 'complete') setTimeout(process, 1500);
   else window.addEventListener('load', function () { setTimeout(process, 1500); });
 })();
-)JS");
+)JS"));
 }
 
 // startJobScript() records the job (so it survives the reload) and opens the

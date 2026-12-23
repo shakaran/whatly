@@ -1,4 +1,5 @@
 #include "chatnav.h"
+#include "waselectors.h"
 
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -119,35 +120,15 @@ QString unreadDigestScript(int limit) {
 )JS").arg(limit);
 }
 
-// A JS function returning the name in the open conversation's header, or "".
-// The header's span[title] is not it: that is the subtitle (group members, last
-// seen). Emoji in a name are drawn as images, so their alt text has to be put
-// back for the name to equal the one in the chat list.
-static QString chatNameFunction() {
-  return QStringLiteral(R"JS(function(){
-  var h = document.querySelector('#main header');
-  if (!h) return '';
-  var el = h.querySelector('[data-testid="conversation-info-header-chat-title"]')
-    || h.querySelector('span[dir]') || h.querySelector('span[title]');
-  if (!el) return '';
-  var read = function (n) {
-    if (n.nodeType === 3) return n.nodeValue;
-    if (n.nodeName === 'IMG') return n.getAttribute('alt') || '';
-    return Array.prototype.map.call(n.childNodes, read).join('');
-  };
-  return read(el).replace(/\s+/g, ' ').trim();
-})JS");
-}
-
 QString currentChatNameScript() {
-  return QStringLiteral("(") + chatNameFunction() + QStringLiteral(")()");
+  return WaSelectors::withPage(QStringLiteral("__WA__.chatName()"));
 }
 
 QString readMessagesScript(int limit) {
-  return QStringLiteral(R"JS(
+  return WaSelectors::withPage(QStringLiteral(R"JS(
 (function(){
   var main = document.querySelector('#main');
-  var chat = (%2)();
+  var chat = __WA__.chatName();
   var out = [];
   var rows = chat ? main.querySelectorAll('[role="row"]') : [];
   for (var i = 0; i < rows.length; i++) {
@@ -162,7 +143,7 @@ QString readMessagesScript(int limit) {
   }
   return JSON.stringify({ chat: chat, messages: out.slice(-%1) });
 })()
-)JS").arg(QString::number(qMax(1, limit)), chatNameFunction());
+)JS").arg(qMax(1, limit)));
 }
 
 QString openChatByNameScript(const QString &name) {
@@ -204,7 +185,7 @@ QString openChatByNameScript(const QString &name) {
 }
 
 QString focusSearchScript() {
-  return QStringLiteral(R"JS(
+  return WaSelectors::withPage(QStringLiteral(R"JS(
 (function(){
   // Ctrl+F means "find in what I am looking at". With a conversation open, that
   // is the conversation — WhatsApp's own search-within-chat, the magnifier in the
@@ -289,14 +270,7 @@ QString focusSearchScript() {
   // No conversation open. The chat list's own search box is the sensible answer,
   // named by aria-label in the languages we can name and found structurally
   // otherwise — the one input inside #side — so the key is not dead elsewhere.
-  function listBox() {
-    return document.querySelector('input[aria-label*="Search" i]')
-      || document.querySelector('input[aria-label*="Buscar" i]')
-      || document.querySelector('input[data-tab="3"]')
-      || document.querySelector('#side [contenteditable="true"]')
-      || document.querySelector('#side [role="textbox"]')
-      || document.querySelector('#side input');
-  }
+  var listBox = __WA__.searchBox;
   function attemptList() {
     var b = listBox();
     if (b && vis(b)) { focusIn(b); return 'list-search'; }
@@ -313,7 +287,7 @@ QString focusSearchScript() {
     window.__whatlyBridge.toggleChatListStrip();
   return attemptList();
 })()
-)JS");
+)JS"));
 }
 
 QString unreadSummaryScript(bool includeMuted, bool includeArchived) {

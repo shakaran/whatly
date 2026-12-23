@@ -51,6 +51,7 @@
 #include <QSet>
 
 #include "mediastuck.h"
+#include "waselectors.h"
 #include "utils.h"
 #include "common.h"
 #include "debuglog.h"
@@ -881,24 +882,21 @@ private slots:
     // in the comment above the lookup, so searching for it alone would still
     // pass with the selector deleted.
     const int footerFirst = js.indexOf(QLatin1String(
-        "querySelector('footer [data-icon=\"wds-ic-send-filled\"]')"));
+        "one('footer [data-icon=\"wds-ic-send-filled\"]')"));
     const int anywhere = js.indexOf(QLatin1String(
-        "querySelector('[data-icon=\"wds-ic-send-filled\"]')"));
+        "one('[data-icon=\"wds-ic-send-filled\"]')"));
     const int legacy = js.indexOf(QLatin1String("[data-icon=\"send\"]"));
-    const int english = js.indexOf(QLatin1String("aria-label=\"Send\""));
-    const int spanish = js.indexOf(QLatin1String("aria-label=\"Enviar\""));
+    const int labels = js.indexOf(QLatin1String("/^(send|enviar)/i"));
     QVERIFY(footerFirst >= 0);
     QVERIFY(anywhere >= 0);
     QVERIFY(legacy >= 0); // the older name stays behind it, as a fallback
-    QVERIFY(english >= 0);
-    QVERIFY(spanish >= 0);
+    QVERIFY(labels >= 0);
     // The order is the whole point: ask the current name before the older one
     // and before the two hardcoded labels, or the label path goes on carrying
     // the feature and it goes on failing outside English and Spanish.
     QVERIFY(footerFirst < legacy);
     QVERIFY(anywhere < legacy);
-    QVERIFY(anywhere < english);
-    QVERIFY(anywhere < spanish);
+    QVERIFY(anywhere < labels);
   }
   void recurrenceNextOccurrence() {
     using R = ScheduledMessages::Recurrence;
@@ -2360,6 +2358,49 @@ private slots:
     r = ask(call).value("result").toObject(); // not running
     QCOMPARE(r.value("isError").toBool(), true);
     QVERIFY(text(r).contains("--mcp-enable"));
+  }
+};
+
+class TstPageCheck : public QObject {
+  Q_OBJECT
+  static QJsonObject seen(const QStringList &missing, bool list = true,
+                          bool busy = false) {
+    return {{"list", list}, {"busy", busy},
+            {"missing", QJsonArray::fromStringList(missing)}};
+  }
+private slots:
+  void onlyWhatStaysMissingIsReported() {
+    WaSelectors::PageCheck c;
+    QCOMPARE(c.summary(), QStringLiteral("not checked yet"));
+    QVERIFY(c.update({}).isEmpty()); // the page did not answer
+    QCOMPARE(c.summary(), QStringLiteral("not checked yet"));
+    c.update(seen({"message box"}));
+    c.update(seen({"message box"}));
+    QVERIFY(c.update(seen({})).isEmpty()); // it came back
+    QCOMPARE(c.summary(), QStringLiteral("nothing missing"));
+    c.update(seen({"chat title"}));
+    c.update(seen({"chat title"}));
+    QCOMPARE(c.update(seen({"chat title"})), QStringList{"chat title"});
+    QVERIFY(c.update(seen({"chat title"})).isEmpty()); // said once
+    QCOMPARE(c.summary(), QStringLiteral("not found: chat title"));
+  }
+  void theListIsOnlyMissedIfNeverSeen() {
+    WaSelectors::PageCheck login, moved, other;
+    other.update(seen({}));
+    for (int i = 0; i < 5; ++i) {
+      login.update(seen({}, false, true)); // the QR code
+      moved.update(seen({}, false));
+      other.update(seen({}, false)); // another section covers the list
+    }
+    QCOMPARE(login.summary(), QStringLiteral("nothing missing"));
+    QCOMPARE(moved.summary(), QStringLiteral("not found: chat list"));
+    QCOMPARE(other.summary(), QStringLiteral("nothing missing"));
+  }
+  void theReportSaysIt() {
+    WaSelectors::setLastSummary(QStringLiteral("not found: chat title"));
+    QVERIFY(Utils::appDebugInfoMarkdown().contains(
+        QLatin1String("| WhatsApp Web page | not found: chat title |")));
+    WaSelectors::setLastSummary(QString());
   }
 };
 
@@ -7092,6 +7133,7 @@ int main(int argc, char *argv[]) {
   { TstAccountTabBar t;       run(&t); }
   { TstShortcuts t;           run(&t); }
   { TstBackup t;              run(&t); }
+  { TstPageCheck t;           run(&t); }
   { TstSessionBackup t;       run(&t); }
   { TstScreenLock t;          run(&t); }
   { TstQuickReply t;          run(&t); }

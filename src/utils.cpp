@@ -1,4 +1,5 @@
 #include "utils.h"
+#include "waselectors.h"
 #include "debuglog.h"
 #include "def.h"
 #include <QFont>
@@ -498,7 +499,9 @@ QString Utils::appDebugInfoMarkdown() {
     out << QStringLiteral("| Snap revision | %1 |")
                .arg(qEnvironmentVariable("SNAP_REVISION",
                                          QStringLiteral("unknown")));
-  out << QStringLiteral("| Memory | %1 |").arg(Utils::processMemoryInfo())
+  out << QStringLiteral("| WhatsApp Web page | %1 |")
+             .arg(WaSelectors::lastSummary())
+      << QStringLiteral("| Memory | %1 |").arg(Utils::processMemoryInfo())
       << QStringLiteral("");
 
   const QString log = DebugLog::recent();

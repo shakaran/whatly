@@ -1,4 +1,5 @@
 #include "cannedresponses.h"
+#include "waselectors.h"
 #include "settingsmanager.h"
 
 #include <QSettings>
@@ -71,23 +72,15 @@ QString expandVariables(const QString &text, const QString &contactName,
 }
 
 QString insertScript(const QString &text) {
-  QString js = QString::fromLatin1(R"JS(
+  QString js = WaSelectors::withPage(QString::fromLatin1(R"JS(
 (function () {
   'use strict';
   try {
-    var TEXT = __TEXT__;
+    var wa = __WA__, TEXT = __TEXT__;
     if (TEXT.indexOf('{contact}') !== -1) {
-      var titleEl =
-        document.querySelector('#main header span[dir="auto"]') ||
-        document.querySelector('#main header [title]');
-      var contact = titleEl
-        ? (titleEl.getAttribute('title') || titleEl.textContent || '').trim()
-        : '';
-      TEXT = TEXT.split('{contact}').join(contact);
+      TEXT = TEXT.split('{contact}').join(wa.chatName());
     }
-    var box =
-      document.querySelector('footer [contenteditable="true"]') ||
-      document.querySelector('div[data-tab="10"][contenteditable="true"]');
+    var box = wa.composer();
     if (!box) return;
     box.focus();
     // execCommand keeps WhatsApp's own input handling in the loop, so the
@@ -95,7 +88,7 @@ QString insertScript(const QString &text) {
     document.execCommand('insertText', false, TEXT);
   } catch (e) { /* never break the page */ }
 })();
-)JS");
+)JS"));
   js.replace(QLatin1String("__TEXT__"), jsString(text));
   return js;
 }

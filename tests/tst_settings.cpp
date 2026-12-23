@@ -44,6 +44,7 @@
 #include "chatnav.h"
 #include "chatreader.h"
 #include "customtitlebar.h"
+#include "waselectors.h"
 #include "dictionaries.h"
 #include "dictionaryrows.h"
 #include "performance.h"
@@ -923,6 +924,43 @@ document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
     QTRY_COMPARE_WITH_TIMEOUT(status, 404, 15000);
     run({Kind::Chats, 10, false, {}}); // and it is free again afterwards
     QTRY_COMPARE_WITH_TIMEOUT(status, 200, 15000);
+  }
+
+  // The shared selectors against a page shaped like WhatsApp Web's.
+  void pageCheckFindsWhatIsMissing() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    const char *html = R"HTML(<div id="side"><input aria-label="Search">
+<div id="pane-side"><div role="row"><span title="Ana">Ana</span></div></div></div>
+<div id="main"><header>
+<span data-testid="conversation-info-header-chat-title">Ana</span></header>
+<div role="row"><div data-pre-plain-text="[1] Ana: "><span class="selectable-text">hi</span></div></div>
+<footer><div role="textbox" contenteditable="true">draft</div>
+<button><span data-icon="wds-ic-send-filled">s</span></button></footer></div>)HTML";
+    page.setHtml(QString::fromUtf8(html));
+    QVERIFY(loaded.wait(15000));
+    const auto check = [&](const QString &change) {
+      QString json;
+      page.runJavaScript(change + QLatin1Char(';') + WaSelectors::checkScript(),
+                         [&](const QVariant &v) { json = v.toString(); });
+      [&] { QTRY_VERIFY_WITH_TIMEOUT(!json.isEmpty(), 15000); }();
+      QStringList out;
+      const auto missing =
+          QJsonDocument::fromJson(json.toUtf8()).object()["missing"].toArray();
+      for (const QJsonValue &v : missing)
+        out << v.toString();
+      return out;
+    };
+    QCOMPARE(check(QString()), QStringList());
+    // What WhatsApp did in December 2026, and an icon rename like an older one.
+    QCOMPARE(check("document.querySelector('[data-testid]').removeAttribute('data-testid')"),
+             QStringList{"chat title"});
+    QCOMPARE(check("document.querySelector('[data-icon]').remove()"),
+             (QStringList{"chat title", "send button"}));
+    // A channel has no message box at all, and that is fine.
+    QCOMPARE(check("document.querySelector('footer').innerHTML=''"),
+             QStringList{"chat title"});
   }
 
   // Declining the warning must leave everything as it was (the test's modal
