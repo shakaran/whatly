@@ -29,6 +29,10 @@ class WebEnginePage : public QWebEnginePage {
 public:
   WebEnginePage(QWebEngineProfile *profile, QObject *parent = nullptr);
 
+  // Asks which screen or window to share, and answers the request.
+  static void chooseDesktopMedia(const QWebEngineDesktopMediaRequest &request,
+                                 QWidget *parent);
+
 protected:
   bool acceptNavigationRequest(const QUrl &url,
                                QWebEnginePage::NavigationType type,

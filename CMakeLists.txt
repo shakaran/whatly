@@ -273,6 +273,7 @@ set(SOURCES
     src/mcpserver.cpp
     src/chatreader.cpp
     src/linkcleaner.cpp
+    src/mediatest.cpp
     src/messageproposal.cpp
     src/safemode.cpp
     src/sealedfile.cpp
@@ -371,6 +372,7 @@ set(HEADERS
     src/mcpserver.h
     src/chatreader.h
     src/linkcleaner.h
+    src/mediatest.h
     src/messageproposal.h
     src/safemode.h
     src/sealedfile.h

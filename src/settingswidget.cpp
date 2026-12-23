@@ -61,6 +61,7 @@
 #include "shortcuts.h"
 #include "backup.h"
 #include "linkcleaner.h"
+#include "mediatest.h"
 #include "sealedfile.h"
 #include "screenlock.h"
 #include "focusmode.h"
@@ -740,6 +741,7 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
     moveWidget(body(advanced), ui->autoRestartCheckBox, G);
     moveRow(body(advanced), ui->label_9, ui->showShortcutsButton, G6);
     moveRow(body(advanced), ui->label_10, ui->showPermissionsButton, G6);
+    moveRow(body(advanced), ui->mediaTestLabel, ui->mediaTestButton, G6);
 
     // The emptied "General settings" shell (and its leftover separator lines)
     // are no longer needed; the arrow headers separate the sections now.
@@ -1910,6 +1912,11 @@ void SettingsWidget::on_webrtcShieldCheckBox_toggled(bool checked) {
 }
 void SettingsWidget::on_cleanLinksCheckBox_toggled(bool checked) {
   LinkCleaner::setEnabled(checked);
+}
+void SettingsWidget::on_mediaTestButton_clicked() {
+  auto *dialog = new MediaTestDialog(this);
+  dialog->setAttribute(Qt::WA_DeleteOnClose); // also lets go of the camera
+  dialog->show();
 }
 
 void SettingsWidget::on_focusModeCheckBox_toggled(bool checked) {

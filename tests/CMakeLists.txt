@@ -104,4 +104,4 @@ if(UNIX AND NOT APPLE)
 endif()
 add_test(NAME settings COMMAND tst_settings)
 set_tests_properties(settings PROPERTIES ENVIRONMENT
-    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu;WHATLY_SETTINGS_APP=whatly-test")
+    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream;WHATLY_SETTINGS_APP=whatly-test")

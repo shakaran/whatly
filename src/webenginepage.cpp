@@ -60,7 +60,12 @@ WebEnginePage::WebEnginePage(QWebEngineProfile *profile, QObject *parent)
 // the portal/PipeWire path on Wayland then does the actual capture.
 void WebEnginePage::handleDesktopMediaRequested(
     const QWebEngineDesktopMediaRequest &request) {
-  QDialog dialog(view());
+  chooseDesktopMedia(request, view());
+}
+
+void WebEnginePage::chooseDesktopMedia(
+    const QWebEngineDesktopMediaRequest &request, QWidget *parent) {
+  QDialog dialog(parent);
   dialog.setWindowTitle(tr("Share your screen"));
   auto *layout = new QVBoxLayout(&dialog);
   layout->addWidget(new QLabel(tr("Choose what to share:"), &dialog));

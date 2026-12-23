@@ -1282,6 +1282,20 @@ background:transparent;
               </property>
              </widget>
             </item>
+            <item row="3" column="0">
+             <widget class="QLabel" name="mediaTestLabel">
+              <property name="text">
+               <string>Calls</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="1">
+             <widget class="QPushButton" name="mediaTestButton">
+              <property name="text">
+               <string>Test camera, microphone and screen</string>
+              </property>
+             </widget>
+            </item>
            </layout>
           </item>
           <item row="5" column="0">

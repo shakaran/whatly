@@ -51,6 +51,7 @@
 #include "customtitlebar.h"
 #include "mainwindow.h"
 #include "messageproposal.h"
+#include "mediatest.h"
 #include "safemode.h"
 #include "scheduledmessages.h"
 #include "waselectors.h"
@@ -1078,6 +1079,45 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     const QString third = run(QString(), true, 9000);
     QVERIFY2(third.startsWith("[[\"s1|false|Send was pressed"), qPrintable(third));
     QVERIFY2(third.endsWith("],1,null]"), qPrintable(third));
+  }
+
+  // Chromium's own fake camera and microphone (see the flag in CMakeLists.txt).
+  void deviceTestReportsWhatItFinds() {
+    QSettings &s = SettingsManager::instance().settings();
+    const QString camera =
+        QStringLiteral("permissions/%1")
+            .arg(int(QWebEnginePermission::PermissionType::MediaVideoCapture));
+    const QVariant before = s.value(camera);
+    s.setValue(camera, false);
+    MediaTestDialog dialog;
+    QSignalSpy loaded(dialog.page(), &QWebEnginePage::loadFinished);
+    dialog.show();
+    QVERIFY(loaded.count() || loaded.wait(15000));
+    const auto status = [&](const char *what) {
+      const QString id = QString::fromLatin1(what);
+      dialog.page()->runJavaScript(
+          QStringLiteral("document.querySelector('#%1 button').click()").arg(id));
+      const auto out = std::make_shared<QString>();
+      [&] {
+        QTRY_VERIFY_WITH_TIMEOUT(
+            (dialog.page()->runJavaScript(
+                 QStringLiteral("(function(){var p=document.querySelector('#%1 p');"
+                                "return p.className?p.className+'|'+p.textContent:''})()")
+                     .arg(id),
+                 [out](const QVariant &v) { *out = v.toString(); }),
+             !out->isEmpty()),
+            15000);
+      }();
+      return *out;
+    };
+    const QString cam = status("camera");
+    QVERIFY2(cam.startsWith("ok|"), qPrintable(cam));
+    // It works here, but WhatsApp was refused it: that has to be said.
+    QVERIFY2(cam.contains("WhatsApp"), qPrintable(cam));
+    const QString mic = status("mic");
+    QVERIFY2(mic.startsWith("ok|"), qPrintable(mic));
+    QVERIFY2(!mic.contains("WhatsApp"), qPrintable(mic));
+    before.isValid() ? s.setValue(camera, before) : s.remove(camera);
   }
 
   void aProposalIsHardToAcceptByAccident() {
