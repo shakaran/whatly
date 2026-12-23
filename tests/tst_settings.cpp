@@ -862,7 +862,7 @@ private slots:
     const char *html = R"HTML(
 <div id="pane-side">
  <div role="row"><span title="Ana">Ana</span><span title="see you">see you</span><span>2</span></div>
- <div role="row"><span title="Bob">Bob</span><span>10:00</span></div>
+ <div role="row"><span title="Bob 🎉">Bob</span><span>10:00</span></div>
 </div><div id="main"></div>
 <script>
 function msgs(who){return '<div role="row"><div data-pre-plain-text="[10:01, 1/2/2026] '+who+
@@ -871,7 +871,8 @@ document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
  r.addEventListener('click',function(){
   var n=r.querySelector('span').title, m=document.querySelector('#main');
   var old=m.querySelector('.b'); old=old?old.innerHTML:'';
-  m.innerHTML='<header><span title="'+n+'"></span></header><div class="b">'+old+'</div>';
+  m.innerHTML='<header><span data-testid="conversation-info-header-chat-title" dir="auto">'+
+   n.replace('🎉','<img alt="🎉">')+'</span><span title="last seen">last seen</span></header><div class="b">'+old+'</div>';
   setTimeout(function(){m.querySelector('.b').innerHTML=msgs(n);},1500);
  });});
 </script>)HTML";
@@ -902,7 +903,7 @@ document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
     run({Kind::Messages, 10, false, {}}); // nothing open yet
     QTRY_COMPARE_WITH_TIMEOUT(status, 404, 15000);
 
-    for (const QString &name : {QStringLiteral("Ana"), QStringLiteral("Bob")}) {
+    for (const QString &name : {QStringLiteral("Ana"), QStringLiteral("Bob 🎉")}) {
       run({Kind::Messages, 10, false, name});
       // A second read while one is in flight is refused, not mixed in.
       int second = 0;

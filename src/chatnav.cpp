@@ -147,8 +147,7 @@ QString readMessagesScript(int limit) {
   return QStringLiteral(R"JS(
 (function(){
   var main = document.querySelector('#main');
-  var title = main && main.querySelector('header span[title]');
-  var chat = title ? (title.getAttribute('title') || '') : '';
+  var chat = (%2)();
   var out = [];
   var rows = chat ? main.querySelectorAll('[role="row"]') : [];
   for (var i = 0; i < rows.length; i++) {
@@ -163,7 +162,7 @@ QString readMessagesScript(int limit) {
   }
   return JSON.stringify({ chat: chat, messages: out.slice(-%1) });
 })()
-)JS").arg(qMax(1, limit));
+)JS").arg(QString::number(qMax(1, limit)), chatNameFunction());
 }
 
 QString openChatByNameScript(const QString &name) {

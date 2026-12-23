@@ -97,7 +97,8 @@ void ChatReader::openChat() {
           return;
         const QJsonObject now =
             QJsonDocument::fromJson(v.toString().toUtf8()).object();
-        if (now.value(QStringLiteral("chat")).toString() != self->m_cmd.chat) {
+        if (now.value(QStringLiteral("chat")).toString() !=
+            self->m_cmd.chat.simplified()) {
           self->m_opened = true;
           self->m_before = messagesOf(now);
           self->m_page->runJavaScript(
@@ -126,7 +127,7 @@ void ChatReader::pollMessages() {
         // change before the messages do, by an unknown time when the window is
         // hidden and its timers are throttled. So it takes the right name, two
         // equal polls, and messages that are not the previous chat's.
-        const bool right = cmd.chat.isEmpty() || open == cmd.chat;
+        const bool right = cmd.chat.isEmpty() || open == cmd.chat.simplified();
         const QByteArray messages = messagesOf(answer);
         const bool drawn =
             !self->m_opened ||
