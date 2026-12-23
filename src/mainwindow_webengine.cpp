@@ -398,6 +398,23 @@ QString MainWindow::attachmentSenderScriptSource() {
       });
     return cands.length ? cands[cands.length - 1] : null;
   }
+  // The media preview's Send, or null while no preview is open. The composer's
+  // Send lives in the chat <footer> and the preview's does not, whatever
+  // the file type; the crop icon, for one, only makes sense for images. The
+  // icon check stays as a fallback for a preview drawn inside the footer.
+  function editorSendButton() {
+    var found = [].slice.call(document.querySelectorAll(
+      '[data-icon="wds-ic-send-filled"], span[data-icon="send"],'
+      + 'button[aria-label], [role="button"][aria-label]')).filter(function (x) {
+        if (x.closest('footer') || !vis(x)) return false;
+        return x.hasAttribute('data-icon')
+          || /^(send|enviar)( \d.*)?$/i.test((x.getAttribute('aria-label') || '').trim());
+      });
+    if (found.length)
+      return found[0].closest('button,[role="button"]') || found[0];
+    return document.querySelector('[data-icon="scissors"], [data-icon="x-alt"]')
+      ? sendButton() : null;
+  }
   // WhatsApp Web's send button ignores a bare click(); it needs the full
   // pointer/mouse sequence (verified live over the remote debugger).
   function press(btn) {
@@ -433,6 +450,7 @@ QString MainWindow::attachmentSenderScriptSource() {
     window.__whatlyAttachActive = true;
     var deadline = job.deadline || (Date.now() + 60000);
     var captioned = false, pasted = false, done = false;
+    var presses = 0, pressedAt = 0;
     var finish = function () {
       if (done) return;
       done = true;
@@ -443,7 +461,9 @@ QString MainWindow::attachmentSenderScriptSource() {
       try {
         if (Date.now() > deadline) { finish(); return; }
         var comp = composer();
-        if (!comp) return; // wait until the chat is open
+        // Wait until the chat is open. Once the file is pasted the preview may
+        // cover the composer, so it is no longer required.
+        if (!comp && !pasted) return;
         // 1) Caption FIRST, into the composer. WhatsApp Web's caption editor is
         //    React/Lexical-controlled: injecting into the media preview's own
         //    field does not update its state (the caption is dropped, or goes
@@ -467,17 +487,19 @@ QString MainWindow::attachmentSenderScriptSource() {
           pasted = true;
           return; // let the media editor render
         }
-        // 3) Send only once the media EDITOR is unambiguously open. Its toolbar
-        //    carries icons that never exist in the plain composer (crop
-        //    'scissors', close 'x-alt'); gating on one of those guarantees we
-        //    press the EDITOR's Send — not the composer's, which shares the same
-        //    send icon and would fire the caption as a separate text message.
-        var editorOpen = !!document.querySelector(
-          '[data-icon="scissors"], [data-icon="x-alt"]');
-        var btn = sendButton();
-        if (!editorOpen || !btn) return;
+        // 3) Press the PREVIEW's Send, never the composer's, which would fire
+        //    the caption as a separate text message. The preview closing is what
+        //    confirms the press; while it stays open, try again.
+        var btn = editorSendButton();
+        if (!btn) {
+          if (presses) finish();
+          return;
+        }
+        if (Date.now() - pressedAt < 3000) return;
+        if (presses >= 5) { finish(); return; }
+        presses++;
+        pressedAt = Date.now();
         press(btn);
-        finish();
       } catch (e) { /* keep trying until the deadline */ }
     }, 600);
   }
@@ -589,6 +611,23 @@ QString MainWindow::nameSenderScriptSource() {
       });
     return cands.length ? cands[cands.length - 1] : null;
   }
+  // The media preview's Send, or null while no preview is open. The composer's
+  // Send lives in the chat <footer> and the preview's does not, whatever
+  // the file type; the crop icon, for one, only makes sense for images. The
+  // icon check stays as a fallback for a preview drawn inside the footer.
+  function editorSendButton() {
+    var found = [].slice.call(document.querySelectorAll(
+      '[data-icon="wds-ic-send-filled"], span[data-icon="send"],'
+      + 'button[aria-label], [role="button"][aria-label]')).filter(function (x) {
+        if (x.closest('footer') || !vis(x)) return false;
+        return x.hasAttribute('data-icon')
+          || /^(send|enviar)( \d.*)?$/i.test((x.getAttribute('aria-label') || '').trim());
+      });
+    if (found.length)
+      return found[0].closest('button,[role="button"]') || found[0];
+    return document.querySelector('[data-icon="scissors"], [data-icon="x-alt"]')
+      ? sendButton() : null;
+  }
   function press(btn) {
     var r = btn.getBoundingClientRect();
     var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
@@ -639,6 +678,7 @@ QString MainWindow::nameSenderScriptSource() {
     var searchText = job.query;       // what we type into the search box
     var opened = false, searched = false, groupTried = false, typed = false, done = false;
     var captioned = false, pasted = false; // attachment sub-steps
+    var presses = 0, pressedAt = 0;
     var finish = function (ok, err) {
       if (done) return;
       done = true;
@@ -681,12 +721,13 @@ QString MainWindow::nameSenderScriptSource() {
         }
         // Phase B: the chat is open once its composer is present.
         var comp = composer();
-        if (!comp) return;
+        // The attachment preview may cover it, so not required after the paste.
+        if (!comp && !pasted) return;
 
         // B2: attachment. Same caption-first, paste-as-File, send-from-the-media
         // -EDITOR choreography as the attachment sender (verified live there): a
         // caption typed into the composer stays attached to the media, and
-        // gating Send on an editor-only icon avoids firing the composer's Send.
+        // only pressing the preview's own Send avoids firing the composer's.
         if (job.attach && job.attach.b64) {
           if (job.text && !captioned) {
             comp.focus();
@@ -703,11 +744,20 @@ QString MainWindow::nameSenderScriptSource() {
             pasted = true;
             return; // let the media editor render
           }
-          var editorOpen = !!document.querySelector('[data-icon="scissors"], [data-icon="x-alt"]');
-          var abtn = sendButton();
-          if (!editorOpen || !abtn) return;
+          // The preview closing confirms the press; while it stays open, retry.
+          var abtn = editorSendButton();
+          if (!abtn) {
+            if (presses) finish(true, '');
+            return;
+          }
+          if (Date.now() - pressedAt < 3000) return;
+          if (presses >= 5) {
+            finish(false, 'the attachment preview did not send');
+            return;
+          }
+          presses++;
+          pressedAt = Date.now();
           press(abtn);
-          setTimeout(function () { finish(true, ''); }, 400);
           return;
         }
 

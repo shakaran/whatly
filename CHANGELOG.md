@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **`whatly --send --file` now sends documents.** A PDF was attached to the chat but never sent, because Whatly recognised the attachment preview by icons that a document's preview does not reliably show. It now looks for the preview's own Send button, and presses it again if the preview stays open.
 - **Per-account theme override (#146).** Right-clicking an account tab now includes a `Theme` submenu (`Default (follow app)`, `Light`, `Dark`) that persists per account and updates both the page and window theme when switching accounts.
 - **Fixed screen sharing in calls (#148).** Qt WebEngine keeps screen capture disabled unless the application enables it, so the request was refused right after choosing a screen or window, with no message. On Wayland, Qt versions without the fix for QTBUG-151340 still open two extra system pickers.
 - **Documented the Fedora codec fix (#150).** On Fedora, the native RPM needs `libavcodec-freeworld` from RPM Fusion to play, download and send MP4 videos. See `docs/MEDIA_CODECS.md`.
