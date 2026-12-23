@@ -706,9 +706,8 @@ QT_QPA_PLATFORM=offscreen ctest --test-dir build --output-on-failure
 It runs in CI on every push (`.github/workflows/tests.yml`).
 
 **Coverage.** With `gcovr` installed, `tools/coverage.sh` builds the suite
-instrumented, runs it and writes an HTML report. The unit-tested modules (the
-logic + light-widget layer, ~1.7k lines) sit at ~92% line / ~95% function
-coverage. The only thing deliberately excluded there is one modal error dialog
+instrumented, runs it and writes an HTML report of the whole app, without the
+third-party code. The only thing deliberately excluded there is one modal error dialog
 that blocks on user interaction and so can't run headless (marked with a
 `GCOVR_EXCL` comment).
 

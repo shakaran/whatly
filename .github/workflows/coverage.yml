@@ -5,10 +5,9 @@ permissions:
 
 # Builds the unit tests instrumented for gcov, runs them headless, and uploads a
 # Cobertura report to Codecov. Same build as the Unit Tests workflow, plus
-# -DWHATLY_COVERAGE=ON. tst_settings is not run here for the same reason as in
-# tests.yml (the headless runner aborts it early), so the reported coverage is of
-# what the CI-safe suites (tst_logic, tst_ui_assets) exercise — the pure logic in
-# src/, not the Qt UI or WhatsApp Web.
+# -DWHATLY_COVERAGE=ON. The report covers the whole app, without the third-party
+# code. If tst_settings fails, the Unit Tests workflow says so; here the report is
+# made with what the other suites covered.
 on:
   push:
     branches: [main]
@@ -34,13 +33,15 @@ jobs:
           cache: true
 
       - name: Install build tools + gcovr
-        run: sudo apt-get update && sudo apt-get install -y ninja-build libx11-dev libxcb1-dev gcovr
+        run: sudo apt-get update && sudo apt-get install -y ninja-build libx11-dev libxcb1-dev gcovr \
+          xvfb dbus-x11 libnss3 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libxkbfile1 \
+          libasound2t64 libxcb-cursor0 libxkbcommon-x11-0
 
       - name: Configure (tests + coverage)
         run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DWHATLY_TESTS=ON -DWHATLY_COVERAGE=ON -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
 
       - name: Build the tests
-        run: cmake --build build --target tst_ui_assets tst_logic
+        run: cmake --build build --target tst_ui_assets tst_logic tst_settings
 
       - name: Run the tests (headless)
         env:
@@ -49,8 +50,12 @@ jobs:
           find build -name '*.gcda' -delete 2>/dev/null || true
           ctest --test-dir build --output-on-failure -E settings
 
+      - name: Run the app test
+        continue-on-error: true
+        run: xvfb-run -a dbus-run-session -- ctest --test-dir build --output-on-failure -R settings
+
       - name: Generate coverage report (Cobertura XML)
-        run: gcovr --root . --filter 'src/' --cobertura --output coverage.xml --print-summary
+        run: gcovr --root . --filter 'src/' --exclude 'src/monocypher/' --exclude 'src/singleapplication/' --cobertura --output coverage.xml --print-summary
 
       - name: Upload to Codecov
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
