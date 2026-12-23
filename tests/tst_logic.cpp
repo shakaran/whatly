@@ -51,6 +51,7 @@
 #include <QSet>
 
 #include "mediastuck.h"
+#include "downloadfolders.h"
 #include "linkcleaner.h"
 #include "secretstore.h"
 #include "safemode.h"
@@ -2598,6 +2599,26 @@ private slots:
     QCOMPARE(copy.value("cloud/accessToken").toString(), QStringLiteral("one"));
     QVERIFY(!copy.contains("cloud/accessTokenKeyring"));
     QVERIFY(!s.contains("cloud/accessToken"));
+  }
+};
+
+class TstDownloadFolders : public QObject {
+  Q_OBJECT
+private slots:
+  void picksTheFolder() {
+    using namespace DownloadFolders;
+    QCOMPARE(subfolder(Layout::Single, "Ana", "image/png"), QString());
+    QCOMPARE(subfolder(Layout::ByChat, "Ana", "image/png"), QStringLiteral("Ana"));
+    QCOMPARE(subfolder(Layout::ByChat, "", "image/png"), QString());
+    QVERIFY(!subfolder(Layout::ByChat, "../../etc", "").contains('/'));
+    QCOMPARE(subfolder(Layout::ByChat, "..", ""), QStringLiteral("chat"));
+    QCOMPARE(subfolder(Layout::ByType, "Ana", "image/png"), QStringLiteral("Images"));
+    QCOMPARE(subfolder(Layout::ByType, "Ana", "audio/ogg"), QStringLiteral("Audio"));
+    QCOMPARE(subfolder(Layout::ByType, "Ana", "application/pdf"),
+             QStringLiteral("Documents"));
+    setLayout(Layout::ByType);
+    QVERIFY(layout() == Layout::ByType);
+    setLayout(Layout::Single);
   }
 };
 
@@ -7529,6 +7550,7 @@ int main(int argc, char *argv[]) {
   { TstBackup t;              run(&t); }
   { TstSealedFile t;          run(&t); }
   { TstSecretStore t;         run(&t); }
+  { TstDownloadFolders t;     run(&t); }
   { TstLinkCleaner t;         run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }

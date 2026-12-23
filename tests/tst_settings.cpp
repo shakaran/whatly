@@ -51,6 +51,9 @@
 #include "customtitlebar.h"
 #include "mainwindow.h"
 #include "messageproposal.h"
+#include "downloadfolders.h"
+#include "downloadmanagerwidget.h"
+#include <QTemporaryDir>
 #include "mediatest.h"
 #include "notificationpopup.h"
 #include "safemode.h"
@@ -1080,6 +1083,36 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     const QString third = run(QString(), true, 9000);
     QVERIFY2(third.startsWith("[[\"s1|false|Send was pressed"), qPrintable(third));
     QVERIFY2(third.endsWith("],1,null]"), qPrintable(third));
+  }
+
+  // The windows that list chats hide on this, so it has to come every time.
+  static QByteArray contents(const QString &path) {
+    QFile f(path);
+    return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray();
+  }
+
+  void downloadsGoToTheirChatsFolder() {
+    QTemporaryDir dir;
+    QSettings &s = SettingsManager::instance().settings();
+    const QVariant before = s.value("defaultDownloadLocation");
+    s.setValue("defaultDownloadLocation", dir.path());
+    DownloadFolders::setLayout(DownloadFolders::Layout::ByChat);
+    DownloadManagerWidget manager;
+    QWebEngineProfile profile;
+    connect(&profile, &QWebEngineProfile::downloadRequested, &manager,
+            &DownloadManagerWidget::downloadRequested);
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml("<div id=main><header><span dir=auto title=Ana>Ana</span></header></div>"
+                 "<a id=a download=f.txt href='data:text/plain,hello'>x</a>",
+                 QUrl("https://web.whatsapp.com/"));
+    QVERIFY(loaded.wait(15000));
+    page.runJavaScript("document.getElementById('a').click()");
+    QTRY_COMPARE_WITH_TIMEOUT(contents(dir.filePath("Ana/f.txt")),
+                              QByteArray("hello"), 15000);
+    DownloadFolders::setLayout(DownloadFolders::Layout::Single);
+    before.isValid() ? s.setValue("defaultDownloadLocation", before)
+                     : s.remove("defaultDownloadLocation");
   }
 
   void markAsReadPicksTheRightChat() {

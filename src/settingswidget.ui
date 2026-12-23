@@ -1460,6 +1460,32 @@ background:transparent;
               </property>
              </widget>
             </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="downloadLayoutLabel">
+              <property name="text">
+               <string>Sort downloads into folders</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="1" colspan="2">
+             <widget class="QComboBox" name="downloadLayoutComboBox">
+              <item>
+               <property name="text">
+                <string>No, all together</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>One folder per chat</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>By type: images, videos, audio, documents</string>
+               </property>
+              </item>
+             </widget>
+            </item>
            </layout>
           </item>
          </layout>

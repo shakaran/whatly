@@ -273,6 +273,7 @@ set(SOURCES
     src/mcpserver.cpp
     src/chatreader.cpp
     src/linkcleaner.cpp
+    src/downloadfolders.cpp
     src/secretstore.cpp
     src/mediatest.cpp
     src/messageproposal.cpp
@@ -373,6 +374,7 @@ set(HEADERS
     src/mcpserver.h
     src/chatreader.h
     src/linkcleaner.h
+    src/downloadfolders.h
     src/secretstore.h
     src/mediatest.h
     src/messageproposal.h

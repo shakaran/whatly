@@ -1,5 +1,32 @@
 #include "downloadmanagerwidget.h"
+#include "chatnav.h"
+#include "downloadfolders.h"
 #include "downloadwidget.h"
+
+#include <QEventLoop>
+#include <QPointer>
+#include <QTimer>
+#include <QWebEnginePage>
+#include <memory>
+
+// The chat on screen, which is the one a file is downloaded from. The request has
+// to be answered before its signal returns, so this waits, but not for long.
+static QString openChatName(QWebEnginePage *page) {
+  if (!page)
+    return QString();
+  const auto name = std::make_shared<QString>();
+  QEventLoop loop;
+  const QPointer<QEventLoop> waiting(&loop);
+  page->runJavaScript(ChatNav::currentChatNameScript(),
+                      [name, waiting](const QVariant &v) {
+                        *name = v.toString();
+                        if (waiting)
+                          waiting->quit();
+                      });
+  QTimer::singleShot(1000, &loop, &QEventLoop::quit);
+  loop.exec(QEventLoop::ExcludeUserInputEvents);
+  return *name;
+}
 
 DownloadManagerWidget::DownloadManagerWidget(QWidget *parent)
     : QWidget(parent), m_numDownloads(0) {
@@ -29,6 +56,14 @@ void DownloadManagerWidget::downloadRequested(
   Q_ASSERT(download &&
            download->state() == QWebEngineDownloadItem::DownloadRequested);
   QString path = downloadLocation();
+  const DownloadFolders::Layout layout = DownloadFolders::layout();
+  const QString folder = DownloadFolders::subfolder(
+      layout,
+      layout == DownloadFolders::Layout::ByChat ? openChatName(download->page())
+                                                : QString(),
+      download->mimeType());
+  if (!folder.isEmpty())
+    path += QLatin1Char('/') + folder;
 
   QDir().mkpath(path);
 

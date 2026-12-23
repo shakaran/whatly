@@ -60,6 +60,7 @@
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
+#include "downloadfolders.h"
 #include "linkcleaner.h"
 #include "secretstore.h"
 #include "mediatest.h"
@@ -340,6 +341,10 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
           .value("minimizeOnlyFocusedWindow", false)
           .toBool());
   ui->minimizeOnlyFocusedWindowCheckBox->blockSignals(false);
+  {
+    const QSignalBlocker quiet(ui->downloadLayoutComboBox);
+    ui->downloadLayoutComboBox->setCurrentIndex(int(DownloadFolders::layout()));
+  }
   ui->defaultDownloadLocation->setText(QDir::toNativeSeparators(
       SettingsManager::instance()
           .settings()
@@ -1917,6 +1922,9 @@ void SettingsWidget::on_optimizeForSizeCheckBox_toggled(bool checked) {
 }
 void SettingsWidget::on_webrtcShieldCheckBox_toggled(bool checked) {
   Performance::setWebrtcShield(checked);
+}
+void SettingsWidget::on_downloadLayoutComboBox_currentIndexChanged(int index) {
+  DownloadFolders::setLayout(DownloadFolders::Layout(qBound(0, index, 2)));
 }
 void SettingsWidget::on_cleanLinksCheckBox_toggled(bool checked) {
   LinkCleaner::setEnabled(checked);
