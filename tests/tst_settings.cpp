@@ -34,6 +34,9 @@
 #include <QSpinBox>
 #include <QStandardPaths>
 #include <QTemporaryDir>
+#include <QMessageBox>
+#include <QTcpServer>
+#include <QTcpSocket>
 #include <QTimer>
 #include <QToolButton>
 #include <QUrl>
@@ -47,7 +50,10 @@
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
 
+#include "aiassistant.h"
 #include "chatnav.h"
+#include "passlock.h"
+#include "translator.h"
 #include "chatreader.h"
 #include "customtitlebar.h"
 #include "mainwindow.h"
@@ -79,9 +85,63 @@
 #include "settingswidget.h"
 #include "webengineprofilemanager.h"
 
+// Lets a MainWindow be built without the first-run wizard, the update check, or
+// anything being opened on the desktop of whoever runs this.
+class Outside {
+  static constexpr const char *kSchemes[] = {"http", "https", "file", "mailto",
+                                             "whatsapp"};
+  QTemporaryDir m_bin;
+  const QByteArray m_path = qgetenv("PATH");
+
+public:
+  explicit Outside(QObject *sink) {
+    SetupWizard::markCompleted();
+    SettingsManager::instance().settings().setValue("checkForUpdates", false);
+    for (const char *scheme : kSchemes)
+      QDesktopServices::setUrlHandler(scheme, sink, "swallow");
+    QFile stub(m_bin.filePath("xdg-open")); // also started by name
+    if (stub.open(QIODevice::WriteOnly))
+      stub.write("#!/bin/sh\nexit 0\n");
+    stub.close();
+    stub.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+    qputenv("PATH", m_bin.path().toUtf8() + ':' + m_path);
+  }
+  ~Outside() {
+    qputenv("PATH", m_path);
+    for (const char *scheme : kSchemes)
+      QDesktopServices::unsetUrlHandler(scheme);
+  }
+};
+
+// Answers every request with the same JSON, and keeps what was asked.
+class FakeService : public QTcpServer {
+public:
+  QByteArray asked;
+  explicit FakeService(const QByteArray &json) {
+    connect(this, &QTcpServer::newConnection, this, [this, json] {
+      QTcpSocket *c = nextPendingConnection();
+      connect(c, &QTcpSocket::readyRead, this, [this, c, json] {
+        asked += c->readAll();
+        const int head = asked.lastIndexOf("\r\n\r\n");
+        if (head < 0 || !asked.endsWith('}'))
+          return;
+        c->write("HTTP/1.1 200 OK\r\nContent-Type: application/json\r\n"
+                 "Connection: close\r\nContent-Length: " +
+                 QByteArray::number(json.size()) + "\r\n\r\n" + json);
+        c->disconnectFromHost();
+      });
+    });
+    listen(QHostAddress::LocalHost);
+  }
+  QString url() const {
+    return QStringLiteral("http://127.0.0.1:%1/").arg(serverPort());
+  }
+};
+
 class TstSettings : public QObject {
   Q_OBJECT
   QTimer m_modalCloser;
+  QStringList m_closed; // what the closed dialogs said
 
 public slots:
   // Instead of opening anything outside the app.
@@ -102,11 +162,14 @@ private slots:
     // registry, which is what the variable above is for).
     QStandardPaths::setTestModeEnabled(true);
     m_modalCloser.setInterval(25);
-    connect(&m_modalCloser, &QTimer::timeout, [] {
+    connect(&m_modalCloser, &QTimer::timeout, this, [this] {
       for (QWidget *w : QApplication::topLevelWidgets())
         if (auto *d = qobject_cast<QDialog *>(w))
-          if (d->isVisible())
+          if (d->isVisible()) {
+            if (auto *box = qobject_cast<QMessageBox *>(d))
+              m_closed << box->text();
             d->reject();
+          }
     });
     m_modalCloser.start();
   }
@@ -1487,19 +1550,7 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
   // The whole window, offline: that it can be built, driven and taken down. Not
   // what each thing does, only that nothing is left unwired or crashes.
   void theMainWindowCanBeDriven() {
-    SetupWizard::markCompleted();
-    SettingsManager::instance().settings().setValue("checkForUpdates", false);
-    for (const char *scheme : {"http", "https", "file", "mailto", "whatsapp"})
-      QDesktopServices::setUrlHandler(scheme, this, "swallow");
-    // xdg-open is also started by name.
-    QTemporaryDir bin;
-    QFile stub(bin.filePath("xdg-open"));
-    QVERIFY(stub.open(QIODevice::WriteOnly));
-    stub.write("#!/bin/sh\nexit 0\n");
-    stub.close();
-    stub.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
-    const QByteArray path = qgetenv("PATH");
-    qputenv("PATH", bin.path().toUtf8() + ':' + path);
+    const Outside outside(this);
     {
       MainWindow w;
       w.show();
@@ -1563,9 +1614,153 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
       QTest::qWait(300);
     }
     QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
-    qputenv("PATH", path);
-    for (const char *scheme : {"http", "https", "file", "mailto", "whatsapp"})
-      QDesktopServices::unsetUrlHandler(scheme);
+  }
+
+  void separateWindowsComeBack() {
+    const Outside outside(this);
+    QSettings &s = SettingsManager::instance().settings();
+    s.setValue("rememberWindowLayout", true);
+    const auto isApart = [](MainWindow &w) {
+      const int i = w.accountIndexForId("apart");
+      return i >= 0 && w.m_accounts[i].window;
+    };
+    {
+      MainWindow w;
+      w.show();
+      w.addAccount("apart", "Apart", true);
+      w.saveAccounts();
+      w.detachAccount(w.accountIndexForId("apart"));
+      QTRY_VERIFY(isApart(w));
+      w.saveWindowLayout();
+    }
+    {
+      MainWindow w;
+      w.show();
+      QCOMPARE(w.accountCount(), 2);
+      QTRY_VERIFY(isApart(w));
+      QCOMPARE(w.accountTitle(w.accountIndexForId("apart")), QStringLiteral("Apart"));
+      QTest::qWait(300);
+    }
+    s.setValue("rememberWindowLayout", false);
+    {
+      MainWindow w;
+      w.show();
+      QCOMPARE(w.accountCount(), 2);
+      QTest::qWait(300);
+      QVERIFY(!isApart(w));
+      w.removeAccount(w.accountIndexForId("apart"));
+      QCOMPARE(w.accountCount(), 1);
+    }
+  }
+
+  // The page answers its pending questions as it is destroyed.
+  void closingWithAQuestionPendingIsSafe() {
+    const Outside outside(this);
+    for (int i = 0; i < 3; ++i) {
+      MainWindow w;
+      w.show();
+      QTest::qWait(100);
+      w.refreshRecentUnread();
+      w.countUnreadEverywhere();
+      w.translateSelection();
+      w.aiSummarizeChat();
+    }
+  }
+
+  void aLockedAppSendsNothing() {
+    const Outside outside(this);
+    QSettings &s = SettingsManager::instance().settings();
+    s.setValue("asdfg", PassLock::hash("1234"));
+    s.setValue("lockscreen", true);
+    {
+      MainWindow w;
+      w.show();
+      const int queued = w.m_scheduledMessages->entries().size();
+      w.lockApp();
+      QVERIFY(w.m_lockWidget && w.m_lockWidget->getIsLocked());
+      Messaging::SendCommand cmd;
+      cmd.to = "34600000000";
+      cmd.message = "hi";
+      w.commandSend(cmd);
+      QCOMPARE(w.m_scheduledMessages->entries().size(), queued);
+      int status = 0;
+      w.proposeMessage({}, [&](int code, const QByteArray &) { status = code; });
+      QCOMPARE(status, 423);
+
+      auto *code = w.m_lockWidget->findChild<QLineEdit *>("passcodeLogin");
+      QVERIFY(code);
+      code->setText("9999");
+      QTest::keyClick(code, Qt::Key_Return);
+      QVERIFY(w.m_lockWidget->getIsLocked());
+      code->setText("1234");
+      QTest::keyClick(code, Qt::Key_Return);
+      QTRY_VERIFY(!w.m_lockWidget->getIsLocked());
+      w.commandSend(cmd);
+      QCOMPARE(w.m_scheduledMessages->entries().size(), queued + 1);
+      for (const auto &e : w.m_scheduledMessages->entries())
+        w.m_scheduledMessages->remove(e.id);
+      QTest::qWait(300);
+    }
+    s.remove("asdfg");
+    s.remove("lockscreen");
+  }
+
+  void theAssistantAndTheTranslatorAnswerInThePage() {
+    const Outside outside(this);
+    MainWindow w;
+    w.show();
+    QWebEnginePage *page = w.m_webEngine->page();
+    QSignalSpy loaded(page, &QWebEnginePage::loadFinished);
+    page->setHtml("<p>x</p>", QUrl("https://web.whatsapp.com/"));
+    QVERIFY(loaded.wait(15000));
+    const auto says = [&](const QString &text) {
+      return ask(page, "document.body.textContent").contains(text);
+    };
+
+    Translate::setEnabled(false);
+    w.runTranslation("hola", false);
+    QTRY_VERIFY(says("Inline translation is off"));
+    FakeService translator("{\"translatedText\":\"good morning\"}");
+    Translate::setEnabled(true);
+    Translate::setEndpoint(translator.url());
+    w.runTranslation("  ", false);
+    QTRY_VERIFY(says("Select some text"));
+    w.runTranslation("buenos días", false);
+    QTRY_VERIFY_WITH_TIMEOUT(says("good morning"), 15000);
+    QVERIFY(translator.asked.contains("buenos"));
+
+    FakeService model("{\"choices\":[{\"message\":{\"content\":\"short\"}}]}");
+    Ai::setEnabled(true);
+    Ai::setEndpoint(model.url());
+    Ai::setModel("test");
+    QString answer;
+    w.runAssistant("system", "a long text", [&](const QString &a) { answer = a; });
+    QTRY_COMPARE_WITH_TIMEOUT(answer, QStringLiteral("short"), 15000);
+    QVERIFY(model.asked.contains("a long text"));
+    Ai::setEnabled(false);
+    Translate::setEnabled(false);
+  }
+
+  void aPageThatKeepsCrashingIsLeftAlone() {
+    const Outside outside(this);
+    SettingsManager::instance().settings().setValue("autoRestartOnCrash", false);
+    MainWindow w;
+    w.show();
+    m_closed.clear();
+    const auto crash = [&] {
+      emit w.m_webEngine->renderProcessTerminated(
+          QWebEnginePage::CrashedTerminationStatus, 11);
+    };
+    emit w.m_webEngine->renderProcessTerminated(
+        QWebEnginePage::NormalTerminationStatus, 0);
+    QCOMPARE(m_closed.size(), 0);
+    crash();
+    QCOMPARE(m_closed.size(), 1);
+    QVERIFY(m_closed.last().contains("reload the page"));
+    crash();
+    crash();
+    QCOMPARE(m_closed.size(), 3);
+    QVERIFY(m_closed.last().contains("has stopped reloading"));
   }
 };
 

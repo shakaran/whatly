@@ -357,7 +357,18 @@ MainWindow::MainWindow(QWidget *parent)
   }
 }
 
-MainWindow::~MainWindow() { m_webEngine->deleteLater(); }
+MainWindow::~MainWindow() {
+  // A page answers every question still pending when it is destroyed. Destroy
+  // them now, while this window still has what those answers use: left to the
+  // base class, they arrived with the members already gone and crashed the exit.
+  for (int i = 0; i < m_accounts.size(); ++i)
+    unloadAccount(i);
+  // The separate windows have no parent to delete them.
+  const QList<QWidget *> windows = allWindows();
+  for (QWidget *w : windows)
+    if (w != this)
+      delete w;
+}
 
 // ── Settings widget ───────────────────────────────────────────────────────────
 

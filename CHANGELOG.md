@@ -18,6 +18,7 @@
 - **The diagnostics measure typing too.** *Settings → Performance → Collect performance diagnostics* times how long each key takes to show, besides the scrolling. The figures go with *Copy diagnostics* and *Report a Bug*. Only times are recorded, never what you type.
 - **Each release is compared with the previous one.** A check reports start-up time, memory and idle CPU, and warns if they are clearly worse.
 - **About and the welcome screen say how many people use Whatly.** With a link to give it a star on GitHub.
+- **No more crash when closing.** Whatly could crash on exit if WhatsApp's page still had something to answer, which was more likely with accounts in separate windows.
 - **Reminders open old chats too.** A chat far down the list did not open, because WhatsApp Web only draws the rows on screen.
 - **`whatly --safe-mode`.** Starts without GPU, custom CSS, addons, themes, spell checking or a custom user agent, and changes no setting, to find out whether one of them causes a problem. The privacy blur, focus mode and undo send stay on.
 - **Whatly notices when WhatsApp Web changes.** It checks that the parts of the page it relies on are still there, logs any that are not, and adds the result to *Report a Bug*. No text from your chats is included. The scripts now share a single definition of those parts.
