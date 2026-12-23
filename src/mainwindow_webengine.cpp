@@ -1,4 +1,5 @@
 // WebEngine page/profile lifecycle, reload, download, and page-theme handling.
+#include "awaitingreply.h"
 #include "bulkexport.h"
 #include "waselectors.h"
 #include "mainwindow.h"
@@ -2102,15 +2103,18 @@ void MainWindow::scheduleChatReminder(const QDateTime &when) {
           dndToast(tr("Open a chat to set a reply reminder."));
           return;
         }
-        // A reminder (not a message): no number, never touches the page to send.
-        // reminderDue reopens the chat by this name when it fires.
-        m_scheduledMessages->add(QString(), name,
-                                 tr("Time to reply to this chat."), when,
-                                 ScheduledMessages::Recurrence::None,
-                                 /*reminder=*/true);
-        dndToast(tr("Reply reminder set for %1.")
-                     .arg(QLocale().toString(when, QLocale::ShortFormat)));
+        scheduleReminderFor(name, when);
       });
+}
+
+void MainWindow::scheduleReminderFor(const QString &chat, const QDateTime &when) {
+  // A reminder (not a message): no number, never touches the page to send.
+  // reminderDue reopens the chat by this name when it fires.
+  m_scheduledMessages->add(QString(), chat, tr("Time to reply to this chat."), when,
+                           ScheduledMessages::Recurrence::None,
+                           /*reminder=*/true);
+  dndToast(tr("Reply reminder set for %1.")
+               .arg(QLocale().toString(when, QLocale::ShortFormat)));
 }
 
 void MainWindow::showChatDialog(QDialog *dialog) {
@@ -2126,6 +2130,23 @@ void MainWindow::exportSeveralChats() {
   if (m_lockWidget && m_lockWidget->getIsLocked())
     return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
   showChatDialog(new BulkExportDialog(m_webEngine->page(), this));
+}
+
+void MainWindow::showAwaitingReply() {
+  const int i = accountIndexForView(m_webEngine);
+  if (i < 0 || !m_webEngine->page())
+    return;
+  if (m_lockWidget && m_lockWidget->getIsLocked())
+    return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
+  const QString account = m_accounts[i].id;
+  auto *dialog = new AwaitingReplyDialog(m_webEngine->page(), this);
+  connect(dialog, &AwaitingReplyDialog::openChat, this,
+          [this, account](const QString &name) { openChatByName(account, name); });
+  connect(dialog, &AwaitingReplyDialog::remind, this, [this](const QString &name) {
+    scheduleReminderFor(name,
+                        QDateTime(QDate::currentDate().addDays(1), QTime(9, 0)));
+  });
+  showChatDialog(dialog);
 }
 
 // ── Data-folder space (avoid the full-disk LevelDB corruption, #43) ─────────

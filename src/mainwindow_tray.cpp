@@ -205,6 +205,11 @@ void MainWindow::createActions() {
           &MainWindow::exportSeveralChats);
   addAction(m_exportChatsAction);
 
+  m_awaitingReplyAction = new QAction(tr("Waiting for a reply…"), this);
+  connect(m_awaitingReplyAction, &QAction::triggered, this,
+          &MainWindow::showAwaitingReply);
+  addAction(m_awaitingReplyAction);
+
   // AI assistant (idea #5). No default shortcuts; command palette / Shortcuts /
   // right-click menu. Icons make them explicit in the context menu.
   m_aiSummarizeAction = new QAction(tr("AI: Summarise chat"), this);
@@ -399,6 +404,7 @@ void MainWindow::createActions() {
        tr("Translate message box")},
       {m_exportChatAction, "exportChat", tr("Export chat")},
       {m_exportChatsAction, "exportChats", tr("Export several chats")},
+      {m_awaitingReplyAction, "awaitingReply", tr("Waiting for a reply")},
       {m_aiSummarizeAction, "aiSummarize", tr("AI: Summarise chat")},
       {m_aiImproveAction, "aiImprove", tr("AI: Improve message")},
       {m_aiSuggestAction, "aiSuggest", tr("AI: Suggest a reply")},

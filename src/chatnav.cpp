@@ -183,6 +183,18 @@ QString openChatByNameScript(const QString &name) {
       var n = rows[i].querySelector('span[title]');
       if (n && n.getAttribute('title') === NAME) { el = n; break; }
     }
+    if (!el && pane) {
+      // The list only draws the rows on screen, so an older chat has none. Then
+      // WhatsApp's own way of opening it, if the name is one chat's and no more.
+      try {
+        var all = window.require('WAWebChatCollection').ChatCollection
+          .getModelsArray().filter(function (c) { return c.formattedTitle === NAME; });
+        if (all.length === 1) {
+          window.require('WAWebCmd').Cmd.openChatBottom({ chat: all[0] });
+          return 'ok';
+        }
+      } catch (e) {}
+    }
     if (!el) {
       // Keep asking for a few seconds rather than deciding on the first look.
       // This also runs against a page that has only just been built — for an

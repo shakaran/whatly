@@ -51,6 +51,8 @@
 #include "customtitlebar.h"
 #include "mainwindow.h"
 #include "messageproposal.h"
+#include "awaitingreply.h"
+#include <QTreeWidget>
 #include <QTemporaryDir>
 #include "bulkexport.h"
 #include "lock.h"
@@ -1182,6 +1184,42 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QTRY_COMPARE(chat.size(), 1);
     QVERIFY(!chat.at(0).at(2).toString().isEmpty());
     QCOMPARE(contents(ana + "/chat.json"), QByteArray("oops"));
+  }
+
+  void chatsThatOweAReply() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(fakeStore());
+    QVERIFY(loaded.wait(15000));
+    SettingsManager::instance().settings().remove("awaiting/groups");
+    AwaitingReplyDialog d(&page);
+    d.show();
+    auto *list = d.findChild<QTreeWidget *>();
+    QTRY_COMPARE_WITH_TIMEOUT(list->topLevelItemCount(), 1, 15000);
+    QCOMPARE(list->topLevelItem(0)->text(0), QStringLiteral("Ana"));
+    d.findChild<QCheckBox *>()->setChecked(true);
+    QCOMPARE(list->topLevelItemCount(), 2);
+    list->setCurrentItem(list->topLevelItem(0));
+    QSignalSpy open(&d, &AwaitingReplyDialog::openChat);
+    QSignalSpy remind(&d, &AwaitingReplyDialog::remind);
+    d.findChild<QPushButton *>("open")->click();
+    d.findChild<QPushButton *>("remind")->click();
+    QCOMPARE(open.count(), 1);
+    QCOMPARE(remind.count(), 1);
+    SettingsManager::instance().settings().remove("awaiting/groups");
+  }
+
+  void anOldChatOpensWithoutItsRow() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(fakeStore() + "<div id=pane-side></div>");
+    QVERIFY(loaded.wait(15000));
+    const auto out = std::make_shared<QString>();
+    page.runJavaScript(ChatNav::openChatByNameScript("Bob") + ";opened.join()",
+                       [out](const QVariant &v) { *out = v.toString(); });
+    QTRY_COMPARE_WITH_TIMEOUT(*out, QStringLiteral("Bob"), 15000);
   }
 
   void downloadsGoToTheirChatsFolder() {

@@ -273,6 +273,7 @@ set(SOURCES
     src/mcpserver.cpp
     src/chatreader.cpp
     src/linkcleaner.cpp
+    src/awaitingreply.cpp
     src/bulkexport.cpp
     src/downloadfolders.cpp
     src/secretstore.cpp
@@ -375,6 +376,7 @@ set(HEADERS
     src/mcpserver.h
     src/chatreader.h
     src/linkcleaner.h
+    src/awaitingreply.h
     src/bulkexport.h
     src/downloadfolders.h
     src/secretstore.h

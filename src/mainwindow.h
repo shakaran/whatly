@@ -511,6 +511,7 @@ private:
   // progress, then write a .txt + .json + media/ folder into a chosen directory.
   QAction *m_exportChatAction = nullptr;
   QAction *m_exportChatsAction = nullptr;
+  QAction *m_awaitingReplyAction = nullptr;
   QTimer *m_exportPollTimer = nullptr;
   void exportCurrentChat();
   // Shows a dialog that lists chats: never while locked, and out of sight if the
@@ -518,6 +519,7 @@ private:
   void showChatDialog(QDialog *dialog);
   QList<QPointer<QDialog>> m_chatDialogs;
   void exportSeveralChats();
+  void showAwaitingReply();
   // Reads the completed collector payload from the page and writes the
   // transcript, JSON and media files into a dated subfolder of `baseDir`.
   void writeChatExport(const QString &baseDir);
@@ -561,6 +563,7 @@ private:
   QAction *m_remind3hAction = nullptr;
   QAction *m_remindTomorrowAction = nullptr;
   void scheduleChatReminder(const QDateTime &when);
+  void scheduleReminderFor(const QString &chat, const QDateTime &when);
 
   // Warn once at startup when the data folder's volume is nearly full (WhatsApp
   // Web's LevelDB corrupts on truncated writes), and offer to move the folder to
