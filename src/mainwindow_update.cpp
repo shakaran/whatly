@@ -8,6 +8,7 @@
 #include "updatechecker.h"
 #include "utils.h"
 
+#include <QTemporaryDir>
 #include <QDebug>
 #include <QFile>
 #include <QFileInfo>
@@ -16,6 +17,8 @@
 #include <QProgressDialog>
 #include <QRegularExpression>
 #include <QVarLengthArray>
+
+#include <memory>
 
 #ifdef Q_OS_UNIX
 #include <fcntl.h>
@@ -208,13 +211,16 @@ void MainWindow::startInstallerUpdate() {
   dlg->setAttribute(Qt::WA_DeleteOnClose);
   dlg->setValue(0);
 
-  auto *download = new InstallerDownload(installer, dlg); // goes with the dialog
-  connect(download, &InstallerDownload::progress, dlg, &QProgressDialog::setValue);
+  // In a folder of its own, which the script deletes once it is installed.
+  const auto dir = std::make_shared<QTemporaryDir>();
+  auto *download = new CheckedDownload(
+      installer, dir->filePath(QStringLiteral("whatly.msi")), dlg);
+  connect(download, &CheckedDownload::progress, dlg, &QProgressDialog::setValue);
   connect(dlg, &QProgressDialog::canceled, download, [dlg, download] {
     download->cancel();
     dlg->close();
   });
-  connect(download, &InstallerDownload::failed, this, [this, dlg](bool damaged) {
+  connect(download, &CheckedDownload::failed, this, [this, dlg](bool damaged) {
     dlg->close();
     QMessageBox::warning(
         this, tr("Software update"),
@@ -223,11 +229,11 @@ void MainWindow::startInstallerUpdate() {
                 : tr("The update could not be completed. You can download the "
                      "new version from the release page instead."));
   });
-  connect(download, &InstallerDownload::ready, this,
-          [this, dlg, download, installer](const QString &file) {
+  connect(download, &CheckedDownload::ready, this,
+          [this, dlg, dir, installer](const QString &file) {
             const bool started = WindowsUpdate::launch(file, installer.sha256);
             if (started)
-              download->keep(); // the script deletes it
+              dir->setAutoRemove(false);
             dlg->close();
             if (started)
               quitApp();

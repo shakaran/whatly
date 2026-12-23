@@ -3,11 +3,10 @@
 
 #include <QCoreApplication>
 #include <QDir>
+#include <QFile>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
-#include <QNetworkAccessManager>
-#include <QNetworkReply>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QSettings>
@@ -105,66 +104,4 @@ bool WindowsUpdate::launch(const QString &msi, const QByteArray &sha256) {
        QStringLiteral("-WindowStyle"), QStringLiteral("Hidden"),
        QStringLiteral("-Command"), script},
       QDir::rootPath());
-}
-
-InstallerDownload::InstallerDownload(const WindowsUpdate::Installer &installer,
-                                     QObject *parent)
-    : QObject(parent), m_installer(installer),
-      m_dir(std::make_unique<QTemporaryDir>()),
-      m_net(new QNetworkAccessManager(this)) {}
-
-InstallerDownload::~InstallerDownload() { cancel(); }
-
-void InstallerDownload::keep() { m_dir->setAutoRemove(false); }
-
-void InstallerDownload::cancel() {
-  if (!m_reply)
-    return;
-  disconnect(m_reply, nullptr, this, nullptr);
-  m_reply->abort();
-  m_reply->deleteLater();
-  m_reply = nullptr;
-  m_file.close();
-}
-
-void InstallerDownload::start() {
-  m_file.setFileName(m_dir->filePath(QStringLiteral("whatly.msi")));
-  if (!m_dir->isValid() || !m_file.open(QIODevice::WriteOnly)) {
-    emit failed(false);
-    return;
-  }
-  QNetworkRequest request(m_installer.url);
-  request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Whatly"));
-  request.setAttribute(QNetworkRequest::RedirectPolicyAttribute,
-                       QNetworkRequest::NoLessSafeRedirectPolicy);
-  request.setTransferTimeout(60000); // without any progress
-  m_reply = m_net->get(request);
-  connect(m_reply, &QNetworkReply::readyRead, this, [this] {
-    const QByteArray data = m_reply->readAll();
-    m_hash.addData(data);
-    if (m_file.write(data) != data.size() || m_file.size() > m_installer.size) {
-      m_writeError = m_file.size() <= m_installer.size;
-      m_reply->abort();
-      return;
-    }
-    emit progress(int(m_file.size() * 100 / m_installer.size));
-  });
-  connect(m_reply, &QNetworkReply::finished, this, &InstallerDownload::finish);
-}
-
-void InstallerDownload::finish() {
-  const bool tooLong = m_file.size() > m_installer.size;
-  const bool ok = m_reply->error() == QNetworkReply::NoError;
-  m_reply->deleteLater();
-  m_reply = nullptr;
-  const bool written = m_file.flush() && !m_writeError;
-  m_file.close();
-  if (tooLong)
-    emit failed(true);
-  else if (!ok || !written)
-    emit failed(false);
-  else if (m_hash.result().toHex() != m_installer.sha256)
-    emit failed(true);
-  else
-    emit ready(m_file.fileName());
 }

@@ -7580,30 +7580,32 @@ private slots:
     const QUrl url(mock.start("hello"));
     const QByteArray hash =
         QCryptographicHash::hash("hello", QCryptographicHash::Sha256).toHex();
-    QString kept;
+    QTemporaryDir dir;
+    const QString path = dir.filePath("sub/file");
     {
-      InstallerDownload d({url, hash, 5});
-      QSignalSpy ready(&d, &InstallerDownload::ready);
+      CheckedDownload d({url, hash, 5}, path);
+      QSignalSpy ready(&d, &CheckedDownload::ready);
       d.start();
       QVERIFY(ready.wait(5000));
-      kept = ready.first().first().toString();
-      QCOMPARE(QFileInfo(kept).size(), 5);
     }
-    QVERIFY(!QFile::exists(kept)); // nobody kept it
+    QCOMPARE(QFileInfo(path).size(), 5);
+    QFile::remove(path);
     const auto damaged = [&](const QByteArray &sha, qint64 size) {
-      InstallerDownload d({url, sha, size});
-      QSignalSpy failed(&d, &InstallerDownload::failed);
-      QSignalSpy ready(&d, &InstallerDownload::ready);
+      CheckedDownload d({url, sha, size}, path);
+      QSignalSpy failed(&d, &CheckedDownload::failed);
+      QSignalSpy ready(&d, &CheckedDownload::ready);
       d.start();
       return failed.wait(5000) && ready.isEmpty() && failed.first().first().toBool();
     };
     QVERIFY(damaged(QByteArray(64, '0'), 5));
     QVERIFY(damaged(hash, 3)); // longer than announced
-    InstallerDownload d({QUrl("http://127.0.0.1:1"), hash, 5});
-    QSignalSpy failed(&d, &InstallerDownload::failed);
+    CheckedDownload d({QUrl("http://127.0.0.1:1"), hash, 5}, path);
+    QSignalSpy failed(&d, &CheckedDownload::failed);
     d.start();
     QVERIFY(failed.wait(5000));
     QCOMPARE(failed.first().first().toBool(), false);
+    // Nothing is left of any of them.
+    QCOMPARE(QDir(dir.filePath("sub")).entryList(QDir::Files).size(), 0);
   }
 };
 
