@@ -35,6 +35,9 @@
       <li>Choose the font family WhatsApp Web renders in, plus an adjustable interface font size</li>
       <li>Spell checker with 31 languages, several checked at once</li>
       <li>Optional MCP server that lets an AI client read your chats and propose messages you accept one by one, off by default</li>
+      <li>The unread chats of all your accounts in one window</li>
+      <li>Optional local API that tells your scripts about new messages, off by default</li>
+      <li>Names for screen readers on every control</li>
       <li>Export several chats at once, and see which chats are waiting for a reply</li>
       <li>Downloads sorted by chat or type, and access keys kept in the system keyring</li>
       <li>Videos this build cannot play open in the system's player</li>

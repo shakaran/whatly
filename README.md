@@ -213,6 +213,8 @@ On top of upstream WhatSie, this fork adds:
   loads), the next launch automatically falls back to safer software rendering
   and tells you; a clean start resets it. Chromium's own output is also logged
   to a file so the cause lands in a bug report instead of the system journal.
+- **Accessible**: every control has a name for screen readers, and the keyboard
+  goes through *Settings* in the order you see.
 - **Settings, reorganised** — the long settings list is grouped into themed,
   collapsible sections (Basics, Appearance, Notifications, Chatting, Privacy &
   Lock, Window & zoom, Advanced), with only the first open on launch.
@@ -220,6 +222,8 @@ On top of upstream WhatSie, this fork adds:
   message (text, media, or a reusable template) through the running session, to
   a phone number or to a contact/group by name; an opt-in loopback HTTP API does
   the same over HTTP for scripts and automations.
+  With a separate permission it also reports each new message to your scripts.
+  See [`docs/LOCAL_API.md`](docs/LOCAL_API.md).
 - **Cloud API backend** — send through the Meta WhatsApp Business Cloud API with
   no browser session, and receive incoming messages via webhooks so the
   **auto-reply** rules (exact / contains / hashtag / regex) can answer over the
@@ -259,6 +263,8 @@ On top of upstream WhatSie, this fork adds:
 - **Export several chats**: each to its own folder, without opening them or marking
   them as read. Exporting again adds only what is new. Messages that WhatsApp keeps
   only on your phone are left out.
+- **Unread in all accounts**: the pending chats of every account in one window,
+  to open them, mark them as read or be reminded tomorrow.
 - **Waiting for a reply**: the chats where you wrote last and nobody has answered
   for some days. Open them, or get a reminder the next morning.
 - **Downloads in folders**: one per chat, or by type of file (*Settings*).
@@ -268,6 +274,9 @@ On top of upstream WhatSie, this fork adds:
 - **Keys in the system keyring**: access keys and the proxy password are kept in the
   system keyring (Secret Service, Windows Credential Manager or macOS Keychain). If
   there is none, they stay in the settings file. `WHATLY_NO_KEYRING=1` turns it off.
+- **In-app update on Windows**: with the `.msi`, clicking the update notice
+  downloads the new installer, checks its published SHA-256, installs it and opens
+  Whatly again.
 - **In-app self-update for the AppImage** — the portable build can update itself
   in place with AppImageUpdate, fetching only the parts that changed and
   **verifying the new image's GPG signature** against the key compiled into the
