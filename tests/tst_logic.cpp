@@ -52,6 +52,7 @@
 
 #include "mediastuck.h"
 #include "linkcleaner.h"
+#include "secretstore.h"
 #include "safemode.h"
 #include "sealedfile.h"
 #include "waselectors.h"
@@ -2488,6 +2489,115 @@ private slots:
     QCOMPARE(s.value(QStringLiteral("storage/dataDir")).toString(), disk.path());
     s.remove(QStringLiteral("storage/dataDir"));
     s.sync();
+  }
+};
+
+class FakeKeyring : public SecretStore::Backend {
+public:
+  bool works = true;
+  bool there = true;
+  int reads = 0;
+  QHash<QString, QString> items;
+  bool available() override { return there; }
+  bool read(const QString &n, QString *s, bool) override {
+    ++reads;
+    if (!there || !items.contains(n))
+      return false;
+    *s = items.value(n);
+    return true;
+  }
+  bool write(const QString &n, const QString &s, bool) override {
+    if (works)
+      items.insert(n, s);
+    return works;
+  }
+  void remove(const QString &n) override { items.remove(n); }
+};
+
+class TstSecretStore : public QObject {
+  Q_OBJECT
+  QTemporaryDir m_dir;
+  QString path(const char *n) { return m_dir.filePath(QString::fromLatin1(n)); }
+private slots:
+  void cleanup() { SecretStore::setBackend(nullptr); }
+
+  void movesAnOldValueOutOfTheFile() {
+    FakeKeyring k;
+    SecretStore::setBackend(&k);
+    QSettings s(path("a.conf"), QSettings::IniFormat);
+    s.setValue("localapi/token", "my-key");
+    QCOMPARE(SecretStore::value(s, "localapi/token"), QStringLiteral("my-key"));
+    QVERIFY(!s.contains("localapi/token"));
+    QCOMPARE(k.items.value("a/localapi/token"), QStringLiteral("my-key"));
+    s.sync();
+    QFile f(s.fileName());
+    QVERIFY(f.open(QIODevice::ReadOnly));
+    QVERIFY(!f.readAll().contains("my-key"));
+    const int reads = k.reads;
+    QCOMPARE(SecretStore::value(s, "localapi/token"), QStringLiteral("my-key"));
+    QCOMPARE(k.reads, reads);
+  }
+
+  void keepsTheFileWhenTheKeyringFails() {
+    FakeKeyring k;
+    k.works = false;
+    SecretStore::setBackend(&k);
+    QSettings s(path("b.conf"), QSettings::IniFormat);
+    SecretStore::setValue(s, "k", "one");
+    QCOMPARE(s.value("k").toString(), QStringLiteral("one"));
+    QCOMPARE(SecretStore::value(s, "k"), QStringLiteral("one"));
+    SecretStore::setBackend(nullptr);
+    SecretStore::setValue(s, "k", "two");
+    QCOMPARE(s.value("k").toString(), QStringLiteral("two"));
+  }
+
+  void withoutSecretsTheKeyringIsLeftAlone() {
+    FakeKeyring k;
+    SecretStore::setBackend(&k);
+    QSettings s(path("c.conf"), QSettings::IniFormat);
+    QCOMPARE(SecretStore::value(s, "k"), QString());
+    SecretStore::setValue(s, "k", QString());
+    QCOMPARE(k.reads, 0);
+  }
+
+  void anotherProcessChangesIt() {
+    FakeKeyring k;
+    SecretStore::setBackend(&k);
+    QSettings s(path("d.conf"), QSettings::IniFormat);
+    SecretStore::setValue(s, "k", "one");
+    k.items["d/k"] = "two";
+    s.setValue("kKeyring", "other");
+    QCOMPARE(SecretStore::value(s, "k"), QStringLiteral("two"));
+    SecretStore::setValue(s, "k", QString());
+    QVERIFY(k.items.isEmpty());
+    QVERIFY(!s.contains("kKeyring"));
+    QCOMPARE(SecretStore::value(s, "k"), QString());
+  }
+
+  void aLockedKeyringLosesNothing() {
+    FakeKeyring k;
+    SecretStore::setBackend(&k);
+    QSettings s(path("e.conf"), QSettings::IniFormat);
+    SecretStore::setValue(s, "k", "one");
+    SecretStore::setBackend(&k); // forget what was read
+    k.there = false;
+    QTest::ignoreMessage(QtWarningMsg, "The system keyring did not give k");
+    QCOMPARE(SecretStore::value(s, "k"), QString());
+    k.there = true;
+    QCOMPARE(SecretStore::value(s, "k"), QStringLiteral("one"));
+  }
+
+  void aBackupTakesThem() {
+    FakeKeyring k;
+    SecretStore::setBackend(&k);
+    QSettings s(path("f.conf"), QSettings::IniFormat);
+    SecretStore::setValue(s, "cloud/accessToken", "one");
+    QSettings copy(path("g.conf"), QSettings::IniFormat);
+    copy.setValue("cloud/accessTokenKeyring", "x");
+    SecretStore::copyPlain(s, copy);
+    QCOMPARE(copy.value("cloud/accessToken").toString(), QStringLiteral("one"));
+    QVERIFY(!copy.contains("cloud/accessTokenKeyring"));
+    QVERIFY(!s.contains("cloud/accessToken"));
   }
 };
 
@@ -7418,6 +7528,7 @@ int main(int argc, char *argv[]) {
   { TstShortcuts t;           run(&t); }
   { TstBackup t;              run(&t); }
   { TstSealedFile t;          run(&t); }
+  { TstSecretStore t;         run(&t); }
   { TstLinkCleaner t;         run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }

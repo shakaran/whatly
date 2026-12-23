@@ -94,8 +94,9 @@ reading for that profile too.
 - **Your account could be restricted.** Automating WhatsApp Web is not an
   official WhatsApp feature and may go against its terms. WhatsApp can limit or
   ban accounts. Avoid frequent, unattended or bulk reads.
-- **The token protects only so much.** It is stored in plain text in Whatly's
-  settings file, so any program running as your user can read it. The same token
+- **The token protects only so much.** It is kept in the system keyring, or
+  in plain text in Whatly's settings file if there is none. Either way, a program
+  running as your user can usually read it. The same token
   also allows sending through the local API (`POST /send`) **without asking you**.
   The MCP server never uses that, but an AI client that can run commands or read
   your files could.

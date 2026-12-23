@@ -1,5 +1,6 @@
 #include "cloudapi.h"
 #include "settingsmanager.h"
+#include "secretstore.h"
 
 #include <QEventLoop>
 #include <QFile>
@@ -37,10 +38,10 @@ void setPhoneNumberId(const QString &id) {
   settings().setValue(QStringLiteral("cloud/phoneNumberId"), id.trimmed());
 }
 QString accessToken() {
-  return settings().value(QStringLiteral("cloud/accessToken")).toString();
+  return SecretStore::value(settings(), QStringLiteral("cloud/accessToken"));
 }
 void setAccessToken(const QString &token) {
-  settings().setValue(QStringLiteral("cloud/accessToken"), token.trimmed());
+  SecretStore::setValue(settings(), QStringLiteral("cloud/accessToken"), token.trimmed());
 }
 QString apiVersion() {
   const QString v =

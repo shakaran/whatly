@@ -1,5 +1,6 @@
 #include "cloudwebhook.h"
 #include "settingsmanager.h"
+#include "secretstore.h"
 
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -21,16 +22,16 @@ void setEnabled(bool on) {
   settings().setValue(QStringLiteral("cloudwebhook/enabled"), on);
 }
 QString verifyToken() {
-  return settings().value(QStringLiteral("cloudwebhook/verifyToken")).toString();
+  return SecretStore::value(settings(), QStringLiteral("cloudwebhook/verifyToken"));
 }
 void setVerifyToken(const QString &token) {
-  settings().setValue(QStringLiteral("cloudwebhook/verifyToken"), token.trimmed());
+  SecretStore::setValue(settings(), QStringLiteral("cloudwebhook/verifyToken"), token.trimmed());
 }
 QString appSecret() {
-  return settings().value(QStringLiteral("cloudwebhook/appSecret")).toString();
+  return SecretStore::value(settings(), QStringLiteral("cloudwebhook/appSecret"));
 }
 void setAppSecret(const QString &secret) {
-  settings().setValue(QStringLiteral("cloudwebhook/appSecret"), secret.trimmed());
+  SecretStore::setValue(settings(), QStringLiteral("cloudwebhook/appSecret"), secret.trimmed());
 }
 
 QMap<QString, QString> parseQuery(const QString &path) {

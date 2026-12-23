@@ -1,5 +1,6 @@
 #include "networkproxy.h"
 #include "common.h"
+#include "secretstore.h"
 
 #include <QNetworkProxy>
 #include <QSettings>
@@ -30,7 +31,7 @@ QString user() {
   return settings().value(QStringLiteral("proxy/user")).toString();
 }
 QString password() {
-  return settings().value(QStringLiteral("proxy/password")).toString();
+  return SecretStore::value(settings(), QStringLiteral("proxy/password"));
 }
 
 void setMode(const QString &m) { settings().setValue(QStringLiteral("proxy/mode"), m); }
@@ -40,7 +41,7 @@ void setPort(int p) {
 }
 void setUser(const QString &u) { settings().setValue(QStringLiteral("proxy/user"), u); }
 void setPassword(const QString &p) {
-  settings().setValue(QStringLiteral("proxy/password"), p);
+  SecretStore::setValue(settings(), QStringLiteral("proxy/password"), p);
 }
 
 void applyToApplication() {

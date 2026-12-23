@@ -2048,6 +2048,13 @@ background:transparent;
            </widget>
           </item>
           <item>
+           <widget class="QLabel" name="secretStoreLabel">
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
            <layout class="QHBoxLayout" name="horizontalLayoutJsMem">
             <item>
              <widget class="QLabel" name="jsMemoryLimitLabel">

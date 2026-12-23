@@ -31,6 +31,8 @@ finish-args:
   - --talk-name=org.freedesktop.Notifications
   - --talk-name=org.kde.StatusNotifierWatcher
   - --talk-name=org.freedesktop.ScreenSaver
+  # Access keys and the proxy password go to the system keyring
+  - --talk-name=org.freedesktop.secrets
   # Read-only access to the standard media/document folders so files dragged
   # from a host file manager (which delivers a plain file:// path, not a portal
   # token) can be attached. Scoped to media dirs rather than the whole home to

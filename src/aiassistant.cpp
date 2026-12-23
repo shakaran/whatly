@@ -1,5 +1,6 @@
 #include "aiassistant.h"
 #include "settingsmanager.h"
+#include "secretstore.h"
 
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -32,11 +33,8 @@ QString endpoint() {
       .trimmed();
 }
 QString apiKey() {
-  return SettingsManager::instance()
-      .settings()
-      .value(QLatin1String(kApiKeyKey))
-      .toString()
-      .trimmed();
+  return SecretStore::value(SettingsManager::instance().settings(),
+                            QLatin1String(kApiKeyKey));
 }
 QString model() {
   return SettingsManager::instance()
@@ -54,8 +52,8 @@ void setEndpoint(const QString &url) {
                                                   url.trimmed());
 }
 void setApiKey(const QString &key) {
-  SettingsManager::instance().settings().setValue(QLatin1String(kApiKeyKey),
-                                                  key.trimmed());
+  SecretStore::setValue(SettingsManager::instance().settings(),
+                        QLatin1String(kApiKeyKey), key.trimmed());
 }
 void setModel(const QString &m) {
   SettingsManager::instance().settings().setValue(QLatin1String(kModelKey),

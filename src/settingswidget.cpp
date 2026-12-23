@@ -61,6 +61,7 @@
 #include "shortcuts.h"
 #include "backup.h"
 #include "linkcleaner.h"
+#include "secretstore.h"
 #include "mediatest.h"
 #include "sealedfile.h"
 #include "screenlock.h"
@@ -698,6 +699,7 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
                ui->verticalLayoutPerformance);
     moveWidget(body(privacy), ui->cleanLinksCheckBox,
                ui->verticalLayoutPerformance);
+    moveWidget(body(privacy), ui->secretStoreLabel, ui->verticalLayoutPerformance);
 
     // ── Window & zoom ───────────────────────────────────────
     auto *window = newSection(tr("Window && zoom"));
@@ -1839,6 +1841,12 @@ void SettingsWidget::loadPerformanceSettings() {
   set(ui->optimizeForSizeCheckBox, Performance::optimizeForSize());
   set(ui->webrtcShieldCheckBox, Performance::webrtcShield());
   set(ui->cleanLinksCheckBox, LinkCleaner::isEnabled());
+  ui->secretStoreLabel->setText(
+      SecretStore::keyringAvailable()
+          ? tr("Your access keys and the proxy password are kept in the system "
+               "keyring.")
+          : tr("No system keyring was found, so your access keys and the proxy "
+               "password are kept in Whatly's settings file."));
   set(ui->focusModeCheckBox, FocusMode::isEnabled());
   set(ui->hdMediaCheckBox, HdMedia::isEnabled());
   set(ui->undoSendCheckBox, UndoSend::isEnabled());

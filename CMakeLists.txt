@@ -273,6 +273,7 @@ set(SOURCES
     src/mcpserver.cpp
     src/chatreader.cpp
     src/linkcleaner.cpp
+    src/secretstore.cpp
     src/mediatest.cpp
     src/messageproposal.cpp
     src/safemode.cpp
@@ -372,6 +373,7 @@ set(HEADERS
     src/mcpserver.h
     src/chatreader.h
     src/linkcleaner.h
+    src/secretstore.h
     src/mediatest.h
     src/messageproposal.h
     src/safemode.h
@@ -581,6 +583,7 @@ if(WIN32)
     string(REPLACE "." "," PROJECT_VERSION_RC ${PROJECT_VERSION})
     configure_file(dist/windows/whatly.rc.in ${CMAKE_CURRENT_BINARY_DIR}/whatly.rc @ONLY)
     target_sources(whatly PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/whatly.rc)
+    target_link_libraries(whatly PRIVATE advapi32)
     set_target_properties(whatly PROPERTIES WIN32_EXECUTABLE TRUE)
 endif()
 
@@ -588,6 +591,9 @@ endif()
 # with -DWHATLY_MACOS_ICNS=/path/to/whatly.icns (the CI generates one from the
 # app PNG). Everything else (notifications via the tray, no X11/D-Bus) already
 # falls through the non-Linux code paths (issue #119).
+if(APPLE)
+    target_link_libraries(whatly PRIVATE "-framework Security" "-framework CoreFoundation")
+endif()
 if(APPLE)
     set_target_properties(whatly PROPERTIES
         MACOSX_BUNDLE TRUE

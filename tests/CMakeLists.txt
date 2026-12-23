@@ -57,6 +57,7 @@ add_executable(tst_logic
     ${S}/accounttabbar.cpp
     ${S}/mprisplayer.cpp
     ${S}/imageannotator.cpp
+    ${S}/secretstore.cpp
     ${S}/linkcleaner.cpp ${S}/safemode.cpp ${S}/waselectors.cpp ${S}/sealedfile.cpp ${S}/monocypher/monocypher.c
     ${S}/icons.qrc
 )
@@ -69,12 +70,17 @@ target_link_libraries(tst_logic PRIVATE
 if(UNIX AND NOT APPLE)
     target_link_libraries(tst_logic PRIVATE Qt${QT_VERSION_MAJOR}::DBus)
 endif()
+if(WIN32)
+    target_link_libraries(tst_logic PRIVATE advapi32)
+elseif(APPLE)
+    target_link_libraries(tst_logic PRIVATE "-framework Security" "-framework CoreFoundation")
+endif()
 add_test(NAME logic COMMAND tst_logic)
 # WHATLY_SETTINGS_APP: Performance:: and NetworkProxy:: use a machine-wide store
 # that ignores the application name, so without this the tests write into the
 # developer's own settings — the interface scale and the proxy in particular.
 set_tests_properties(logic PROPERTIES ENVIRONMENT
-    "QT_QPA_PLATFORM=offscreen;WHATLY_SETTINGS_APP=whatly-test")
+    "QT_QPA_PLATFORM=offscreen;WHATLY_SETTINGS_APP=whatly-test;WHATLY_NO_KEYRING=1")
 
 # ── SettingsWidget in-process test ──────────────────────────────────────────
 # SettingsWidget is coupled to MainWindow (a qobject_cast), so it links the whole
@@ -102,6 +108,11 @@ target_link_libraries(tst_settings PRIVATE
 if(UNIX AND NOT APPLE)
     target_link_libraries(tst_settings PRIVATE notify-qt X11 xcb Qt${QT_VERSION_MAJOR}::DBus)
 endif()
+if(WIN32)
+    target_link_libraries(tst_settings PRIVATE advapi32)
+elseif(APPLE)
+    target_link_libraries(tst_settings PRIVATE "-framework Security" "-framework CoreFoundation")
+endif()
 add_test(NAME settings COMMAND tst_settings)
 set_tests_properties(settings PROPERTIES ENVIRONMENT
-    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream;WHATLY_SETTINGS_APP=whatly-test")
+    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream;WHATLY_SETTINGS_APP=whatly-test;WHATLY_NO_KEYRING=1")

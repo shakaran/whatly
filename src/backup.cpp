@@ -2,6 +2,7 @@
 #include "appprofile.h"
 #include "sealedfile.h"
 #include "settingsmanager.h"
+#include "secretstore.h"
 
 #include <QDir>
 #include <QDirIterator>
@@ -169,8 +170,13 @@ bool exportProfile(const QString &archive, QString *error,
   }
   // Settings file → staging/whatly.conf
   const QString conf = SettingsManager::instance().settings().fileName();
-  if (QFileInfo::exists(conf))
-    QFile::copy(conf, staging.filePath(QStringLiteral("whatly.conf")));
+  if (QFileInfo::exists(conf)) {
+    const QString staged = staging.filePath(QStringLiteral("whatly.conf"));
+    QFile::copy(conf, staged);
+    // This computer's keyring does not travel with the archive.
+    QSettings copy(staged, QSettings::NativeFormat);
+    SecretStore::copyPlain(SettingsManager::instance().settings(), copy);
+  }
   // App data (WebEngine storage, custom css/js) → staging/appdata/
   const QString appData =
       QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);

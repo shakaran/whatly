@@ -1,6 +1,7 @@
 #include "localapi.h"
 #include "cloudwebhook.h"
 #include "settingsmanager.h"
+#include "secretstore.h"
 
 #include <QHostAddress>
 #include <QJsonDocument>
@@ -33,10 +34,10 @@ void setPort(int p) {
   settings().setValue(QStringLiteral("localapi/port"), p);
 }
 QString token() {
-  return settings().value(QStringLiteral("localapi/token")).toString();
+  return SecretStore::value(settings(), QStringLiteral("localapi/token"));
 }
 void setToken(const QString &t) {
-  settings().setValue(QStringLiteral("localapi/token"), t.trimmed());
+  SecretStore::setValue(settings(), QStringLiteral("localapi/token"), t.trimmed());
 }
 bool isConfigured() { return isEnabled() && !token().isEmpty(); }
 
