@@ -38,6 +38,24 @@ document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"')
 
 `"probably"`/`"maybe"` = H.264 present; `""` = missing (MP4 will be rejected).
 
+## Fedora: install `libavcodec-freeworld`
+
+Fedora's Qt WebEngine uses the system FFmpeg, and Fedora's `ffmpeg-free` leaves
+out H.264. If received videos do not play, or videos cannot be downloaded or
+sent, enable [RPM Fusion Free](https://rpmfusion.org/Configuration) and run:
+
+```bash
+sudo dnf install --refresh libavcodec-freeworld
+```
+
+Then quit Whatly completely (including the tray icon) and open it again. There is
+no need to rebuild or reinstall it. Reported working on Fedora 45 with Whatly
+7.8.0 ([#150](https://github.com/shakaran/whatly/issues/150)).
+
+This applies to the native RPM (`packaging/rpm/whatly.spec`, COPR), which uses
+Fedora's Qt. It does not help the AppImage or the `whatly-bundle` RPM: they carry
+their own Qt WebEngine, with FFmpeg built in.
+
 ## Enabling the codecs on your own machine
 
 > **Project stance.** Whatly's official releases deliberately **do not ship the

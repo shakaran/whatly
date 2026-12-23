@@ -653,6 +653,7 @@ sudo cmake --install build
 | `notify-qt` submodule missing | `git submodule update --init --recursive` |
 | Permission denied on install | Reconfigure with `-DCMAKE_INSTALL_PREFIX=$HOME/.local` (no sudo) |
 | Can't send MP4 videos ("not supported") | The portable AppImage/`.deb` use a Qt WebEngine without the proprietary H.264/AAC codecs. Photos and WebM/VP9 work; for MP4, build against a codec-enabled system Qt. See [`docs/MEDIA_CODECS.md`](docs/MEDIA_CODECS.md). |
+| Videos do not play, download or send on Fedora (native RPM) | Enable [RPM Fusion Free](https://rpmfusion.org/Configuration), run `sudo dnf install --refresh libavcodec-freeworld` and restart Whatly. See [`docs/MEDIA_CODECS.md`](docs/MEDIA_CODECS.md). |
 | Microphone or camera not working for calls (Snap) | Connect the Snap interfaces (`camera`, `audio-record`, `hardware-observe`, `mount-observe`, `network-observe`), enable `MediaAudioCapture`, `MediaVideoCapture`, and `MediaAudioVideoCapture` in **Settings \| Feature Permissions**, then fully quit Whatly (including the tray icon) and reopen it. |
 
 For detailed build instructions, see [`docs/BUILD_QUICK_REFERENCE.md`](docs/BUILD_QUICK_REFERENCE.md)
