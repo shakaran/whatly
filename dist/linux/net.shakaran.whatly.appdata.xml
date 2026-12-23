@@ -35,6 +35,7 @@
       <li>Choose the font family WhatsApp Web renders in, plus an adjustable interface font size</li>
       <li>Spell checker with 31 languages, several checked at once</li>
       <li>Optional MCP server that lets an AI client read your chats and propose messages you accept one by one, off by default</li>
+      <li>Voice notes turned into text on your own computer, off by default</li>
       <li>The unread chats of all your accounts in one window</li>
       <li>Optional local API that tells your scripts about new messages, off by default</li>
       <li>Names for screen readers on every control</li>

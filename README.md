@@ -213,6 +213,11 @@ On top of upstream WhatSie, this fork adds:
   loads), the next launch automatically falls back to safer software rendering
   and tells you; a clean start resets it. Chromium's own output is also logged
   to a file so the cause lands in a bug report instead of the system journal.
+- **Voice notes to text** on your own computer. A *Transcribe* button under each
+  voice note writes what it says, in the language it is in. Nothing is sent
+  anywhere, and the other person is not told that you heard it. Off by default;
+  turn it on in *Settings → AI & translation*, which downloads a speech model
+  once. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp).
 - **Accessible**: every control has a name for screen readers, and the keyboard
   goes through *Settings* in the order you see.
 - **Settings, reorganised** — the long settings list is grouped into themed,
