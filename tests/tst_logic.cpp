@@ -5402,6 +5402,9 @@ private slots:
     SettingsManager::instance().settings().setValue("setupWizardCompleted",
                                                     false);
     SetupWizard wizard;
+    const auto *community = wizard.findChild<QLabel *>("community");
+    QVERIFY(community && community->openExternalLinks());
+    QCOMPARE(community->text(), Utils::communityHtml());
     // Applying should mark the wizard completed without needing exec().
     wizard.applyChoices();
     QVERIFY(SetupWizard::isCompleted());

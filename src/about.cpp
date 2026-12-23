@@ -1,6 +1,7 @@
 #include "about.h"
 #include <QClipboard>
 #include <QIcon>
+#include <QLabel>
 #include <QMessageBox>
 #include <QPushButton>
 #include <QUrlQuery>
@@ -84,6 +85,12 @@ About::About(QWidget *parent) : QWidget(parent), ui(new Ui::About) {
               " %5</p>")
           .arg(appAuthorName, appAuthorLink, maintainerName, maintainerEmail,
                maintainerLink));
+
+  auto *community = new QLabel(Utils::communityHtml(), this);
+  community->setObjectName(QStringLiteral("community"));
+  community->setWordWrap(true);
+  community->setOpenExternalLinks(true);
+  ui->verticalLayout_3->addWidget(community);
 
   ui->version->setText(tr("Version: ") + QApplication::applicationVersion());
 

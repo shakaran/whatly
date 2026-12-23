@@ -106,6 +106,9 @@ public:
   // renderer processes are actually using and the recent log, as Markdown —
   // ready to be the body of a bug report rather than something to retype.
   static QString appDebugInfoMarkdown();
+  // How many people use Whatly, and a request to pass it on. Rich text, for About
+  // and the welcome screen. The figures are the ones to update now and then.
+  static QString communityHtml();
 
   // Resident memory of this process and of the Chromium processes it spawned.
   // Memory complaints are the most common bug report this app gets, and they

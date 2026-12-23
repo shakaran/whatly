@@ -112,6 +112,9 @@ void TstUiAssets::aboutLogo() {
   auto *logo = w.findChild<QLabel *>(QStringLiteral("label"));
   QVERIFY2(logo, "About: logo label not found");
   QVERIFY2(!logo->pixmap().isNull(), "About: logo pixmap is null");
+  auto *community = w.findChild<QLabel *>(QStringLiteral("community"));
+  QVERIFY(community && community->openExternalLinks());
+  QVERIFY(community->text().contains("https://github.com/shakaran/whatly"));
 }
 
 void TstUiAssets::aboutDebugInfoToggle() {

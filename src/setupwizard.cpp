@@ -1,6 +1,7 @@
 #include "setupwizard.h"
 #include "settingsmanager.h"
 #include "autostart.h"
+#include "utils.h"
 
 #include <QCheckBox>
 #include <QComboBox>
@@ -38,6 +39,11 @@ SetupWizard::SetupWizard(QWidget *parent) : QWizard(parent) {
         page);
     body->setWordWrap(true);
     layout->addWidget(body);
+    auto *community = new QLabel(Utils::communityHtml(), page);
+    community->setObjectName(QStringLiteral("community"));
+    community->setWordWrap(true);
+    community->setOpenExternalLinks(true);
+    layout->addWidget(community);
     addPage(page);
   }
 

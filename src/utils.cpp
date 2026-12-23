@@ -4,6 +4,7 @@
 #include "waselectors.h"
 #include "debuglog.h"
 #include "def.h"
+#include <QLocale>
 #include <QFont>
 #include <QGraphicsOpacityEffect>
 #include <QLabel>
@@ -472,6 +473,21 @@ QString Utils::processMemoryInfo() {
 #else
   return QStringLiteral("unavailable on this platform");
 #endif
+}
+
+QString Utils::communityHtml() {
+  const QLocale locale;
+  return QStringLiteral("<p>%1</p><p>%2</p><p><a href='%3'>%4</a></p>")
+      .arg(QObject::tr("Almost %1 people already use Whatly every day, and the "
+                       "number keeps growing. It has been downloaded more than "
+                       "%2 times.")
+               .arg(locale.toString(500), locale.toString(25000))
+               .toHtmlEscaped(),
+           QObject::tr("If you like it, telling your friends about it or giving "
+                       "it a star on GitHub helps a lot. Thank you!")
+               .toHtmlEscaped(),
+           QStringLiteral("https://github.com/shakaran/whatly"),
+           QObject::tr("Give Whatly a star on GitHub").toHtmlEscaped());
 }
 
 QString Utils::appDebugInfoMarkdown() {
