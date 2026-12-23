@@ -60,6 +60,7 @@
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
+#include "linkcleaner.h"
 #include "sealedfile.h"
 #include "screenlock.h"
 #include "focusmode.h"
@@ -693,6 +694,8 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
     moveWidget(body(privacy), ui->focusModeCheckBox,
                ui->verticalLayoutPerformance);
     moveWidget(body(privacy), ui->webrtcShieldCheckBox,
+               ui->verticalLayoutPerformance);
+    moveWidget(body(privacy), ui->cleanLinksCheckBox,
                ui->verticalLayoutPerformance);
 
     // ── Window & zoom ───────────────────────────────────────
@@ -1833,6 +1836,7 @@ void SettingsWidget::loadPerformanceSettings() {
   set(ui->processPerSiteCheckBox, Performance::processPerSite());
   set(ui->optimizeForSizeCheckBox, Performance::optimizeForSize());
   set(ui->webrtcShieldCheckBox, Performance::webrtcShield());
+  set(ui->cleanLinksCheckBox, LinkCleaner::isEnabled());
   set(ui->focusModeCheckBox, FocusMode::isEnabled());
   set(ui->hdMediaCheckBox, HdMedia::isEnabled());
   set(ui->undoSendCheckBox, UndoSend::isEnabled());
@@ -1903,6 +1907,9 @@ void SettingsWidget::on_optimizeForSizeCheckBox_toggled(bool checked) {
 }
 void SettingsWidget::on_webrtcShieldCheckBox_toggled(bool checked) {
   Performance::setWebrtcShield(checked);
+}
+void SettingsWidget::on_cleanLinksCheckBox_toggled(bool checked) {
+  LinkCleaner::setEnabled(checked);
 }
 
 void SettingsWidget::on_focusModeCheckBox_toggled(bool checked) {

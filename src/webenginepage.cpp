@@ -8,6 +8,7 @@
 #include <QAbstractItemModel>
 #include "common.h"
 #include "debuglog.h"
+#include "linkcleaner.h"
 #include "mediastuck.h"
 #include "translator.h"
 #include "utils.h"
@@ -104,6 +105,11 @@ void WebEnginePage::handleDesktopMediaRequested(
     request.selectWindow(request.windowsModel()->index(chosen.row, 0));
 }
 
+static void openInBrowser(const QUrl &url) {
+  QDesktopServices::openUrl(LinkCleaner::isEnabled() ? LinkCleaner::clean(url)
+                                                     : url);
+}
+
 bool WebEnginePage::acceptNavigationRequest(const QUrl &url,
                                             QWebEnginePage::NavigationType type,
                                             bool isMainFrame) {
@@ -113,7 +119,7 @@ bool WebEnginePage::acceptNavigationRequest(const QUrl &url,
   // stuck on the "Logging out" overlay forever.
   if (QWebEnginePage::NavigationType::NavigationTypeLinkClicked == type &&
       url.host() != QLatin1String("web.whatsapp.com")) {
-    QDesktopServices::openUrl(url);
+    openInBrowser(url);
     return false;
   }
 
@@ -162,7 +168,7 @@ WebEnginePage::createWindow(QWebEnginePage::WebWindowType type) {
               view->raise();
               view->activateWindow();
             } else {
-              QDesktopServices::openUrl(url);
+              openInBrowser(url);
               view->close(); // WA_DeleteOnClose disposes of the page too
             }
           });

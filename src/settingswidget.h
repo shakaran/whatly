@@ -167,6 +167,7 @@ private slots:
   void on_processPerSiteCheckBox_toggled(bool checked);
   void on_optimizeForSizeCheckBox_toggled(bool checked);
   void on_webrtcShieldCheckBox_toggled(bool checked);
+  void on_cleanLinksCheckBox_toggled(bool checked);
   void on_focusModeCheckBox_toggled(bool checked);
   void on_hdMediaCheckBox_toggled(bool checked);
   void on_undoSendCheckBox_toggled(bool checked);

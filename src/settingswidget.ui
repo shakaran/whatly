@@ -2024,6 +2024,16 @@ background:transparent;
            </widget>
           </item>
           <item>
+           <widget class="QCheckBox" name="cleanLinksCheckBox">
+            <property name="toolTip">
+             <string>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</string>
+            </property>
+            <property name="text">
+             <string>Remove trackers from links</string>
+            </property>
+           </widget>
+          </item>
+          <item>
            <layout class="QHBoxLayout" name="horizontalLayoutJsMem">
             <item>
              <widget class="QLabel" name="jsMemoryLimitLabel">

@@ -51,6 +51,7 @@
 #include <QSet>
 
 #include "mediastuck.h"
+#include "linkcleaner.h"
 #include "safemode.h"
 #include "sealedfile.h"
 #include "waselectors.h"
@@ -2487,6 +2488,40 @@ private slots:
     QCOMPARE(s.value(QStringLiteral("storage/dataDir")).toString(), disk.path());
     s.remove(QStringLiteral("storage/dataDir"));
     s.sync();
+  }
+};
+
+class TstLinkCleaner : public QObject {
+  Q_OBJECT
+private slots:
+  void removesOnlyTrackers_data() {
+    QTest::addColumn<QString>("in");
+    QTest::addColumn<QString>("out");
+    const auto row = [](const char *in, const char *out) {
+      QTest::newRow(in) << QString::fromLatin1(in) << QString::fromLatin1(out);
+    };
+    row("https://a.example/p?utm_source=x&id=7&fbclid=y#top",
+        "https://a.example/p?id=7#top");
+    row("https://a.example/p?UTM_Medium=x&gclid=1", "https://a.example/p");
+    row("https://youtu.be/abc?si=who&t=30", "https://youtu.be/abc?t=30");
+    row("https://www.youtube.com/watch?v=a&si=who",
+        "https://www.youtube.com/watch?v=a");
+    // Everything else stays exactly as it was.
+    for (const char *same :
+         {"https://a.example/p?si=1&ref=2", "https://notyoutube.com/?si=1",
+          "https://a.example/?q=a%26b%3Dc+d&empty=&flag&x=%C3%B1",
+          "https://a.example/?u=https%3A%2F%2Fb.example%2F%3Futm_source%3Dx",
+          "https://a.example/?my_utm_source=1", "https://a.example/#utm_source=x",
+          "mailto:a@a.example?subject=x&utm_source=y", "https://a.example/?"})
+      row(same, same);
+    // What is kept keeps its encoding.
+    row("https://a.example/?q=a%26b%3Dc+d&fbclid=1&s=%2F",
+        "https://a.example/?q=a%26b%3Dc+d&s=%2F");
+  }
+  void removesOnlyTrackers() {
+    QFETCH(QString, in);
+    QFETCH(QString, out);
+    QCOMPARE(LinkCleaner::clean(QUrl(in)).toString(QUrl::FullyEncoded), out);
   }
 };
 
@@ -7383,6 +7418,7 @@ int main(int argc, char *argv[]) {
   { TstShortcuts t;           run(&t); }
   { TstBackup t;              run(&t); }
   { TstSealedFile t;          run(&t); }
+  { TstLinkCleaner t;         run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }
   { TstSessionBackup t;       run(&t); }
