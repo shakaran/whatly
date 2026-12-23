@@ -1,4 +1,5 @@
 // WebEngine page/profile lifecycle, reload, download, and page-theme handling.
+#include "bulkexport.h"
 #include "waselectors.h"
 #include "mainwindow.h"
 
@@ -2110,6 +2111,21 @@ void MainWindow::scheduleChatReminder(const QDateTime &when) {
         dndToast(tr("Reply reminder set for %1.")
                      .arg(QLocale().toString(when, QLocale::ShortFormat)));
       });
+}
+
+void MainWindow::showChatDialog(QDialog *dialog) {
+  dialog->setAttribute(Qt::WA_DeleteOnClose);
+  m_chatDialogs.removeAll(nullptr);
+  m_chatDialogs.append(dialog);
+  dialog->show();
+}
+
+void MainWindow::exportSeveralChats() {
+  if (!m_webEngine || !m_webEngine->page())
+    return;
+  if (m_lockWidget && m_lockWidget->getIsLocked())
+    return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
+  showChatDialog(new BulkExportDialog(m_webEngine->page(), this));
 }
 
 // ── Data-folder space (avoid the full-disk LevelDB corruption, #43) ─────────

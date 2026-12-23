@@ -235,8 +235,14 @@ QList<Message> parse(const QJsonArray &arr, QHash<QString, QByteArray> *mediaDat
 
 QString transcriptLine(const Message &m) {
   QString body;
+  static const QStringList noFile{QStringLiteral("call"), QStringLiteral("contact"),
+                                  QStringLiteral("deleted"),
+                                  QStringLiteral("location"),
+                                  QStringLiteral("poll")};
   if (m.type == QLatin1String("text")) {
     body = m.text;
+  } else if (noFile.contains(m.type)) {
+    body = QStringLiteral("<%1> %2").arg(m.type, m.text).trimmed();
   } else if (!m.mediaFile.isEmpty()) {
     body = QStringLiteral("<attached: media/%1>").arg(m.mediaFile);
     if (!m.text.isEmpty())
@@ -271,6 +277,10 @@ QByteArray buildJson(const QList<Message> &msgs) {
   QJsonArray arr;
   for (const Message &m : msgs) {
     QJsonObject o;
+    if (!m.id.isEmpty()) {
+      o.insert(QStringLiteral("id"), m.id);
+      o.insert(QStringLiteral("t"), m.t);
+    }
     o.insert(QStringLiteral("ts"), m.ts);
     o.insert(QStringLiteral("sender"), m.sender);
     o.insert(QStringLiteral("direction"), m.direction);
@@ -284,6 +294,26 @@ QByteArray buildJson(const QList<Message> &msgs) {
     arr.append(o);
   }
   return QJsonDocument(arr).toJson(QJsonDocument::Indented);
+}
+
+QList<Message> parseJson(const QJsonArray &arr) {
+  QList<Message> out;
+  for (const QJsonValue &v : arr) {
+    const QJsonObject o = v.toObject();
+    Message m;
+    m.id = o.value(QStringLiteral("id")).toString();
+    m.t = o.value(QStringLiteral("t")).toInteger();
+    m.ts = o.value(QStringLiteral("ts")).toString();
+    m.sender = o.value(QStringLiteral("sender")).toString();
+    m.direction = o.value(QStringLiteral("direction")).toString();
+    m.type = o.value(QStringLiteral("type")).toString();
+    m.text = o.value(QStringLiteral("text")).toString();
+    const QJsonValue media = o.value(QStringLiteral("media"));
+    m.mediaFile = media.toString().mid(int(qstrlen("media/")));
+    m.mediaMissing = media.isNull();
+    out.append(m);
+  }
+  return out;
 }
 
 } // namespace ChatExport

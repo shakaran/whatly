@@ -25,6 +25,9 @@ struct Message {
   QString text;      // message body or media caption
   QString mediaFile; // assigned file name under media/, empty if none/undownloaded
   bool mediaMissing = false; // media message whose bytes were not available
+  // Only in the export of several chats, which adds to what it wrote before.
+  QString id;
+  qint64 t = 0; // seconds since the epoch
 };
 
 // The JS that starts the collector (stores results on window.__whatlyExport).
@@ -51,6 +54,8 @@ QString transcriptLine(const Message &m);
 QString buildTranscript(const QString &chatName, const QList<Message> &msgs);
 // The structured .json (array of message objects with media file references).
 QByteArray buildJson(const QList<Message> &msgs);
+// Reads back what buildJson wrote.
+QList<Message> parseJson(const QJsonArray &arr);
 
 } // namespace ChatExport
 

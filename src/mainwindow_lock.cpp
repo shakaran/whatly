@@ -50,6 +50,13 @@ void MainWindow::initLock() {
         "QWidget#signup{background-color:palette(window)}");
     m_lockWidget->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
 
+    const auto chatDialogs = [this](bool visible) {
+      for (const QPointer<QDialog> &d : std::as_const(m_chatDialogs))
+        if (d)
+          d->setVisible(visible);
+    };
+    connect(m_lockWidget, &Lock::locked, this, [=] { chatDialogs(false); });
+    connect(m_lockWidget, &Lock::unLocked, this, [=] { chatDialogs(true); });
     connect(m_lockWidget, &Lock::passwordNotSet, m_settingsWidget, [=]() {
       SettingsManager::instance().settings().setValue("lockscreen", false);
       m_settingsWidget->appLockSetChecked(false);

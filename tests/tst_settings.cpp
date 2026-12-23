@@ -51,9 +51,11 @@
 #include "customtitlebar.h"
 #include "mainwindow.h"
 #include "messageproposal.h"
+#include <QTemporaryDir>
+#include "bulkexport.h"
+#include "lock.h"
 #include "downloadfolders.h"
 #include "downloadmanagerwidget.h"
-#include <QTemporaryDir>
 #include "mediatest.h"
 #include "notificationpopup.h"
 #include "safemode.h"
@@ -1086,9 +1088,100 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
   }
 
   // The windows that list chats hide on this, so it has to come every time.
+  void lockingIsAnnounced() {
+    Lock lock;
+    QSignalSpy locked(&lock, &Lock::locked);
+    lock.lock_app();
+    QVERIFY(lock.getIsLocked());
+    QCOMPARE(locked.count(), 1);
+  }
+
+  // A made-up WhatsApp: four messages that arrive in two goes, one with a file.
+  static QString fakeStore() {
+    return QStringLiteral(
+        "<script>var opened=[];var M=function(id,t,me,type,x){return Object.assign("
+        "{id:{_serialized:id,fromMe:me},t:t,type:type},x)};"
+        "var older=[M('m1',100,false,'chat',{body:'hi'}),M('m2',200,true,'image',"
+        "{caption:'look',directPath:'/p',mediaKey:'k',mimetype:'image/png',size:3})];"
+        "var ana=[M('n0',250,false,'gp2',{}),M('m3',300,true,'chat',{body:'bye'})];"
+        "var bob=[M('b1',100,false,'chat',{body:'x'})];"
+        "var C=function(id,name,ms,x){return Object.assign({id:{_serialized:id,"
+        "server:id.split('@')[1]},formattedTitle:name,t:1,"
+        "msgs:{getModelsArray:function(){return ms}}},x)};"
+        "var A=C('1@c.us','Ana',ana),chats=[A,C('2@c.us','Bob',bob),"
+        "C('3@g.us','Team',[M('g1',100,true,'chat',{body:'x'})]),"
+        "C('4@c.us','Hidden',[M('h1',100,true,'chat',{body:'x'})],{isLocked:true}),"
+        "C('5@c.us','Me',[M('s1',100,true,'chat',{body:'x'})])];"
+        "var mods={WAWebChatCollection:{ChatCollection:{getModelsArray:"
+        "function(){return chats}}},WAWebUserPrefsMeUser:{getMaybeMePnUser:"
+        "function(){return {_serialized:'5@c.us'}},getMaybeMeLidUser:function(){}},"
+        "WAWebCmd:{Cmd:{openChatBottom:function(o){opened.push(o.chat.formattedTitle)}}},"
+        "WAWebChatLoadMessages:{loadEarlierMsgs:function(o){var got=o.chat===A?"
+        "older.splice(0):[];ana.unshift.apply(ana,got);return Promise.resolve(got)}},"
+        "WAWebDownloadManager:{downloadManager:{downloadAndMaybeDecrypt:"
+        "function(){return Promise.resolve(new Uint8Array([1,2,3]).buffer)}}}};"
+        "function require(m){return mods[m]}</script>");
+  }
+
   static QByteArray contents(const QString &path) {
     QFile f(path);
     return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray();
+  }
+
+  void severalChatsAreExportedAndAddedTo() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(fakeStore());
+    QVERIFY(loaded.wait(15000));
+    QTemporaryDir dir;
+    QVERIFY(QDir(dir.path()).mkdir("Bob")); // somebody else's folder
+    BulkExporter e(&page);
+    QSignalSpy finished(&e, &BulkExporter::finished);
+    QSignalSpy chat(&e, &BulkExporter::chatDone);
+    BulkExporter::Options o;
+    o.dir = dir.path();
+    e.start({{"1@c.us", "Ana"}, {"2@c.us", "Bob"}, {"9@c.us", "Gone"}}, o);
+    QVERIFY(finished.wait(30000));
+    QCOMPARE(chat.size(), 3);
+    QCOMPARE(chat.at(0).at(1).toInt(), 3);
+    QCOMPARE(chat.at(0).at(2).toString(), QString());
+    QVERIFY(!chat.at(2).at(2).toString().isEmpty());
+    const QString ana = dir.filePath("Ana");
+    const QByteArray txt = contents(ana + "/chat.txt");
+    QVERIFY2(txt.contains("Ana: hi") && txt.contains("You: bye"), txt.constData());
+    QVERIFY(txt.indexOf("hi") < txt.indexOf("look"));
+    const QStringList media = QDir(ana + "/media").entryList(QDir::Files);
+    QCOMPARE(media.size(), 1);
+    QCOMPARE(contents(ana + "/media/" + media.first()), QByteArray("\x01\x02\x03"));
+    QVERIFY(QDir(dir.filePath("Bob")).isEmpty());
+    QVERIFY(QFile::exists(dir.filePath("Bob (2)/chat.txt")));
+
+    // Again: one new message, and WhatsApp has forgotten the first ones.
+    const auto change = std::make_shared<bool>(false);
+    page.runJavaScript("ana.splice(0,3);ana.push(M('m4',400,false,'chat',"
+                       "{body:'new'}));true",
+                       [change](const QVariant &) { *change = true; });
+    QTRY_VERIFY(*change);
+    chat.clear();
+    o.onlyNew = false;
+    e.start({{"1@c.us", "Ana"}}, o);
+    QVERIFY(finished.wait(30000));
+    QCOMPARE(chat.at(0).at(1).toInt(), 1);
+    const QByteArray again = contents(ana + "/chat.txt");
+    QVERIFY(again.contains("Ana: hi") && again.contains("Ana: new"));
+    QCOMPARE(again.count("You: bye"), 1);
+
+    // A damaged export is not written over.
+    QFile broken(ana + "/chat.json");
+    QVERIFY(broken.open(QIODevice::WriteOnly));
+    broken.write("oops");
+    broken.close();
+    chat.clear();
+    e.start({{"1@c.us", "Ana"}}, o);
+    QTRY_COMPARE(chat.size(), 1);
+    QVERIFY(!chat.at(0).at(2).toString().isEmpty());
+    QCOMPARE(contents(ana + "/chat.json"), QByteArray("oops"));
   }
 
   void downloadsGoToTheirChatsFolder() {

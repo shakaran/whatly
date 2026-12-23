@@ -238,6 +238,7 @@ void Lock::lock_app() {
   ui->login->show();
   this->show();
   isLocked = true;
+  emit locked();
   animateIn();
   if (m_moreApps)
     m_moreApps->rotateApps();

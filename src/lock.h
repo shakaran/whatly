@@ -44,6 +44,7 @@ signals:
   void passwordSet();
   void passwordNotSet();
   void unLocked();
+  void locked();
 
 protected slots:
   void keyReleaseEvent(QKeyEvent *event);

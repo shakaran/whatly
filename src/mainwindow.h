@@ -1,6 +1,7 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
+#include <QDialog>
 #include <QElapsedTimer>
 #include <QMainWindow>
 #include <QMenu>
@@ -509,8 +510,14 @@ private:
   // Export the open conversation (idea #9): kick the page collector, poll its
   // progress, then write a .txt + .json + media/ folder into a chosen directory.
   QAction *m_exportChatAction = nullptr;
+  QAction *m_exportChatsAction = nullptr;
   QTimer *m_exportPollTimer = nullptr;
   void exportCurrentChat();
+  // Shows a dialog that lists chats: never while locked, and out of sight if the
+  // app is locked while it is open.
+  void showChatDialog(QDialog *dialog);
+  QList<QPointer<QDialog>> m_chatDialogs;
+  void exportSeveralChats();
   // Reads the completed collector payload from the page and writes the
   // transcript, JSON and media files into a dated subfolder of `baseDir`.
   void writeChatExport(const QString &baseDir);

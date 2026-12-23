@@ -426,7 +426,8 @@ void MainWindow::showCommandPalette() {
       m_chatListStripAction, m_settingsAction, m_aboutAction,
       m_checkUpdatesAction,
       m_translateSelectionAction, m_translateComposerAction,
-      m_exportChatAction, m_aiSummarizeAction, m_aiImproveAction,
+      m_exportChatAction, m_exportChatsAction,
+      m_aiSummarizeAction, m_aiImproveAction,
       m_aiSuggestAction,   m_aiUnreadDigestAction,
       m_aiFormalAction,    m_aiFriendlyAction, m_aiShorterAction,
       m_dndAction,         m_dnd1hAction,     m_dnd2hAction,
@@ -926,7 +927,8 @@ WebView *MainWindow::addAccount(const QString &id, const QString &name,
        m_aiShorterAction, m_aiSuggestAction, m_translateComposerAction},
       {m_translateSelectionAction},
       {m_aiSummarizeAction, m_aiUnreadDigestAction, m_remind1hAction,
-       m_remind3hAction, m_remindTomorrowAction, m_exportChatAction});
+       m_remind3hAction, m_remindTomorrowAction,
+       m_exportChatAction, m_exportChatsAction});
 
   // Watched so that whatever eventually puts this view on screen — a tab switch,
   // grid mode, a detached window — builds the account first. See eventFilter().

@@ -198,6 +198,13 @@ void MainWindow::createActions() {
           &MainWindow::exportCurrentChat);
   addAction(m_exportChatAction);
 
+  m_exportChatsAction = new QAction(tr("Export several chats…"), this);
+  m_exportChatsAction->setIcon(
+      QIcon::fromTheme(QStringLiteral("document-save-all")));
+  connect(m_exportChatsAction, &QAction::triggered, this,
+          &MainWindow::exportSeveralChats);
+  addAction(m_exportChatsAction);
+
   // AI assistant (idea #5). No default shortcuts; command palette / Shortcuts /
   // right-click menu. Icons make them explicit in the context menu.
   m_aiSummarizeAction = new QAction(tr("AI: Summarise chat"), this);
@@ -391,6 +398,7 @@ void MainWindow::createActions() {
       {m_translateComposerAction, "translateComposer",
        tr("Translate message box")},
       {m_exportChatAction, "exportChat", tr("Export chat")},
+      {m_exportChatsAction, "exportChats", tr("Export several chats")},
       {m_aiSummarizeAction, "aiSummarize", tr("AI: Summarise chat")},
       {m_aiImproveAction, "aiImprove", tr("AI: Improve message")},
       {m_aiSuggestAction, "aiSuggest", tr("AI: Suggest a reply")},
