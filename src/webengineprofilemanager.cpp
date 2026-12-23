@@ -132,6 +132,10 @@ void WebEngineProfileManager::configureProfile(QWebEngineProfile *profile,
     s->setAttribute(QWebEngineSettings::SpatialNavigationEnabled,          true);
     s->setAttribute(QWebEngineSettings::JavascriptCanPaste,                true);
     s->setAttribute(QWebEngineSettings::JavascriptCanAccessClipboard,      true);
+    // Off by default in Qt, and then every getDisplayMedia() is refused *after*
+    // the user has picked a source, with nothing shown (issue #148). The picker
+    // and the permission prompt in WebEnginePage still gate each request.
+    s->setAttribute(QWebEngineSettings::ScreenCaptureEnabled,              true);
 
     applyUserSettingsTo(profile, accountId);
 

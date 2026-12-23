@@ -34,6 +34,8 @@
 #include <QTimer>
 #include <QToolButton>
 #include <QUrl>
+#include <QWebEngineProfile>
+#include <QWebEngineSettings>
 
 #include "customtitlebar.h"
 #include "dictionaries.h"
@@ -42,6 +44,7 @@
 #include "quickcompose.h"
 #include "settingsmanager.h"
 #include "settingswidget.h"
+#include "webengineprofilemanager.h"
 
 class TstSettings : public QObject {
   Q_OBJECT
@@ -814,6 +817,15 @@ private slots:
 
     combo->hidePopup();
     qunsetenv("WHATLY_DICT_BASE_URL");
+  }
+
+  // Issue #148: Qt leaves screen capture off, which made sharing a screen fail
+  // silently once a source had been picked. Every account needs it on.
+  void screenCaptureIsEnabledForEveryAccount() {
+    auto &manager = WebEngineProfileManager::instance();
+    for (const QString &account : {QString(), QStringLiteral("capture-test")})
+      QVERIFY(manager.profileFor(account)->settings()->testAttribute(
+          QWebEngineSettings::ScreenCaptureEnabled));
   }
 };
 
