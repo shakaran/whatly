@@ -4,4 +4,7 @@
   <qresource prefix="/scripts">
     <file alias="scroll-smoothness-probe.js">../debug/scroll-smoothness-probe.js</file>
   </qresource>
+  <qresource prefix="/windows">
+    <file alias="update.ps1">../packaging/windows/update.ps1</file>
+  </qresource>
 </RCC>

@@ -1,6 +1,8 @@
 #ifndef UPDATECHECKER_H
 #define UPDATECHECKER_H
 
+#include "windowsupdate.h"
+
 #include <QObject>
 #include <QString>
 
@@ -51,6 +53,8 @@ public:
   // Query GitHub. Unless `force`, it is a no-op when disabled or checked within
   // the last 24h. Emits updateAvailable() / upToDate() / checkFailed().
   void check(bool force = false);
+  // The Windows installer of the release last reported by updateAvailable().
+  WindowsUpdate::Installer installer() const { return m_installer; }
 
 signals:
   void updateAvailable(const QString &version, const QString &url);
@@ -59,6 +63,7 @@ signals:
 
 private:
   QNetworkAccessManager *m_net = nullptr;
+  WindowsUpdate::Installer m_installer;
 };
 
 #endif // UPDATECHECKER_H

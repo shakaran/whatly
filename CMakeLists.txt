@@ -246,6 +246,7 @@ set(SOURCES
     src/diagnostics.cpp
     src/commandpalette.cpp
     src/updatechecker.cpp
+    src/windowsupdate.cpp
     src/storageinfo.cpp
     src/shortcuts.cpp
     src/backup.cpp
@@ -359,6 +360,7 @@ set(HEADERS
     src/diagnostics.h
     src/commandpalette.h
     src/updatechecker.h
+    src/windowsupdate.h
     src/storageinfo.h
     src/shortcuts.h
     src/backup.h

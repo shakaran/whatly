@@ -36,6 +36,7 @@
 #include "undosend.h"
 
 #include <QTimer>
+#include <utility>
 #include <QClipboard>
 #include <QDesktopServices>
 #include <QGuiApplication>
@@ -307,6 +308,10 @@ MainWindow::MainWindow(QWidget *parent)
                   tr("Whatly %1 is available. Click to open the download page.");
               break;
             }
+            const bool canInstall = m_updateChecker->installer().isValid() &&
+                                    WindowsUpdate::installedByMsi();
+            if (canInstall)
+              advice = tr("Whatly %1 is available. Click to update.");
 #ifdef Q_OS_LINUX
             // Route through libnotify with a registered "open" action, exactly
             // like message notifications do. QSystemTrayIcon::showMessage
@@ -341,6 +346,7 @@ MainWindow::MainWindow(QWidget *parent)
                                             advice.arg(version), windowIcon(),
                                             15000);
             m_pendingUpdateUrl = url;
+            m_pendingUpdateVersion = canInstall ? version : QString();
 #endif
           });
 #ifndef Q_OS_LINUX
@@ -349,8 +355,11 @@ MainWindow::MainWindow(QWidget *parent)
   // Linux this path is deliberately not used — see the libnotify branch above.
   connect(m_systemTrayIcon, &QSystemTrayIcon::messageClicked, this, [this]() {
     if (!m_pendingUpdateUrl.isEmpty()) {
-      QDesktopServices::openUrl(QUrl(m_pendingUpdateUrl));
-      m_pendingUpdateUrl.clear();
+      const QString url = std::exchange(m_pendingUpdateUrl, QString());
+      if (m_pendingUpdateVersion.isEmpty())
+        QDesktopServices::openUrl(QUrl(url));
+      else
+        offerInstallerUpdate(m_pendingUpdateVersion, url);
     }
   });
 #endif

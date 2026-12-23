@@ -140,7 +140,9 @@ void UpdateChecker::check(bool force) {
       return;
     }
     QString url;
-    const QString latest = UpdateCheck::latestFromJson(reply->readAll(), &url);
+    const QByteArray json = reply->readAll();
+    const QString latest = UpdateCheck::latestFromJson(json, &url);
+    m_installer = WindowsUpdate::installerFrom(json);
     if (latest.isEmpty()) {
       emit checkFailed(tr("Could not read the latest release"));
       return;

@@ -177,6 +177,67 @@ void MainWindow::startAppImageSelfUpdate() {
   proc->start();
 }
 
+void MainWindow::offerInstallerUpdate(const QString &version, const QString &url) {
+  QMessageBox box(QMessageBox::Question, tr("Software update"),
+                  tr("Update to Whatly %1 now?").arg(version),
+                  QMessageBox::NoButton, this);
+  box.setInformativeText(
+      tr("Whatly downloads the installer, checks that it is the published file, "
+         "closes, and opens again when it has finished. Windows will ask for "
+         "permission."));
+  auto *update = box.addButton(tr("Update now"), QMessageBox::AcceptRole);
+  auto *page = box.addButton(tr("See what's new"), QMessageBox::ActionRole);
+  box.addButton(tr("Later"), QMessageBox::RejectRole);
+  box.exec();
+  if (box.clickedButton() == update)
+    startInstallerUpdate();
+  else if (box.clickedButton() == page)
+    QDesktopServices::openUrl(QUrl(url));
+}
+
+void MainWindow::startInstallerUpdate() {
+  const WindowsUpdate::Installer installer = m_updateChecker->installer();
+  if (!installer.isValid())
+    return;
+  auto *dlg = new QProgressDialog(tr("Updating Whatly…"), tr("Cancel"), 0, 100, this);
+  dlg->setWindowTitle(tr("Software update"));
+  dlg->setWindowModality(Qt::WindowModal);
+  dlg->setMinimumDuration(0);
+  dlg->setAutoClose(false);
+  dlg->setAutoReset(false);
+  dlg->setAttribute(Qt::WA_DeleteOnClose);
+  dlg->setValue(0);
+
+  auto *download = new InstallerDownload(installer, dlg); // goes with the dialog
+  connect(download, &InstallerDownload::progress, dlg, &QProgressDialog::setValue);
+  connect(dlg, &QProgressDialog::canceled, download, [dlg, download] {
+    download->cancel();
+    dlg->close();
+  });
+  connect(download, &InstallerDownload::failed, this, [this, dlg](bool damaged) {
+    dlg->close();
+    QMessageBox::warning(
+        this, tr("Software update"),
+        damaged ? tr("The downloaded file is not the one that was published, so it "
+                     "was not installed.")
+                : tr("The update could not be completed. You can download the "
+                     "new version from the release page instead."));
+  });
+  connect(download, &InstallerDownload::ready, this,
+          [this, dlg, download, installer](const QString &file) {
+            const bool started = WindowsUpdate::launch(file, installer.sha256);
+            if (started)
+              download->keep(); // the script deletes it
+            dlg->close();
+            if (started)
+              quitApp();
+            else
+              QMessageBox::warning(this, tr("Software update"),
+                                   tr("The update tool could not be started."));
+          });
+  download->start();
+}
+
 // Come back as the SAME program, launched the SAME way. applicationFilePath()
 // rather than argv[0] (which can be a bare name found on PATH), and the real
 // argument list rather than a reconstruction of it, so --profile=work or a

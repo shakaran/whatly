@@ -594,6 +594,9 @@ private:
   void showTextDialog(const QString &title, const QString &text);
   class UpdateChecker *m_updateChecker = nullptr;
   QString m_pendingUpdateUrl;
+  QString m_pendingUpdateVersion; // set when the installer can be run from here
+  void offerInstallerUpdate(const QString &version, const QString &url);
+  void startInstallerUpdate();
   void initSettingWidget();
   void tryLock();
   void ensureLockVisible();

@@ -1,0 +1,69 @@
+name: Windows update
+
+permissions:
+  contents: read
+
+# Runs the update script against two installers that were really published: the
+# only place where the last step of the in-app update can be tried.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - packaging/windows/update.ps1
+      - src/windowsupdate.cpp
+      - .github/workflows/windows-update.yml
+
+jobs:
+  update:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Update 7.6.7 to 7.8.0
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($v in '7.6.7', '7.8.0') {
+            gh release download "v$v" --repo shakaran/whatly --pattern "whatly-$v-x64.msi"
+            if ($LASTEXITCODE) { throw "download of $v failed" }
+          }
+          $exe = "$env:ProgramFiles\Whatly\whatly.exe"
+          function Installed {
+            (Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*' |
+              Where-Object DisplayName -eq 'Whatly').DisplayVersion
+          }
+          # The same command line that WindowsUpdate::command() builds.
+          function Update([string]$sha) {
+            $dir = New-Item -ItemType Directory "$env:RUNNER_TEMP\it's an update $(New-Guid)"
+            $msi = "$dir\whatly.msi"
+            Copy-Item whatly-7.8.0-x64.msi $msi
+            $app = Start-Process $exe -PassThru
+            $text = Get-Content -Raw packaging\windows\update.ps1
+            $quoted = $msi.Replace("'", "''")
+            $command = "& {$text`n} -OldPid $($app.Id) -Msi '$quoted' -Sha256 '$sha' -Exe '$exe' -Account ''"
+            $job = Start-Job { param($c) powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -Command $c; $LASTEXITCODE } -ArgumentList $command
+            Start-Sleep 5
+            if ((Installed) -ne '7.6.7') { throw 'it did not wait for Whatly to close' }
+            Get-Process whatly, QtWebEngineProcess -ErrorAction SilentlyContinue | Stop-Process -Force
+            if (-not (Wait-Job $job -Timeout 400)) { throw 'the script did not finish' }
+            $code = @(Receive-Job $job)[-1]
+            if (Test-Path -LiteralPath $dir) { throw 'the download was left behind' }
+            Start-Sleep 3
+            if (-not (Get-Process whatly -ErrorAction SilentlyContinue)) { throw 'Whatly was not opened again' }
+            Get-Process whatly, QtWebEngineProcess -ErrorAction SilentlyContinue | Stop-Process -Force
+            Start-Sleep 2
+            $code
+          }
+          $p = Start-Process msiexec -ArgumentList '/i', 'whatly-7.6.7-x64.msi', '/qn', '/norestart' -Wait -PassThru
+          if ($p.ExitCode -or (Installed) -ne '7.6.7') { throw "7.6.7 was not installed ($($p.ExitCode))" }
+
+          $code = Update ('0' * 64)
+          if ($code -eq 0 -or (Installed) -ne '7.6.7') { throw 'a file with the wrong hash was installed' }
+          Write-Host 'Wrong hash: refused'
+
+          $code = Update (Get-FileHash whatly-7.8.0-x64.msi).Hash.ToLower()
+          if ($code -ne 0 -or (Installed) -ne '7.8.0') { throw "not updated: exit $code, $(Installed)" }
+          Write-Host 'Updated to 7.8.0'

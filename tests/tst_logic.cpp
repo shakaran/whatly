@@ -85,6 +85,7 @@
 #include "imageannotator.h"
 #include "mprisplayer.h"
 #include "updatechecker.h"
+#include "windowsupdate.h"
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
@@ -7521,6 +7522,92 @@ private slots:
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
+// Updating the Windows .msi: which file is accepted, what is run, and that a
+// file which is not the published one never gets that far.
+class TstWindowsUpdate : public QObject {
+  Q_OBJECT
+  static QByteArray release(const QString &url, const QString &digest,
+                            const QString &tag = "v9.1.0") {
+    return QJsonDocument(QJsonObject{
+                             {"tag_name", tag},
+                             {"assets",
+                              QJsonArray{QJsonObject{{"name", "whatly-9.1.0-x64.msi"},
+                                                     {"browser_download_url", url},
+                                                     {"digest", digest},
+                                                     {"size", 5}}}}})
+        .toJson();
+  }
+private slots:
+  void onlyThePublishedInstallerIsAccepted() {
+    const QString url = "https://github.com/shakaran/whatly/releases/download/"
+                        "v9.1.0/whatly-9.1.0-x64.msi";
+    const QString digest = "sha256:" + QString(64, 'A');
+    const auto good = WindowsUpdate::installerFrom(release(url, digest));
+    QVERIFY(good.isValid());
+    QCOMPARE(good.sha256, QByteArray(64, 'a'));
+    QCOMPARE(good.size, 5);
+    QVERIFY(!WindowsUpdate::installerFrom(release(url, "")).isValid());
+    QVERIFY(!WindowsUpdate::installerFrom(release(url, "sha256:12")).isValid());
+    QVERIFY(!WindowsUpdate::installerFrom(
+                 release("https://example.org/whatly-9.1.0-x64.msi", digest))
+                 .isValid());
+    QVERIFY(!WindowsUpdate::installerFrom(release(url, digest, "v9.2.0")).isValid());
+    QVERIFY(!WindowsUpdate::installerFrom(release(url, digest, "../9.1.0")).isValid());
+    QVERIFY(!WindowsUpdate::installerFrom("not json").isValid());
+  }
+
+  void theZipIsNotUpdatedInPlace() {
+    QVERIFY(WindowsUpdate::installedByMsi(true, "C:/Program Files/Whatly/whatly.exe",
+                                          "C:/Program Files"));
+    QVERIFY(!WindowsUpdate::installedByMsi(false, "C:/Program Files/Whatly/whatly.exe",
+                                           "C:/Program Files"));
+    QVERIFY(!WindowsUpdate::installedByMsi(true, "D:/whatly/whatly.exe",
+                                           "C:/Program Files"));
+    QVERIFY(!WindowsUpdate::installedByMsi(true, "/Whatly/whatly.exe", ""));
+  }
+
+  void theScriptQuotesWhatItIsGiven() {
+    const QString c = WindowsUpdate::command(42, "/t/O'Neil/w.msi", "abc",
+                                             "/p/whatly.exe", "work");
+    QVERIFY(c.contains("-OldPid 42 -Msi '"));
+    QVERIFY(c.contains("O''Neil"));
+    QVERIFY(c.endsWith("-Account 'work'"));
+    QVERIFY(!c.contains('"')); // -Command would lose them
+  }
+
+  void aDownloadIsCheckedBeforeItIsUsed() {
+    MockHttpServer mock;
+    const QUrl url(mock.start("hello"));
+    const QByteArray hash =
+        QCryptographicHash::hash("hello", QCryptographicHash::Sha256).toHex();
+    QString kept;
+    {
+      InstallerDownload d({url, hash, 5});
+      QSignalSpy ready(&d, &InstallerDownload::ready);
+      d.start();
+      QVERIFY(ready.wait(5000));
+      kept = ready.first().first().toString();
+      QCOMPARE(QFileInfo(kept).size(), 5);
+    }
+    QVERIFY(!QFile::exists(kept)); // nobody kept it
+    const auto damaged = [&](const QByteArray &sha, qint64 size) {
+      InstallerDownload d({url, sha, size});
+      QSignalSpy failed(&d, &InstallerDownload::failed);
+      QSignalSpy ready(&d, &InstallerDownload::ready);
+      d.start();
+      return failed.wait(5000) && ready.isEmpty() && failed.first().first().toBool();
+    };
+    QVERIFY(damaged(QByteArray(64, '0'), 5));
+    QVERIFY(damaged(hash, 3)); // longer than announced
+    InstallerDownload d({QUrl("http://127.0.0.1:1"), hash, 5});
+    QSignalSpy failed(&d, &InstallerDownload::failed);
+    d.start();
+    QVERIFY(failed.wait(5000));
+    QCOMPARE(failed.first().first().toBool(), false);
+  }
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
 // The update check, pointed at the mock via WHATLY_UPDATE_URL: an available
 // release, up-to-date, malformed JSON and a network error — plus the disabled
 // and recently-checked early returns. No request ever reaches GitHub.
@@ -7697,6 +7784,7 @@ int main(int argc, char *argv[]) {
   { TstAppImageSignature t;   run(&t); }
   { TstCloudApiNet t;         run(&t); }
   { TstUpdateCheckNet t;      run(&t); }
+  { TstWindowsUpdate t;       run(&t); }
   { TstWidgets t;             run(&t); }
   { TstFileOps t;             run(&t); }
   { TstScheduledDue t;        run(&t); }
