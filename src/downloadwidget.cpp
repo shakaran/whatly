@@ -9,6 +9,7 @@ DownloadWidget::DownloadWidget(QWebEngineDownloadItem *download,
                                QWidget *parent)
     : QFrame(parent), m_download(download) {
   setupUi(this);
+  m_timeAdded.start();
 
   static QIcon openIcon(":/icons/eye-line.png");
   openButton->setIcon(openIcon);
@@ -72,7 +73,7 @@ bool DownloadWidget::isDownloading() {
 void DownloadWidget::updateWidget() {
   qreal totalBytes = m_download->totalBytes();
   qreal receivedBytes = m_download->receivedBytes();
-  qreal bytesPerSecond = receivedBytes / m_timeAdded.elapsed() * 1000;
+  qreal bytesPerSecond = receivedBytes / qMax<qint64>(1, m_timeAdded.elapsed()) * 1000;
 
   auto state = m_download->state();
   switch (state) {
@@ -80,7 +81,7 @@ void DownloadWidget::updateWidget() {
     Q_UNREACHABLE();
     break;
   case QWebEngineDownloadItem::DownloadInProgress:
-    if (totalBytes >= 0) {
+    if (totalBytes > 0) { // 0 until the first bytes arrive
       progressBar->setValue(qRound(100 * receivedBytes / totalBytes));
       progressBar->setDisabled(false);
       progressBar->setFormat(tr("%p% - %1 of %2 downloaded - %3/s")
