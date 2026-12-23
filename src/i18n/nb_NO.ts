@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Mørkt</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Meldingen du godtok, kunne ikke sendes. Sjekk chatten.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Hindre KI-klienter i å lese chatter, og avslutt deretter</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Tillat at KI-klienter foreslår meldinger, der hver av dem vises til deg før den sendes, og avslutt deretter</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Eksporter profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Hvis du glemmer passordet, kan ikke arkivet gjenopprettes.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Last inn WhatsApp Web, rapporter om det fungerte, og avslutt</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Ikke nok minne</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Passord (minst %1 tegn)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Beskytt det med et passord</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Gjenta passordet</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Sikkermodus</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Start uten GPU, tilpasset CSS, tillegg, temaer eller stavekontroll for å finne årsaken til et problem</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arkivet vil inneholde den innloggede WhatsApp-økten din: Alle som åpner det, kan bruke kontoen din.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Feil passord, eller filen er skadet.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Du bruker denne funksjonen på egen risiko. Les om begrensningene, risikoene og ansvarsfraskrivelsen først:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>KI-klienter som er koblet til Whatly (MCP), vil kunne be deg om å sende en melding. Whatly viser deg chatten og teksten, og sender meldingen bare hvis du godtar.
+
+• Meldingen sendes som om den kommer fra deg: Les den før du godtar.
+• Tekst i chattene dine kan manipulere KI-en til å foreslå noe du ikke har bedt om.
+• Automatisering av WhatsApp Web støttes ikke av WhatsApp og kan føre til at kontoen din blir begrenset.
+
+Du bruker denne funksjonen på egen risiko. Les om begrensningene, risikoene og ansvarsfraskrivelsen først:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arkiver (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>La KI-klienter foreslå meldinger; du godtar hver enkelt (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>La KI-klienter foreslå meldinger?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Passord for arkivet:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>For stor til å legge ved (grense %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>En KI-klient vil sende denne meldingen som deg. Sjekk chatten og teksten før du godtar.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ikke send (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Fra konto: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Send</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Sende denne meldingen?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Til: %1</translation>
     </message>
 </context>
 </TS>

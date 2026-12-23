@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Темна</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Пораката што ја прифативте не можеше да се испрати. Проверете го разговорот.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Оневозможи AI-клиенти да читаат разговори, па излези</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Дозволи AI-клиенти да предлагаат пораки, при што секоја ви се прикажува пред да се испрати, па излези</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Извези профил</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Ако ја заборавите лозинката, архивата не може да се врати.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Вчитај го WhatsApp Web, извести дали успеало и излези</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Нема доволно меморија</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Лозинка (најмалку %1 знаци)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Заштити ја со лозинка</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Повторете ја лозинката</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Безбеден режим</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Стартувај без GPU, прилагоден CSS, додатоци, теми или проверка на правопис, за да се најде причината за некој проблем</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Архивата ќе ја содржи вашата најавена сесија на WhatsApp: секој што ќе ја отвори може да ја користи вашата сметка.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Погрешна лозинка или датотеката е оштетена.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Оваа функција ја користите на сопствен ризик. Прво прочитајте ги ограничувањата, ризиците и одрекувањето од одговорност:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>AI-клиентите поврзани со Whatly (MCP) ќе можат да побараат од вас да испратите порака. Whatly ви ги прикажува разговорот и текстот и ја испраќа пораката само ако прифатите.
+
+• Пораката се испраќа во ваше име: прочитајте ја пред да прифатите.
+• Текст во вашите разговори може да ја изманипулира вештачката интелигенција да предложи нешто што не сте го побарале.
+• Автоматизирањето на WhatsApp Web не е поддржано од WhatsApp и може да доведе до ограничување на вашата сметка.
+
+Оваа функција ја користите на сопствен ризик. Прво прочитајте ги ограничувањата, ризиците и одрекувањето од одговорност:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Архиви (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Дозволи AI-клиенти да предлагаат пораки; вие ја прифаќате секоја од нив (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Да се дозволи AI-клиенти да предлагаат пораки?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Лозинка на архивата:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Преголемо за прикачување (ограничување %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>AI-клиент сака да ја испрати оваа порака во ваше име. Проверете ги разговорот и текстот пред да прифатите.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Не испраќај (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Од сметка: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Испрати</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Да се испрати оваа порака?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>До: %1</translation>
     </message>
 </context>
 </TS>

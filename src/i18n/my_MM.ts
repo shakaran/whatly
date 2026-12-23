@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>အမှောင်</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>သင်လက်ခံခဲ့သော မက်ဆေ့ချ်ကို ပေးပို့၍မရခဲ့ပါ။ ချတ်ကို စစ်ဆေးပါ။</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI ကလိုင်းယင့်များ ချတ်များ ဖတ်ခြင်းကို ရပ်တန့်ပြီးနောက် ထွက်ရန်</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>AI ကလိုင်းယင့်များအား မက်ဆေ့ချ်များ အဆိုပြုခွင့်ပေးပြီးနောက် ထွက်ရန် (မက်ဆေ့ချ်တစ်ခုစီကို မပို့မီ သင့်အား ပြသပါမည်)</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>ပရိုဖိုင် ထုတ်ယူရန်</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>စကားဝှက်ကို မေ့သွားပါက မော်ကွန်းဖိုင်ကို ပြန်လည်ရယူ၍မရနိုင်ပါ။</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web ကို ဖွင့်ပြီး အောင်မြင်မှု ရှိမရှိ အစီရင်ခံကာ ထွက်ရန်</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>မှတ်ဉာဏ် မလုံလောက်ပါ</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>စကားဝှက် (အနည်းဆုံး အက္ခရာ %1 လုံး)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>စကားဝှက်ဖြင့် ကာကွယ်ရန်</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>စကားဝှက်ကို ထပ်မံရိုက်ထည့်ပါ</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>ဘေးကင်းမုဒ်</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>ပြဿနာတစ်ခု၏ အကြောင်းရင်းကို ရှာဖွေရန် GPU၊ စိတ်ကြိုက် CSS၊ အပိုဆောင်းများ၊ အပြင်အဆင်များ သို့မဟုတ် စာလုံးပေါင်းစစ်ဆေးခြင်း မပါဘဲ စတင်ရန်</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>မော်ကွန်းဖိုင်တွင် သင်ဝင်ရောက်ထားသော WhatsApp ဆက်ရှင် ပါဝင်မည်ဖြစ်သည်- ၎င်းကို ဖွင့်သူတိုင်း သင့်အကောင့်ကို အသုံးပြုနိုင်သည်။</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>စကားဝှက် မှားနေသည် သို့မဟုတ် ဖိုင်ပျက်စီးနေသည်။</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 ဤလုပ်ဆောင်ချက်ကို သင့်ကိုယ်ပိုင် တာဝန်ဖြင့် အသုံးပြုရခြင်းဖြစ်သည်။ ကန့်သတ်ချက်များ၊ အန္တရာယ်များနှင့် တာဝန်မယူကြောင်း ရှင်းလင်းချက်ကို ဦးစွာ ဖတ်ပါ-
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly နှင့် ချိတ်ဆက်ထားသော AI ကလိုင်းယင့်များ (MCP) သည် မက်ဆေ့ချ်ပေးပို့ရန် သင့်ထံ တောင်းဆိုနိုင်မည်ဖြစ်သည်။ Whatly က ချတ်နှင့် စာသားကို သင့်အား ပြသပြီး သင်လက်ခံမှသာ ပေးပို့ပါသည်။
+
+• မက်ဆေ့ချ်ကို သင့်အမည်ဖြင့် ပေးပို့ခြင်းဖြစ်သည်- လက်မခံမီ ဖတ်ပါ။
+• သင့်ချတ်များရှိ စာသားများသည် သင်မတောင်းဆိုထားသည့်အရာကို အဆိုပြုစေရန် AI ကို လှည့်ဖြားခိုင်းစေနိုင်သည်။
+• WhatsApp Web ကို အလိုအလျောက် လုပ်ဆောင်စေခြင်းအား WhatsApp က ပံ့ပိုးမထားပါ။ ထို့ကြောင့် သင့်အကောင့် ကန့်သတ်ခံရနိုင်သည်။
+
+ဤလုပ်ဆောင်ချက်ကို သင့်ကိုယ်ပိုင် တာဝန်ဖြင့် အသုံးပြုရခြင်းဖြစ်သည်။ ကန့်သတ်ချက်များ၊ အန္တရာယ်များနှင့် တာဝန်မယူကြောင်း ရှင်းလင်းချက်ကို ဦးစွာ ဖတ်ပါ-
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>မော်ကွန်းဖိုင်များ (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>AI ကလိုင်းယင့်များအား မက်ဆေ့ချ်များ အဆိုပြုခွင့်ပေးရန်၊ တစ်ခုစီကို သင်က လက်ခံရမည် (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>AI ကလိုင်းယင့်များအား မက်ဆေ့ချ်များ အဆိုပြုခွင့်ပေးမလား။</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>မော်ကွန်းဖိုင်၏ စကားဝှက်-</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>ပူးတွဲရန် ကြီးလွန်းနေသည် (ကန့်သတ်ချက် %1 MB)- %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>AI ကလိုင်းယင့်တစ်ခုက ဤမက်ဆေ့ချ်ကို သင့်အမည်ဖြင့် ပေးပို့လိုပါသည်။ လက်မခံမီ ချတ်နှင့် စာသားကို စစ်ဆေးပါ။</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>မပို့ပါနှင့် (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>ပေးပို့မည့် အကောင့်- %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>ပေးပို့ရန်</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>ဤမက်ဆေ့ချ်ကို ပေးပို့မလား။</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>လက်ခံသူ- %1</translation>
     </message>
 </context>
 </TS>

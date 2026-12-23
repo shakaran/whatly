@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>చీకటి</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>మీరు ఆమోదించిన సందేశాన్ని పంపలేకపోయాము. చాట్‌ను తనిఖీ చేయండి.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI క్లయింట్‌లు చాట్‌లను చదవకుండా ఆపి, ఆపై నిష్క్రమించు</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>సందేశాలను ప్రతిపాదించడానికి AI క్లయింట్‌లను అనుమతించి (ప్రతి ఒక్కటీ పంపే ముందు మీకు చూపబడుతుంది), ఆపై నిష్క్రమించు</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>ప్రొఫైల్ ఎగుమతి చేయి</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>మీరు పాస్‌వర్డ్‌ను మరచిపోతే, ఆర్కైవ్‌ను తిరిగి పొందడం సాధ్యం కాదు.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Webను లోడ్ చేసి, అది పనిచేసిందో లేదో తెలిపి, నిష్క్రమించు</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>తగినంత మెమరీ లేదు</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>పాస్‌వర్డ్ (కనీసం %1 అక్షరాలు)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>పాస్‌వర్డ్‌తో రక్షించండి</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>పాస్‌వర్డ్‌ను మళ్లీ నమోదు చేయండి</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>సురక్షిత మోడ్</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>సమస్యకు కారణాన్ని కనుగొనడానికి GPU, అనుకూల CSS, యాడ్ఆన్‌లు, థీమ్‌లు, స్పెల్లింగ్ తనిఖీ లేకుండా ప్రారంభించు</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>ఆర్కైవ్‌లో మీరు లాగిన్ అయి ఉన్న WhatsApp సెషన్ ఉంటుంది: దాన్ని తెరిచిన ఎవరైనా మీ ఖాతాను ఉపయోగించగలరు.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>పాస్‌వర్డ్ తప్పు, లేదా ఫైల్ పాడైంది.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 ఈ ఫీచర్‌ను మీ స్వంత పూచీతో ఉపయోగిస్తున్నారు. ముందుగా పరిమితులు, ప్రమాదాలు మరియు నిరాకరణను చదవండి:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatlyకి కనెక్ట్ అయిన AI క్లయింట్‌లు (MCP) ఒక సందేశాన్ని పంపమని మిమ్మల్ని అడగగలవు. Whatly మీకు చాట్‌ను, వచనాన్ని చూపిస్తుంది, మీరు ఆమోదిస్తేనే దాన్ని పంపుతుంది.
+
+• సందేశం మీరు పంపినట్లుగానే వెళుతుంది: ఆమోదించే ముందు దాన్ని చదవండి.
+• మీ చాట్‌లలోని వచనం AIని తప్పుదారి పట్టించి, మీరు అడగని దాన్ని ప్రతిపాదించేలా చేయవచ్చు.
+• WhatsApp Webను ఆటోమేట్ చేయడానికి WhatsApp మద్దతు ఇవ్వదు, దీనివల్ల మీ ఖాతాపై పరిమితులు విధించబడవచ్చు.
+
+ఈ ఫీచర్‌ను మీ స్వంత పూచీతో ఉపయోగిస్తున్నారు. ముందుగా పరిమితులు, ప్రమాదాలు మరియు నిరాకరణను చదవండి:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>ఆర్కైవ్‌లు (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>సందేశాలను ప్రతిపాదించడానికి AI క్లయింట్‌లను అనుమతించు; ప్రతి ఒక్కటీ మీరే ఆమోదిస్తారు (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>సందేశాలను ప్రతిపాదించడానికి AI క్లయింట్‌లను అనుమతించాలా?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>ఆర్కైవ్ పాస్‌వర్డ్:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>జోడించడానికి చాలా పెద్దదిగా ఉంది (పరిమితి %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ఒక AI క్లయింట్ ఈ సందేశాన్ని మీ పేరుతో పంపాలనుకుంటోంది. ఆమోదించే ముందు చాట్‌ను, వచనాన్ని తనిఖీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>పంపవద్దు (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>పంపే ఖాతా: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>పంపు</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>ఈ సందేశాన్ని పంపాలా?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>గ్రహీత: %1</translation>
     </message>
 </context>
 </TS>

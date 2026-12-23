@@ -1636,6 +1636,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Темна</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Не вдалося надіслати прийняте вами повідомлення. Перевірте чат.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Заборонити клієнтам ШІ читати чати й вийти</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Дозволити клієнтам ШІ пропонувати повідомлення, кожне з яких буде показано вам перед надсиланням, і вийти</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Експортувати профіль</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Якщо ви забудете пароль, архів неможливо буде відновити.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Завантажити WhatsApp Web, повідомити, чи це вдалося, і вийти</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Недостатньо пам’яті</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Пароль (щонайменше символів: %1)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Захистити його паролем</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Повторіть пароль</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Безпечний режим</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Запустити без GPU, власного CSS, додатків, тем і перевірки правопису, щоб знайти причину проблеми</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Архів міститиме ваш активний сеанс WhatsApp: будь-хто, хто його відкриє, зможе користуватися вашим обліковим записом.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Неправильний пароль або файл пошкоджено.</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Ви використовуєте цю функцію на власний ризик. Спершу прочитайте про обмеження, ризики та відмову від відповідальності:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Клієнти ШІ, під’єднані до Whatly (MCP), зможуть просити вас надіслати повідомлення. Whatly показує вам чат і текст та надсилає повідомлення, лише якщо ви його приймете.
+
+• Повідомлення надсилається як ваше: прочитайте його, перш ніж прийняти.
+• Текст у ваших чатах може маніпулювати ШІ, щоб він запропонував те, про що ви не просили.
+• WhatsApp не підтримує автоматизацію WhatsApp Web, і через неї ваш обліковий запис можуть обмежити.
+
+Ви використовуєте цю функцію на власний ризик. Спершу прочитайте про обмеження, ризики та відмову від відповідальності:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Архіви (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Дозволити клієнтам ШІ пропонувати повідомлення; кожне приймаєте ви (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Дозволити клієнтам ШІ пропонувати повідомлення?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Пароль архіву:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Завеликий для прикріплення (ліміт %1 МБ): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Клієнт ШІ хоче надіслати це повідомлення від вашого імені. Перш ніж прийняти, перевірте чат і текст.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Не надсилати (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>З облікового запису: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Надіслати</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Надіслати це повідомлення?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Кому: %1</translation>
     </message>
 </context>
 </TS>

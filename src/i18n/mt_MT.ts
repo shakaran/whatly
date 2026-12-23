@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Skur</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Il-messaġġ li aċċettajt ma setax jintbagħat. Iċċekkja ċ-chat.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Waqqaf lill-klijenti tal-IA milli jaqraw iċ-chats, imbagħad oħroġ</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Ippermetti lill-klijenti tal-IA jipproponu messaġġi, b&apos;kull wieħed jintwera lilek qabel ma jintbagħat, imbagħad oħroġ</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Esporta l-profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Jekk tinsa l-password, l-arkivju ma jkunx jista&apos; jiġi rkuprat.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Tella&apos; WhatsApp Web, irrapporta jekk irnexxiex, u oħroġ</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>M&apos;hemmx biżżejjed memorja</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Password (mill-inqas %1 karattri)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Ipproteġih b&apos;password</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Irrepeti l-password</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Modalità sigura</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Ibda mingħajr GPU, CSS personalizzat, addons, temi jew kontroll tal-ortografija, biex issib il-kawża ta&apos; problema</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>L-arkivju jkun fih is-sessjoni ta&apos; WhatsApp li tinsab illoggjat fiha: kull min jiftħu jista&apos; juża l-kont tiegħek.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Password ħażina, jew il-fajl huwa bil-ħsara.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Tuża din il-funzjoni għar-riskju tiegħek. L-ewwel aqra l-limiti, ir-riskji u ċ-ċaħda ta&apos; responsabbiltà:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Il-klijenti tal-IA konnessi ma&apos; Whatly (MCP) ikunu jistgħu jitolbuk tibgħat messaġġ. Whatly jurik iċ-chat u t-test, u jibgħat il-messaġġ biss jekk taċċetta.
+
+• Il-messaġġ jintbagħat f&apos;ismek: aqrah qabel ma taċċetta.
+• Test fiċ-chats tiegħek jista&apos; jimmanipula l-IA biex tipproponi xi ħaġa li ma tlabtx.
+• L-awtomatizzazzjoni ta&apos; WhatsApp Web mhijiex appoġġjata minn WhatsApp u tista&apos; twassal biex il-kont tiegħek jiġi ristrett.
+
+Tuża din il-funzjoni għar-riskju tiegħek. L-ewwel aqra l-limiti, ir-riskji u ċ-ċaħda ta&apos; responsabbiltà:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arkivji (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Ħalli lill-klijenti tal-IA jipproponu messaġġi; int taċċetta kull wieħed (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Tħalli lill-klijenti tal-IA jipproponu messaġġi?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Password tal-arkivju:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Kbir wisq biex jinhemeż (limitu %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Klijent tal-IA jrid jibgħat dan il-messaġġ f&apos;ismek. Iċċekkja ċ-chat u t-test qabel ma taċċetta.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Tibgħatx (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Mill-kont: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Ibgħat</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Tibgħat dan il-messaġġ?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Lil: %1</translation>
     </message>
 </context>
 </TS>

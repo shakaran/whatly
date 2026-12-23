@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Σκοτεινό</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Δεν ήταν δυνατή η αποστολή του μηνύματος που αποδεχτήκατε. Ελέγξτε τη συνομιλία.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Να μην επιτρέπεται σε προγράμματα-πελάτες ΤΝ η ανάγνωση συνομιλιών και μετά έξοδος</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Να επιτραπεί σε προγράμματα-πελάτες ΤΝ να προτείνουν μηνύματα, καθένα από τα οποία σας εμφανίζεται πριν σταλεί, και μετά έξοδος</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Εξαγωγή προφίλ</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Αν ξεχάσετε τον κωδικό πρόσβασης, δεν θα είναι δυνατή η ανάκτηση του αρχείου.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Φόρτωση του WhatsApp Web, αναφορά για το αν πέτυχε και έξοδος</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Δεν υπάρχει αρκετή μνήμη</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Κωδικός πρόσβασης (τουλάχιστον %1 χαρακτήρες)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Προστασία με κωδικό πρόσβασης</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Επαναλάβετε τον κωδικό πρόσβασης</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Ασφαλής λειτουργία</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Εκκίνηση χωρίς GPU, προσαρμοσμένο CSS, πρόσθετα, θέματα ή ορθογραφικό έλεγχο, για την εύρεση της αιτίας ενός προβλήματος</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Το αρχείο θα περιέχει τη συνδεδεμένη συνεδρία σας στο WhatsApp: όποιος το ανοίξει μπορεί να χρησιμοποιήσει τον λογαριασμό σας.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Λανθασμένος κωδικός πρόσβασης ή το αρχείο είναι κατεστραμμένο.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Χρησιμοποιείτε αυτήν τη λειτουργία με δική σας ευθύνη. Διαβάστε πρώτα τους περιορισμούς, τους κινδύνους και την αποποίηση ευθύνης:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Τα προγράμματα-πελάτες ΤΝ που είναι συνδεδεμένα στο Whatly (MCP) θα μπορούν να σας ζητούν να στείλετε ένα μήνυμα. Το Whatly σας δείχνει τη συνομιλία και το κείμενο και στέλνει το μήνυμα μόνο αν το αποδεχτείτε.
+
+• Το μήνυμα αποστέλλεται ως δικό σας: διαβάστε το πριν το αποδεχτείτε.
+• Κείμενο στις συνομιλίες σας μπορεί να χειραγωγήσει την ΤΝ ώστε να προτείνει κάτι που δεν ζητήσατε.
+• Η αυτοματοποίηση του WhatsApp Web δεν υποστηρίζεται από το WhatsApp και θα μπορούσε να οδηγήσει σε περιορισμό του λογαριασμού σας.
+
+Χρησιμοποιείτε αυτήν τη λειτουργία με δική σας ευθύνη. Διαβάστε πρώτα τους περιορισμούς, τους κινδύνους και την αποποίηση ευθύνης:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Αρχεία (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Να επιτρέπεται σε προγράμματα-πελάτες ΤΝ να προτείνουν μηνύματα· εσείς αποδέχεστε το καθένα (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Να επιτρέπεται σε προγράμματα-πελάτες ΤΝ να προτείνουν μηνύματα;</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Κωδικός πρόσβασης του αρχείου:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Πολύ μεγάλο για επισύναψη (όριο %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Ένα πρόγραμμα-πελάτης ΤΝ θέλει να στείλει αυτό το μήνυμα εκ μέρους σας. Ελέγξτε τη συνομιλία και το κείμενο πριν το αποδεχτείτε.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Να μην σταλεί (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Από λογαριασμό: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Αποστολή</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Να σταλεί αυτό το μήνυμα;</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Προς: %1</translation>
     </message>
 </context>
 </TS>

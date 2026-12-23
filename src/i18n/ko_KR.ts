@@ -1636,6 +1636,10 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Dark</source>
         <translation>어두움</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>수락한 메시지를 보내지 못했습니다. 채팅을 확인하세요.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI 클라이언트의 채팅 읽기를 중지한 후 종료</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>AI 클라이언트의 메시지 제안을 허용한 후 종료(각 메시지는 전송 전에 사용자에게 표시됨)</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>프로필 내보내기</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>비밀번호를 잊어버리면 보관 파일을 복구할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web을 로드하고 성공 여부를 보고한 후 종료</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>메모리가 부족합니다</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>비밀번호(%1자 이상)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>비밀번호로 보호</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>비밀번호 다시 입력</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>안전 모드</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>문제의 원인을 찾기 위해 GPU, 사용자 지정 CSS, 애드온, 테마, 맞춤법 검사 없이 시작</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>보관 파일에는 로그인된 WhatsApp 세션이 포함됩니다. 이 파일을 여는 사람은 누구나 내 계정을 사용할 수 있습니다.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>비밀번호가 잘못되었거나 파일이 손상되었습니다.</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 이 기능의 사용에 따른 책임은 사용자 본인에게 있습니다. 먼저 제한 사항, 위험 및 면책 조항을 읽어 보세요:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly에 연결된 AI 클라이언트(MCP)가 사용자에게 메시지 전송을 요청할 수 있게 됩니다. Whatly는 채팅과 텍스트를 보여 주며, 사용자가 수락한 경우에만 메시지를 보냅니다.
+
+• 메시지는 사용자의 이름으로 전송됩니다. 수락하기 전에 읽어 보세요.
+• 채팅에 있는 텍스트가 AI를 조종하여 사용자가 요청하지 않은 것을 제안하게 할 수 있습니다.
+• WhatsApp Web 자동화는 WhatsApp에서 지원하지 않으며, 이로 인해 계정이 제한될 수 있습니다.
+
+이 기능의 사용에 따른 책임은 사용자 본인에게 있습니다. 먼저 제한 사항, 위험 및 면책 조항을 읽어 보세요:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>보관 파일(%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>AI 클라이언트의 메시지 제안 허용, 각 메시지는 직접 수락(MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>AI 클라이언트가 메시지를 제안하도록 허용하시겠습니까?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>보관 파일 비밀번호:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>첨부하기에 너무 큽니다 (한도 %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>AI 클라이언트가 사용자의 이름으로 이 메시지를 보내려고 합니다. 수락하기 전에 채팅과 텍스트를 확인하세요.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>보내지 않기(%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>보내는 계정: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>보내기</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>이 메시지를 보내시겠습니까?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>받는 사람: %1</translation>
     </message>
 </context>
 </TS>

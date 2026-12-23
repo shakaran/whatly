@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>گہرا</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>آپ کا منظور کردہ پیغام بھیجا نہیں جا سکا۔ چیٹ چیک کریں۔</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI کلائنٹس کو چیٹس پڑھنے سے روکیں، پھر بند کریں</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>AI کلائنٹس کو پیغامات تجویز کرنے کی اجازت دیں، ہر پیغام بھیجے جانے سے پہلے آپ کو دکھایا جائے گا، پھر بند کریں</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>پروفائل برآمد کریں</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>اگر آپ پاس ورڈ بھول گئے تو آرکائیو کو بازیافت نہیں کیا جا سکتا۔</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web لوڈ کریں، بتائیں کہ یہ کامیاب ہوا یا نہیں، اور بند کریں</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>میموری ناکافی ہے</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>پاس ورڈ (کم از کم %1 حروف)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>اسے پاس ورڈ سے محفوظ کریں</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>پاس ورڈ دوبارہ درج کریں</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>سیف موڈ</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>کسی مسئلے کی وجہ معلوم کرنے کے لیے GPU، حسبِ ضرورت CSS، ایڈ آنز، تھیمز اور ہجے کی جانچ کے بغیر شروع کریں</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>آرکائیو میں آپ کا لاگ ان شدہ WhatsApp سیشن شامل ہوگا: جو بھی اسے کھولے گا وہ آپ کا اکاؤنٹ استعمال کر سکتا ہے۔</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>پاس ورڈ غلط ہے، یا فائل خراب ہے۔</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 آپ یہ فیچر اپنی ذمہ داری پر استعمال کرتے ہیں۔ پہلے حدود، خطرات اور اعلانِ لاتعلقی پڑھیں:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly سے منسلک AI کلائنٹس (MCP) آپ سے پیغام بھیجنے کی درخواست کر سکیں گے۔ Whatly آپ کو چیٹ اور متن دکھاتا ہے، اور پیغام صرف آپ کے منظور کرنے پر بھیجتا ہے۔
+
+• پیغام آپ ہی کی طرف سے جاتا ہے: منظور کرنے سے پہلے اسے پڑھیں۔
+• آپ کی چیٹس میں موجود متن AI کو گمراہ کر کے اس سے ایسی چیز تجویز کروا سکتا ہے جو آپ نے نہیں مانگی۔
+• WhatsApp Web کو خودکار طور پر چلانا WhatsApp کی طرف سے معاونت یافتہ نہیں ہے اور اس سے آپ کے اکاؤنٹ پر پابندی لگ سکتی ہے۔
+
+آپ یہ فیچر اپنی ذمہ داری پر استعمال کرتے ہیں۔ پہلے حدود، خطرات اور اعلانِ لاتعلقی پڑھیں:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>آرکائیوز (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>AI کلائنٹس کو پیغامات تجویز کرنے دیں؛ ہر ایک کو آپ منظور کرتے ہیں (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>کیا AI کلائنٹس کو پیغامات تجویز کرنے دیں؟</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>آرکائیو کا پاس ورڈ:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>منسلک کرنے کے لیے بہت بڑا (حد %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ایک AI کلائنٹ یہ پیغام آپ کی طرف سے بھیجنا چاہتا ہے۔ منظور کرنے سے پہلے چیٹ اور متن چیک کریں۔</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>نہ بھیجیں (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>اکاؤنٹ سے: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>بھیجیں</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>کیا یہ پیغام بھیجیں؟</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>بنام: %1</translation>
     </message>
 </context>
 </TS>

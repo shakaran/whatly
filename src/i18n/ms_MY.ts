@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Gelap</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Mesej yang anda terima tidak dapat dihantar. Semak sembang tersebut.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Halang klien AI daripada membaca sembang, kemudian keluar</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Benarkan klien AI mencadangkan mesej, setiap satu ditunjukkan kepada anda sebelum dihantar, kemudian keluar</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Eksport profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Jika anda terlupa kata laluan, arkib tidak dapat dipulihkan.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Muatkan WhatsApp Web, laporkan sama ada ia berjaya, kemudian keluar</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Memori tidak mencukupi</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Kata laluan (sekurang-kurangnya %1 aksara)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Lindungi dengan kata laluan</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ulang kata laluan</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Mod selamat</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Mulakan tanpa GPU, CSS tersuai, tambahan, tema atau semakan ejaan, untuk mencari punca masalah</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arkib ini akan mengandungi sesi WhatsApp anda yang telah dilog masuk: sesiapa yang membukanya boleh menggunakan akaun anda.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Kata laluan salah, atau fail rosak.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Anda menggunakan ciri ini atas risiko sendiri. Baca had, risiko dan penafian terlebih dahulu:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Klien AI yang disambungkan ke Whatly (MCP) akan dapat meminta anda menghantar mesej. Whatly menunjukkan sembang dan teks kepada anda, dan menghantarnya hanya jika anda menerimanya.
+
+• Mesej dihantar atas nama anda: baca sebelum anda menerimanya.
+• Teks dalam sembang anda boleh memanipulasi AI supaya mencadangkan sesuatu yang tidak anda minta.
+• Pengautomasian WhatsApp Web tidak disokong oleh WhatsApp dan boleh menyebabkan akaun anda dikenakan sekatan.
+
+Anda menggunakan ciri ini atas risiko sendiri. Baca had, risiko dan penafian terlebih dahulu:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arkib (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Benarkan klien AI mencadangkan mesej; anda menerima setiap satu (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Benarkan klien AI mencadangkan mesej?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Kata laluan arkib:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Terlalu besar untuk dilampirkan (had %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Klien AI mahu menghantar mesej ini sebagai anda. Semak sembang dan teks sebelum anda menerimanya.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Jangan hantar (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Daripada akaun: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Hantar</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Hantar mesej ini?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Kepada: %1</translation>
     </message>
 </context>
 </TS>

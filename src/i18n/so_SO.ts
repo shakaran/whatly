@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Madow</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Fariintii aad aqbashay lama diri karin. Hubi sheekada.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Ka jooji macaamiisha AI akhrinta sheekooyinka, ka dibna ka bax</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>U oggolow macaamiisha AI inay soo jeediyaan fariimo, mid walbana lagu tuso ka hor inta aan la dirin, ka dibna ka bax</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Dhoofi astaanta</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Haddii aad ilowdo erayga sirta, kaydka lama soo ceshan karo.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Soo rar WhatsApp Web, sheeg inay shaqaysay iyo in kale, kana bax</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Xusuusta kuma filna</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Erayga sirta (ugu yaraan %1 xaraf)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Ku ilaali eray sir ah</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ku celi erayga sirta</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Habka badbaadada</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Ku bilow GPU la&apos;aan, CSS gaar ah la&apos;aan, waxyaabaha lagu daro la&apos;aan, muuqaallo la&apos;aan ama hubinta hingaadda la&apos;aan, si loo helo sababta dhibaatada</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Kaydku wuxuu ka koobnaan doonaa fadhigaaga WhatsApp ee furan: qof kasta oo fura wuu isticmaali karaa koontadaada.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Erayga sirta waa khalad, ama faylka ayaa waxyeelloobay.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Adiga ayaa mas&apos;uul ka ah khatarta isticmaalka sifadan. Marka hore akhri xaddidaadaha, khataraha iyo afeefta:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Barnaamijyada macaamiisha AI ee ku xiran Whatly (MCP) waxay awoodi doonaan inay kaa codsadaan inaad dirto fariin. Whatly waxay ku tusaysaa sheekada iyo qoraalka, waxayna dirtaa oo keliya haddii aad aqbasho.
+
+• Fariintu waxay u baxaysaa sidii adiga oo diray: akhri ka hor intaadan aqbalin.
+• Qoraalka ku jira sheekooyinkaaga ayaa AI-ga ku khaldi kara inuu soo jeediyo wax aadan codsan.
+• WhatsApp ma taageerto in WhatsApp Web si otomaatig ah loo maamulo, waxayna keeni kartaa in koontadaada la xaddido.
+
+Adiga ayaa mas&apos;uul ka ah khatarta isticmaalka sifadan. Marka hore akhri xaddidaadaha, khataraha iyo afeefta:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Kaydadka (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>U oggolow macaamiisha AI inay soo jeediyaan fariimo; adiga ayaa mid walba aqbalaya (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Ma u oggolaanaysaa macaamiisha AI inay soo jeediyaan fariimo?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Erayga sirta ee kaydka:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Aad buu u weyn yahay in la lifaaqo (xadka %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Macmiil AI ah ayaa doonaya inuu fariintan ku diro magacaaga. Hubi sheekada iyo qoraalka ka hor intaadan aqbalin.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ha dirin (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Laga soo diray koontada: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Dir</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Ma dirtaa fariintan?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Ku socota: %1</translation>
     </message>
 </context>
 </TS>

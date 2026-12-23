@@ -1636,6 +1636,10 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Dark</source>
         <translation>داكن</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>تعذّر إرسال الرسالة التي وافقت عليها. تحقّق من المحادثة.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>منع برامج الذكاء الاصطناعي من قراءة المحادثات، ثم الخروج</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>السماح لبرامج الذكاء الاصطناعي باقتراح رسائل، تُعرَض عليك كل واحدة منها قبل إرسالها، ثم الخروج</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>تصدير الملف الشخصي</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>إذا نسيت كلمة المرور، فلن يمكن استرداد الأرشيف.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>تحميل WhatsApp Web والإبلاغ عمّا إذا نجح ذلك، ثم الخروج</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>الذاكرة غير كافية</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>كلمة المرور (%1 أحرف على الأقل)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>حمايته بكلمة مرور</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>كرّر كلمة المرور</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>الوضع الآمن</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>البدء بدون GPU أو CSS مخصص أو إضافات أو سمات أو تدقيق إملائي، للعثور على سبب مشكلة</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>سيحتوي الأرشيف على جلسة WhatsApp المسجَّل دخولها: يمكن لأي شخص يفتحه استخدام حسابك.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>كلمة المرور خاطئة، أو الملف تالف.</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 أنت تستخدم هذه الميزة على مسؤوليتك الخاصة. اقرأ أولًا القيود والمخاطر وإخلاء المسؤولية:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>ستتمكن برامج الذكاء الاصطناعي المتصلة بتطبيق Whatly (عبر MCP) من أن تطلب منك إرسال رسالة. يعرض عليك Whatly المحادثة والنص، ولا يرسل الرسالة إلا إذا وافقت.
+
+• تُرسَل الرسالة باسمك: اقرأها قبل الموافقة.
+• قد يتلاعب نص موجود في محادثاتك بالذكاء الاصطناعي فيدفعه إلى اقتراح شيء لم تطلبه.
+• أتمتة WhatsApp Web غير مدعومة من WhatsApp وقد تؤدي إلى تقييد حسابك.
+
+أنت تستخدم هذه الميزة على مسؤوليتك الخاصة. اقرأ أولًا القيود والمخاطر وإخلاء المسؤولية:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>الأرشيفات (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>السماح لبرامج الذكاء الاصطناعي باقتراح رسائل، مع موافقتك على كل واحدة منها (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>هل تريد السماح لبرامج الذكاء الاصطناعي باقتراح رسائل؟</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>كلمة مرور الأرشيف:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>أكبر من أن يُرفق (الحد %1 ميغابايت): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>يريد أحد برامج الذكاء الاصطناعي إرسال هذه الرسالة باسمك. تحقّق من المحادثة والنص قبل الموافقة.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>عدم الإرسال (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>من الحساب: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>إرسال</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>هل تريد إرسال هذه الرسالة؟</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>إلى: %1</translation>
     </message>
 </context>
 </TS>

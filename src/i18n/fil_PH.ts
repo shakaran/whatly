@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Madilim</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Hindi naipadala ang mensaheng tinanggap mo. Tingnan ang chat.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Pigilan ang mga AI client na magbasa ng mga chat, pagkatapos ay lumabas</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Payagan ang mga AI client na magmungkahi ng mga mensahe, na ipapakita sa iyo ang bawat isa bago ipadala, pagkatapos ay lumabas</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>I-export ang profile</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Kung makalimutan mo ang password, hindi na mababawi ang archive.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>I-load ang WhatsApp Web, iulat kung gumana ito, at lumabas</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Kulang ang memory</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Password (hindi bababa sa %1 character)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Protektahan ito ng password</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ulitin ang password</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Safe mode</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Magsimula nang walang GPU, pasadyang CSS, mga addon, mga tema o pagsusuri ng baybay, para mahanap ang sanhi ng problema</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Maglalaman ang archive ng iyong naka-log in na session sa WhatsApp: magagamit ng sinumang magbubukas nito ang iyong account.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Mali ang password, o sira ang file.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Ginagamit mo ang feature na ito sa sarili mong pananagutan. Basahin muna ang mga limitasyon, ang mga panganib at ang disclaimer:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Magagawa ng mga AI client na nakakonekta sa Whatly (MCP) na hilingin sa iyong magpadala ng mensahe. Ipinapakita sa iyo ng Whatly ang chat at ang teksto, at ipinapadala lang ito kung tatanggapin mo.
+
+• Ipinapadala ang mensahe bilang galing sa iyo: basahin ito bago mo tanggapin.
+• Maaaring manipulahin ng teksto sa iyong mga chat ang AI para magmungkahi ng bagay na hindi mo hiniling.
+• Hindi sinusuportahan ng WhatsApp ang pag-automate ng WhatsApp Web at maaari itong magdulot ng paghihigpit sa iyong account.
+
+Ginagamit mo ang feature na ito sa sarili mong pananagutan. Basahin muna ang mga limitasyon, ang mga panganib at ang disclaimer:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Mga Archive (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Payagan ang mga AI client na magmungkahi ng mga mensahe; ikaw ang tatanggap sa bawat isa (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Payagan ang mga AI client na magmungkahi ng mga mensahe?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Password ng archive:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Masyadong malaki upang ilakip (limitasyon %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Gustong ipadala ng isang AI client ang mensaheng ito sa ngalan mo. Suriin ang chat at ang teksto bago mo tanggapin.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Huwag ipadala (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Mula sa account: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Ipadala</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Ipadala ang mensaheng ito?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Para kay: %1</translation>
     </message>
 </context>
 </TS>

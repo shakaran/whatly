@@ -1621,6 +1621,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Tume</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Sinu kinnitatud sõnumit ei õnnestunud saata. Kontrolli vestlust.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2354,6 +2358,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Keela tehisintellekti klientidel vestluste lugemine ja välju</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Luba tehisintellekti klientidel sõnumeid pakkuda (iga sõnumit näidatakse sulle enne saatmist) ja välju</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Ekspordi profiil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Kui unustad parooli, ei saa arhiivi taastada.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Laadi WhatsApp Web, teata, kas see õnnestus, ja välju</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Mälu pole piisavalt</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Parool (vähemalt %1 märki)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Kaitse seda parooliga</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Korda parooli</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Turvarežiim</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Käivita ilma GPU, kohandatud CSS-i, lisandite, teemade ja õigekirjakontrollita, et leida probleemi põhjus</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arhiiv sisaldab sinu sisselogitud WhatsAppi seanssi: igaüks, kes selle avab, saab sinu kontot kasutada.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Vale parool või on fail kahjustatud.</translation>
     </message>
 </context>
 <context>
@@ -4410,6 +4462,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Kasutad seda funktsiooni omal vastutusel. Loe esmalt piiranguid, riske ja vastutusest loobumise teadet:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatlyga ühendatud tehisintellekti (TI) kliendid (MCP) saavad paluda sul sõnumi saata. Whatly näitab sulle vestlust ja teksti ning saadab sõnumi ainult siis, kui sa selle kinnitad.
+
+• Sõnum saadetakse sinu nimel: loe see enne kinnitamist läbi.
+• Sinu vestlustes olev tekst võib TI-d manipuleerida pakkuma midagi, mida sa ei palunud.
+• WhatsApp ei toeta WhatsApp Webi automatiseerimist ja see võib kaasa tuua sinu konto piiramise.
+
+Kasutad seda funktsiooni omal vastutusel. Loe esmalt piiranguid, riske ja vastutusest loobumise teadet:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arhiivid (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Luba tehisintellekti klientidel sõnumeid pakkuda; sina kinnitad neist igaühe (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Kas lubada tehisintellekti klientidel sõnumeid pakkuda?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Arhiivi parool:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4642,6 +4728,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Manustamiseks liiga suur (piirang %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Tehisintellekti klient soovib saata selle sõnumi sinu nimel. Enne kinnitamist kontrolli vestlust ja teksti.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ära saada (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Kontolt: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Saada</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Kas saata see sõnum?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Saaja: %1</translation>
     </message>
 </context>
 </TS>

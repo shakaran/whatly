@@ -1636,6 +1636,10 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>Dark</source>
         <translation>Tối</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Không thể gửi tin nhắn mà bạn đã chấp nhận. Hãy kiểm tra cuộc trò chuyện.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Ngừng cho ứng dụng AI đọc các cuộc trò chuyện, rồi thoát</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Cho phép ứng dụng AI đề xuất tin nhắn, mỗi tin nhắn đều được hiển thị cho bạn trước khi gửi, rồi thoát</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Xuất hồ sơ</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Nếu bạn quên mật khẩu, tệp nén sẽ không thể khôi phục được.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Tải WhatsApp Web, báo cáo có thành công hay không, rồi thoát</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Không đủ bộ nhớ</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Mật khẩu (ít nhất %1 ký tự)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Bảo vệ bằng mật khẩu</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Nhập lại mật khẩu</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Chế độ an toàn</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Khởi động không dùng GPU, CSS tùy chỉnh, tiện ích mở rộng, giao diện hay kiểm tra chính tả, để tìm nguyên nhân của sự cố</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Tệp nén sẽ chứa phiên WhatsApp đang đăng nhập của bạn: bất kỳ ai mở được tệp đều có thể sử dụng tài khoản của bạn.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Sai mật khẩu hoặc tệp bị hỏng.</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Bạn tự chịu rủi ro khi sử dụng tính năng này. Trước tiên, hãy đọc các giới hạn, rủi ro và tuyên bố miễn trừ trách nhiệm:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Các ứng dụng AI kết nối với Whatly (MCP) sẽ có thể đề nghị bạn gửi tin nhắn. Whatly hiển thị cho bạn cuộc trò chuyện và nội dung, và chỉ gửi nếu bạn chấp nhận.
+
+• Tin nhắn được gửi đi dưới danh nghĩa của bạn: hãy đọc trước khi chấp nhận.
+• Văn bản trong các cuộc trò chuyện của bạn có thể thao túng AI để đề xuất điều mà bạn không yêu cầu.
+• WhatsApp không hỗ trợ việc tự động hóa WhatsApp Web và việc này có thể khiến tài khoản của bạn bị hạn chế.
+
+Bạn tự chịu rủi ro khi sử dụng tính năng này. Trước tiên, hãy đọc các giới hạn, rủi ro và tuyên bố miễn trừ trách nhiệm:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Tệp nén (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Cho phép ứng dụng AI đề xuất tin nhắn; bạn chấp nhận từng tin nhắn (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Cho phép ứng dụng AI đề xuất tin nhắn?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Mật khẩu của tệp nén:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Bạn có muốn tải lại trang không?</translation>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Quá lớn để đính kèm (giới hạn %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Một ứng dụng AI muốn gửi tin nhắn này dưới tên bạn. Hãy kiểm tra cuộc trò chuyện và nội dung trước khi chấp nhận.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Không gửi (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Từ tài khoản: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Gửi</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Gửi tin nhắn này?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Đến: %1</translation>
     </message>
 </context>
 </TS>

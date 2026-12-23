@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Tünd</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Qəbul etdiyiniz mesajı göndərmək mümkün olmadı. Çatı yoxlayın.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Sİ müştərilərinin çatları oxumasını dayandır, sonra çıx</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Sİ müştərilərinə mesaj təklif etməyə icazə ver (hər biri göndərilməzdən əvvəl sizə göstərilir), sonra çıx</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Profili ixrac et</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Parolu unutsanız, arxivi bərpa etmək mümkün olmayacaq.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web-i yüklə, alınıb-alınmadığını bildir və çıx</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Yaddaş kifayət etmir</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Parol (ən azı %1 simvol)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Parolla qoru</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Parolu təkrarlayın</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Təhlükəsiz rejim</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Problemin səbəbini tapmaq üçün GPU, fərdi CSS, əlavələr, mövzular və imla yoxlaması olmadan başlat</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arxivdə daxil olduğunuz WhatsApp sessiyası olacaq: onu açan hər kəs hesabınızdan istifadə edə bilər.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Parol səhvdir və ya fayl zədələnib.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Bu funksiyadan istifadənin riski sizin üzərinizdədir. Əvvəlcə məhdudiyyətləri, riskləri və məsuliyyətdən imtina bəyanatını oxuyun:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly-yə qoşulmuş süni intellekt (Sİ) müştəriləri (MCP) sizdən mesaj göndərməyi xahiş edə biləcək. Whatly sizə çatı və mətni göstərir və mesajı yalnız siz qəbul etsəniz göndərir.
+
+• Mesaj sizin adınızdan göndərilir: qəbul etməzdən əvvəl onu oxuyun.
+• Çatlarınızdakı mətn Sİ-ni manipulyasiya edərək istəmədiyiniz bir şeyi təklif etməsinə səbəb ola bilər.
+• WhatsApp Web-in avtomatlaşdırılması WhatsApp tərəfindən dəstəklənmir və hesabınızın məhdudlaşdırılmasına səbəb ola bilər.
+
+Bu funksiyadan istifadənin riski sizin üzərinizdədir. Əvvəlcə məhdudiyyətləri, riskləri və məsuliyyətdən imtina bəyanatını oxuyun:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arxivlər (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Sİ müştərilərinə mesaj təklif etməyə icazə verin; hər birini siz qəbul edirsiniz (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Sİ müştərilərinə mesaj təklif etməyə icazə verilsin?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Arxivin parolu:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Əlavə etmək üçün çox böyükdür (limit %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Sİ müştərisi bu mesajı sizin adınızdan göndərmək istəyir. Qəbul etməzdən əvvəl çatı və mətni yoxlayın.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Göndərmə (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Hesabdan: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Göndər</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Bu mesaj göndərilsin?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Kimə: %1</translation>
     </message>
 </context>
 </TS>

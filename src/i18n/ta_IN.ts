@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>இருள்</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>நீங்கள் ஏற்றுக்கொண்ட செய்தியை அனுப்ப முடியவில்லை. உரையாடலைச் சரிபார்க்கவும்.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI கிளையண்ட்கள் உரையாடல்களைப் படிப்பதை நிறுத்தி, பின்னர் வெளியேறு</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>செய்திகளை முன்மொழிய AI கிளையண்ட்களை அனுமதித்து (ஒவ்வொன்றும் அனுப்பப்படும் முன் உங்களுக்குக் காட்டப்படும்), பின்னர் வெளியேறு</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>சுயவிவரத்தை ஏற்றுமதி செய்</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>கடவுச்சொல்லை மறந்துவிட்டால், காப்பகத்தை மீட்டெடுக்க முடியாது.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web-ஐ ஏற்றி, அது வேலை செய்ததா என்பதைத் தெரிவித்து, வெளியேறு</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>போதுமான நினைவகம் இல்லை</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>கடவுச்சொல் (குறைந்தது %1 எழுத்துகள்)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>கடவுச்சொல் மூலம் பாதுகாக்கவும்</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>கடவுச்சொல்லை மீண்டும் உள்ளிடவும்</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>பாதுகாப்பான பயன்முறை</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>சிக்கலின் காரணத்தைக் கண்டறிய, GPU, தனிப்பயன் CSS, துணை நிரல்கள், தீம்கள், எழுத்துப்பிழை சரிபார்ப்பு ஆகியவை இல்லாமல் தொடங்கு</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>உங்கள் உள்நுழைந்த WhatsApp அமர்வு காப்பகத்தில் இருக்கும்: அதைத் திறக்கும் எவரும் உங்கள் கணக்கைப் பயன்படுத்த முடியும்.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>கடவுச்சொல் தவறானது அல்லது கோப்பு சேதமடைந்துள்ளது.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 இந்த அம்சத்தை உங்கள் சொந்தப் பொறுப்பில் பயன்படுத்துகிறீர்கள். முதலில் வரம்புகள், அபாயங்கள் மற்றும் பொறுப்புத் துறப்பைப் படிக்கவும்:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly உடன் இணைக்கப்பட்ட AI கிளையண்ட்களால் (MCP) ஒரு செய்தியை அனுப்பும்படி உங்களிடம் கேட்க முடியும். Whatly உரையாடலையும் உரையையும் உங்களுக்குக் காட்டும்; நீங்கள் ஏற்றால் மட்டுமே அதை அனுப்பும்.
+
+• செய்தி உங்களுடையதாகவே அனுப்பப்படும்: ஏற்கும் முன் அதைப் படிக்கவும்.
+• உங்கள் உரையாடல்களில் உள்ள உரை AI-ஐத் தவறாக வழிநடத்தி, நீங்கள் கேட்காத ஒன்றை முன்மொழிய வைக்கலாம்.
+• WhatsApp Web-ஐத் தானியங்குபடுத்துவதை WhatsApp ஆதரிக்கவில்லை, இதனால் உங்கள் கணக்கு கட்டுப்படுத்தப்படலாம்.
+
+இந்த அம்சத்தை உங்கள் சொந்தப் பொறுப்பில் பயன்படுத்துகிறீர்கள். முதலில் வரம்புகள், அபாயங்கள் மற்றும் பொறுப்புத் துறப்பைப் படிக்கவும்:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>காப்பகங்கள் (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>செய்திகளை முன்மொழிய AI கிளையண்ட்களை அனுமதி; ஒவ்வொன்றையும் நீங்கள் ஏற்க வேண்டும் (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>செய்திகளை முன்மொழிய AI கிளையண்ட்களை அனுமதிக்கவா?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>காப்பகத்தின் கடவுச்சொல்:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>இணைக்க முடியாத அளவுக்குப் பெரியது (வரம்பு %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ஓர் AI கிளையண்ட் இந்தச் செய்தியை உங்கள் பெயரில் அனுப்ப விரும்புகிறது. ஏற்கும் முன் உரையாடலையும் உரையையும் சரிபார்க்கவும்.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>அனுப்ப வேண்டாம் (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>அனுப்பும் கணக்கு: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>அனுப்பு</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>இந்தச் செய்தியை அனுப்பவா?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>பெறுநர்: %1</translation>
     </message>
 </context>
 </TS>

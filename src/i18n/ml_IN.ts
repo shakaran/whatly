@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>ഡാർക്ക്</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>നിങ്ങൾ അംഗീകരിച്ച സന്ദേശം അയയ്ക്കാൻ കഴിഞ്ഞില്ല. ചാറ്റ് പരിശോധിക്കുക.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI ക്ലയന്റുകൾ ചാറ്റുകൾ വായിക്കുന്നത് തടഞ്ഞ ശേഷം പുറത്തുകടക്കുക</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>സന്ദേശങ്ങൾ നിർദ്ദേശിക്കാൻ AI ക്ലയന്റുകളെ അനുവദിച്ച ശേഷം പുറത്തുകടക്കുക; ഓരോ സന്ദേശവും അയയ്ക്കുന്നതിന് മുമ്പ് നിങ്ങളെ കാണിക്കും</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>പ്രൊഫൈൽ എക്സ്‌പോർട്ട് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>പാസ്‌വേഡ് മറന്നാൽ ആർക്കൈവ് വീണ്ടെടുക്കാൻ കഴിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web ലോഡ് ചെയ്ത്, അത് വിജയിച്ചോ എന്ന് അറിയിച്ച ശേഷം പുറത്തുകടക്കുക</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>ആവശ്യത്തിന് മെമ്മറിയില്ല</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>പാസ്‌വേഡ് (കുറഞ്ഞത് %1 അക്ഷരങ്ങൾ)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>പാസ്‌വേഡ് ഉപയോഗിച്ച് സംരക്ഷിക്കുക</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>പാസ്‌വേഡ് വീണ്ടും നൽകുക</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>സുരക്ഷിത മോഡ്</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>ഒരു പ്രശ്നത്തിന്റെ കാരണം കണ്ടെത്താൻ GPU, ഇഷ്ടാനുസൃത CSS, ആഡ്-ഓണുകൾ, തീമുകൾ, അക്ഷരത്തെറ്റ് പരിശോധന എന്നിവയില്ലാതെ ആരംഭിക്കുക</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>ലോഗിൻ ചെയ്തിരിക്കുന്ന നിങ്ങളുടെ WhatsApp സെഷൻ ആർക്കൈവിൽ ഉണ്ടായിരിക്കും: അത് തുറക്കുന്ന ആർക്കും നിങ്ങളുടെ അക്കൗണ്ട് ഉപയോഗിക്കാൻ കഴിയും.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>പാസ്‌വേഡ് തെറ്റാണ്, അല്ലെങ്കിൽ ഫയലിന് കേടുപാടുണ്ട്.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 ഈ സൗകര്യം നിങ്ങൾ സ്വന്തം ഉത്തരവാദിത്തത്തിലാണ് ഉപയോഗിക്കുന്നത്. ആദ്യം പരിമിതികളും അപകടസാധ്യതകളും നിരാകരണക്കുറിപ്പും വായിക്കുക:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly-യുമായി ബന്ധിപ്പിച്ചിട്ടുള്ള AI ക്ലയന്റുകൾക്ക് (MCP) ഒരു സന്ദേശം അയയ്ക്കാൻ നിങ്ങളോട് ആവശ്യപ്പെടാൻ കഴിയും. Whatly നിങ്ങളെ ചാറ്റും വാചകവും കാണിക്കുകയും, നിങ്ങൾ അംഗീകരിച്ചാൽ മാത്രം അത് അയയ്ക്കുകയും ചെയ്യും.
+
+• സന്ദേശം നിങ്ങളുടെ പേരിലാണ് പോകുന്നത്: അംഗീകരിക്കുന്നതിന് മുമ്പ് അത് വായിക്കുക.
+• നിങ്ങൾ ആവശ്യപ്പെടാത്ത എന്തെങ്കിലും നിർദ്ദേശിക്കുന്ന തരത്തിൽ AI-യെ സ്വാധീനിക്കാൻ നിങ്ങളുടെ ചാറ്റുകളിലെ വാചകങ്ങൾക്ക് കഴിയും.
+• WhatsApp Web ഓട്ടോമേറ്റ് ചെയ്യുന്നതിനെ WhatsApp പിന്തുണയ്ക്കുന്നില്ല, അതുമൂലം നിങ്ങളുടെ അക്കൗണ്ടിന് നിയന്ത്രണം ഏർപ്പെടുത്തപ്പെട്ടേക്കാം.
+
+ഈ സൗകര്യം നിങ്ങൾ സ്വന്തം ഉത്തരവാദിത്തത്തിലാണ് ഉപയോഗിക്കുന്നത്. ആദ്യം പരിമിതികളും അപകടസാധ്യതകളും നിരാകരണക്കുറിപ്പും വായിക്കുക:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>ആർക്കൈവുകൾ (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>സന്ദേശങ്ങൾ നിർദ്ദേശിക്കാൻ AI ക്ലയന്റുകളെ അനുവദിക്കുക; ഓരോന്നും നിങ്ങൾ അംഗീകരിക്കണം (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>സന്ദേശങ്ങൾ നിർദ്ദേശിക്കാൻ AI ക്ലയന്റുകളെ അനുവദിക്കണോ?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>ആർക്കൈവിന്റെ പാസ്‌വേഡ്:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>അറ്റാച്ച് ചെയ്യാൻ കഴിയാത്തത്ര വലുതാണ് (പരിധി %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ഒരു AI ക്ലയന്റ് നിങ്ങളുടെ പേരിൽ ഈ സന്ദേശം അയയ്ക്കാൻ ആഗ്രഹിക്കുന്നു. അംഗീകരിക്കുന്നതിന് മുമ്പ് ചാറ്റും വാചകവും പരിശോധിക്കുക.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>അയക്കരുത് (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>അക്കൗണ്ടിൽ നിന്ന്: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>അയക്കുക</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>ഈ സന്ദേശം അയക്കണോ?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>സ്വീകർത്താവ്: %1</translation>
     </message>
 </context>
 </TS>

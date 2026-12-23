@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Dúdú</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>A kò lè fi ìfiránṣẹ́ tí o gbà ránṣẹ́. Ṣàyẹ̀wò ìfọ̀rọ̀wérọ̀ náà.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Dá àwọn ètò AI dúró láti má ka àwọn ìfọ̀rọ̀wérọ̀ mọ́, lẹ́yìn náà jáde</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Gba àwọn ètò AI láàyè láti dábàá àwọn ìfiránṣẹ́, a ó fi ọ̀kọ̀ọ̀kan hàn ọ́ kí a tó fi ránṣẹ́, lẹ́yìn náà jáde</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Kó ìwé-àkọọ́lẹ̀ jáde</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Bí o bá gbàgbé ọ̀rọ̀ aṣínà, a kò ní lè gba àkáìfù náà padà.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Ṣí WhatsApp Web, sọ bóyá ó ṣiṣẹ́, kí o sì jáde</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Ìrántí kọ̀ǹpútà kò tó</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Ọ̀rọ̀ aṣínà (ó kéré tán àmì %1)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Fi ọ̀rọ̀ aṣínà dáàbò bò ó</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Tún ọ̀rọ̀ aṣínà náà tẹ̀</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Ipò ààbò</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Bẹ̀rẹ̀ láìsí GPU, CSS àdáni, àwọn àfikún, àwọn ìrísí tàbí àyẹ̀wò ìkọ̀wé, láti wá ohun tó fa ìṣòro kan</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Àkáìfù náà yóò ní ìjókòó WhatsApp rẹ tí o ti wọlé sí nínú: ẹnikẹ́ni tó bá ṣí i lè lo àkọọ́lẹ̀ rẹ.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Ọ̀rọ̀ aṣínà kò tọ́, tàbí fáìlì náà ti bàjẹ́.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Ìwọ fúnra rẹ ni o ru ewu lílo ẹ̀yà yìí. Kọ́kọ́ ka àwọn ìdíwọ̀n, àwọn ewu àti ìkéde àìgbà ojúṣe:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Àwọn ètò AI tí ó so mọ́ Whatly (MCP) yóò lè béèrè pé kí o fi ìfiránṣẹ́ kan ránṣẹ́. Whatly yóò fi ìfọ̀rọ̀wérọ̀ àti ọ̀rọ̀ náà hàn ọ́, yóò sì fi ránṣẹ́ kìkì bí o bá gbà á.
+
+• Ìfiránṣẹ́ náà yóò lọ gẹ́gẹ́ bí tìrẹ: kà á kí o tó gbà á.
+• Ọ̀rọ̀ inú àwọn ìfọ̀rọ̀wérọ̀ rẹ lè tan AI jẹ láti dábàá ohun tí o kò béèrè fún.
+• WhatsApp kò ṣe àtìlẹ́yìn fún lílo WhatsApp Web lọ́nà aládàáṣe, ó sì lè mú kí a fi ìdíwọ̀n sí àkọọ́lẹ̀ rẹ.
+
+Ìwọ fúnra rẹ ni o ru ewu lílo ẹ̀yà yìí. Kọ́kọ́ ka àwọn ìdíwọ̀n, àwọn ewu àti ìkéde àìgbà ojúṣe:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Àwọn àkáìfù (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Jẹ́ kí àwọn ètò AI dábàá àwọn ìfiránṣẹ́; ìwọ ni yóò gba ọ̀kọ̀ọ̀kan (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Ṣé kí àwọn ètò AI máa dábàá àwọn ìfiránṣẹ́?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Ọ̀rọ̀ aṣínà àkáìfù náà:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Tóbi jù láti so mọ́ (òpin %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Ètò AI kan fẹ́ fi ìfiránṣẹ́ yìí ránṣẹ́ ní orúkọ rẹ. Ṣàyẹ̀wò ìfọ̀rọ̀wérọ̀ àti ọ̀rọ̀ náà kí o tó gbà á.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Má ṣe fi ránṣẹ́ (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Láti àkọọ́lẹ̀: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Firánṣẹ́</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Ṣé kí a fi ìfiránṣẹ́ yìí ránṣẹ́?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Sí: %1</translation>
     </message>
 </context>
 </TS>

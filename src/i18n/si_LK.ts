@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>අඳුරු</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>ඔබ පිළිගත් පණිවිඩය යැවීමට නොහැකි විය. කතාබහ පරීක්ෂා කරන්න.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI සේවාදායක යෙදුම් කතාබහ කියවීම නවත්වා, පසුව පිටවන්න</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>AI සේවාදායක යෙදුම්වලට පණිවිඩ යෝජනා කිරීමට ඉඩ දී (එක් එක් පණිවිඩය යැවීමට පෙර ඔබට පෙන්වනු ලැබේ), පසුව පිටවන්න</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>පැතිකඩ නිර්යාත කරන්න</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>ඔබට මුරපදය අමතක වුවහොත්, සංරක්ෂිතය නැවත ලබාගත නොහැක.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web පූරණය කර, එය සාර්ථක වූයේදැයි වාර්තා කර, පිටවන්න</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>ප්‍රමාණවත් මතකයක් නැත</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>මුරපදය (අවම වශයෙන් අනුලකුණු %1ක්)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>මුරපදයකින් ආරක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>මුරපදය නැවත ඇතුළත් කරන්න</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>ආරක්ෂිත ප්‍රකාරය</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>ගැටලුවක හේතුව සොයා ගැනීමට GPU, අභිරුචි CSS, ඇඩෝන, තේමා හෝ අක්ෂර වින්‍යාස පරීක්ෂාව නොමැතිව ආරම්භ කරන්න</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>සංරක්ෂිතයේ ඔබ පිවිසී සිටින WhatsApp සැසිය අඩංගු වනු ඇත: එය විවෘත කරන ඕනෑම අයෙකුට ඔබගේ ගිණුම භාවිත කළ හැකිය.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>මුරපදය වැරදියි, නැතහොත් ගොනුවට හානි වී ඇත.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 ඔබ මෙම විශේෂාංගය භාවිත කරන්නේ ඔබගේම අවදානමෙනි. පළමුව සීමාවන්, අවදානම් සහ වගකීම් ප්‍රතික්ෂේප කිරීම කියවන්න:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly වෙත සම්බන්ධ වූ AI සේවාදායක යෙදුම්වලට (MCP) පණිවිඩයක් යවන ලෙස ඔබෙන් ඉල්ලීමට හැකි වනු ඇත. Whatly ඔබට කතාබහ සහ පෙළ පෙන්වන අතර, ඔබ පිළිගත්තොත් පමණක් එය යවයි.
+
+• පණිවිඩය යවනු ලබන්නේ ඔබගේ නමිනි: පිළිගැනීමට පෙර එය කියවන්න.
+• ඔබගේ කතාබහවල ඇති පෙළ මඟින් AI නොමඟ යවා, ඔබ ඉල්ලා නොසිටි දෙයක් යෝජනා කිරීමට සැලැස්විය හැකිය.
+• WhatsApp Web ස්වයංක්‍රීය කිරීමට WhatsApp සහාය නොදක්වන අතර, එය ඔබගේ ගිණුම සීමා කිරීමට හේතු විය හැකිය.
+
+ඔබ මෙම විශේෂාංගය භාවිත කරන්නේ ඔබගේම අවදානමෙනි. පළමුව සීමාවන්, අවදානම් සහ වගකීම් ප්‍රතික්ෂේප කිරීම කියවන්න:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>සංරක්ෂිත (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>AI සේවාදායක යෙදුම්වලට පණිවිඩ යෝජනා කිරීමට ඉඩ දෙන්න; එක් එක් පණිවිඩය පිළිගන්නේ ඔබයි (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>AI සේවාදායක යෙදුම්වලට පණිවිඩ යෝජනා කිරීමට ඉඩ දෙන්නද?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>සංරක්ෂිතයේ මුරපදය:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>ඇමිණීමට විශාල වැඩිය (සීමාව %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>AI සේවාදායක යෙදුමකට මෙම පණිවිඩය ඔබගේ නමින් යැවීමට අවශ්‍යයි. පිළිගැනීමට පෙර කතාබහ සහ පෙළ පරීක්ෂා කරන්න.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>යවන්න එපා (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>ගිණුමෙන්: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>යවන්න</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>මෙම පණිවිඩය යවන්නද?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>ලබන්නා: %1</translation>
     </message>
 </context>
 </TS>

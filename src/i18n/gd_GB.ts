@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Dorcha</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Cha b&apos; urrainnear an teachdaireachd ris an do ghabh thu a chur. Thoir sùil air a&apos; chabadaich.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Na leig le cliantan AI cabadaichean a leughadh tuilleadh, is fàg an uair sin</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Leig le cliantan AI teachdaireachdan a mholadh, is gach tè ga shealltainn dhut mus tèid a cur, is fàg an uair sin</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Às-phortaich a&apos; phròifil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Ma dhìochuimhnicheas tu am facal-faire, cha ghabh an tasglann aiseag.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Luchdaich WhatsApp Web, innis an do dh&apos;obraich e, is fàg</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Chan eil cuimhne gu leòr ann</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Facal-faire (co-dhiù %1 caractaran)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Dìon e le facal-faire</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Cuir a-steach am facal-faire a-rithist</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Modh sàbhailte</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Tòisich gun GPU, CSS gnàthaichte, tuilleadain, ùrlaran no dearbhadh-litreachaidh, gus adhbhar duilgheadais a lorg</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Bidh an seisean WhatsApp agad, air a chlàradh a-steach, san tasglann: &apos;s urrainn do neach sam bith a dh&apos;fhosglas i an cunntas agad a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Tha am facal-faire ceàrr, no tha am faidhle air a mhilleadh.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Tha thu a&apos; cleachdadh a&apos; ghleus seo air do chunnart fhèin. Leugh na crìochan, na cunnartan agus an àicheadh-uallaich an toiseach:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Bidh e comasach do chliantan AI a tha ceangailte ri Whatly (MCP) iarraidh ort teachdaireachd a chur. Seallaidh Whatly a&apos; chabadaich agus an teacsa dhut, agus cha chuir e i ach ma ghabhas tu rithe.
+
+• Thèid an teachdaireachd a-mach nad ainm-sa: leugh i mus gabh thu rithe.
+• Faodaidh teacsa sna cabadaichean agad buaidh mheallta a thoirt air an AI gus rudeigin nach do dh&apos;iarr thu a mholadh.
+• Chan eil WhatsApp a&apos; cur taic ri fèin-obrachadh WhatsApp Web agus dh&apos;fhaoidte gun tèid an cunntas agad a chuingeachadh air sgàth sin.
+
+Tha thu a&apos; cleachdadh a&apos; ghleus seo air do chunnart fhèin. Leugh na crìochan, na cunnartan agus an àicheadh-uallaich an toiseach:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Tasglannan (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Leig le cliantan AI teachdaireachdan a mholadh; gabhaidh tusa ri gach tè (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>An leig thu le cliantan AI teachdaireachdan a mholadh?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Facal-faire na tasglainn:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Ro mhòr airson a cheangal (crìoch %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Tha cliant AI airson an teachdaireachd seo a chur às do leth. Thoir sùil air a&apos; chabadaich agus air an teacsa mus gabh thu ris.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Na cuir (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>On chunntas: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Cuir</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>An cuir thu an teachdaireachd seo?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Gu: %1</translation>
     </message>
 </context>
 </TS>

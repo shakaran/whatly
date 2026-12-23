@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Iluna</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Ezin izan da bidali onartu duzun mezua. Egiaztatu txata.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Galarazi AA bezeroei txatak irakurtzea, eta irten</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Utzi AA bezeroei mezuak proposatzen, bakoitza bidali aurretik zuri erakutsita, eta irten</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Esportatu profila</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Pasahitza ahazten baduzu, ezingo da artxiboa berreskuratu.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Kargatu WhatsApp Web, jakinarazi funtzionatu duen, eta irten</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Ez dago behar adina memoria</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Pasahitza (gutxienez %1 karaktere)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Babestu pasahitz batekin</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Errepikatu pasahitza</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Modu segurua</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Abiarazi GPUrik, CSS pertsonalizaturik, gehigarririk, gairik eta zuzentzaile ortografikorik gabe, arazo baten kausa aurkitzeko</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Artxiboak zure WhatsApp saio hasia izango du: irekitzen duen edonork zure kontua erabili ahal izango du.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Pasahitza okerra da, edo fitxategia hondatuta dago.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Eginbide hau zure ardurapean erabiltzen duzu. Irakurri lehenik mugak, arriskuak eta erantzukizun-ukapena:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly-ra konektatutako AA bezeroek (MCP) mezu bat bidaltzeko eskatu ahal izango dizute. Whatly-k txata eta testua erakusten dizkizu, eta zuk onartuz gero bakarrik bidaltzen du mezua.
+
+• Mezua zure izenean bidaltzen da: irakurri onartu aurretik.
+• Zure txatetako testuak AA manipula dezake, eskatu ez duzun zerbait proposa dezan.
+• WhatsApp-ek ez du onartzen WhatsApp Web automatizatzea, eta horrek zure kontua murriztea ekar lezake.
+
+Eginbide hau zure ardurapean erabiltzen duzu. Irakurri lehenik mugak, arriskuak eta erantzukizun-ukapena:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Artxiboak (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Utzi AA bezeroei mezuak proposatzen; zuk onartzen duzu bakoitza (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>AA bezeroei mezuak proposatzen utzi nahi diezu?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Artxiboaren pasahitza:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Handiegia eransteko (muga %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>AA bezero batek mezu hau zure izenean bidali nahi du. Egiaztatu txata eta testua onartu aurretik.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ez bidali (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Kontu honetatik: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Bidali</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Mezu hau bidali nahi duzu?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Hartzailea: %1</translation>
     </message>
 </context>
 </TS>

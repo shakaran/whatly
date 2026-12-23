@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Däischter</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>De Message, deen Dir ugeholl hutt, konnt net geschéckt ginn. Kontrolléiert de Chat.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>KI-Clienten net méi erlaben, Chats ze liesen, an dann ophalen</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>KI-Clienten erlaben, Messagen virzeschloen, déi Iech all eenzel virum Schécke gewise ginn, an dann ophalen</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Profil exportéieren</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Wann Dir d&apos;Passwuert vergiesst, kann den Archiv net restauréiert ginn.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web lueden, mellen, ob et geklappt huet, an ophalen</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Net genuch Späicher</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Passwuert (op d&apos;mannst %1 Zeechen)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Mat engem Passwuert schützen</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Passwuert widderhuelen</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Ofgesécherte Modus</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Ouni GPU, benotzerdefinéiert CSS, Addons, Designs oder Rechtschreifprüfung starten, fir d&apos;Ursaach vun engem Problem ze fannen</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Den Archiv enthält Är ageloggt WhatsApp-Sessioun: Jiddereen, deen en opmécht, kann Äre Kont benotzen.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Falscht Passwuert, oder de Fichier ass beschiedegt.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Dir benotzt dës Funktioun op Äert eegent Risiko. Liest fir d&apos;éischt d&apos;Limitten, d&apos;Risiken an den Haftungsausschloss:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>KI-Clienten, déi mat Whatly verbonne sinn (MCP), kënnen Iech froen, e Message ze schécken. Whatly weist Iech de Chat an den Text a schéckt de Message nëmmen, wann Dir unhuelt.
+
+• De Message geet an Ärem Numm eraus: Liest en, ier Dir unhuelt.
+• Text an Äre Chats kann d&apos;KI manipuléieren, sou datt si eppes virschléit, wat Dir net gefrot hutt.
+• D&apos;Automatiséierung vu WhatsApp Web gëtt vu WhatsApp net ënnerstëtzt a kéint dozou féieren, datt Äre Kont ageschränkt gëtt.
+
+Dir benotzt dës Funktioun op Äert eegent Risiko. Liest fir d&apos;éischt d&apos;Limitten, d&apos;Risiken an den Haftungsausschloss:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Archiven (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>KI-Clienten erlaben, Messagen virzeschloen; Dir huelt all eenzelen un (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>KI-Clienten erlaben, Messagen virzeschloen?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Passwuert vum Archiv:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Ze grouss fir bäizefügen (Limit %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>E KI-Client wëll dëse Message an Ärem Numm schécken. Kontrolléiert de Chat an den Text, ier Dir unhuelt.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Net schécken (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Vum Kont: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Schécken</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Dëse Message schécken?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Un: %1</translation>
     </message>
 </context>
 </TS>

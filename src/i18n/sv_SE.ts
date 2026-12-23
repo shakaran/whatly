@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Mörkt</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Meddelandet du godkände kunde inte skickas. Kontrollera chatten.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Hindra AI-klienter från att läsa chattar och avsluta sedan</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Tillåt AI-klienter att föreslå meddelanden, där vart och ett visas för dig innan det skickas, och avsluta sedan</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Exportera profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Om du glömmer lösenordet går arkivet inte att återställa.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Läs in WhatsApp Web, rapportera om det fungerade och avsluta</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Det finns inte tillräckligt med minne</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Lösenord (minst %1 tecken)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Skydda det med ett lösenord</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Upprepa lösenordet</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Felsäkert läge</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Starta utan GPU, anpassad CSS, tillägg, teman och stavningskontroll för att hitta orsaken till ett problem</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arkivet kommer att innehålla din inloggade WhatsApp-session: den som öppnar det kan använda ditt konto.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Fel lösenord, eller så är filen skadad.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Du använder funktionen på egen risk. Läs först om begränsningarna, riskerna och ansvarsfriskrivningen:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>AI-klienter som är anslutna till Whatly (MCP) kommer att kunna be dig att skicka ett meddelande. Whatly visar chatten och texten för dig och skickar meddelandet bara om du godkänner det.
+
+• Meddelandet skickas som ditt: läs det innan du godkänner.
+• Text i dina chattar kan manipulera AI:n att föreslå något som du inte har bett om.
+• Automatisering av WhatsApp Web stöds inte av WhatsApp och kan leda till att ditt konto begränsas.
+
+Du använder funktionen på egen risk. Läs först om begränsningarna, riskerna och ansvarsfriskrivningen:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arkiv (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Låt AI-klienter föreslå meddelanden; du godkänner vart och ett (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Vill du låta AI-klienter föreslå meddelanden?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Arkivets lösenord:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>För stor för att bifoga (gräns %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>En AI-klient vill skicka det här meddelandet i ditt namn. Kontrollera chatten och texten innan du godkänner.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Skicka inte (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Från konto: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Skicka</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Vill du skicka det här meddelandet?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Till: %1</translation>
     </message>
 </context>
 </TS>

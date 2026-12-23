@@ -1642,6 +1642,10 @@ WebEngine non è inizializzato.</translation>
         <source>Dark</source>
         <translation>Scuro</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Impossibile inviare il messaggio che hai accettato. Controlla la chat.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2376,6 +2380,54 @@ Imposta la password nelle Impostazioni.</translation>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Impedisci ai client IA di leggere le chat, poi esci</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Consenti ai client IA di proporre messaggi, ognuno mostrato a te prima dell&apos;invio, poi esci</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Esporta profilo</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Se dimentichi la password, l&apos;archivio non potrà essere recuperato.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Carica WhatsApp Web, segnala se ha funzionato ed esci</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Memoria insufficiente</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Password (almeno %1 caratteri)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Proteggi con una password</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ripeti la password</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Modalità provvisoria</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Avvia senza GPU, CSS personalizzato, componenti aggiuntivi, temi o controllo ortografico, per trovare la causa di un problema</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>L&apos;archivio conterrà la tua sessione WhatsApp con accesso già effettuato: chiunque lo apra potrà usare il tuo account.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Password errata oppure file danneggiato.</translation>
     </message>
 </context>
 <context>
@@ -4436,6 +4488,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Usi questa funzione a tuo rischio. Leggi prima i limiti, i rischi e l&apos;esclusione di responsabilità:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>I client IA connessi a Whatly (MCP) potranno chiederti di inviare un messaggio. Whatly ti mostra la chat e il testo, e lo invia solo se accetti.
+
+• Il messaggio parte a tuo nome: leggilo prima di accettare.
+• Il testo presente nelle tue chat può manipolare l&apos;IA e indurla a proporre qualcosa che non hai chiesto.
+• L&apos;automazione di WhatsApp Web non è supportata da WhatsApp e potrebbe comportare restrizioni al tuo account.
+
+Usi questa funzione a tuo rischio. Leggi prima i limiti, i rischi e l&apos;esclusione di responsabilità:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Archivi (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Consenti ai client IA di proporre messaggi; sei tu ad accettarli uno per uno (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Consentire ai client IA di proporre messaggi?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Password dell&apos;archivio:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4671,6 +4757,33 @@ Vuoi ricaricare la pagina?</translation>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Troppo grande da allegare (limite %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Un client IA vuole inviare questo messaggio a tuo nome. Controlla la chat e il testo prima di accettare.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Non inviare (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Dall&apos;account: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Invia</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Inviare questo messaggio?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>A: %1</translation>
     </message>
 </context>
 </TS>

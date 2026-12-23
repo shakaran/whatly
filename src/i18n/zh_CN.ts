@@ -1636,6 +1636,10 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Dark</source>
         <translation>深色</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>您接受的消息未能发送。请检查聊天。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>禁止 AI 客户端读取聊天，然后退出</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>允许 AI 客户端提议消息（每条消息在发送前都会向您显示），然后退出</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>导出配置文件</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>如果您忘记密码，归档文件将无法恢复。</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>加载 WhatsApp Web，报告是否成功，然后退出</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>内存不足</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>密码（至少 %1 个字符）</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>使用密码保护</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>再次输入密码</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>安全模式</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>启动时不使用 GPU、自定义 CSS、附加组件、主题和拼写检查，以便查找问题原因</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>归档文件将包含您已登录的 WhatsApp 会话：任何打开它的人都可以使用您的账号。</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>密码错误，或文件已损坏。</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 使用此功能的风险由您自行承担。请先阅读相关限制、风险和免责声明：
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>连接到 Whatly 的 AI 客户端 (MCP) 将能够请求您发送消息。Whatly 会向您显示聊天和文字内容，并且仅在您接受后才会发送。
+
+• 消息将以您的名义发出：接受之前请先阅读。
+• 您聊天中的文字可能会操纵 AI，使其提议您并未要求的内容。
+• WhatsApp 不支持对 WhatsApp Web 进行自动化操作，这可能导致您的账号受到限制。
+
+使用此功能的风险由您自行承担。请先阅读相关限制、风险和免责声明：
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>归档文件 (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>允许 AI 客户端提议消息；每条均由您确认接受 (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>允许 AI 客户端提议消息？</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>归档文件的密码：</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>太大无法附加（上限 %1 MB）：%2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>某个 AI 客户端想以您的身份发送此消息。接受之前，请核对聊天和文字内容。</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>不发送 (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>发送账号：%1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>发送此消息？</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>收件人：%1</translation>
     </message>
 </context>
 </TS>

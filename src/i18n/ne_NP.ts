@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>गाढा</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>तपाईंले स्वीकार गर्नुभएको सन्देश पठाउन सकिएन। च्याट जाँच्नुहोस्।</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>AI क्लाइन्टहरूलाई च्याटहरू पढ्नबाट रोक्नुहोस्, त्यसपछि बाहिरिनुहोस्</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>AI क्लाइन्टहरूलाई सन्देश प्रस्ताव गर्न अनुमति दिनुहोस् (प्रत्येक सन्देश पठाउनुअघि तपाईंलाई देखाइन्छ), त्यसपछि बाहिरिनुहोस्</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>प्रोफाइल निर्यात गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>तपाईंले पासवर्ड बिर्सनुभयो भने संग्रह पुनः प्राप्त गर्न सकिँदैन।</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web लोड गर्नुहोस्, सफल भयो कि भएन जानकारी दिनुहोस् र बाहिरिनुहोस्</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>पर्याप्त मेमोरी छैन</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>पासवर्ड (कम्तीमा %1 वर्ण)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>पासवर्डले सुरक्षित गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>पासवर्ड दोहोर्‍याउनुहोस्</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>सुरक्षित मोड</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>समस्याको कारण पत्ता लगाउन GPU, कस्टम CSS, एडअन, थिम वा हिज्जे जाँचबिना सुरु गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>संग्रहमा तपाईंको लगइन गरिएको WhatsApp सत्र हुनेछ: यसलाई खोल्ने जोसुकैले तपाईंको खाता प्रयोग गर्न सक्छ।</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>पासवर्ड गलत छ वा फाइल बिग्रिएको छ।</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 तपाईं यो सुविधा आफ्नै जोखिममा प्रयोग गर्नुहुन्छ। पहिले सीमा, जोखिम र अस्वीकरण पढ्नुहोस्:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly मा जोडिएका AI क्लाइन्टहरू (MCP) ले तपाईंलाई सन्देश पठाउन अनुरोध गर्न सक्नेछन्। Whatly ले तपाईंलाई च्याट र पाठ देखाउँछ र तपाईंले स्वीकार गर्नुभयो भने मात्र पठाउँछ।
+
+• सन्देश तपाईंको नामबाट जान्छ: स्वीकार गर्नुअघि पढ्नुहोस्।
+• तपाईंका च्याटमा भएको पाठले AI लाई झुक्याएर तपाईंले नमागेको कुरा प्रस्ताव गर्न लगाउन सक्छ।
+• WhatsApp Web लाई स्वचालित गर्ने कार्य WhatsApp द्वारा समर्थित छैन र यसले गर्दा तपाईंको खातामा प्रतिबन्ध लाग्न सक्छ।
+
+तपाईं यो सुविधा आफ्नै जोखिममा प्रयोग गर्नुहुन्छ। पहिले सीमा, जोखिम र अस्वीकरण पढ्नुहोस्:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>संग्रहहरू (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>AI क्लाइन्टहरूलाई सन्देश प्रस्ताव गर्न दिनुहोस्; प्रत्येक सन्देश तपाईंले स्वीकार गर्नुहुन्छ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>AI क्लाइन्टहरूलाई सन्देश प्रस्ताव गर्न दिने हो?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>संग्रहको पासवर्ड:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>संलग्न गर्न धेरै ठूलो छ (सीमा %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>एउटा AI क्लाइन्टले तपाईंको नामबाट यो सन्देश पठाउन चाहन्छ। स्वीकार गर्नुअघि च्याट र पाठ जाँच्नुहोस्।</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>नपठाउनुहोस् (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>यो खाताबाट: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>पठाउनुहोस्</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>यो सन्देश पठाउने हो?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>प्रापक: %1</translation>
     </message>
 </context>
 </TS>

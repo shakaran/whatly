@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Tywyll</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Nid oedd modd anfon y neges a dderbynioch. Gwiriwch y sgwrs.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Atal cleientiaid AI rhag darllen sgyrsiau, yna gadael y rhaglen</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Caniatáu i gleientiaid AI gynnig negeseuon, gyda phob un yn cael ei dangos i chi cyn ei hanfon, yna gadael y rhaglen</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Allforio proffil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Os byddwch yn anghofio&apos;r cyfrinair, ni fydd modd adfer yr archif.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Llwytho WhatsApp Web, nodi a weithiodd, a gadael y rhaglen</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Dim digon o gof</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Cyfrinair (o leiaf %1 nod)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Ei diogelu â chyfrinair</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ailadroddwch y cyfrinair</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Modd diogel</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Cychwyn heb GPU, CSS personol, ychwanegion, themâu na gwirio sillafu, i ddod o hyd i achos problem</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Bydd yr archif yn cynnwys eich sesiwn WhatsApp sydd wedi&apos;i mewngofnodi: gall pwy bynnag sy&apos;n ei hagor ddefnyddio&apos;ch cyfrif.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Cyfrinair anghywir, neu mae&apos;r ffeil wedi&apos;i difrodi.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Rydych yn defnyddio&apos;r nodwedd hon ar eich menter eich hun. Darllenwch y terfynau, y risgiau a&apos;r ymwadiad yn gyntaf:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Bydd cleientiaid AI sydd wedi&apos;u cysylltu â Whatly (MCP) yn gallu gofyn i chi anfon neges. Mae Whatly yn dangos y sgwrs a&apos;r testun i chi, ac yn anfon y neges dim ond os byddwch yn derbyn.
+
+• Mae&apos;r neges yn cael ei hanfon yn eich enw chi: darllenwch hi cyn derbyn.
+• Gall testun yn eich sgyrsiau gamarwain yr AI i gynnig rhywbeth na ofynnoch amdano.
+• Nid yw WhatsApp yn cefnogi awtomeiddio WhatsApp Web, a gallai arwain at gyfyngu ar eich cyfrif.
+
+Rydych yn defnyddio&apos;r nodwedd hon ar eich menter eich hun. Darllenwch y terfynau, y risgiau a&apos;r ymwadiad yn gyntaf:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Archifau (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Gadael i gleientiaid AI gynnig negeseuon; chi sy&apos;n derbyn pob un (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Gadael i gleientiaid AI gynnig negeseuon?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Cyfrinair yr archif:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Rhy fawr i'w hatodi (terfyn %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Mae cleient AI eisiau anfon y neges hon yn eich enw chi. Gwiriwch y sgwrs a&apos;r testun cyn derbyn.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Peidio ag anfon (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>O&apos;r cyfrif: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Anfon</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Anfon y neges hon?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>At: %1</translation>
     </message>
 </context>
 </TS>

@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Temna</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Sporočila, ki ste ga sprejeli, ni bilo mogoče poslati. Preverite klepet.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Odjemalcem UI prepreči branje klepetov, nato končaj</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Dovoli odjemalcem UI predlaganje sporočil, pri čemer se vam vsako prikaže pred pošiljanjem, nato končaj</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Izvozi profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Če pozabite geslo, arhiva ni mogoče obnoviti.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Naloži WhatsApp Web, sporoči, ali je uspelo, in končaj</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Ni dovolj pomnilnika</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Geslo (vsaj toliko znakov: %1)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Zaščiti ga z geslom</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Ponovite geslo</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Varni način</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Zaženi brez GPU, CSS po meri, dodatkov, tem in preverjanja črkovanja, da se najde vzrok težave</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arhiv bo vseboval vašo prijavljeno sejo WhatsApp: kdor ga odpre, lahko uporablja vaš račun.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Napačno geslo ali poškodovana datoteka.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 To funkcijo uporabljate na lastno odgovornost. Najprej preberite omejitve, tveganja in izjavo o omejitvi odgovornosti:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Odjemalci UI, povezani z aplikacijo Whatly (MCP), vas bodo lahko prosili za pošiljanje sporočila. Whatly vam pokaže klepet in besedilo ter sporočilo pošlje le, če sprejmete.
+
+• Sporočilo se pošlje kot vaše: preden sprejmete, ga preberite.
+• Besedilo v vaših klepetih lahko z manipulacijo pripravi UI do tega, da predlaga nekaj, česar niste zahtevali.
+• WhatsApp ne podpira avtomatizacije storitve WhatsApp Web, zato bi bil vaš račun lahko omejen.
+
+To funkcijo uporabljate na lastno odgovornost. Najprej preberite omejitve, tveganja in izjavo o omejitvi odgovornosti:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arhivi (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Dovoli odjemalcem UI predlaganje sporočil; vsako sprejmete vi (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Želite odjemalcem UI dovoliti predlaganje sporočil?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Geslo arhiva:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Preveliko za prilogo (omejitev %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Odjemalec UI želi poslati to sporočilo v vašem imenu. Preden sprejmete, preverite klepet in besedilo.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ne pošlji (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Iz računa: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Pošlji</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Želite poslati to sporočilo?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Za: %1</translation>
     </message>
 </context>
 </TS>

@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Donker</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Die boodskap wat jy aanvaar het, kon nie gestuur word nie. Gaan die klets na.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Keer dat KI-kliënte kletse lees, en sluit dan af</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Laat KI-kliënte toe om boodskappe voor te stel, elk waarvan aan jou gewys word voordat dit gestuur word, en sluit dan af</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Voer profiel uit</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>As jy die wagwoord vergeet, kan die argief nie herwin word nie.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Laai WhatsApp Web, meld of dit gewerk het, en sluit af</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Nie genoeg geheue nie</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Wagwoord (minstens %1 karakters)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Beskerm dit met &apos;n wagwoord</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Herhaal die wagwoord</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Veilige modus</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Begin sonder GPU, pasgemaakte CSS, byvoegsels, temas of speltoetsing, om die oorsaak van &apos;n probleem te vind</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Die argief sal jou aangemelde WhatsApp-sessie bevat: enigiemand wat dit oopmaak, kan jou rekening gebruik.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Verkeerde wagwoord, of die lêer is beskadig.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Jy gebruik hierdie funksie op eie risiko. Lees eers die beperkings, die risiko&apos;s en die vrywaring:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>KI-kliënte wat aan Whatly gekoppel is (MCP), sal jou kan vra om &apos;n boodskap te stuur. Whatly wys vir jou die klets en die teks, en stuur dit slegs as jy aanvaar.
+
+• Die boodskap word in jou naam gestuur: lees dit voordat jy aanvaar.
+• Teks in jou kletse kan die KI manipuleer om iets voor te stel waarvoor jy nie gevra het nie.
+• Outomatisering van WhatsApp Web word nie deur WhatsApp ondersteun nie en kan daartoe lei dat jou rekening beperk word.
+
+Jy gebruik hierdie funksie op eie risiko. Lees eers die beperkings, die risiko&apos;s en die vrywaring:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Argiewe (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Laat KI-kliënte toe om boodskappe voor te stel; jy aanvaar elkeen (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Laat KI-kliënte toe om boodskappe voor te stel?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Wagwoord van die argief:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Te groot om aan te heg (limiet %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>&apos;n KI-kliënt wil hierdie boodskap namens jou stuur. Gaan die klets en die teks na voordat jy aanvaar.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Moenie stuur nie (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Van rekening: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Stuur</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Stuur hierdie boodskap?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Aan: %1</translation>
     </message>
 </context>
 </TS>

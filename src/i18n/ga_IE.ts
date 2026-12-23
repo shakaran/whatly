@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Dorcha</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Níorbh fhéidir an teachtaireacht ar ghlac tú léi a sheoladh. Seiceáil an comhrá.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Cuir stop le cliaint IS comhráite a léamh, ansin scoir</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Lig do chliaint IS teachtaireachtaí a mholadh, agus gach ceann á thaispeáint duit sula seoltar é, ansin scoir</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Easpórtáil próifíl</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Má dhéanann tú dearmad ar an bpasfhocal, ní féidir an chartlann a aisghabháil.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Lódáil WhatsApp Web, tuairiscigh ar éirigh leis, agus scoir</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Níl dóthain cuimhne ann</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Pasfhocal (%1 carachtar ar a laghad)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Cosain le pasfhocal é</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Athscríobh an pasfhocal</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Mód sábháilte</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Tosaigh gan GPU, CSS saincheaptha, breiseáin, téamaí ná seiceáil litrithe, chun cúis faidhbe a aimsiú</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Beidh do sheisiún WhatsApp logáilte isteach sa chartlann: is féidir le cibé duine a osclaíonn í do chuntas a úsáid.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Pasfhocal mícheart, nó tá an comhad damáistithe.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Is ar do phriacal féin a úsáideann tú an ghné seo. Léigh na teorainneacha, na rioscaí agus an séanadh ar dtús:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Beidh cliaint IS atá ceangailte le Whatly (MCP) in ann iarraidh ort teachtaireacht a sheoladh. Taispeánann Whatly an comhrá agus an téacs duit, agus ní sheolann sé í ach amháin má ghlacann tú léi.
+
+• Is i d&apos;ainm féin a sheoltar an teachtaireacht: léigh í sula nglacann tú léi.
+• Is féidir le téacs i do chomhráite an IS a ionramháil chun rud nár iarr tú a mholadh.
+• Ní thacaíonn WhatsApp le huathoibriú WhatsApp Web, agus d&apos;fhéadfaí srian a chur ar do chuntas dá bharr.
+
+Is ar do phriacal féin a úsáideann tú an ghné seo. Léigh na teorainneacha, na rioscaí agus an séanadh ar dtús:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Cartlanna (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Lig do chliaint IS teachtaireachtaí a mholadh; glacann tusa le gach ceann (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Lig do chliaint IS teachtaireachtaí a mholadh?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Pasfhocal na cartlainne:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Rómhór le ceangal (teorainn %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Tá cliant IS ag iarraidh an teachtaireacht seo a sheoladh i d&apos;ainm. Seiceáil an comhrá agus an téacs sula nglacann tú leis.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ná seol (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Ón gcuntas: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Seol</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Seol an teachtaireacht seo?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Chuig: %1</translation>
     </message>
 </context>
 </TS>

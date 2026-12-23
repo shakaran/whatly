@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Торик</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Паёмеро, ки шумо қабул кардед, фиристодан ғайриимкон шуд. Чатро тафтиш кунед.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Хондани чатҳоро барои барномаҳои зеҳни сунъӣ манъ кардан ва баромадан</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати пешниҳоди паёмҳоро додан (ҳар яке пеш аз фиристодан ба шумо нишон дода мешавад) ва баромадан</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Содироти профил</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Агар гузарвожаро фаромӯш кунед, архивро барқарор кардан ғайриимкон аст.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web-ро бор кардан, дар бораи муваффақияти он хабар додан ва баромадан</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Хотира кофӣ нест</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Гузарвожа (на камтар аз %1 аломат)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Бо гузарвожа ҳифз кардан</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Гузарвожаро такрор кунед</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Реҷаи бехатар</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Оғоз бе GPU, CSS-и фармоишӣ, иловаҳо, мавзӯъҳо ва санҷиши имло, барои ёфтани сабаби мушкилот</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Архив ҷаласаи воридшудаи WhatsApp-и шуморо дар бар мегирад: ҳар касе, ки онро кушояд, метавонад ҳисоби шуморо истифода барад.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Гузарвожа нодуруст аст ё файл вайрон шудааст.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Шумо ин функсияро бо масъулияти худ истифода мебаред. Аввал маҳдудиятҳо, хатарҳо ва радди масъулиятро хонед:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Барномаҳои зеҳни сунъӣ, ки ба Whatly пайвастанд (MCP), метавонанд аз шумо фиристодани паёмро дархост кунанд. Whatly ба шумо чат ва матнро нишон медиҳад ва паёмро танҳо дар сурати қабул карданатон мефиристад.
+
+• Паём аз номи шумо фиристода мешавад: пеш аз қабул кардан онро хонед.
+• Матни дохили чатҳои шумо метавонад зеҳни сунъиро фиреб диҳад, то чизеро пешниҳод кунад, ки шумо нахостаед.
+• Автоматикунонии WhatsApp Web аз ҷониби WhatsApp дастгирӣ намешавад ва метавонад ба маҳдуд шудани ҳисоби шумо оварда расонад.
+
+Шумо ин функсияро бо масъулияти худ истифода мебаред. Аввал маҳдудиятҳо, хатарҳо ва радди масъулиятро хонед:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Архивҳо (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати пешниҳоди паёмҳо дода шавад; ҳар якеро шумо қабул мекунед (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати пешниҳоди паёмҳоро медиҳед?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Гузарвожаи архив:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Барои замима кардан хеле калон аст (ҳадди аксар %1 МБ): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Барномаи зеҳни сунъӣ мехоҳад ин паёмро аз номи шумо фиристад. Пеш аз қабул кардан чат ва матнро тафтиш кунед.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Нафиристодан (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Аз ҳисоби: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Фиристодан</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Ин паём фиристода шавад?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Ба: %1</translation>
     </message>
 </context>
 </TS>

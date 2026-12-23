@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Garaňky</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Siziň kabul eden habaryňyzy iberip bolmady. Söhbeti barlaň.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Emeli aň programmalarynyň söhbetleri okamagyny bes et, soňra çyk</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Emeli aň programmalaryna habar teklip etmäge rugsat ber (her biri iberilmezden öň size görkezilýär), soňra çyk</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Profili eksport et</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Paroly ýatdan çykarsaňyz, arhiwi dikeldip bolmaz.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Web-i ýükle, işländigini ýa-da işlemändigini habar ber we çyk</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Ýat ýeterlik däl</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Parol (azyndan %1 nyşan)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Parol bilen gora</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Paroly gaýtalaň</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Howpsuz režim</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Meseläniň sebäbini tapmak üçin GPU, özbaşdak CSS, goşundylar, temalar we dürs ýazuw barlagy bolmazdan başlat</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>Arhiwde siziň açyk WhatsApp sessiýaňyz bolar: ony açan islendik adam hasabyňyzy ulanyp biler.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Parol nädogry ýa-da faýl zeperlenen.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Bu aýratynlygy öz jogapkärçiligiňiz bilen ulanýarsyňyz. Ilki çäklendirmeleri, töwekgelçilikleri we jogapkärçilikden boýun gaçyrma beýannamasyny okaň:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly programmasyna birikdirilen emeli aň programmalary (MCP) sizden habar ibermegi sorap biler. Whatly size söhbeti we teksti görkezýär hem-de habary diňe siz kabul etseňiz iberýär.
+
+• Habar siziň adyňyzdan iberilýär: kabul etmezden öň ony okaň.
+• Söhbetleriňizdäki tekst emeli aňy aldap, siziň soramadyk zadyňyzy teklip etdirip biler.
+• WhatsApp Web-i awtomatlaşdyrmak WhatsApp tarapyndan goldanylmaýar we hasabyňyzyň çäklendirilmegine getirip biler.
+
+Bu aýratynlygy öz jogapkärçiligiňiz bilen ulanýarsyňyz. Ilki çäklendirmeleri, töwekgelçilikleri we jogapkärçilikden boýun gaçyrma beýannamasyny okaň:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arhiwler (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Emeli aň programmalaryna habar teklip etmäge rugsat ber; her birini siz kabul edýärsiňiz (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Emeli aň programmalaryna habar teklip etmäge rugsat berilsinmi?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Arhiwiň paroly:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309" />
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Birikdirmek üçin gaty uly (çäk %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Emeli aň programmasy bu habary siziň adyňyzdan ibermek isleýär. Kabul etmezden öň söhbeti we teksti barlaň.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Iberme (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Iberýän hasap: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Iber</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Bu habar iberilsinmi?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Kime: %1</translation>
     </message>
 </context>
 </TS>

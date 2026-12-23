@@ -1636,6 +1636,10 @@ Vous pouvez extraire n&apos;importe quel compte dans sa propre fenêtre : faites
         <source>Dark</source>
         <translation>Sombre</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>Le message que vous avez accepté n&apos;a pas pu être envoyé. Vérifiez la discussion.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2370,6 +2374,54 @@ Définissez d&apos;abord le mot de passe dans les paramètres.</translation>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Ne plus autoriser les clients IA à lire les discussions, puis quitter</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Autoriser les clients IA à proposer des messages, chacun vous étant présenté avant d&apos;être envoyé, puis quitter</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Exporter le profil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Si vous oubliez le mot de passe, l&apos;archive ne pourra pas être récupérée.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Charger WhatsApp Web, indiquer si cela a fonctionné, puis quitter</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>Mémoire insuffisante</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Mot de passe (au moins %1 caractères)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Protéger par un mot de passe</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Répétez le mot de passe</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Mode sans échec</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Démarrer sans GPU, CSS personnalisé, modules, thèmes ni correction orthographique, pour trouver la cause d&apos;un problème</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>L&apos;archive contiendra votre session WhatsApp connectée : toute personne qui l&apos;ouvre pourra utiliser votre compte.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>Mot de passe incorrect, ou fichier endommagé.</translation>
     </message>
 </context>
 <context>
@@ -4429,6 +4481,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Vous utilisez cette fonctionnalité à vos propres risques. Lisez d&apos;abord les limites, les risques et la clause de non-responsabilité :
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Les clients IA connectés à Whatly (MCP) pourront vous demander d&apos;envoyer un message. Whatly vous montre la discussion et le texte, et ne l&apos;envoie que si vous acceptez.
+
+• Le message part en votre nom : lisez-le avant d&apos;accepter.
+• Du texte présent dans vos discussions peut manipuler l&apos;IA et l&apos;amener à proposer quelque chose que vous n&apos;avez pas demandé.
+• L&apos;automatisation de WhatsApp Web n&apos;est pas prise en charge par WhatsApp et pourrait entraîner des restrictions sur votre compte.
+
+Vous utilisez cette fonctionnalité à vos propres risques. Lisez d&apos;abord les limites, les risques et la clause de non-responsabilité :
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Archives (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Autoriser les clients IA à proposer des messages ; vous acceptez chacun d&apos;eux (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Autoriser les clients IA à proposer des messages ?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Mot de passe de l&apos;archive :</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4664,6 +4750,33 @@ Voulez-vous recharger la page ?</translation>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Trop volumineux pour être joint (limite %1 Mo) : %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Un client IA souhaite envoyer ce message en votre nom. Vérifiez la discussion et le texte avant d&apos;accepter.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ne pas envoyer (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Depuis le compte : %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Envoyer</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Envoyer ce message ?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>À : %1</translation>
     </message>
 </context>
 </TS>

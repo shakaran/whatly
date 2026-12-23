@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>มืด</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>ไม่สามารถส่งข้อความที่คุณยอมรับได้ โปรดตรวจสอบแชท</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>หยุดไม่ให้ไคลเอนต์ AI อ่านแชท แล้วออกจากโปรแกรม</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>อนุญาตให้ไคลเอนต์ AI เสนอข้อความ โดยแสดงแต่ละข้อความให้คุณเห็นก่อนส่ง แล้วออกจากโปรแกรม</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>ส่งออกโปรไฟล์</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>หากคุณลืมรหัสผ่าน จะไม่สามารถกู้คืนไฟล์บีบอัดนี้ได้</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>โหลด WhatsApp Web รายงานว่าทำงานได้หรือไม่ แล้วออกจากโปรแกรม</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>หน่วยความจำไม่เพียงพอ</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>รหัสผ่าน (อย่างน้อย %1 อักขระ)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>ป้องกันด้วยรหัสผ่าน</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>ป้อนรหัสผ่านอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>เซฟโหมด</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>เริ่มโดยไม่ใช้ GPU, CSS กำหนดเอง, ส่วนเสริม, ธีม หรือการตรวจตัวสะกด เพื่อค้นหาสาเหตุของปัญหา</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>ไฟล์บีบอัดจะมีเซสชัน WhatsApp ที่คุณเข้าสู่ระบบไว้: ผู้ที่เปิดไฟล์นี้ได้จะสามารถใช้บัญชีของคุณได้</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>รหัสผ่านไม่ถูกต้อง หรือไฟล์เสียหาย</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 คุณใช้ฟีเจอร์นี้โดยยอมรับความเสี่ยงเอง โปรดอ่านข้อจำกัด ความเสี่ยง และข้อจำกัดความรับผิดชอบก่อน:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>ไคลเอนต์ AI ที่เชื่อมต่อกับ Whatly (MCP) จะสามารถขอให้คุณส่งข้อความได้ Whatly จะแสดงแชทและเนื้อหาให้คุณเห็น และจะส่งก็ต่อเมื่อคุณยอมรับเท่านั้น
+
+• ข้อความจะถูกส่งออกไปในชื่อของคุณ: โปรดอ่านก่อนยอมรับ
+• เนื้อหาในแชทของคุณอาจชักจูงหรือหลอก AI ให้เสนอสิ่งที่คุณไม่ได้ขอ
+• WhatsApp ไม่รองรับการควบคุม WhatsApp Web โดยอัตโนมัติ และอาจทำให้บัญชีของคุณถูกจำกัดการใช้งาน
+
+คุณใช้ฟีเจอร์นี้โดยยอมรับความเสี่ยงเอง โปรดอ่านข้อจำกัด ความเสี่ยง และข้อจำกัดความรับผิดชอบก่อน:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>ไฟล์บีบอัด (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>อนุญาตให้ไคลเอนต์ AI เสนอข้อความ โดยคุณเป็นผู้ยอมรับแต่ละข้อความ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>อนุญาตให้ไคลเอนต์ AI เสนอข้อความหรือไม่</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>รหัสผ่านของไฟล์บีบอัด:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>ขนาดใหญ่เกินกว่าจะแนบได้ (จำกัด %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ไคลเอนต์ AI ต้องการส่งข้อความนี้ในนามของคุณ โปรดตรวจสอบแชทและเนื้อหาก่อนยอมรับ</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>ไม่ส่ง (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>จากบัญชี: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>ส่ง</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>ส่งข้อความนี้หรือไม่</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>ถึง: %1</translation>
     </message>
 </context>
 </TS>

@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>ጨለማ</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>የተቀበሉት መልዕክት ሊላክ አልቻለም። ውይይቱን ያረጋግጡ።</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>የAI ደንበኛ ፕሮግራሞች ውይይቶችን እንዳያነቡ ከልክል፣ ከዚያ ውጣ</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>የAI ደንበኛ ፕሮግራሞች መልዕክቶችን እንዲያቀርቡ ፍቀድ፣ እያንዳንዱ ከመላኩ በፊት ለእርስዎ ይታያል፣ ከዚያ ውጣ</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>መገለጫ ላክ</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>የይለፍ ቃሉን ከረሱ ማህደሩን መልሶ ማግኘት አይቻልም።</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>WhatsApp Webን ጫን፣ መሥራቱን አሳውቅ እና ውጣ</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>በቂ ማህደረ ትውስታ የለም</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>የይለፍ ቃል (ቢያንስ %1 ቁምፊዎች)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>በይለፍ ቃል ጠብቀው</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>የይለፍ ቃሉን ይድገሙ</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>ደህንነቱ የተጠበቀ ሁነታ</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>የችግርን መንስኤ ለማግኘት ያለ GPU፣ ብጁ CSS፣ ተጨማሪዎች፣ ገጽታዎች ወይም የፊደል አጻጻፍ ማረጋገጫ አስጀምር</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>ማህደሩ የገቡበትን የWhatsApp ክፍለ ጊዜ ይይዛል፦ የሚከፍተው ማንኛውም ሰው መለያዎን መጠቀም ይችላል።</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>የይለፍ ቃሉ ትክክል አይደለም፣ ወይም ፋይሉ ተበላሽቷል።</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 ይህን ባህሪ የሚጠቀሙት በራስዎ ኃላፊነት ነው። በመጀመሪያ ገደቦቹን፣ አደጋዎቹን እና የኃላፊነት ማስተባበያውን ያንብቡ፦
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>ከWhatly ጋር የተገናኙ የAI ደንበኛ ፕሮግራሞች (MCP) መልዕክት እንዲልኩ ሊጠይቁዎት ይችላሉ። Whatly ውይይቱን እና ጽሑፉን ያሳየዎታል፣ የሚልከውም እርስዎ ከተቀበሉ ብቻ ነው።
+
+• መልዕክቱ የሚላከው በእርስዎ ስም ነው፦ ከመቀበልዎ በፊት ያንብቡት።
+• በውይይቶችዎ ውስጥ ያለ ጽሑፍ AIን በማታለል እርስዎ ያልጠየቁትን ነገር እንዲያቀርብ ሊያደርገው ይችላል።
+• WhatsApp Webን በራስ-ሰር ማሠራት በWhatsApp አይደገፍም፣ መለያዎም እንዲገደብ ሊያደርግ ይችላል።
+
+ይህን ባህሪ የሚጠቀሙት በራስዎ ኃላፊነት ነው። በመጀመሪያ ገደቦቹን፣ አደጋዎቹን እና የኃላፊነት ማስተባበያውን ያንብቡ፦
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>ማህደሮች (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>የAI ደንበኛ ፕሮግራሞች መልዕክቶችን እንዲያቀርቡ ይፍቀዱ፤ እያንዳንዱን እርስዎ ይቀበላሉ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>የAI ደንበኛ ፕሮግራሞች መልዕክቶችን እንዲያቀርቡ ይፈቀድ?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>የማህደሩ የይለፍ ቃል፦</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>ለማያያዝ በጣም ትልቅ ነው (ገደብ %1 MB)፦ %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>አንድ የAI ደንበኛ ፕሮግራም ይህን መልዕክት በእርስዎ ስም መላክ ይፈልጋል። ከመቀበልዎ በፊት ውይይቱን እና ጽሑፉን ያረጋግጡ።</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>አትላክ (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>ከመለያ፦ %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>ላክ</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>ይህ መልዕክት ይላክ?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>ለ፦ %1</translation>
     </message>
 </context>
 </TS>

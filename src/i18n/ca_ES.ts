@@ -1622,6 +1622,10 @@ Open Settings now?</source>
         <source>Dark</source>
         <translation>Fosc</translation>
     </message>
+    <message>
+        <source>The message you accepted could not be sent. Check the chat.</source>
+        <translation>No s&apos;ha pogut enviar el missatge que has acceptat. Comprova el xat.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2355,6 +2359,54 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Impedeix que els clients d&apos;IA llegeixin els xats i surt</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
+        <translation>Permet que els clients d&apos;IA proposin missatges, que se&apos;t mostren un per un abans d&apos;enviar-se, i surt</translation>
+    </message>
+    <message>
+        <source>Export profile</source>
+        <translation>Exporta el perfil</translation>
+    </message>
+    <message>
+        <source>If you forget the password, the archive cannot be recovered.</source>
+        <translation>Si oblides la contrasenya, no es podrà recuperar l&apos;arxiu.</translation>
+    </message>
+    <message>
+        <source>Load WhatsApp Web, report whether it worked, and exit</source>
+        <translation>Carrega WhatsApp Web, informa de si ha funcionat i surt</translation>
+    </message>
+    <message>
+        <source>Not enough memory</source>
+        <translation>No hi ha prou memòria</translation>
+    </message>
+    <message>
+        <source>Password (at least %1 characters)</source>
+        <translation>Contrasenya (almenys %1 caràcters)</translation>
+    </message>
+    <message>
+        <source>Protect it with a password</source>
+        <translation>Protegeix-lo amb una contrasenya</translation>
+    </message>
+    <message>
+        <source>Repeat the password</source>
+        <translation>Repeteix la contrasenya</translation>
+    </message>
+    <message>
+        <source>Safe mode</source>
+        <translation>Mode segur</translation>
+    </message>
+    <message>
+        <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
+        <translation>Inicia sense GPU, CSS personalitzat, complements, temes ni correcció ortogràfica, per trobar la causa d&apos;un problema</translation>
+    </message>
+    <message>
+        <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
+        <translation>L&apos;arxiu contindrà la teva sessió iniciada de WhatsApp: qui l&apos;obri podrà fer servir el teu compte.</translation>
+    </message>
+    <message>
+        <source>Wrong password, or the file is damaged.</source>
+        <translation>La contrasenya és incorrecta o el fitxer està malmès.</translation>
     </message>
 </context>
 <context>
@@ -4411,6 +4463,40 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 Utilitzes aquesta funció sota la teva responsabilitat. Llegeix abans els límits, els riscos i l&apos;exempció de responsabilitat:
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
+
+• The message goes out as yours: read it before you accept.
+• Text in your chats can manipulate the AI into proposing something you did not ask for.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Els clients d&apos;IA connectats a Whatly (MCP) podran demanar-te que enviïs un missatge. Whatly et mostra el xat i el text, i només l&apos;envia si ho acceptes.
+
+• El missatge surt en nom teu: llegeix-lo abans d&apos;acceptar.
+• El text dels teus xats pot manipular la IA perquè proposi una cosa que no has demanat.
+• WhatsApp no admet l&apos;automatització de WhatsApp Web, i fer-ho podria comportar que et restringissin el compte.
+
+Utilitzes aquesta funció sota la teva responsabilitat. Llegeix abans els límits, els riscos i l&apos;exempció de responsabilitat:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
+    </message>
+    <message>
+        <source>Archives (%1)</source>
+        <translation>Arxius (%1)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages; you accept each one (MCP)</source>
+        <translation>Permet que els clients d&apos;IA proposin missatges; tu acceptes cadascun (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients propose messages?</source>
+        <translation>Vols permetre que els clients d&apos;IA proposin missatges?</translation>
+    </message>
+    <message>
+        <source>Password of the archive:</source>
+        <translation>Contrasenya de l&apos;arxiu:</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4643,6 +4729,33 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Massa gran per adjuntar-lo (límit %1 MB): %2</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Un client d&apos;IA vol enviar aquest missatge en nom teu. Comprova el xat i el text abans d&apos;acceptar.</translation>
+    </message>
+    <message>
+        <source>Don&apos;t send (%1)</source>
+        <translation>No l&apos;enviïs (%1)</translation>
+    </message>
+    <message>
+        <source>From account: %1</source>
+        <translation>Des del compte: %1</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>Envia</translation>
+    </message>
+    <message>
+        <source>Send this message?</source>
+        <translation>Vols enviar aquest missatge?</translation>
+    </message>
+    <message>
+        <source>To: %1</source>
+        <translation>Per a: %1</translation>
     </message>
 </context>
 </TS>
