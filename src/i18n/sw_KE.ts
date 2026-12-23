@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Angalia ikiwa ujumbe huu ulioratibiwa ulitumwa</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Weka alama kuwa imesomwa</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Nikumbushe baada ya saa 1</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly imefungwa. Ifungue kwanza.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Gumzo halikuweza kuwekwa alama kuwa limesomwa.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Nenosiri la kumbukumbu:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Simu</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Jaribu kamera, maikrofoni na skrini</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Ondoa vifuatiliaji kwenye viungo</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Hufungua viungo bila sehemu zinazotumika tu kukufuatilia, kama vile utm_source au fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Kwa: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Jaribu kamera, maikrofoni na skrini</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Jaribu kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Jaribu maikrofoni</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Jaribu spika</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Jaribu kushiriki skrini</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Simamisha</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Inafanya kazi.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Ongea: upau unapaswa kusogea.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Unapaswa kusikia sauti.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Hakuna kilichopatikana. Hakikisha kifaa kimeunganishwa.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Ufikiaji umekataliwa.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Huenda programu nyingine inaitumia.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Imewashwa, lakini hakuna kinachopokelewa. Hakikisha haijanyamazishwa wala kufunikwa.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Haikufanya kazi: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp hairuhusiwi kuitumia. Badilisha hilo katika Mipangilio, Ruhusa.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Hakuna kinachorekodiwa wala kutumwa.</translation>
     </message>
 </context>
 </TS>

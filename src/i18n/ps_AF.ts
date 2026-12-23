@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>وګورئ چې دا مهالویش شوی پیغام لېږل شوی که نه</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>د لوستل شوي په توګه په نښه کول</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>یو ساعت وروسته یې را په یاد کړئ</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly قلف دی. لومړی یې قلف خلاص کړئ.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>چټ د لوستل شوي په توګه په نښه نه شو.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>د ارشیف پټنوم:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>زنګونه</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>کمره، مایکروفون او پرده وازمویئ</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>له لینکونو څخه څارونکي لرې کول</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>لینکونه د هغو برخو پرته پرانیزي چې یوازې ستاسو د څارلو لپاره دي، لکه utm_source یا fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ترلاسه کوونکی: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>کمره، مایکروفون او پرده وازمویئ</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>کمره وازمویئ</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>مایکروفون وازمویئ</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>سپیکرونه وازمویئ</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>د پردې شریکول وازمویئ</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>درول</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>کار کوي.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>خبرې وکړئ: پټه باید وخوځېږي.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>تاسو باید یو غږ واورئ.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>هېڅ ونه موندل شول. وګورئ چې وسیله نښلول شوې وي.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>لاسرسی رد شو.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ښايي بل پروګرام یې کاروي.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>چالان دی، خو هېڅ نه راځي. وګورئ چې غږ یې بند یا پوښل شوی نه وي.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>کار یې ونه کړ: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp د دې د کارولو اجازه نه لري. دا په ترتیبات، اجازې کې بدل کړئ.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>هېڅ نه ثبتېږي او نه لېږل کېږي.</translation>
     </message>
 </context>
 </TS>

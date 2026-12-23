@@ -1648,6 +1648,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Check whether this scheduled message was sent</source>
         <translation>이 예약 메시지가 전송되었는지 확인하세요</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>읽음으로 표시</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1시간 후 다시 알림</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly가 잠겨 있습니다. 먼저 잠금을 해제하세요.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>채팅을 읽음으로 표시할 수 없습니다.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>보관 파일 비밀번호:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>통화</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>카메라, 마이크 및 화면 테스트</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>링크에서 추적기 제거</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source나 fbclid처럼 사용자를 추적하는 용도로만 쓰이는 부분을 빼고 링크를 엽니다.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>받는 사람: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>카메라, 마이크 및 화면 테스트</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>카메라 테스트</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>마이크 테스트</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>스피커 테스트</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>화면 공유 테스트</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>중지</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>정상적으로 작동합니다.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>말해 보세요. 막대가 움직여야 합니다.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>소리가 들려야 합니다.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>아무것도 찾을 수 없습니다. 연결되어 있는지 확인하세요.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>접근이 거부되었습니다.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>다른 프로그램에서 사용 중일 수 있습니다.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>켜져 있지만 신호가 들어오지 않습니다. 음소거되어 있거나 가려져 있지 않은지 확인하세요.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>작동하지 않았습니다: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp에 사용 권한이 없습니다. 설정, 권한에서 변경하세요.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>아무것도 녹화, 녹음되거나 전송되지 않습니다.</translation>
     </message>
 </context>
 </TS>

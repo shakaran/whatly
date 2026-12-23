@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>შეამოწმეთ, გაიგზავნა თუ არა ეს დაგეგმილი შეტყობინება</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>წაკითხულად მონიშვნა</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>შემახსენე 1 საათში</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly დაბლოკილია. ჯერ განბლოკეთ.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ჩატის წაკითხულად მონიშვნა ვერ მოხერხდა.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>არქივის პაროლი:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ზარები</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>კამერის, მიკროფონისა და ეკრანის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>ბმულებიდან ტრეკერების მოშორება</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>ხსნის ბმულებს იმ ნაწილების გარეშე, რომლებიც მხოლოდ თქვენს თვალთვალს ემსახურება, მაგალითად, utm_source ან fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ვის: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>კამერის, მიკროფონისა და ეკრანის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>კამერის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>მიკროფონის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>დინამიკების შემოწმება</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>ეკრანის გაზიარების შემოწმება</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>შეჩერება</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>მუშაობს.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>ილაპარაკეთ: ზოლი უნდა მოძრაობდეს.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>ხმა უნდა გაიგონოთ.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ვერაფერი მოიძებნა. შეამოწმეთ, მიერთებულია თუ არა.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>წვდომა უარყოფილია.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>შესაძლოა, მას სხვა პროგრამა იყენებს.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ჩართულია, მაგრამ არაფერი შემოდის. შეამოწმეთ, რომ დადუმებული ან დაფარული არ იყოს.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ვერ იმუშავა: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp-ს მისი გამოყენების უფლება არ აქვს. შეცვალეთ ეს აქ: პარამეტრები, ნებართვები.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>არაფერი იწერება და არაფერი იგზავნება.</translation>
     </message>
 </context>
 </TS>

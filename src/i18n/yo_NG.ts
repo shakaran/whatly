@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Ṣàyẹ̀wò bóyá a ti fi ìfiranṣẹ́ tí a ṣètò yìí ránṣẹ́</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Sàmì sí i pé a ti kà á</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Rán mi létí ní wákàtí 1 sí i</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>A ti ti Whatly pa. Kọ́kọ́ ṣí i.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>A kò lè sàmì sí ìtàkùrọ̀sọ náà pé a ti kà á.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Ọ̀rọ̀ aṣínà àkáìfù náà:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Àwọn ìpè</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Dán kámẹ́rà, gbohùngbohùn àti ojú ìbòjú wò</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Yọ àwọn atọpinpin kúrò nínú àwọn ìjápọ̀</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Ó ń ṣí àwọn ìjápọ̀ láìsí àwọn apá tó wà fún títọpinpin rẹ nìkan, bíi utm_source tàbí fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Sí: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Dán kámẹ́rà, gbohùngbohùn àti ojú ìbòjú wò</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Dán kámẹ́rà wò</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Dán gbohùngbohùn wò</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Dán àwọn ẹ̀rọ agbóhùnjáde wò</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Dán pínpín ojú ìbòjú wò</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dúró</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ó ń ṣiṣẹ́.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Sọ̀rọ̀: ó yẹ kí ọ̀pá náà máa yí padà.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ó yẹ kí o gbọ́ ìró kan.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>A kò rí nǹkan kan. Ṣàyẹ̀wò pé ẹ̀rọ náà ti so pọ̀.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>A kọ ìráyèsí.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Ètò mìíràn lè máa lò ó lọ́wọ́.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ó wà ní títàn, ṣùgbọ́n kò sí ohun tó ń wọlé. Ṣàyẹ̀wò pé a kò pa ohùn rẹ̀ tàbí bò ó.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Kò ṣiṣẹ́: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>A kò gba WhatsApp láyè láti lò ó. Yí èyí padà nínú Àwọn ètò, Àwọn ìyọ̀ǹda.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>A kò gba ohunkóhun sílẹ̀, a kò sì fi ohunkóhun ránṣẹ́.</translation>
     </message>
 </context>
 </TS>

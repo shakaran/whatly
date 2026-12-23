@@ -1648,6 +1648,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Check whether this scheduled message was sent</source>
         <translation>请检查此定时消息是否已发送</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>标记为已读</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 小时后提醒我</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly 已锁定。请先解锁。</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>无法将该聊天标记为已读。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>归档文件的密码：</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>通话</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>测试摄像头、麦克风和屏幕</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>移除链接中的跟踪参数</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>打开链接时去除仅用于跟踪您的部分，例如 utm_source 或 fbclid。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>收件人：%1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>测试摄像头、麦克风和屏幕</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>测试摄像头</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>测试麦克风</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>测试扬声器</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>测试屏幕共享</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>工作正常。</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>请说话：音量条应该会动。</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>您应该会听到声音。</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>未找到任何设备。请检查设备是否已连接。</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>访问被拒绝。</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>可能有其他程序正在使用它。</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>设备已开启，但没有收到任何信号。请检查它是否被静音或遮挡。</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>测试失败：%1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp 未被允许使用此功能。请在“设置”的“权限”中更改。</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>不会录制或发送任何内容。</translation>
     </message>
 </context>
 </TS>

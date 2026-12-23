@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Comproveu si s&apos;ha enviat aquest missatge programat</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marca com a llegit</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Recorda-m&apos;ho d&apos;aquí a 1 hora</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>El Whatly està bloquejat. Desbloquegeu-lo primer.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>No s&apos;ha pogut marcar el xat com a llegit.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Contrasenya de l&apos;arxiu:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Trucades</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prova la càmera, el micròfon i la pantalla</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Elimina els rastrejadors dels enllaços</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Obre els enllaços sense les parts que només serveixen per seguir-vos, com ara utm_source o fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Per a: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prova la càmera, el micròfon i la pantalla</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Prova la càmera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Prova el micròfon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Prova els altaveus</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Prova la compartició de pantalla</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Atura</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Funciona.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Parleu: la barra s&apos;hauria de moure.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Hauríeu de sentir un so.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>No s&apos;ha trobat res. Comproveu que estigui connectat.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>S&apos;ha denegat l&apos;accés.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Pot ser que un altre programa l&apos;estigui utilitzant.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Està en marxa, però no arriba res. Comproveu que no estigui silenciat ni tapat.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>No ha funcionat: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>El WhatsApp no té permís per utilitzar-ho. Canvieu-ho a Configuració, Permisos.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>No s&apos;enregistra ni s&apos;envia res.</translation>
     </message>
 </context>
 </TS>

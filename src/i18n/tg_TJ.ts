@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Санҷед, ки оё ин паёми ба нақша гирифташуда фиристода шудааст</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Ҳамчун хондашуда қайд кардан</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Пас аз 1 соат ба ман хотиррасон кунед</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly қулф шудааст. Аввал онро кушоед.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Чатро ҳамчун хондашуда қайд кардан муяссар нашуд.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Гузарвожаи архив:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Зангҳо</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Санҷидани камера, микрофон ва экран</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Нест кардани пайгирҳо аз пайвандҳо</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Пайвандҳоро бе қисмҳое мекушояд, ки танҳо барои пайгирии шумо хизмат мекунанд, масалан utm_source ё fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Ба: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Санҷидани камера, микрофон ва экран</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Санҷидани камера</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Санҷидани микрофон</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Санҷидани баландгӯякҳо</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Санҷидани намоиши экран</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Қатъ кардан</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Кор мекунад.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Гап занед: навор бояд ҳаракат кунад.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Шумо бояд садо шунавед.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Чизе ёфт нашуд. Санҷед, ки дастгоҳ пайваст аст.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Дастрасӣ рад карда шуд.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Шояд барномаи дигар онро истифода бурда истодааст.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Он фаъол аст, аммо чизе намеояд. Санҷед, ки он бесадо ё пӯшонида нашуда бошад.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Кор накард: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Ба WhatsApp истифодаи он иҷозат дода нашудааст. Инро дар Танзимот, Иҷозатҳо тағйир диҳед.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ҳеҷ чиз сабт ё фиристода намешавад.</translation>
     </message>
 </context>
 </TS>

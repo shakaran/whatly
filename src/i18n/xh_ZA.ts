@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Jonga ukuba lo myalezo ucwangcisiweyo uthunyelwe na</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Phawula njengefundiweyo</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Ndikhumbuze emva kweyure e-1</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>I-Whatly itshixiwe. Yivule kuqala.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Incoko ayikwazanga ukuphawulwa njengefundiweyo.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Igama lokugqitha likavimba:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Iifowuni</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Vavanya ikhamera, imayikrofoni nesikrini</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Susa izilandeleli kumakhonkco</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Ivula amakhonkco ngaphandle kweendawo ezisetyenziselwa ukukulandelela kuphela, ezifana ne-utm_source okanye i-fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Iya ku: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Vavanya ikhamera, imayikrofoni nesikrini</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Vavanya ikhamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Vavanya imayikrofoni</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Vavanya izandisi-lizwi</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Vavanya ukwabelana ngesikrini</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Misa</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Iyasebenza.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Thetha: ibha ifanele ishukume.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ufanele uve isandi.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Akukho nto ifunyenweyo. Qinisekisa ukuba isixhobo siqhagamshelwe.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Ufikelelo lwaliwe.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Isenokuba isetyenziswa yenye inkqubo.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ilayitiwe, kodwa akukho nto ifikayo. Qinisekisa ukuba ayithuliswanga okanye ayigqunywanga.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ayisebenzanga: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>I-WhatsApp ayivumelekanga ukuba iyisebenzise. Tshintsha oko kwi-Iisetingi, Iimvume.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Akukho nto irekhodwayo okanye ithunyelwayo.</translation>
     </message>
 </context>
 </TS>

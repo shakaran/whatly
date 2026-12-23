@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Ergaan saganteeffame kun ergamuu isaa mirkaneeffadhaa</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Akka dubbifameetti mallatteessi</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Sa&apos;aatii 1 booda na yaadachiisi</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly qulfameera. Dura qulfii bani.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Haasaan akka dubbifameetti mallatteeffamuu hin dandeenye.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Jecha iccitii kuusichaa:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Bilbiloota</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kaameraa, maayikiroofoonii fi iskiriinii qori</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Hordoftoota geessituu irraa haqi</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Geessituuwwan kutaalee si hordofuuf qofa tajaajilan, kan akka utm_source yookaan fbclid, malee bana.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Gara: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kaameraa, maayikiroofoonii fi iskiriinii qori</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Kaameraa qori</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Maayikiroofoonii qori</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Ispiikarii qori</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Qooddii iskiriinii qori</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dhaabi</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ni hojjeta.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Dubbadhu: ulli sun socho&apos;uu qaba.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Sagalee dhaga&apos;uu qabda.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Wanti argame hin jiru. Meeshaan walqabachuu isaa mirkaneessi.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Hayyamni seensaa didameera.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Sagantaan biraa itti fayyadamaa jiraachuu danda&apos;a.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Banaadha, garuu wanti dhufaa jiru hin jiru. Sagaleen isaa cufamuu yookaan haguugamuu dhabuu isaa mirkaneessi.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Hin hojjenne: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp kana akka fayyadamu hin hayyamamneef. Qindaa&apos;ina, Hayyamoota keessatti jijjiiri.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Wanti waraabamu yookaan ergamu hin jiru.</translation>
     </message>
 </context>
 </TS>

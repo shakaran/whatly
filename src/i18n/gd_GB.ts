@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Thoir sùil an deach an teachdaireachd chlàraichte seo a chur</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Cuir comharra gun deach a leughadh</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Cuir nam chuimhne e an ceann 1 uair a thìde</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Tha Whatly glaiste. Thoir a&apos; ghlas dheth an toiseach.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Cha b&apos; urrainnear comharra a chur gun deach an cabadaich a leughadh.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Facal-faire na tasglainn:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Gairmean</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Cuir an camara, am micreofon is an sgrìn fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Thoir air falbh tracaichean o cheanglaichean</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Fosglaidh seo ceanglaichean às aonais nam pàirtean nach eil ann ach gus do leantainn, mar utm_source no fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Gu: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Cuir an camara, am micreofon is an sgrìn fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Cuir an camara fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Cuir am micreofon fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Cuir na glaodhairean fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Cuir co-roinneadh na sgrìn fo dheuchainn</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Cuir stad air</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Tha e ag obair.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Bruidhinn: bu chòir dhan bhàr gluasad.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Bu chòir dhut fuaim a chluinntinn.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Cha deach dad a lorg. Dèan cinnteach gu bheil e ceangailte.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Chaidh an t-inntrigeadh a dhiùltadh.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Dh&apos;fhaoidte gu bheil prògram eile ga chleachdadh.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Tha e air, ach chan eil dad a&apos; tighinn a-steach. Dèan cinnteach nach eil e air a mhùchadh no air a chòmhdachadh.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Cha do dh&apos;obraich e: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Chan eil cead aig WhatsApp a chleachdadh. Atharraich sin ann an Roghainnean, Ceadan.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Cha tèid dad a chlàradh no a chur.</translation>
     </message>
 </context>
 </TS>

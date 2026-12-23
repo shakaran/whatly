@@ -1633,6 +1633,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Kontrolli, kas see ajastatud sõnum saadeti</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Märgi loetuks</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Tuleta meelde 1 tunni pärast</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly on lukustatud. Ava esmalt lukk.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Vestlust ei saanud loetuks märkida.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4520,6 +4536,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arhiivi parool:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Kõned</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testi kaamerat, mikrofoni ja ekraani</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Eemalda linkidest jälgijad</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Avab lingid ilma osadeta, mis on mõeldud ainult sinu jälgimiseks, näiteks utm_source või fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4811,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Saaja: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testi kaamerat, mikrofoni ja ekraani</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testi kaamerat</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testi mikrofoni</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testi kõlareid</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testi ekraani jagamist</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Peata</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>See töötab.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Räägi: riba peaks liikuma.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Peaksid kuulma heli.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Midagi ei leitud. Kontrolli, kas seade on ühendatud.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Juurdepääs keelati.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Võimalik, et seda kasutab mõni teine programm.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>See on sees, kuid midagi ei tule. Kontrolli, et see poleks vaigistatud ega kinni kaetud.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>See ei õnnestunud: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsAppil pole lubatud seda kasutada. Muuda seda jaotises Seaded, Õigused.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Midagi ei salvestata ega saadeta.</translation>
     </message>
 </context>
 </TS>

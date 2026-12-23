@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Tarkista, lähetettiinkö tämä ajastettu viesti</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merkitse luetuksi</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Muistuta 1 tunnin kuluttua</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly on lukittu. Avaa lukitus ensin.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Keskustelua ei voitu merkitä luetuksi.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arkiston salasana:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Puhelut</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testaa kamera, mikrofoni ja näyttö</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Poista seuraimet linkeistä</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Avaa linkit ilman osia, joiden ainoa tarkoitus on seurata sinua, kuten utm_source tai fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Vastaanottaja: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testaa kamera, mikrofoni ja näyttö</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testaa kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testaa mikrofoni</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testaa kaiuttimet</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testaa näytön jakaminen</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Pysäytä</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Se toimii.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Puhu: palkin pitäisi liikkua.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Sinun pitäisi kuulla ääni.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Mitään ei löytynyt. Tarkista, että laite on yhdistetty.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Käyttö estettiin.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Toinen ohjelma saattaa käyttää sitä.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Se on päällä, mutta mitään ei tule läpi. Tarkista, ettei sitä ole mykistetty tai peitetty.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Se ei toiminut: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsAppilla ei ole lupaa käyttää sitä. Muuta tämä kohdassa Asetukset, Käyttöoikeudet.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Mitään ei tallenneta eikä lähetetä.</translation>
     </message>
 </context>
 </TS>

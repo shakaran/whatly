@@ -1648,6 +1648,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Перевірте, чи було надіслано це заплановане повідомлення</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Позначити як прочитане</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Нагадати через 1 годину</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly заблоковано. Спочатку розблокуйте його.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Не вдалося позначити чат як прочитаний.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Пароль архіву:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Виклики</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Перевірити камеру, мікрофон і екран</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Вилучати трекери з посилань</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Відкриває посилання без частин, які служать лише для стеження за вами, як-от utm_source або fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Кому: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Перевірити камеру, мікрофон і екран</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Перевірити камеру</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Перевірити мікрофон</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Перевірити динаміки</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Перевірити показ екрана</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Зупинити</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Працює.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Говоріть: смужка має рухатися.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ви маєте почути звук.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Нічого не знайдено. Перевірте, чи пристрій підключено.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>У доступі відмовлено.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Можливо, пристрій використовує інша програма.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Пристрій увімкнено, але сигнал не надходить. Перевірте, чи його не вимкнено кнопкою та чи не закрито.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Не спрацювало: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp не має дозволу на використання цього. Змініть це в розділі Налаштування, Дозволи.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Нічого не записується й не надсилається.</translation>
     </message>
 </context>
 </TS>

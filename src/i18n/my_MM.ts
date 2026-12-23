@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>ဤအချိန်ဇယားချ မက်ဆေ့ချ်ကို ပေးပို့ခဲ့ခြင်း ရှိမရှိ စစ်ဆေးပါ</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ဖတ်ပြီးအဖြစ် မှတ်သားရန်</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>၁ နာရီအကြာတွင် သတိပေးရန်</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ကို လော့ခ်ချထားသည်။ ဦးစွာ လော့ခ်ဖွင့်ပါ။</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ချတ်ကို ဖတ်ပြီးအဖြစ် မှတ်သား၍ မရပါ။</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>မော်ကွန်းဖိုင်၏ စကားဝှက်-</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ခေါ်ဆိုမှုများ</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ကင်မရာ၊ မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်ကို စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>လင့်ခ်များမှ ခြေရာခံကိရိယာများ ဖယ်ရှားရန်</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source သို့မဟုတ် fbclid ကဲ့သို့ သင့်ကို ခြေရာခံရန်သာ အသုံးပြုသော အပိုင်းများ မပါဘဲ လင့်ခ်များကို ဖွင့်ပေးသည်။</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>လက်ခံသူ- %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ကင်မရာ၊ မိုက်ခရိုဖုန်းနှင့် မျက်နှာပြင်ကို စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ကင်မရာ စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>မိုက်ခရိုဖုန်း စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>စပီကာ စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>မျက်နှာပြင် မျှဝေခြင်းကို စမ်းသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ရပ်ရန်</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>အလုပ်လုပ်ပါသည်။</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>စကားပြောကြည့်ပါ- ဘားတန်း လှုပ်ရှားသင့်သည်။</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>အသံတစ်ခု ကြားရသင့်သည်။</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ဘာမျှ မတွေ့ပါ။ ချိတ်ဆက်ထားခြင်း ရှိမရှိ စစ်ဆေးပါ။</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>အသုံးပြုခွင့်ကို ငြင်းပယ်ခဲ့သည်။</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>အခြားပရိုဂရမ်တစ်ခုက အသုံးပြုနေခြင်း ဖြစ်နိုင်သည်။</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ဖွင့်ထားသော်လည်း ဘာမျှ မရောက်လာပါ။ အသံပိတ်ထားခြင်း သို့မဟုတ် ဖုံးအုပ်ထားခြင်း ရှိမရှိ စစ်ဆေးပါ။</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>အလုပ်မလုပ်ပါ- %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp အား ၎င်းကို အသုံးပြုခွင့် မပေးထားပါ။ ဆက်တင်များ၊ ခွင့်ပြုချက်များ တွင် ပြောင်းလဲပါ။</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>မည်သည့်အရာကိုမျှ အသံဖမ်း၊ ရိုက်ကူးခြင်း သို့မဟုတ် ပေးပို့ခြင်း မပြုပါ။</translation>
     </message>
 </context>
 </TS>

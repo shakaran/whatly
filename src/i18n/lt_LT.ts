@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Patikrinkite, ar ši suplanuota žinutė buvo išsiųsta</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Žymėti kaip skaitytą</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Priminti po 1 valandos</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly užrakinta. Pirmiausia atrakinkite.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Nepavyko pažymėti pokalbio kaip skaityto.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Archyvo slaptažodis:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Skambučiai</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Išbandyti kamerą, mikrofoną ir ekraną</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Šalinti sekimo parametrus iš nuorodų</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Atveria nuorodas be dalių, skirtų tik jums sekti, pvz., utm_source ar fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Kam: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Išbandyti kamerą, mikrofoną ir ekraną</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Išbandyti kamerą</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Išbandyti mikrofoną</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Išbandyti garsiakalbius</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Išbandyti ekrano bendrinimą</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stabdyti</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Veikia.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Kalbėkite: juosta turėtų judėti.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Turėtumėte išgirsti garsą.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nieko nerasta. Patikrinkite, ar įrenginys prijungtas.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Prieiga nesuteikta.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Galbūt jį naudoja kita programa.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Įrenginys įjungtas, bet signalo nėra. Patikrinkite, ar jis nenutildytas ir neuždengtas.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nepavyko: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp neleidžiama to naudoti. Tai galite pakeisti skiltyje Nustatymai, Leidimai.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Niekas neįrašoma ir nesiunčiama.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Athugaðu hvort þessi tímasettu skilaboð voru send</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merkja sem lesið</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Minna mig á eftir 1 klukkustund</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly er læst. Aflæstu því fyrst.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Ekki tókst að merkja spjallið sem lesið.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Lykilorð safnskrárinnar:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Símtöl</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prófa myndavél, hljóðnema og skjá</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Fjarlægja rakningu úr tenglum</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Opnar tengla án þeirra hluta sem þjóna aðeins þeim tilgangi að rekja ferðir þínar, svo sem utm_source eða fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Til: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prófa myndavél, hljóðnema og skjá</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Prófa myndavél</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Prófa hljóðnema</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Prófa hátalara</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Prófa skjádeilingu</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stöðva</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Þetta virkar.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Talaðu: stikan ætti að hreyfast.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Þú ættir að heyra hljóð.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ekkert fannst. Athugaðu hvort tækið sé tengt.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Aðgangi var hafnað.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Annað forrit gæti verið að nota þetta.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Kveikt er á tækinu en ekkert berst frá því. Athugaðu hvort slökkt sé á hljóðinu eða eitthvað hylji það.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Þetta virkaði ekki: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp hefur ekki leyfi til að nota þetta. Breyttu því í Stillingar, Heimildir.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ekkert er tekið upp eða sent.</translation>
     </message>
 </context>
 </TS>

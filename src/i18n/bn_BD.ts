@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>এই নির্ধারিত বার্তাটি পাঠানো হয়েছে কি না দেখে নিন</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>পঠিত হিসেবে চিহ্নিত করুন</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>১ ঘণ্টা পরে মনে করিয়ে দিন</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly লক করা আছে। আগে এটি আনলক করুন।</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>চ্যাটটি পঠিত হিসেবে চিহ্নিত করা যায়নি।</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>আর্কাইভের পাসওয়ার্ড:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>কল</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ক্যামেরা, মাইক্রোফোন ও স্ক্রিন পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>লিংক থেকে ট্র্যাকার সরান</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source বা fbclid-এর মতো যেসব অংশ শুধু আপনাকে অনুসরণ করার কাজে লাগে, সেগুলো বাদ দিয়ে লিংক খোলে।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>প্রাপক: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ক্যামেরা, মাইক্রোফোন ও স্ক্রিন পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ক্যামেরা পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>মাইক্রোফোন পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>স্পিকার পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>স্ক্রিন শেয়ারিং পরীক্ষা করুন</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>থামান</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>এটি কাজ করছে।</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>কথা বলুন: বারটি নড়ার কথা।</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>আপনার একটি শব্দ শুনতে পাওয়ার কথা।</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>কিছু পাওয়া যায়নি। এটি সংযুক্ত আছে কি না দেখুন।</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>অ্যাক্সেস প্রত্যাখ্যান করা হয়েছে।</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>অন্য কোনো প্রোগ্রাম হয়তো এটি ব্যবহার করছে।</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>এটি চালু আছে, কিন্তু কিছু আসছে না। এটি মিউট করা বা ঢাকা আছে কি না দেখুন।</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>এটি কাজ করেনি: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp-এর এটি ব্যবহারের অনুমতি নেই। সেটিংস, অনুমতি থেকে তা পরিবর্তন করুন।</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>কিছুই রেকর্ড করা বা পাঠানো হয় না।</translation>
     </message>
 </context>
 </TS>

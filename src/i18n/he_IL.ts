@@ -1633,6 +1633,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>יש לבדוק אם ההודעה המתוזמנת הזו נשלחה</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>סימון כנקרא</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>להזכיר לי בעוד שעה</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly נעול. יש לבטל את הנעילה תחילה.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>לא ניתן היה לסמן את הצ&apos;אט כנקרא.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4520,6 +4536,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>סיסמת הארכיון:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>שיחות</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>בדיקת מצלמה, מיקרופון ומסך</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>הסרת רכיבי מעקב מקישורים</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>פתיחת קישורים ללא החלקים שנועדו רק לעקוב אחריכם, כגון utm_source או fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4811,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>אל: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>בדיקת מצלמה, מיקרופון ומסך</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>בדיקת מצלמה</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>בדיקת מיקרופון</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>בדיקת רמקולים</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>בדיקת שיתוף מסך</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>עצירה</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>זה עובד.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>יש לדבר: הפס אמור לזוז.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>אמור להישמע צליל.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>לא נמצא דבר. יש לבדוק שההתקן מחובר.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>הגישה נדחתה.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ייתכן שתוכנה אחרת משתמשת בו.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ההתקן פועל, אך לא מתקבל ממנו דבר. יש לבדוק שהוא אינו מושתק או מכוסה.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>זה לא עבד: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>ל-WhatsApp אין הרשאה להשתמש בו. אפשר לשנות זאת בהגדרות, הרשאות.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>דבר אינו מוקלט או נשלח.</translation>
     </message>
 </context>
 </TS>

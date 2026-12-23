@@ -1648,6 +1648,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>بررسی کنید که آیا این پیام زمان‌بندی‌شده ارسال شده است</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>علامت‌گذاری به‌عنوان خوانده‌شده</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>۱ ساعت دیگر یادآوری کن</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly قفل است. ابتدا قفل آن را باز کنید.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>علامت‌گذاری گفتگو به‌عنوان خوانده‌شده ممکن نشد.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>رمز عبور بایگانی:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>تماس‌ها</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>آزمایش دوربین، میکروفون و صفحه</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>حذف ردیاب‌ها از پیوندها</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>پیوندها را بدون بخش‌هایی که فقط برای ردیابی شما هستند، مانند utm_source یا fbclid، باز می‌کند.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>به: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>آزمایش دوربین، میکروفون و صفحه</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>آزمایش دوربین</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>آزمایش میکروفون</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>آزمایش بلندگوها</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>آزمایش اشتراک‌گذاری صفحه</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>توقف</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>کار می‌کند.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>صحبت کنید: نوار باید حرکت کند.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>باید صدایی بشنوید.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>چیزی پیدا نشد. بررسی کنید که دستگاه متصل باشد.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>دسترسی رد شد.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ممکن است برنامه دیگری در حال استفاده از آن باشد.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>روشن است، اما چیزی دریافت نمی‌شود. بررسی کنید که بی‌صدا یا پوشانده نشده باشد.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>کار نکرد: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp اجازه استفاده از آن را ندارد. این را در تنظیمات، مجوزها تغییر دهید.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>هیچ چیزی ضبط یا ارسال نمی‌شود.</translation>
     </message>
 </context>
 </TS>

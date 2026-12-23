@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Проверете дали това планирано съобщение е изпратено</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Маркирай като прочетено</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Напомни ми след 1 час</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly е заключен. Първо го отключете.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Чатът не можа да бъде маркиран като прочетен.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Парола на архива:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Обаждания</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Тест на камерата, микрофона и екрана</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Премахвай тракерите от връзките</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Отваря връзките без частите, които служат само за да ви проследяват, като utm_source или fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>До: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Тест на камерата, микрофона и екрана</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Тест на камерата</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Тест на микрофона</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Тест на високоговорителите</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Тест на споделянето на екрана</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Спри</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Работи.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Говорете: лентата трябва да се движи.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Трябва да чуете звук.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Нищо не е намерено. Проверете дали устройството е свързано.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Достъпът беше отказан.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Възможно е друга програма да го използва.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Включено е, но не се получава нищо. Проверете дали не е заглушено или закрито.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Не се получи: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp няма разрешение за използване. Променете това в „Настройки“, „Разрешения“.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Нищо не се записва и не се изпраща.</translation>
     </message>
 </context>
 </TS>

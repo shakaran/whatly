@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Kyk of hierdie geskeduleerde boodskap gestuur is</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merk as gelees</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Herinner my oor 1 uur</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly is gesluit. Ontsluit dit eers.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Die klets kon nie as gelees gemerk word nie.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Wagwoord van die argief:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Oproepe</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Toets kamera, mikrofoon en skerm</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Verwyder spoorsnyers uit skakels</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Maak skakels oop sonder die dele wat net dien om u te volg, soos utm_source of fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Aan: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Toets kamera, mikrofoon en skerm</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Toets kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Toets mikrofoon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Toets luidsprekers</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Toets skermdeling</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Dit werk.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Praat: die balk behoort te beweeg.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>U behoort &apos;n klank te hoor.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Niks is gevind nie. Kontroleer dat dit gekoppel is.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Toegang is geweier.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>&apos;n Ander program gebruik dit dalk.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Dit is aan, maar niks kom deur nie. Kontroleer dat dit nie gedemp of bedek is nie.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Dit het nie gewerk nie: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp mag dit nie gebruik nie. Verander dit in Instellings, Toestemmings.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Niks word opgeneem of gestuur nie.</translation>
     </message>
 </context>
 </TS>

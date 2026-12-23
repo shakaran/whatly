@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Kontrolloni nëse ky mesazh i planifikuar u dërgua</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Shëno si të lexuar</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Më kujto pas 1 ore</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly është i kyçur. Shkyçeni më parë.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Biseda nuk mund të shënohej si e lexuar.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Fjalëkalimi i arkivit:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Thirrjet</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testo kamerën, mikrofonin dhe ekranin</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Hiq gjurmuesit nga lidhjet</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Hap lidhjet pa pjesët që shërbejnë vetëm për t&apos;ju gjurmuar, si utm_source ose fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Për: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testo kamerën, mikrofonin dhe ekranin</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testo kamerën</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testo mikrofonin</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testo altoparlantët</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testo ndarjen e ekranit</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Ndalo</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Funksionon.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Flisni: shiriti duhet të lëvizë.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Duhet të dëgjoni një tingull.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nuk u gjet asgjë. Kontrolloni që pajisja të jetë e lidhur.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Qasja u refuzua.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Mund të jetë duke e përdorur një program tjetër.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Pajisja është e ndezur, por nuk po vjen asgjë. Kontrolloni që të mos jetë pa zë ose e mbuluar.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nuk funksionoi: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp nuk lejohet ta përdorë. Ndryshojeni këtë te Cilësimet, Lejet.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Asgjë nuk regjistrohet dhe nuk dërgohet.</translation>
     </message>
 </context>
 </TS>

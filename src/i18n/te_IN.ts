@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>షెడ్యూల్ చేసిన ఈ సందేశం పంపబడిందో లేదో తనిఖీ చేయండి</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>చదివినట్లుగా గుర్తించు</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 గంటలో నాకు గుర్తు చేయి</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly లాక్ చేయబడింది. ముందుగా దాన్ని అన్‌లాక్ చేయండి.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>చాట్‌ను చదివినట్లుగా గుర్తించడం సాధ్యపడలేదు.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>ఆర్కైవ్ పాస్‌వర్డ్:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>కాల్‌లు</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>కెమెరా, మైక్రోఫోన్ మరియు స్క్రీన్‌ను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>లింక్‌ల నుండి ట్రాకర్‌లను తీసివేయి</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source లేదా fbclid వంటి, మిమ్మల్ని ట్రాక్ చేయడానికి మాత్రమే ఉపయోగపడే భాగాలు లేకుండా లింక్‌లను తెరుస్తుంది.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>గ్రహీత: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>కెమెరా, మైక్రోఫోన్ మరియు స్క్రీన్‌ను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>కెమెరాను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>మైక్రోఫోన్‌ను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>స్పీకర్‌లను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>స్క్రీన్ షేరింగ్‌ను పరీక్షించు</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ఆపు</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ఇది పని చేస్తోంది.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>మాట్లాడండి: బార్ కదలాలి.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>మీకు ఒక శబ్దం వినిపించాలి.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ఏదీ కనుగొనబడలేదు. పరికరం కనెక్ట్ అయి ఉందో లేదో తనిఖీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>యాక్సెస్ తిరస్కరించబడింది.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>మరొక ప్రోగ్రామ్ దీన్ని ఉపయోగిస్తూ ఉండవచ్చు.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ఇది ఆన్‌లో ఉంది, కానీ ఏమీ రావడం లేదు. ఇది మ్యూట్ చేయబడలేదని లేదా కప్పబడలేదని తనిఖీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ఇది పని చేయలేదు: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>దీన్ని ఉపయోగించడానికి WhatsApp కు అనుమతి లేదు. సెట్టింగ్‌లు, అనుమతులు లో దాన్ని మార్చండి.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ఏదీ రికార్డ్ చేయబడదు లేదా పంపబడదు.</translation>
     </message>
 </context>
 </TS>

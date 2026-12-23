@@ -1648,6 +1648,22 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>Check whether this scheduled message was sent</source>
         <translation>Hãy kiểm tra xem tin nhắn đã lên lịch này đã được gửi hay chưa</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Đánh dấu là đã đọc</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Nhắc tôi sau 1 giờ</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly đang bị khóa. Hãy mở khóa trước.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Không thể đánh dấu cuộc trò chuyện là đã đọc.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Mật khẩu của tệp nén:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Cuộc gọi</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kiểm tra camera, micro và màn hình</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Xóa trình theo dõi khỏi liên kết</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Mở liên kết mà không có những phần chỉ dùng để theo dõi bạn, chẳng hạn như utm_source hoặc fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Bạn có muốn tải lại trang không?</translation>
     <message>
         <source>To: %1</source>
         <translation>Đến: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kiểm tra camera, micro và màn hình</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Kiểm tra camera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Kiểm tra micro</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Kiểm tra loa</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Kiểm tra chia sẻ màn hình</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dừng</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Hoạt động tốt.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Hãy nói: thanh này sẽ di chuyển.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Bạn sẽ nghe thấy một âm thanh.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Không tìm thấy thiết bị nào. Hãy kiểm tra xem thiết bị đã được kết nối chưa.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Quyền truy cập đã bị từ chối.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Có thể một chương trình khác đang sử dụng thiết bị.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Thiết bị đang bật nhưng không nhận được tín hiệu. Hãy kiểm tra xem thiết bị có bị tắt tiếng hoặc bị che không.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Không hoạt động: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp không được phép sử dụng tính năng này. Hãy thay đổi trong Cài đặt, Quyền.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Không có gì được ghi lại hoặc gửi đi.</translation>
     </message>
 </context>
 </TS>

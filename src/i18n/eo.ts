@@ -1653,6 +1653,22 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>Check whether this scheduled message was sent</source>
         <translation>Kontrolu, ĉu ĉi tiu planita mesaĝo estis sendita</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marki kiel legitan</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Memorigi min post 1 horo</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly estas ŝlosita. Unue malŝlosu ĝin.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Ne eblis marki la babilejon kiel legitan.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4547,6 +4563,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Pasvorto de la arkivo:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Vokoj</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testi kameraon, mikrofonon kaj ekranon</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Forigi spurilojn el ligiloj</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Malfermas ligilojn sen la partoj, kiuj servas nur por spuri vin, ekzemple utm_source aŭ fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4809,6 +4841,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Al: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testi kameraon, mikrofonon kaj ekranon</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testi kameraon</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testi mikrofonon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testi laŭtparolilojn</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testi ekrankundividon</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Haltigi</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ĝi funkcias.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Parolu: la strio devus moviĝi.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Vi devus aŭdi sonon.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nenio troviĝis. Kontrolu, ĉu ĝi estas konektita.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>La aliro estis rifuzita.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Eble alia programo uzas ĝin.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ĝi estas ŝaltita, sed nenio alvenas. Kontrolu, ke ĝi ne estas silentigita aŭ kovrita.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ĝi ne funkciis: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp ne rajtas uzi ĝin. Ŝanĝu tion en Agordoj, Permesoj.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nenio estas registrata aŭ sendata.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Энэ товлосон зурвас илгээгдсэн эсэхийг шалгана уу</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Уншсан гэж тэмдэглэх</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 цагийн дараа сануулах</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly түгжигдсэн байна. Эхлээд түгжээг тайлна уу.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Чатыг уншсан гэж тэмдэглэж чадсангүй.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Архивын нууц үг:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Дуудлага</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Камер, микрофон, дэлгэцийг шалгах</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Холбоосоос мөрдөгчийг арилгах</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Холбоосыг utm_source, fbclid зэрэг зөвхөн таныг мөрдөхөд зориулсан хэсэггүйгээр нээнэ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Хүлээн авагч: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Камер, микрофон, дэлгэцийг шалгах</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Камер шалгах</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Микрофон шалгах</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Чанга яригч шалгах</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Дэлгэц хуваалцахыг шалгах</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Зогсоох</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ажиллаж байна.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Ярина уу: зурвас хөдлөх ёстой.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Танд дуу сонсогдох ёстой.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Юу ч олдсонгүй. Төхөөрөмж холбогдсон эсэхийг шалгана уу.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Хандалтаас татгалзсан.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Өөр програм үүнийг ашиглаж байж магадгүй.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Асаалттай байгаа ч юу ч ирэхгүй байна. Дууг нь хаасан эсвэл халхалсан эсэхийг шалгана уу.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ажилласангүй: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp үүнийг ашиглах зөвшөөрөлгүй байна. Үүнийг Тохиргоо, Зөвшөөрлүүд хэсэгт өөрчилнө үү.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Юу ч бичигдэхгүй, илгээгдэхгүй.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Kontrollera om det här schemalagda meddelandet skickades</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markera som läst</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Påminn mig om 1 timme</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly är låst. Lås upp det först.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Chatten kunde inte markeras som läst.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arkivets lösenord:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Samtal</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testa kamera, mikrofon och skärm</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Ta bort spårare från länkar</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Öppnar länkar utan de delar som bara används för att spåra dig, till exempel utm_source eller fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Till: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testa kamera, mikrofon och skärm</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testa kameran</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testa mikrofonen</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testa högtalarna</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testa skärmdelning</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stoppa</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Det fungerar.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Tala: stapeln ska röra sig.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Du ska höra ett ljud.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ingenting hittades. Kontrollera att enheten är ansluten.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Åtkomst nekades.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Ett annat program kanske använder enheten.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Enheten är på, men ingenting kommer fram. Kontrollera att den inte är avstängd eller övertäckt.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Det fungerade inte: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp har inte tillåtelse att använda detta. Ändra det i Inställningar, Behörigheter.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ingenting spelas in eller skickas.</translation>
     </message>
 </context>
 </TS>

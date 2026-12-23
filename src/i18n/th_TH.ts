@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>โปรดตรวจสอบว่าข้อความที่ตั้งเวลานี้ถูกส่งแล้วหรือไม่</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ทำเครื่องหมายว่าอ่านแล้ว</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>เตือนฉันในอีก 1 ชั่วโมง</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ถูกล็อกอยู่ โปรดปลดล็อกก่อน</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ไม่สามารถทำเครื่องหมายแชทว่าอ่านแล้วได้</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>รหัสผ่านของไฟล์บีบอัด:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>การโทร</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ทดสอบกล้อง ไมโครโฟน และหน้าจอ</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>ลบตัวติดตามออกจากลิงก์</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>เปิดลิงก์โดยไม่มีส่วนที่ใช้เพื่อติดตามคุณเท่านั้น เช่น utm_source หรือ fbclid</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ถึง: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ทดสอบกล้อง ไมโครโฟน และหน้าจอ</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ทดสอบกล้อง</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>ทดสอบไมโครโฟน</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ทดสอบลำโพง</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>ทดสอบการแชร์หน้าจอ</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>หยุด</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ใช้งานได้</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>ลองพูด: แถบควรขยับ</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>คุณควรได้ยินเสียง</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ไม่พบอุปกรณ์ โปรดตรวจสอบว่าเชื่อมต่ออยู่</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>การเข้าถึงถูกปฏิเสธ</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>โปรแกรมอื่นอาจกำลังใช้งานอยู่</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>เปิดอยู่ แต่ไม่มีสัญญาณเข้ามา โปรดตรวจสอบว่าไม่ได้ปิดเสียงหรือถูกบังอยู่</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ใช้งานไม่ได้: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp ไม่ได้รับอนุญาตให้ใช้งานสิ่งนี้ เปลี่ยนได้ที่ การตั้งค่า, สิทธิ์</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ไม่มีการบันทึกหรือส่งข้อมูลใดๆ</translation>
     </message>
 </context>
 </TS>

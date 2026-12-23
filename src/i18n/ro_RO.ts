@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Verificați dacă acest mesaj programat a fost trimis</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marchează ca citit</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Amintește-mi peste 1 oră</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly este blocat. Deblocați-l mai întâi.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Conversația nu a putut fi marcată ca citită.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Parola arhivei:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Apeluri</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testează camera, microfonul și ecranul</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Elimină elementele de urmărire din linkuri</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Deschide linkurile fără părțile care servesc doar la urmărirea dumneavoastră, precum utm_source sau fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Către: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testează camera, microfonul și ecranul</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testează camera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testează microfonul</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testează difuzoarele</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testează partajarea ecranului</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Oprește</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Funcționează.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Vorbiți: bara ar trebui să se miște.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ar trebui să auziți un sunet.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nu s-a găsit nimic. Verificați dacă dispozitivul este conectat.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Accesul a fost refuzat.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Este posibil să fie folosit de alt program.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Dispozitivul este pornit, dar nu se primește nimic. Verificați să nu fie dezactivat sau acoperit.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nu a funcționat: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp nu are permisiunea de a folosi acest lucru. Modificați în Setări, Permisiuni.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nu se înregistrează și nu se trimite nimic.</translation>
     </message>
 </context>
 </TS>

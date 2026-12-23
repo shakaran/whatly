@@ -1648,6 +1648,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Check whether this scheduled message was sent</source>
         <translation>この予約メッセージが送信されたか確認してください</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>既読にする</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 時間後に通知</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly はロックされています。先にロックを解除してください。</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>チャットを既読にできませんでした。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>アーカイブのパスワード:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>通話</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>カメラ、マイク、画面をテスト</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>リンクからトラッカーを削除</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source や fbclid など、追跡のためだけに使われる部分を取り除いてリンクを開きます。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>宛先: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>カメラ、マイク、画面をテスト</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>カメラをテスト</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>マイクをテスト</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>スピーカーをテスト</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>画面共有をテスト</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>正常に動作しています。</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>話してみてください。バーが動けば正常です。</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>音が聞こえるはずです。</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>何も見つかりませんでした。接続されているか確認してください。</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>アクセスが拒否されました。</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>別のプログラムが使用している可能性があります。</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>オンになっていますが、何も届いていません。ミュートされていたり、覆われていたりしないか確認してください。</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>動作しませんでした: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp には使用が許可されていません。設定の「権限」で変更してください。</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>録画、録音、送信は一切行われません。</translation>
     </message>
 </context>
 </TS>

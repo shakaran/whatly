@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>ກວດສອບວ່າຂໍ້ຄວາມທີ່ຕັ້ງເວລາໄວ້ນີ້ຖືກສົ່ງແລ້ວຫຼືບໍ່</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ໝາຍວ່າອ່ານແລ້ວ</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>ເຕືອນຂ້ອຍໃນອີກ 1 ຊົ່ວໂມງ</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ຖືກລັອກຢູ່. ປົດລັອກກ່ອນ.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ບໍ່ສາມາດໝາຍແຊັດວ່າອ່ານແລ້ວໄດ້.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>ລະຫັດຜ່ານຂອງໄຟລ໌ບີບອັດ:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ການໂທ</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ທົດສອບກ້ອງ, ໄມໂຄຣໂຟນ ແລະ ໜ້າຈໍ</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>ລຶບຕົວຕິດຕາມອອກຈາກລິ້ງ</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>ເປີດລິ້ງໂດຍບໍ່ມີສ່ວນທີ່ໃຊ້ເພື່ອຕິດຕາມທ່ານເທົ່ານັ້ນ ເຊັ່ນ utm_source ຫຼື fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ເຖິງ: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ທົດສອບກ້ອງ, ໄມໂຄຣໂຟນ ແລະ ໜ້າຈໍ</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ທົດສອບກ້ອງ</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>ທົດສອບໄມໂຄຣໂຟນ</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ທົດສອບລຳໂພງ</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>ທົດສອບການແບ່ງປັນໜ້າຈໍ</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ຢຸດ</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ໃຊ້ງານໄດ້.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>ລອງເວົ້າ: ແຖບຄວນຈະເຄື່ອນໄຫວ.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>ທ່ານຄວນຈະໄດ້ຍິນສຽງ.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ບໍ່ພົບອຸປະກອນໃດ. ກວດເບິ່ງວ່າໄດ້ເຊື່ອມຕໍ່ແລ້ວ.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>ການເຂົ້າເຖິງຖືກປະຕິເສດ.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ໂປຣແກຣມອື່ນອາດກຳລັງໃຊ້ມັນຢູ່.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ເປີດຢູ່ ແຕ່ບໍ່ມີສັນຍານເຂົ້າມາ. ກວດເບິ່ງວ່າບໍ່ໄດ້ຖືກປິດສຽງ ຫຼື ຖືກບັງໄວ້.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ໃຊ້ງານບໍ່ໄດ້: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp ບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ມັນ. ປ່ຽນໄດ້ທີ່ ການຕັ້ງຄ່າ, ສິດການເຂົ້າເຖິງ.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ບໍ່ມີການບັນທຶກ ຫຼື ສົ່ງຫຍັງ.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Lelee ma ezigara ozi a ahaziri</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Kaa akara dị ka nke agụrụ</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Chetara m n&apos;ime otu awa</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly kpọchiri. Buru ụzọ kpọghee ya.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Enweghị ike ịka nkata ahụ akara dị ka nke agụrụ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Okwuntụghe nke ebe nchekwa ahụ:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Oku</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Nwalee igwefoto, maịkrọfọn na ihuenyo</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Wepụ ihe nsochi na njikọ</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Na-emeghe njikọ na-enweghị akụkụ ndị na-arụ naanị ọrụ iso gị, dị ka utm_source ma ọ bụ fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Nye: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Nwalee igwefoto, maịkrọfọn na ihuenyo</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Nwalee igwefoto</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Nwalee maịkrọfọn</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Nwalee igwe okwu</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Nwalee ịkekọrịta ihuenyo</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Kwụsị</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ọ na-arụ ọrụ.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Kwuo okwu: ogwe ahụ kwesịrị ịmegharị.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ị kwesịrị ịnụ ụda.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ahụghị ihe ọ bụla. Lelee ma ejikọrọ ya.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Ajụrụ ohere.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Mmemme ọzọ nwere ike na-eji ya.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ọ gbanyere, mana ọ nweghị ihe na-abata. Lelee na emechibeghị ụda ya ma ọ bụ kpuchie ya.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ọ rụghị ọrụ: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Enyeghị WhatsApp ikike iji ya. Gbanwee nke ahụ na Ntọala, Ikikere.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ọ nweghị ihe a na-edekọ ma ọ bụ na-eziga.</translation>
     </message>
 </context>
 </TS>

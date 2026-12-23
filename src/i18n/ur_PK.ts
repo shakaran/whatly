@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>چیک کریں کہ آیا یہ شیڈول شدہ پیغام بھیجا گیا تھا</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>پڑھا ہوا نشان زد کریں</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>مجھے 1 گھنٹے بعد یاد دلائیں</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly لاک ہے۔ پہلے اسے ان لاک کریں۔</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>چیٹ کو پڑھا ہوا نشان زد نہیں کیا جا سکا۔</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>آرکائیو کا پاس ورڈ:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>کالز</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>کیمرا، مائیکروفون اور اسکرین کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>لنکس سے ٹریکرز ہٹائیں</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>لنکس کو ان حصوں کے بغیر کھولتا ہے جو صرف آپ کو ٹریک کرنے کے کام آتے ہیں، جیسے utm_source یا fbclid۔</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>بنام: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>کیمرا، مائیکروفون اور اسکرین کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>کیمرے کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>مائیکروفون کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>اسپیکرز کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>اسکرین شیئرنگ کی جانچ کریں</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>روکیں</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>یہ کام کر رہا ہے۔</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>بولیں: پٹی کو حرکت کرنی چاہیے۔</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>آپ کو ایک آواز سنائی دینی چاہیے۔</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>کچھ نہیں ملا۔ جانچ لیں کہ آلہ منسلک ہے۔</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>رسائی سے انکار کر دیا گیا۔</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ہو سکتا ہے کوئی دوسرا پروگرام اسے استعمال کر رہا ہو۔</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>یہ آن ہے، لیکن کچھ موصول نہیں ہو رہا۔ جانچ لیں کہ یہ خاموش یا ڈھکا ہوا نہیں ہے۔</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>اس نے کام نہیں کیا: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp کو اسے استعمال کرنے کی اجازت نہیں ہے۔ اسے ترتیبات، اجازتیں میں تبدیل کریں۔</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>کچھ بھی ریکارڈ یا ارسال نہیں کیا جاتا۔</translation>
     </message>
 </context>
 </TS>

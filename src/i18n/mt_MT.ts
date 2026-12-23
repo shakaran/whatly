@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Iċċekkja jekk dan il-messaġġ skedat intbagħatx</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Immarka bħala moqri</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Fakkarni fi żmien siegħa</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly huwa msakkar. L-ewwel iżblokkah.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Iċ-chat ma setax jiġi mmarkat bħala moqri.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Password tal-arkivju:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Sejħiet</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Ittestja l-kamera, il-mikrofonu u l-iskrin</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Neħħi t-trackers mil-links</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Jiftaħ il-links mingħajr il-partijiet li jservu biss biex isegwuk, bħal utm_source jew fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Lil: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Ittestja l-kamera, il-mikrofonu u l-iskrin</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Ittestja l-kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Ittestja l-mikrofonu</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Ittestja l-ispikers</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Ittestja l-qsim tal-iskrin</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Waqqaf</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Jaħdem.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Tkellem: il-barra għandha tiċċaqlaq.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Għandek tisma&apos; ħoss.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ma nstab xejn. Iċċekkja li l-apparat huwa mqabbad.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>L-aċċess ġie rrifjutat.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Jista&apos; jkun li qed jużah programm ieħor.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Mixgħul, iżda mhu wasal xejn. Iċċekkja li mhux imsikket jew mgħotti.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ma ħadimx: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp m&apos;għandux permess jużah. Ibdel dan f&apos;Issettjar, Permessi.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Xejn ma jiġi rrekordjat jew mibgħut.</translation>
     </message>
 </context>
 </TS>

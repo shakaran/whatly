@@ -1648,6 +1648,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>Check whether this scheduled message was sent</source>
         <translation>تحقق مما إذا كانت هذه الرسالة المجدولة قد أُرسلت</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>تحديد كمقروء</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>ذكّرني بعد ساعة واحدة</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly مقفل. ألغِ القفل أولًا.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>تعذّر تحديد المحادثة كمقروءة.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>كلمة مرور الأرشيف:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>المكالمات</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>اختبار الكاميرا والميكروفون والشاشة</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>إزالة أدوات التتبع من الروابط</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>يفتح الروابط من دون الأجزاء التي لا غرض لها سوى تتبعك، مثل utm_source أو fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>إلى: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>اختبار الكاميرا والميكروفون والشاشة</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>اختبار الكاميرا</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>اختبار الميكروفون</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>اختبار مكبرات الصوت</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>اختبار مشاركة الشاشة</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>إيقاف</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>يعمل بشكل صحيح.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>تحدّث: يجب أن يتحرك الشريط.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>يجب أن تسمع صوتًا.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>لم يُعثر على أي جهاز. تحقق من أنه متصل.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>تم رفض الوصول.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ربما يستخدمه برنامج آخر.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>إنه قيد التشغيل، لكن لا يصل منه شيء. تحقق من أنه غير مكتوم أو مغطى.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>لم ينجح الاختبار: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>لا يُسمح لـ WhatsApp باستخدامه. يمكنك تغيير ذلك في الإعدادات، الأذونات.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>لا يتم تسجيل أي شيء أو إرساله.</translation>
     </message>
 </context>
 </TS>

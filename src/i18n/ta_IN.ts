@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>இந்தத் திட்டமிட்ட செய்தி அனுப்பப்பட்டதா எனச் சரிபார்க்கவும்</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>படித்ததாகக் குறி</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 மணிநேரத்தில் நினைவூட்டு</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly பூட்டப்பட்டுள்ளது. முதலில் பூட்டைத் திறக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>அரட்டையைப் படித்ததாகக் குறிக்க முடியவில்லை.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>காப்பகத்தின் கடவுச்சொல்:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>அழைப்புகள்</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>கேமரா, ஒலிவாங்கி மற்றும் திரையைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>இணைப்புகளிலிருந்து கண்காணிப்பான்களை அகற்று</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source அல்லது fbclid போன்ற, உங்களைக் கண்காணிக்க மட்டுமே பயன்படும் பகுதிகள் இல்லாமல் இணைப்புகளைத் திறக்கும்.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>பெறுநர்: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>கேமரா, ஒலிவாங்கி மற்றும் திரையைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>கேமராவைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>ஒலிவாங்கியைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ஒலிபெருக்கிகளைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>திரைப் பகிர்வைச் சோதி</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>நிறுத்து</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>இது வேலை செய்கிறது.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>பேசுங்கள்: பட்டை அசைய வேண்டும்.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>உங்களுக்கு ஓர் ஒலி கேட்க வேண்டும்.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>எதுவும் கண்டறியப்படவில்லை. சாதனம் இணைக்கப்பட்டுள்ளதா எனச் சரிபார்க்கவும்.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>அணுகல் மறுக்கப்பட்டது.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>வேறொரு நிரல் இதைப் பயன்படுத்திக்கொண்டிருக்கலாம்.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>இது இயக்கத்தில் உள்ளது, ஆனால் எதுவும் வரவில்லை. ஒலி முடக்கப்படவில்லை அல்லது மூடப்படவில்லை என்பதைச் சரிபார்க்கவும்.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>இது வேலை செய்யவில்லை: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>இதைப் பயன்படுத்த WhatsApp-க்கு அனுமதி இல்லை. அமைப்புகள், அனுமதிகள் பகுதியில் அதை மாற்றவும்.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>எதுவும் பதிவு செய்யப்படுவதோ அனுப்பப்படுவதோ இல்லை.</translation>
     </message>
 </context>
 </TS>

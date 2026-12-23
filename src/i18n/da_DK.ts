@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Tjek, om denne planlagte besked blev sendt</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markér som læst</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Påmind mig om 1 time</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly er låst. Lås den op først.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Chatten kunne ikke markeres som læst.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Adgangskode til arkivet:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Opkald</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Test kamera, mikrofon og skærm</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Fjern sporing fra links</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Åbner links uden de dele, der kun tjener til at spore dig, f.eks. utm_source eller fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Til: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Test kamera, mikrofon og skærm</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Test kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Test mikrofon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Test højttalere</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Test skærmdeling</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Det virker.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Tal: bjælken bør bevæge sig.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Du bør kunne høre en lyd.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Der blev ikke fundet noget. Kontrollér, at enheden er tilsluttet.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Adgang blev nægtet.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Et andet program bruger den muligvis.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Den er tændt, men der kommer intet igennem. Kontrollér, at den ikke er slået fra eller dækket til.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Det virkede ikke: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp har ikke tilladelse til at bruge den. Det kan ændres i Indstillinger, Tilladelser.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Intet bliver optaget eller sendt.</translation>
     </message>
 </context>
 </TS>

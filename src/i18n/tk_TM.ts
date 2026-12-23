@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Bu meýilleşdirilen hatyň iberilendigini ýa-da iberilmändigini barlaň</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Okalan diýip belle</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 sagatdan ýatlat</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly gulply. Ilki gulpy açyň.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Söhbeti okalan diýip belläp bolmady.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arhiwiň paroly:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Jaňlar</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamerany, mikrofony we ekrany barla</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Baglanyşyklardan yzarlaýjylary aýyr</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Baglanyşyklary diňe sizi yzarlamak üçin ulanylýan bölekleri bolmazdan açýar, meselem utm_source ýa-da fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Kime: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamerany, mikrofony we ekrany barla</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Kamerany barla</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Mikrofony barla</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Ses güýçlendirijileri barla</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Ekran paýlaşmagy barla</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Duruz</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Işleýär.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Gürläň: zolak hereket etmeli.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Siz ses eşitmeli.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Hiç zat tapylmady. Enjamyň birikdirilendigini barlaň.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Girmäge rugsat berilmedi.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Ony başga bir programma ulanýan bolmagy mümkin.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ol açyk, ýöne hiç zat gelmeýär. Sesiniň öçürilmändigini ýa-da üstüniň ýapylmandygyny barlaň.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Işlemedi: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp-a ony ulanmaga rugsat berilmedi. Muny Sazlamalar, Ygtyýarlamalar bölüminde üýtgediň.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Hiç zat ýazga alynmaýar we iberilmeýär.</translation>
     </message>
 </context>
 </TS>

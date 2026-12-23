@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Provjerite je li ova zakazana poruka poslana</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Označi kao pročitano</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Podsjeti me za 1 sat</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly je zaključan. Prvo ga otključajte.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Razgovor nije moguće označiti kao pročitan.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Lozinka arhive:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Pozivi</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testiraj kameru, mikrofon i ekran</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Ukloni pratioce iz linkova</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Otvara linkove bez dijelova koji služe samo da vas prate, kao što su utm_source ili fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Za: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testiraj kameru, mikrofon i ekran</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Testiraj kameru</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Testiraj mikrofon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Testiraj zvučnike</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Testiraj dijeljenje ekrana</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Zaustavi</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Radi.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Govorite: traka bi se trebala pomjerati.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Trebali biste čuti zvuk.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ništa nije pronađeno. Provjerite je li uređaj povezan.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Pristup je odbijen.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Možda ga koristi drugi program.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Uključeno je, ali ništa ne stiže. Provjerite da nije utišano ili prekriveno.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nije uspjelo: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp nema dozvolu za korištenje. Promijenite to u Postavke, Dozvole.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ništa se ne snima niti šalje.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>ഷെഡ്യൂൾ ചെയ്ത ഈ സന്ദേശം അയച്ചോ എന്ന് പരിശോധിക്കുക</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>വായിച്ചതായി അടയാളപ്പെടുത്തുക</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 മണിക്കൂറിനുള്ളിൽ ഓർമ്മിപ്പിക്കുക</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ലോക്ക് ചെയ്തിരിക്കുകയാണ്. ആദ്യം അൺലോക്ക് ചെയ്യുക.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ചാറ്റ് വായിച്ചതായി അടയാളപ്പെടുത്താനായില്ല.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>ആർക്കൈവിന്റെ പാസ്‌വേഡ്:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>കോളുകൾ</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ക്യാമറ, മൈക്രോഫോൺ, സ്ക്രീൻ എന്നിവ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>ലിങ്കുകളിൽ നിന്ന് ട്രാക്കറുകൾ നീക്കം ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source അല്ലെങ്കിൽ fbclid പോലുള്ള, നിങ്ങളെ പിന്തുടരാൻ മാത്രമുള്ള ഭാഗങ്ങൾ ഒഴിവാക്കി ലിങ്കുകൾ തുറക്കുന്നു.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>സ്വീകർത്താവ്: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ക്യാമറ, മൈക്രോഫോൺ, സ്ക്രീൻ എന്നിവ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ക്യാമറ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>മൈക്രോഫോൺ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>സ്പീക്കറുകൾ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>സ്ക്രീൻ പങ്കിടൽ പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>നിർത്തുക</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ഇത് പ്രവർത്തിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>സംസാരിക്കുക: ബാർ ചലിക്കണം.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>നിങ്ങൾക്ക് ഒരു ശബ്ദം കേൾക്കാനാകണം.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ഒന്നും കണ്ടെത്തിയില്ല. ഉപകരണം കണക്റ്റ് ചെയ്തിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>പ്രവേശനം നിരസിച്ചു.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>മറ്റൊരു പ്രോഗ്രാം ഇത് ഉപയോഗിക്കുന്നുണ്ടാകാം.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ഇത് ഓണാണ്, പക്ഷേ ഒന്നും ലഭിക്കുന്നില്ല. ഇത് മ്യൂട്ട് ചെയ്യുകയോ മറയ്ക്കുകയോ ചെയ്തിട്ടില്ലെന്ന് ഉറപ്പാക്കുക.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ഇത് പ്രവർത്തിച്ചില്ല: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>ഇത് ഉപയോഗിക്കാൻ WhatsApp-ന് അനുമതിയില്ല. ക്രമീകരണങ്ങൾ, അനുമതികൾ എന്നതിൽ ഇത് മാറ്റുക.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ഒന്നും റെക്കോർഡ് ചെയ്യുകയോ അയയ്ക്കുകയോ ചെയ്യുന്നില്ല.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>ਜਾਂਚੋ ਕਿ ਇਹ ਨਿਰਧਾਰਤ ਸੁਨੇਹਾ ਭੇਜਿਆ ਗਿਆ ਸੀ ਜਾਂ ਨਹੀਂ</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ਪੜ੍ਹੇ ਵਜੋਂ ਚਿੰਨ੍ਹਿਤ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>ਮੈਨੂੰ 1 ਘੰਟੇ ਵਿੱਚ ਯਾਦ ਕਰਵਾਓ</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ਲਾਕ ਹੈ। ਪਹਿਲਾਂ ਇਸਨੂੰ ਅਨਲਾਕ ਕਰੋ।</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ਚੈਟ ਨੂੰ ਪੜ੍ਹੇ ਵਜੋਂ ਚਿੰਨ੍ਹਿਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>ਆਰਕਾਈਵ ਦਾ ਪਾਸਵਰਡ:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ਕਾਲਾਂ</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ਕੈਮਰਾ, ਮਾਈਕ੍ਰੋਫੋਨ ਅਤੇ ਸਕ੍ਰੀਨ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>ਲਿੰਕਾਂ ਵਿੱਚੋਂ ਟਰੈਕਰ ਹਟਾਓ</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>ਲਿੰਕਾਂ ਨੂੰ ਉਹਨਾਂ ਹਿੱਸਿਆਂ ਤੋਂ ਬਿਨਾਂ ਖੋਲ੍ਹਦਾ ਹੈ ਜੋ ਸਿਰਫ਼ ਤੁਹਾਡਾ ਪਿੱਛਾ ਕਰਨ ਲਈ ਹੁੰਦੇ ਹਨ, ਜਿਵੇਂ ਕਿ utm_source ਜਾਂ fbclid।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ਪ੍ਰਾਪਤਕਰਤਾ: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ਕੈਮਰਾ, ਮਾਈਕ੍ਰੋਫੋਨ ਅਤੇ ਸਕ੍ਰੀਨ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ਕੈਮਰੇ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>ਮਾਈਕ੍ਰੋਫੋਨ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ਸਪੀਕਰਾਂ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>ਸਕ੍ਰੀਨ ਸਾਂਝਾਕਰਨ ਦੀ ਜਾਂਚ ਕਰੋ</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ਰੋਕੋ</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ਇਹ ਕੰਮ ਕਰਦਾ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>ਬੋਲੋ: ਪੱਟੀ ਹਿੱਲਣੀ ਚਾਹੀਦੀ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>ਤੁਹਾਨੂੰ ਇੱਕ ਆਵਾਜ਼ ਸੁਣਾਈ ਦੇਣੀ ਚਾਹੀਦੀ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ। ਜਾਂਚ ਕਰੋ ਕਿ ਡਿਵਾਈਸ ਕਨੈਕਟ ਹੈ।</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>ਪਹੁੰਚ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ ਗਿਆ।</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਕੋਈ ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਇਸਨੂੰ ਵਰਤ ਰਿਹਾ ਹੋਵੇ।</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>ਇਹ ਚਾਲੂ ਹੈ, ਪਰ ਕੁਝ ਨਹੀਂ ਆ ਰਿਹਾ। ਜਾਂਚ ਕਰੋ ਕਿ ਇਹ ਮਿਊਟ ਜਾਂ ਢੱਕਿਆ ਹੋਇਆ ਨਾ ਹੋਵੇ।</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>ਇਸਨੇ ਕੰਮ ਨਹੀਂ ਕੀਤਾ: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp ਨੂੰ ਇਸਨੂੰ ਵਰਤਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ। ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ, ਇਜਾਜ਼ਤਾਂ ਵਿੱਚ ਬਦਲੋ।</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ਕੁਝ ਵੀ ਰਿਕਾਰਡ ਜਾਂ ਭੇਜਿਆ ਨਹੀਂ ਜਾਂਦਾ।</translation>
     </message>
 </context>
 </TS>

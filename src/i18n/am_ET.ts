@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>ይህ የታቀደ መልእክት መላኩን ያረጋግጡ</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>እንደተነበበ ምልክት አድርግ</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>ከ1 ሰዓት በኋላ አስታውሰኝ</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ተቆልፏል። መጀመሪያ ይክፈቱት።</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>ውይይቱን እንደተነበበ ምልክት ማድረግ አልተቻለም።</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>የማህደሩ የይለፍ ቃል፦</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ጥሪዎች</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ካሜራ፣ ማይክሮፎን እና ማያ ገጽ ሞክር</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>መከታተያዎችን ከአገናኞች አስወግድ</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>እንደ utm_source ወይም fbclid ያሉ እርስዎን ለመከታተል ብቻ የሚያገለግሉ ክፍሎችን በማስወገድ አገናኞችን ይከፍታል።</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ለ፦ %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>ካሜራ፣ ማይክሮፎን እና ማያ ገጽ ሞክር</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>ካሜራ ሞክር</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>ማይክሮፎን ሞክር</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ድምጽ ማጉያዎችን ሞክር</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>ማያ ገጽ ማጋራትን ሞክር</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>አቁም</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>ይሰራል።</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>ይናገሩ፦ አሞሌው መንቀሳቀስ አለበት።</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>ድምጽ መስማት አለብዎት።</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>ምንም አልተገኘም። መገናኘቱን ያረጋግጡ።</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>መዳረሻ ተከልክሏል።</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>ሌላ ፕሮግራም እየተጠቀመበት ሊሆን ይችላል።</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>በርቷል፣ ግን ምንም እየደረሰ አይደለም። ድምጸ-ከል አለመደረጉን ወይም አለመሸፈኑን ያረጋግጡ።</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>አልሰራም፦ %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp ይህን እንዲጠቀም አልተፈቀደለትም። ይህንን በቅንብሮች፣ ፈቃዶች ውስጥ ይቀይሩ።</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>ምንም ነገር አይቀረጽም ወይም አይላክም።</translation>
     </message>
 </context>
 </TS>

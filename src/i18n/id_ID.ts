@@ -1648,6 +1648,22 @@ Anda dapat menarik akun mana pun ke jendelanya sendiri: klik kanan tabnya dan pi
         <source>Check whether this scheduled message was sent</source>
         <translation>Periksa apakah pesan terjadwal ini sudah terkirim</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Tandai sudah dibaca</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Ingatkan saya dalam 1 jam</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly terkunci. Buka kuncinya terlebih dahulu.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Obrolan tidak dapat ditandai sudah dibaca.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4539,6 +4555,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Kata sandi arsip:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Panggilan</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Uji kamera, mikrofon, dan layar</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Hapus pelacak dari tautan</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Membuka tautan tanpa bagian yang hanya berfungsi untuk melacak Anda, seperti utm_source atau fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4801,6 +4833,73 @@ Apakah Anda ingin memuat ulang halaman?</translation>
     <message>
         <source>To: %1</source>
         <translation>Kepada: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Uji kamera, mikrofon, dan layar</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Uji kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Uji mikrofon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Uji speaker</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Uji berbagi layar</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Hentikan</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Berfungsi.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Bicaralah: bilah seharusnya bergerak.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Anda seharusnya mendengar suara.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Tidak ada yang ditemukan. Periksa apakah perangkat sudah terhubung.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Akses ditolak.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Program lain mungkin sedang menggunakannya.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Perangkat aktif, tetapi tidak ada yang diterima. Pastikan perangkat tidak dibisukan atau tertutup.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Tidak berhasil: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp tidak diizinkan menggunakannya. Ubah di Pengaturan, Izin.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Tidak ada yang direkam atau dikirim.</translation>
     </message>
 </context>
 </TS>

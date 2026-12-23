@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Check whether this scheduled message was sent</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Mark as read</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Remind me in 1 hour</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly is locked. Unlock it first.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>The chat could not be marked as read.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Password of the archive:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Calls</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Test camera, microphone and screen</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Remove trackers from links</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>To: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Test camera, microphone and screen</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Test camera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Test microphone</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Test speakers</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Test screen sharing</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>It works.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Speak: the bar should move.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>You should hear a sound.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nothing was found. Check that it is connected.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Access was refused.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Another program may be using it.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>It is on, but nothing is arriving. Check that it is not muted or covered.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>It did not work: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nothing is recorded or sent.</translation>
     </message>
 </context>
 </TS>

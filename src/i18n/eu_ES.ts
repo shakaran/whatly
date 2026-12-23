@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Egiaztatu programatutako mezu hau bidali den</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markatu irakurrita gisa</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Gogorarazi ordubete barru</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly blokeatuta dago. Desblokeatu lehenik.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Ezin izan da txata irakurrita gisa markatu.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Artxiboaren pasahitza:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Deiak</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Probatu kamera, mikrofonoa eta pantaila</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Kendu jarraipen-elementuak esteketatik</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Estekak irekitzen ditu zuri jarraitzeko soilik balio duten zatirik gabe, hala nola utm_source edo fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Hartzailea: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Probatu kamera, mikrofonoa eta pantaila</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Probatu kamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Probatu mikrofonoa</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Probatu bozgorailuak</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Probatu pantaila partekatzea</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Gelditu</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Badabil.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Hitz egin: barra mugitu egin beharko litzateke.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Soinu bat entzun beharko zenuke.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ez da ezer aurkitu. Egiaztatu konektatuta dagoela.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Sarbidea ukatu da.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Baliteke beste programa bat hura erabiltzen aritzea.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Piztuta dago, baina ez da ezer iristen. Egiaztatu ez dagoela isilarazita edo estalita.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ez du funtzionatu: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp-ek ez du hori erabiltzeko baimenik. Aldatu hori Ezarpenak, Baimenak atalean.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ez da ezer grabatzen edo bidaltzen.</translation>
     </message>
 </context>
 </TS>

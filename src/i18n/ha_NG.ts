@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Duba ko an aika wannan saƙon da aka tsara</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Yi alama an karanta</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Tuna mini bayan awa 1</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly a kulle yake. Buɗe kullen tukuna.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Ba a iya yi wa hirar alama an karanta ba.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Kalmar sirri ta rumbun:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Kira</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Gwada kyamara, makirufo da allo</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Cire masu bibiya daga hanyoyin haɗi</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Yana buɗe hanyoyin haɗi ba tare da sassan da aikinsu kawai shi ne bibiyar ku ba, kamar utm_source ko fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Zuwa: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Gwada kyamara, makirufo da allo</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Gwada kyamara</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Gwada makirufo</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Gwada lasifika</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Gwada raba allo</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Tsayar</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Yana aiki.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Yi magana: ya kamata sandar ta motsa.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ya kamata ku ji sauti.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ba a sami komai ba. Duba ko an haɗa shi.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>An hana samun dama.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Wataƙila wani shirin yana amfani da shi.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>A kunne yake, amma babu abin da ke shigowa. Tabbatar ba a kashe sautinsa ko an rufe shi ba.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Bai yi aiki ba: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Ba a ba WhatsApp izinin amfani da shi ba. Canza wannan a Saituna, Izini.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ba a naɗar komai kuma ba a aika komai.</translation>
     </message>
 </context>
 </TS>

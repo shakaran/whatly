@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Проверете дали оваа закажана порака е испратена</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Означи како прочитано</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Потсети ме за 1 час</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly е заклучен. Прво отклучете го.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Разговорот не можеше да се означи како прочитан.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Лозинка на архивата:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Повици</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Тестирај камера, микрофон и екран</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Отстрани следачи од врските</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Ги отвора врските без деловите што служат само за да ве следат, како utm_source или fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>До: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Тестирај камера, микрофон и екран</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Тестирај камера</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Тестирај микрофон</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Тестирај звучници</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Тестирај споделување екран</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Запри</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Работи.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Зборувајте: лентата треба да се движи.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Треба да слушнете звук.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ништо не е пронајдено. Проверете дали уредот е поврзан.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Пристапот е одбиен.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Можеби го користи друга програма.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Уредот е вклучен, но не пристигнува ништо. Проверете дали е занемен или покриен.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Не успеа: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp нема дозвола да го користи ова. Променете го тоа во Поставки, Дозволи.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ништо не се снима ниту се испраќа.</translation>
     </message>
 </context>
 </TS>

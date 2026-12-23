@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Pārbaudiet, vai šis ieplānotais ziņojums tika nosūtīts</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Atzīmēt kā izlasītu</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Atgādināt pēc 1 stundas</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ir bloķēts. Vispirms atbloķējiet to.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Tērzēšanu neizdevās atzīmēt kā izlasītu.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arhīva parole:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Zvani</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Pārbaudīt kameru, mikrofonu un ekrānu</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Noņemt izsekotājus no saitēm</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Atver saites bez daļām, kas kalpo tikai jūsu izsekošanai, piemēram, utm_source vai fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Kam: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Pārbaudīt kameru, mikrofonu un ekrānu</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Pārbaudīt kameru</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Pārbaudīt mikrofonu</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Pārbaudīt skaļruņus</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Pārbaudīt ekrāna kopīgošanu</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Apturēt</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Darbojas.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Runājiet: joslai vajadzētu kustēties.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Jums vajadzētu dzirdēt skaņu.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nekas netika atrasts. Pārbaudiet, vai ierīce ir pievienota.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Piekļuve tika liegta.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Iespējams, to izmanto cita programma.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Ierīce ir ieslēgta, bet signāls nepienāk. Pārbaudiet, vai tā nav izslēgta vai aizsegta.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Neizdevās: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp nav atļauts to izmantot. To var mainīt sadaļā Iestatījumi, Atļaujas.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nekas netiek ierakstīts vai nosūtīts.</translation>
     </message>
 </context>
 </TS>

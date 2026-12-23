@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Ellenőrizze, hogy ez az ütemezett üzenet el lett-e küldve</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Megjelölés olvasottként</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Emlékeztessen 1 óra múlva</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>A Whatly zárolva van. Először oldja fel a zárolást.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>A csevegést nem sikerült olvasottként megjelölni.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Az archívum jelszava:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Hívások</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamera, mikrofon és képernyő tesztelése</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Nyomkövetők eltávolítása a hivatkozásokból</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>A hivatkozásokat azon részek nélkül nyitja meg, amelyek csak az Ön követésére szolgálnak, például utm_source vagy fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Címzett: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamera, mikrofon és képernyő tesztelése</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Kamera tesztelése</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Mikrofon tesztelése</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Hangszórók tesztelése</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Képernyőmegosztás tesztelése</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Leállítás</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Működik.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Beszéljen: a sávnak mozognia kell.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Egy hangot kell hallania.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nem található eszköz. Ellenőrizze, hogy csatlakoztatva van-e.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>A hozzáférés megtagadva.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Lehet, hogy egy másik program használja.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Be van kapcsolva, de nem érkezik jel. Ellenőrizze, hogy nincs-e elnémítva vagy letakarva.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nem sikerült: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>A WhatsApp nem használhatja. Ezt itt módosíthatja: Beállítások, Engedélyek.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Semmit sem rögzítünk vagy küldünk el.</translation>
     </message>
 </context>
 </TS>

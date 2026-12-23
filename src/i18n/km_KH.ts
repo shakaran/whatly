@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>សូមពិនិត្យមើលថាតើសារដែលបានកំណត់ពេលនេះត្រូវបានផ្ញើឬនៅ</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>សម្គាល់ថាបានអាន</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>រំលឹកខ្ញុំក្នុងរយៈពេល 1 ម៉ោងទៀត</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly ត្រូវបានចាក់សោ។ សូមដោះសោវាជាមុនសិន។</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>មិនអាចសម្គាល់ការជជែកថាបានអានទេ។</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>ពាក្យសម្ងាត់របស់បណ្ណសារ៖</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ការហៅ</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>សាកល្បងកាមេរ៉ា មីក្រូហ្វូន និងអេក្រង់</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>លុបធាតុតាមដានចេញពីតំណ</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>បើកតំណដោយគ្មានផ្នែកដែលប្រើសម្រាប់តែតាមដានអ្នក ដូចជា utm_source ឬ fbclid។</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ជូនចំពោះ៖ %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>សាកល្បងកាមេរ៉ា មីក្រូហ្វូន និងអេក្រង់</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>សាកល្បងកាមេរ៉ា</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>សាកល្បងមីក្រូហ្វូន</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>សាកល្បងឧបករណ៍បំពងសំឡេង</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>សាកល្បងការចែករំលែកអេក្រង់</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>បញ្ឈប់</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>វាដំណើរការ។</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>សូមនិយាយ៖ របារគួរតែមានចលនា។</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>អ្នកគួរតែឮសំឡេង។</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>រកមិនឃើញអ្វីទេ។ សូមពិនិត្យមើលថាវាត្រូវបានភ្ជាប់។</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>ការចូលប្រើត្រូវបានបដិសេធ។</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>កម្មវិធីផ្សេងទៀតអាចកំពុងប្រើវា។</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>វាបើកហើយ ប៉ុន្តែមិនមានអ្វីចូលមកទេ។ សូមពិនិត្យមើលថាវាមិនត្រូវបានបិទសំឡេង ឬបិទបាំង។</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>វាមិនដំណើរការទេ៖ %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp មិនត្រូវបានអនុញ្ញាតឱ្យប្រើវាទេ។ សូមផ្លាស់ប្ដូរនៅក្នុង ការកំណត់, សិទ្ធិអនុញ្ញាត។</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>គ្មានអ្វីត្រូវបានថត ឬផ្ញើទេ។</translation>
     </message>
 </context>
 </TS>

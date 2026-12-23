@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Seiceáil ar seoladh an teachtaireacht sceidealaithe seo</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marcáil mar léite</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Cuir i gcuimhne dom i gceann 1 uair an chloig</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Tá Whatly faoi ghlas. Díghlasáil é ar dtús.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Níorbh fhéidir an comhrá a mharcáil mar léite.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Pasfhocal na cartlainne:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Glaonna</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Tástáil an ceamara, an micreafón agus an scáileán</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Bain lorgairí as naisc</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Osclaíonn sé naisc gan na codanna nach bhfuil de chuspóir acu ach tú a rianú, amhail utm_source nó fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Chuig: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Tástáil an ceamara, an micreafón agus an scáileán</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Tástáil an ceamara</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Tástáil an micreafón</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Tástáil na callairí</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Tástáil comhroinnt an scáileáin</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Tá sé ag obair.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Labhair: ba cheart don bharra bogadh.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Ba cheart duit fuaim a chloisteáil.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Níor aimsíodh aon rud. Seiceáil go bhfuil sé ceangailte.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Diúltaíodh rochtain.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>B&apos;fhéidir go bhfuil clár eile á úsáid.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Tá sé ar siúl, ach níl aon rud ag teacht isteach. Seiceáil nach bhfuil sé balbhaithe ná clúdaithe.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Níor oibrigh sé: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Níl cead ag WhatsApp é a úsáid. Athraigh é sin i Socruithe, Ceadanna.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ní dhéantar aon rud a thaifeadadh ná a sheoladh.</translation>
     </message>
 </context>
 </TS>

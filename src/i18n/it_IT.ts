@@ -1654,6 +1654,22 @@ WebEngine non è inizializzato.</translation>
         <source>Check whether this scheduled message was sent</source>
         <translation>Controlla se questo messaggio programmato è stato inviato</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Segna come letto</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Ricordamelo tra 1 ora</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly è bloccato. Sbloccalo prima.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Non è stato possibile segnare la chat come letta.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4546,6 +4562,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Password dell&apos;archivio:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Chiamate</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prova fotocamera, microfono e schermo</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Rimuovi i tracciatori dai collegamenti</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Apre i collegamenti senza le parti che servono solo a tracciarti, come utm_source o fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4808,6 +4840,73 @@ Vuoi ricaricare la pagina?</translation>
     <message>
         <source>To: %1</source>
         <translation>A: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Prova fotocamera, microfono e schermo</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Prova fotocamera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Prova microfono</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Prova altoparlanti</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Prova condivisione schermo</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Interrompi</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Funziona.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Parla: la barra dovrebbe muoversi.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Dovresti sentire un suono.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Non è stato trovato nulla. Controlla che il dispositivo sia collegato.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>L&apos;accesso è stato negato.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Potrebbe essere in uso da un altro programma.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>È attivo, ma non arriva nulla. Controlla che non sia disattivato o coperto.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Non ha funzionato: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp non è autorizzato a usarlo. Puoi cambiarlo in Impostazioni, Permessi.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Non viene registrato né inviato nulla.</translation>
     </message>
 </context>
 </TS>

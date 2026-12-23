@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Ushbu rejalashtirilgan xabar yuborilgan-yuborilmaganini tekshiring</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>O‘qilgan deb belgilash</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>1 soatdan keyin eslatish</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly qulflangan. Avval qulfni oching.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Suhbatni o‘qilgan deb belgilab bo‘lmadi.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Arxiv paroli:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Qo‘ng‘iroqlar</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamera, mikrofon va ekranni sinash</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Havolalardan kuzatuvchilarni olib tashlash</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Havolalarni faqat sizni kuzatishga xizmat qiladigan qismlarsiz ochadi, masalan, utm_source yoki fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Kimga: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamera, mikrofon va ekranni sinash</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Kamerani sinash</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Mikrofonni sinash</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Karnaylarni sinash</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Ekran namoyishini sinash</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>To‘xtatish</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Ishlayapti.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Gapiring: chiziq harakatlanishi kerak.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Tovush eshitilishi kerak.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Hech narsa topilmadi. Qurilma ulanganini tekshiring.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Kirish rad etildi.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Undan boshqa dastur foydalanayotgan bo‘lishi mumkin.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>U yoqilgan, lekin hech narsa kelmayapti. Ovozi o‘chirilmagani yoki usti yopilmaganini tekshiring.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ishlamadi: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp undan foydalanishiga ruxsat berilmagan. Buni Sozlamalar, Ruxsatlar bo‘limida o‘zgartiring.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Hech narsa yozib olinmaydi va yuborilmaydi.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Gwiriwch a anfonwyd y neges hon a amserlennwyd</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marcio fel wedi&apos;i ddarllen</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Fy atgoffa mewn 1 awr</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Mae Whatly wedi&apos;i gloi. Datglowch ef yn gyntaf.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Nid oedd modd marcio&apos;r sgwrs fel wedi&apos;i darllen.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Cyfrinair yr archif:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Galwadau</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Profi&apos;r camera, y meicroffon a&apos;r sgrin</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Tynnu tracwyr o ddolenni</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Yn agor dolenni heb y rhannau sydd ond yn bodoli i&apos;ch dilyn, megis utm_source neu fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>At: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Profi&apos;r camera, y meicroffon a&apos;r sgrin</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Profi&apos;r camera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Profi&apos;r meicroffon</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Profi&apos;r seinyddion</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Profi rhannu sgrin</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stopio</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Mae&apos;n gweithio.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Siaradwch: dylai&apos;r bar symud.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Dylech glywed sain.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ni chanfuwyd dim. Gwiriwch ei fod wedi&apos;i gysylltu.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Gwrthodwyd mynediad.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Efallai fod rhaglen arall yn ei ddefnyddio.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Mae ymlaen, ond does dim yn cyrraedd. Gwiriwch nad yw wedi&apos;i dewi na&apos;i orchuddio.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ni weithiodd: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Nid oes gan WhatsApp ganiatâd i&apos;w ddefnyddio. Newidiwch hynny yn Gosodiadau, Caniatadau.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nid oes dim yn cael ei recordio na&apos;i anfon.</translation>
     </message>
 </context>
 </TS>

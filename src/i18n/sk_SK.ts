@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Skontrolujte, či bola táto naplánovaná správa odoslaná</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Označiť ako prečítané</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Pripomenúť o 1 hodinu</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Aplikácia Whatly je uzamknutá. Najprv ju odomknite.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Chat sa nepodarilo označiť ako prečítaný.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Heslo archívu:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Hovory</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Otestovať kameru, mikrofón a obrazovku</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Odstraňovať sledovacie prvky z odkazov</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Otvára odkazy bez častí, ktoré slúžia len na vaše sledovanie, napríklad utm_source alebo fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Komu: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Otestovať kameru, mikrofón a obrazovku</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Otestovať kameru</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Otestovať mikrofón</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Otestovať reproduktory</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Otestovať zdieľanie obrazovky</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Zastaviť</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Funguje to.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Hovorte: ukazovateľ by sa mal hýbať.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Mali by ste počuť zvuk.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nič sa nenašlo. Skontrolujte, či je zariadenie pripojené.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Prístup bol zamietnutý.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Možno ho používa iný program.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Zariadenie je zapnuté, ale nič z neho neprichádza. Skontrolujte, či nie je stlmené alebo zakryté.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Nepodarilo sa: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp to nemá povolené používať. Zmeňte to v časti Nastavenia, Oprávnenia.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Nič sa nenahráva ani neodosiela.</translation>
     </message>
 </context>
 </TS>

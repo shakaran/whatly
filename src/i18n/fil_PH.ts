@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Tingnan kung naipadala ang nakatakdang mensaheng ito</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markahan bilang nabasa na</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>Paalalahanan ako pagkalipas ng 1 oras</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Naka-lock ang Whatly. I-unlock muna ito.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Hindi namarkahan ang chat bilang nabasa na.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Password ng archive:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Mga Tawag</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Subukan ang camera, mikropono at screen</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Alisin ang mga tracker sa mga link</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Binubuksan ang mga link nang wala ang mga bahaging para lang sa pagsubaybay sa iyo, gaya ng utm_source o fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Para kay: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Subukan ang camera, mikropono at screen</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Subukan ang camera</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Subukan ang mikropono</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Subukan ang mga speaker</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Subukan ang pagbabahagi ng screen</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Ihinto</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Gumagana ito.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Magsalita: dapat gumalaw ang bar.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Dapat kang makarinig ng tunog.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Walang nakita. Tiyaking nakakonekta ito.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Tinanggihan ang access.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Maaaring ginagamit ito ng ibang program.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Naka-on ito, pero walang dumarating. Tiyaking hindi ito naka-mute o natatakpan.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Hindi ito gumana: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Walang pahintulot ang WhatsApp na gamitin ito. Baguhin iyon sa Mga Setting, Mga Pahintulot.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Walang nire-record o ipinapadala.</translation>
     </message>
 </context>
 </TS>

@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>මෙම උපලේඛනගත පණිවිඩය යැවුවේදැයි පරීක්ෂා කරන්න</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>කියවූ ලෙස සලකුණු කරන්න</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>පැය 1කින් මට සිහිපත් කරන්න</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly අගුළු දමා ඇත. පළමුව එය අගුළු හරින්න.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>කතාබහ කියවූ ලෙස සලකුණු කිරීමට නොහැකි විය.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>සංරක්ෂිතයේ මුරපදය:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>ඇමතුම්</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>කැමරාව, මයික්‍රෆෝනය සහ තිරය පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>සබැඳිවලින් ලුහුබැඳීම් ඉවත් කරන්න</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>utm_source හෝ fbclid වැනි, ඔබව ලුහුබැඳීමට පමණක් යොදා ගන්නා කොටස් නොමැතිව සබැඳි විවෘත කරයි.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>ලබන්නා: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>කැමරාව, මයික්‍රෆෝනය සහ තිරය පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>කැමරාව පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>මයික්‍රෆෝනය පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>ස්පීකර් පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>තිරය බෙදාගැනීම පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>නවත්වන්න</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>එය ක්‍රියා කරයි.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>කතා කරන්න: තීරුව චලනය විය යුතුය.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>ඔබට ශබ්දයක් ඇසිය යුතුය.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>කිසිවක් හමු නොවීය. උපාංගය සම්බන්ධ කර ඇත්දැයි පරීක්ෂා කරන්න.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>ප්‍රවේශය ප්‍රතික්ෂේප කරන ලදී.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>වෙනත් වැඩසටහනක් එය භාවිතා කරනවා විය හැක.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>එය ක්‍රියාත්මකයි, නමුත් කිසිවක් ලැබෙන්නේ නැත. එය නිහඬ කර හෝ ආවරණය කර නැති බව පරීක්ෂා කරන්න.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>එය ක්‍රියා කළේ නැත: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp හට එය භාවිතා කිරීමට අවසර නැත. එය සැකසුම්, අවසර තුළ වෙනස් කරන්න.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>කිසිවක් පටිගත කරන්නේ හෝ යවන්නේ නැත.</translation>
     </message>
 </context>
 </TS>

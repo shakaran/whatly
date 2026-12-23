@@ -1634,6 +1634,22 @@ Open Settings now?</source>
         <source>Check whether this scheduled message was sent</source>
         <translation>Hubi in farriintan la qorsheeyay la diray iyo in kale</translation>
     </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>U calaamadee in la akhriyay</translation>
+    </message>
+    <message>
+        <source>Remind me in 1 hour</source>
+        <translation>I xasuusi 1 saac kaddib</translation>
+    </message>
+    <message>
+        <source>Whatly is locked. Unlock it first.</source>
+        <translation>Whatly waa qufulan yahay. Marka hore fur.</translation>
+    </message>
+    <message>
+        <source>The chat could not be marked as read.</source>
+        <translation>Wada sheekaysiga looma calaamadayn karin in la akhriyay.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4521,6 +4537,22 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Password of the archive:</source>
         <translation>Erayga sirta ee kaydka:</translation>
     </message>
+    <message>
+        <source>Calls</source>
+        <translation>Wicitaannada</translation>
+    </message>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Tijaabi kamaradda, makarafoonka iyo shaashadda</translation>
+    </message>
+    <message>
+        <source>Remove trackers from links</source>
+        <translation>Ka saar raadraacayaasha xiriiriyeyaasha</translation>
+    </message>
+    <message>
+        <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
+        <translation>Wuxuu furaa xiriiriyeyaasha iyada oo laga saaray qaybaha loo adeegsado oo keliya in lagugu raadraaco, sida utm_source ama fbclid.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4780,6 +4812,73 @@ Do you want to reload the page ?</source>
     <message>
         <source>To: %1</source>
         <translation>Ku socota: %1</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <source>Test camera, microphone and screen</source>
+        <translation>Tijaabi kamaradda, makarafoonka iyo shaashadda</translation>
+    </message>
+    <message>
+        <source>Test camera</source>
+        <translation>Tijaabi kamaradda</translation>
+    </message>
+    <message>
+        <source>Test microphone</source>
+        <translation>Tijaabi makarafoonka</translation>
+    </message>
+    <message>
+        <source>Test speakers</source>
+        <translation>Tijaabi sameecadaha</translation>
+    </message>
+    <message>
+        <source>Test screen sharing</source>
+        <translation>Tijaabi wadaagista shaashadda</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Jooji</translation>
+    </message>
+    <message>
+        <source>It works.</source>
+        <translation>Way shaqaynaysaa.</translation>
+    </message>
+    <message>
+        <source>Speak: the bar should move.</source>
+        <translation>Hadal: baarku waa inuu dhaqaaqaa.</translation>
+    </message>
+    <message>
+        <source>You should hear a sound.</source>
+        <translation>Waa inaad maqashaa cod.</translation>
+    </message>
+    <message>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Waxba lama helin. Hubi inuu ku xiran yahay.</translation>
+    </message>
+    <message>
+        <source>Access was refused.</source>
+        <translation>Gelitaanka waa la diiday.</translation>
+    </message>
+    <message>
+        <source>Another program may be using it.</source>
+        <translation>Waxaa laga yaabaa in barnaamij kale isticmaalayo.</translation>
+    </message>
+    <message>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Way shidan tahay, laakiin waxba ma imanayaan. Hubi in aan la aamusin ama la daboolin.</translation>
+    </message>
+    <message>
+        <source>It did not work: %1</source>
+        <translation>Ma shaqayn: %1</translation>
+    </message>
+    <message>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp looma oggola inuu isticmaalo. Ka beddel Dejinta, Ogolaanshaha.</translation>
+    </message>
+    <message>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Waxba lama duubo lamana diro.</translation>
     </message>
 </context>
 </TS>
