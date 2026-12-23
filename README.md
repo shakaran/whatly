@@ -145,7 +145,8 @@ On top of upstream WhatSie, this fork adds:
 - **Screen sharing that works** — a screen/window picker plus PipeWire capture
   via the desktop portal, so calls can share a screen on Wayland and X11.
 - **Profile backup & restore** — export an entire account (settings, session and
-  addons) to a `.tar.gz` and import it back.
+  addons) to a file encrypted with your password, and import it back. Archives
+  made by older versions (`.tar.gz`) still import.
 - **Customisable keyboard shortcuts**, an **update checker**, a **storage
   manager** with its own *Clear cache*, and **lock-on-screen-lock**.
 - **Performance & privacy controls** — the rendering-engine switches that used to
@@ -232,8 +233,9 @@ On top of upstream WhatSie, this fork adds:
   built in). The request is made by the app, so the endpoint and key never reach
   WhatsApp Web; with a local runner the text never leaves your machine. Actions
   live in the command palette and Shortcuts.
-- **MCP server for AI clients** (off by default, read-only): `whatly --mcp` lets
-  a client such as Claude Code list your chats and read messages. What it reads
+- **MCP server for AI clients** (off by default): `whatly --mcp` lets a client
+  such as Claude Code list your chats and read messages and, if you allow it,
+  propose a message that is sent only when you accept it. What it reads
   goes to that client's AI provider. Read the limits, the risks and the
   disclaimer in [`docs/MCP.md`](docs/MCP.md) first.
 - **Inline translation** — translate the message box or a selection through a
@@ -649,6 +651,7 @@ sudo cmake --install build
 
 | Problem | Solution |
 |---------|----------|
+| Something looks wrong or is slow, and you do not know why | Quit Whatly and start it with `whatly --safe-mode`: no GPU, custom CSS, addons, themes or spell checking, and your settings stay as they are. If the problem goes away, one of those is the cause. |
 | CMake not found | `sudo apt install cmake` |
 | `Qt 6.10 or newer is required` (distro ships Qt 6.4) | Install a newer Qt with the [Qt online installer](https://www.qt.io/download-qt-installer) and configure with `-DCMAKE_PREFIX_PATH=/path/to/Qt/6.10.0/gcc_64`. |
 | `libnotify-qt submodule requires CMake 4.0` | Install `notify-qt6` from your distribution (the submodule is then not built), or upgrade CMake. |

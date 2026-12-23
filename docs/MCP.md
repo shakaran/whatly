@@ -2,10 +2,11 @@
 
 Whatly includes a [Model Context Protocol](https://modelcontextprotocol.io)
 server. With it, an AI client such as Claude Code can list your chats and read
-messages from the Whatly you have open.
+messages from the Whatly you have open. If you allow it, it can also propose a
+message, which Whatly shows you and sends only if you accept.
 
-It is **off by default** and **read-only**: it has no tool to send, edit or
-delete anything. Read [Risks](#risks) before turning it on.
+It is **off by default**, and it has no tool to send, edit or delete anything by
+itself. Read [Risks](#risks) before turning it on.
 
 ## Turn it on
 
@@ -17,7 +18,11 @@ whatly --mcp-enable     # then restart Whatly if it is running
 whatly --mcp-disable    # to turn it off again
 ```
 
-Both also turn on Whatly's local API and create a random access token if there
+Letting AI clients propose messages is a separate permission. Tick **Let AI
+clients propose messages; you accept each one (MCP)** in the same place, or run
+`whatly --mcp-allow-proposing`. `--mcp-disable` turns both off.
+
+Turning either on also turns on Whatly's local API and create a random access token if there
 is none.
 
 Then register the server in your AI client. For Claude Code:
@@ -45,6 +50,7 @@ reading for that profile too.
 |---|---|
 | `list_chats` | Lists chats with their unread count. With `unread_only`, adds a preview of the last message. Opens nothing and marks nothing as read. |
 | `read_messages` | Reads the latest messages of the open chat. With `chat`, it opens that chat first. |
+| `propose_message` | Asks you to send a text to a chat. Whatly shows the account, the chat and the exact text. Nothing is sent unless you press **Send** there. |
 
 ## Limits
 
@@ -62,6 +68,11 @@ reading for that profile too.
   updated.
 - It is tested on Linux. On Windows and macOS it is untested.
 
+- A proposal is refused if you do not answer in 45 seconds. Only one can wait at
+  a time, and only text can be proposed.
+- An accepted message is not sent if that chat has an unsent draft, if no chat
+  has exactly that name, or if Whatly is locked or changes account meanwhile.
+
 ## Risks
 
 - **Your messages leave your computer.** Whatly only answers on `127.0.0.1`, but
@@ -77,13 +88,17 @@ reading for that profile too.
   or send email. Keep its confirmations on.
 - **Reading a chat can mark it as read.** Opening a chat can send read receipts
   to the other person and clear its unread count.
+- **What you accept goes out as yours.** Read the chat and the text before you
+  press **Send**. A manipulated AI can propose something that looks reasonable.
+  If two chats have the same name, Whatly cannot tell you which one it will use.
 - **Your account could be restricted.** Automating WhatsApp Web is not an
   official WhatsApp feature and may go against its terms. WhatsApp can limit or
   ban accounts. Avoid frequent, unattended or bulk reads.
 - **The token protects only so much.** It is stored in plain text in Whatly's
   settings file, so any program running as your user can read it. The same token
-  also allows sending through the local API (`POST /send`), even though the MCP
-  server does not offer it.
+  also allows sending through the local API (`POST /send`) **without asking you**.
+  The MCP server never uses that, but an AI client that can run commands or read
+  your files could.
 
 To reduce the risk: enable it only while you need it, use it with a client you
 trust, and leave sensitive conversations out of it.
