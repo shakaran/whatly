@@ -23,6 +23,11 @@ extern const QString kAppDisplayName; // user-facing name ("Whatly")
 extern const QString kOrgName;        // organization name ("shakaran")
 extern const QString kOrgDomain;      // organization domain ("net.shakaran")
 
+// What About and the welcome screen say about how much Whatly is used. Round
+// figures, to update now and then: "almost" the first, "more than" the second.
+inline constexpr int kDailyUsers = 500;
+inline constexpr int kDownloads = 30000;
+
 // appAutoLock
 extern int defaultAppAutoLockDuration;
 extern bool defaultAppAutoLock;

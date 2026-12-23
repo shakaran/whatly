@@ -1,5 +1,6 @@
 #include "utils.h"
 #include "safemode.h"
+#include "common.h"
 #include "typingprobe.h"
 #include "waselectors.h"
 #include "debuglog.h"
@@ -481,7 +482,7 @@ QString Utils::communityHtml() {
       .arg(QObject::tr("Almost %1 people already use Whatly every day, and the "
                        "number keeps growing. It has been downloaded more than "
                        "%2 times.")
-               .arg(locale.toString(500), locale.toString(30000))
+               .arg(locale.toString(kDailyUsers), locale.toString(kDownloads))
                .toHtmlEscaped(),
            QObject::tr("If you like it, telling your friends about it or giving "
                        "it a star on GitHub helps a lot. Thank you!")

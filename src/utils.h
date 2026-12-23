@@ -107,7 +107,7 @@ public:
   // ready to be the body of a bug report rather than something to retype.
   static QString appDebugInfoMarkdown();
   // How many people use Whatly, and a request to pass it on. Rich text, for About
-  // and the welcome screen. The figures are the ones to update now and then.
+  // and the welcome screen. The figures are in common.h.
   static QString communityHtml();
 
   // Resident memory of this process and of the Chromium processes it spawned.
