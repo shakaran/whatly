@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>நீங்கள் ஏற்றுக்கொண்ட செய்தியை அனுப்ப முடியவில்லை. உரையாடலைச் சரிபார்க்கவும்.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>திட்டமிட்ட செய்தி அனுப்பப்படவில்லை</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>இந்தத் திட்டமிட்ட செய்தி அனுப்பப்பட்டதா எனச் சரிபார்க்கவும்</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>நிலுவையில்</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>உரையாடல் திறக்கவில்லை. எண்ணையும் உங்கள் இணைப்பையும் சரிபார்க்கவும்.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>WhatsApp சாளரம் எதுவும் திறக்கப்படவில்லை</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>நேரம் கடந்துவிட்டது — இந்தச் செய்தியை இப்போதே அனுப்பவா?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>மீண்டும் முயற்சிக்கவும்</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>இந்தச் செய்தி ஏற்கனவே அனுப்பப்பட்டிருக்கலாம். முதலில் உரையாடலைச் சரிபார்க்கவும். மீண்டும் அனுப்பவா?</translation>
     </message>
 </context>
 <context>

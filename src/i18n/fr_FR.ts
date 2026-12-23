@@ -1640,6 +1640,14 @@ Vous pouvez extraire n&apos;importe quel compte dans sa propre fenêtre : faites
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Le message que vous avez accepté n&apos;a pas pu être envoyé. Vérifiez la discussion.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Message programmé non envoyé</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Vérifiez si ce message programmé a été envoyé</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Définissez d&apos;abord le mot de passe dans les paramètres.</translation>
         <source>Pending</source>
         <translation>En attente</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>La discussion ne s’est pas ouverte. Vérifiez le numéro et votre connexion.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Aucune fenêtre WhatsApp n&apos;est ouverte</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Définissez d&apos;abord le mot de passe dans les paramètres.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>L&apos;heure est déjà passée — envoyer ce message maintenant ?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Réessayer</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ce message a peut-être déjà été envoyé. Vérifiez d’abord la discussion. L’envoyer à nouveau ?</translation>
     </message>
 </context>
 <context>

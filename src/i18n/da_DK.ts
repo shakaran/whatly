@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Den besked, du accepterede, kunne ikke sendes. Tjek chatten.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Planlagt besked blev ikke sendt</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Tjek, om denne planlagte besked blev sendt</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Afventer</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Chatten blev ikke åbnet. Kontrollér nummeret og din forbindelse.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Der er ikke noget WhatsApp-vindue åbent</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Tidspunktet er i fortiden — send denne besked nu?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Prøv igen</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Denne besked er muligvis allerede sendt. Tjek chatten først. Vil du sende den igen?</translation>
     </message>
 </context>
 <context>

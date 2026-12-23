@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>ບໍ່ສາມາດສົ່ງຂໍ້ຄວາມທີ່ທ່ານຍອມຮັບໄດ້. ກະລຸນາກວດເບິ່ງແຊັດ.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>ຂໍ້ຄວາມທີ່ຕັ້ງເວລາໄວ້ບໍ່ໄດ້ຖືກສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>ກວດສອບວ່າຂໍ້ຄວາມທີ່ຕັ້ງເວລາໄວ້ນີ້ຖືກສົ່ງແລ້ວຫຼືບໍ່</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>ລໍຖ້າຢູ່</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>ແຊັດບໍ່ໄດ້ເປີດ. ກວດສອບເບີໂທລະສັບ ແລະ ການເຊື່ອມຕໍ່ຂອງທ່ານ.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>ບໍ່ມີໜ້າຕ່າງ WhatsApp ເປີດຢູ່</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>ເວລາທີ່ຕັ້ງເປັນອະດີດແລ້ວ — ສົ່ງຂໍ້ຄວາມນີ້ດຽວນີ້ບໍ?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ລອງໃໝ່</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>ຂໍ້ຄວາມນີ້ອາດຖືກສົ່ງໄປແລ້ວ. ກະລຸນາກວດສອບແຊັດກ່ອນ. ສົ່ງອີກຄັ້ງບໍ?</translation>
     </message>
 </context>
 <context>

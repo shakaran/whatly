@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>ไม่สามารถส่งข้อความที่คุณยอมรับได้ โปรดตรวจสอบแชท</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>ข้อความที่ตั้งเวลาไม่ได้ถูกส่ง</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>โปรดตรวจสอบว่าข้อความที่ตั้งเวลานี้ถูกส่งแล้วหรือไม่</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>รอดำเนินการ</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>แชทไม่เปิดขึ้น โปรดตรวจสอบหมายเลขและการเชื่อมต่อของคุณ</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>ไม่มีหน้าต่าง WhatsApp ที่เปิดอยู่</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>เวลาที่ตั้งเป็นอดีต — ต้องการส่งข้อความนี้เลยหรือไม่?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ลองอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>ข้อความนี้อาจถูกส่งไปแล้ว โปรดตรวจสอบแชทก่อน ต้องการส่งอีกครั้งหรือไม่</translation>
     </message>
 </context>
 <context>

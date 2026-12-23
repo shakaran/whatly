@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Az Ön által elfogadott üzenetet nem sikerült elküldeni. Ellenőrizze a csevegést.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Az ütemezett üzenet nem lett elküldve</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Ellenőrizze, hogy ez az ütemezett üzenet el lett-e küldve</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Függőben</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>A csevegés nem nyílt meg. Ellenőrizze a számot és a kapcsolatot.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nincs megnyitott WhatsApp-ablak</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Az időpont a múltban van — elküldi ezt az üzenetet most?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Újra</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Lehet, hogy ez az üzenet már el lett küldve. Először ellenőrizze a csevegést. Elküldi újra?</translation>
     </message>
 </context>
 <context>

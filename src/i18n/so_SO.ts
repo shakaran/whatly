@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Fariintii aad aqbashay lama diri karin. Hubi sheekada.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Farriinta la qorsheeyay lama dirin</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Hubi in farriintan la qorsheeyay la diray iyo in kale</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Sugaya</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Sheekadu ma furmin. Hubi lambarka iyo xiriirkaaga.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Ma jirto daaqad WhatsApp ah oo furan</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Waqtigu wuu dhaafay, ma dirnaa farriintan hadda?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Isku day mar kale</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Farriintan waxaa laga yaabaa in hore loo diray. Marka hore hubi sheekada. Ma la diraa mar kale?</translation>
     </message>
 </context>
 <context>

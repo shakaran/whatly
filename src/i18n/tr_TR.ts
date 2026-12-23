@@ -1640,6 +1640,14 @@ Herhangi bir hesabı kendi penceresine çıkarabilirsiniz: sekmesine sağ tıkla
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Kabul ettiğiniz mesaj gönderilemedi. Sohbeti kontrol edin.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Zamanlanmış mesaj gönderilmedi</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Bu zamanlanmış mesajın gönderilip gönderilmediğini kontrol edin</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Lütfen önce ayarlardan parolayı belirleyin.</translation>
         <source>Pending</source>
         <translation>Bekliyor</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Sohbet açılmadı. Numarayı ve bağlantınızı kontrol edin.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Açık bir WhatsApp penceresi yok</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Lütfen önce ayarlardan parolayı belirleyin.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Zaman geçmişte — bu mesaj şimdi gönderilsin mi?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Tekrar dene</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Bu mesaj zaten gönderilmiş olabilir. Önce sohbeti kontrol edin. Tekrar gönderilsin mi?</translation>
     </message>
 </context>
 <context>

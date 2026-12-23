@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Mesazhi që pranuat nuk mundi të dërgohej. Kontrolloni bisedën.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Mesazhi i planifikuar nuk u dërgua</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Kontrolloni nëse ky mesazh i planifikuar u dërgua</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Në pritje</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Biseda nuk u hap. Kontrolloni numrin dhe lidhjen tuaj.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nuk ka asnjë dritare të hapur të WhatsApp</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Ora është në të kaluarën; të dërgohet ky mesazh tani?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Provo përsëri</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ky mesazh mund të jetë dërguar tashmë. Kontrolloni më parë bisedën. Të dërgohet përsëri?</translation>
     </message>
 </context>
 <context>

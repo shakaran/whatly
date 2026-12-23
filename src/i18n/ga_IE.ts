@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Níorbh fhéidir an teachtaireacht ar ghlac tú léi a sheoladh. Seiceáil an comhrá.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Níor seoladh an teachtaireacht sceidealaithe</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Seiceáil ar seoladh an teachtaireacht sceidealaithe seo</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ar feitheamh</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Níor osclaíodh an comhrá. Seiceáil an uimhir agus do nasc.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Níl aon fhuinneog WhatsApp oscailte</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Tá an t-am san am atá thart — seol an teachtaireacht seo anois?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Bain triail eile as</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Seans gur seoladh an teachtaireacht seo cheana. Seiceáil an comhrá ar dtús. Seol arís í?</translation>
     </message>
 </context>
 <context>

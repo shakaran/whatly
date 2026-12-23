@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Ujumbe uliokubali haukuweza kutumwa. Angalia mazungumzo.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ujumbe ulioratibiwa haukutumwa</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Angalia ikiwa ujumbe huu ulioratibiwa ulitumwa</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Inasubiri</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Mazungumzo hayakufunguka. Angalia nambari na muunganisho wako.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Hakuna dirisha la WhatsApp lililofunguliwa</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Muda umeshapita — tuma ujumbe huu sasa?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Jaribu tena</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Huenda ujumbe huu tayari umetumwa. Angalia mazungumzo kwanza. Ungependa kuutuma tena?</translation>
     </message>
 </context>
 <context>

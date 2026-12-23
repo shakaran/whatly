@@ -1640,6 +1640,14 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>आपके द्वारा स्वीकार किया गया संदेश भेजा नहीं जा सका। चैट देखें।</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>शेड्यूल किया गया संदेश नहीं भेजा गया</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>जाँचें कि शेड्यूल किया गया यह संदेश भेजा गया या नहीं</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>लंबित</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>चैट नहीं खुली। नंबर और अपना कनेक्शन जाँचें।</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>कोई WhatsApp विंडो खुली नहीं है</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>समय बीत चुका है — क्या यह संदेश अभी भेजें?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>फिर से कोशिश करें</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>हो सकता है कि यह संदेश पहले ही भेजा जा चुका हो। पहले चैट देखें। इसे फिर से भेजें?</translation>
     </message>
 </context>
 <context>

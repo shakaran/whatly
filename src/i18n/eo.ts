@@ -1645,6 +1645,14 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Ne eblis sendi la mesaĝon, kiun vi akceptis. Kontrolu la babilon.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Planita mesaĝo ne sendita</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Kontrolu, ĉu ĉi tiu planita mesaĝo estis sendita</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2551,6 +2559,14 @@ Bonvolu unue agordi la pasvorton en la Agordoj.</translation>
         <source>Pending</source>
         <translation>Atendanta</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>La babilo ne malfermiĝis. Kontrolu la numeron kaj vian konekton.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Neniu fenestro de Vacapo estas malfermita</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2668,6 +2684,14 @@ Bonvolu unue agordi la pasvorton en la Agordoj.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>La horo estas en la pasinteco — ĉu sendi ĉi tiun mesaĝon nun?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Reprovi</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ĉi tiu mesaĝo eble jam estis sendita. Unue kontrolu la babilon. Ĉu sendi ĝin denove?</translation>
     </message>
 </context>
 <context>

@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Cha b&apos; urrainnear an teachdaireachd ris an do ghabh thu a chur. Thoir sùil air a&apos; chabadaich.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Cha deach an teachdaireachd chlàraichte a chur</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Thoir sùil an deach an teachdaireachd chlàraichte seo a chur</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ri thighinn</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Cha do dh&apos;fhosgail a&apos; chabadaich. Thoir sùil air an àireamh &apos;s air a&apos; cheangal agad.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Chan eil uinneag WhatsApp sam bith fosgailte</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Tha an t-àm seachad mu thràth; a bheil thu airson an teachdaireachd seo a chur an-dràsta?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Feuch ris a-rithist</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Dh&apos;fhaoidte gun deach an teachdaireachd seo a chur mu thràth. Thoir sùil air a&apos; chabadaich an toiseach. A bheil thu airson a cur a-rithist?</translation>
     </message>
 </context>
 <context>

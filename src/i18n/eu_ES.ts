@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Ezin izan da bidali onartu duzun mezua. Egiaztatu txata.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Programatutako mezua ez da bidali</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Egiaztatu programatutako mezu hau bidali den</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Zain</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Txata ez da ireki. Egiaztatu zenbakia eta konexioa.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Ez dago WhatsApp leihorik irekita</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Ordua iraganean dago — bidali mezu hau orain?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Saiatu berriro</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Baliteke mezu hau dagoeneko bidalita egotea. Begiratu txata lehenik. Berriro bidali nahi duzu?</translation>
     </message>
 </context>
 <context>

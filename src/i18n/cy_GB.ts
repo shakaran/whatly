@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Nid oedd modd anfon y neges a dderbynioch. Gwiriwch y sgwrs.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ni anfonwyd y neges a amserlennwyd</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Gwiriwch a anfonwyd y neges hon a amserlennwyd</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Yn aros</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Nid agorodd y sgwrs. Gwiriwch y rhif a&apos;ch cysylltiad.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nid oes ffenestr WhatsApp ar agor</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Mae'r amser yn y gorffennol; anfon y neges hon nawr?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Ceisio eto</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Efallai fod y neges hon eisoes wedi&apos;i hanfon. Gwiriwch y sgwrs yn gyntaf. Ei hanfon eto?</translation>
     </message>
 </context>
 <context>

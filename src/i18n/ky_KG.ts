@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Сиз кабыл алган билдирүү жөнөтүлгөн жок. Маекти текшериңиз.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Пландалган билдирүү жөнөтүлгөн жок</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Бул пландалган билдирүү жөнөтүлгөнүн же жөнөтүлбөгөнүн текшериңиз</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Күтүүдө</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Маек ачылган жок. Номерди жана байланышыңызды текшериңиз.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Ачык турган WhatsApp терезеси жок</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Убакыт өтүп кеткен — бул билдирүүнү азыр жөнөтөсүзбү?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Кайра аракет кылуу</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Бул билдирүү буга чейин жөнөтүлгөн болушу мүмкүн. Адегенде маекти текшериңиз. Кайра жөнөтүлсүнбү?</translation>
     </message>
 </context>
 <context>

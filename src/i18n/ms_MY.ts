@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Mesej yang anda terima tidak dapat dihantar. Semak sembang tersebut.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Mesej berjadual tidak dihantar</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Semak sama ada mesej berjadual ini telah dihantar</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Menunggu</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Sembang tidak dibuka. Semak nombor dan sambungan anda.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Tiada tetingkap WhatsApp yang dibuka</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Masa sudah berlalu — hantar mesej ini sekarang?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Cuba lagi</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Mesej ini mungkin telah dihantar. Semak sembang dahulu. Hantar sekali lagi?</translation>
     </message>
 </context>
 <context>

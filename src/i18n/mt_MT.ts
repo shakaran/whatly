@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Il-messaġġ li aċċettajt ma setax jintbagħat. Iċċekkja ċ-chat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Il-messaġġ skedat ma ntbagħatx</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Iċċekkja jekk dan il-messaġġ skedat intbagħatx</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Pendenti</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Iċ-chat ma nfetaħx. Iċċekkja n-numru u l-konnessjoni tiegħek.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>L-ebda tieqa ta&apos; WhatsApp mhi miftuħa</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Il-ħin huwa fil-passat, tibgħat dan il-messaġġ issa?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Erġa&apos; pprova</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Dan il-messaġġ jista&apos; jkun li diġà ntbagħat. L-ewwel iċċekkja ċ-chat. Terġa&apos; tibagħtu?</translation>
     </message>
 </context>
 <context>

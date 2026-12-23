@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>មិនអាចផ្ញើសារដែលអ្នកបានយល់ព្រមទេ។ សូមពិនិត្យមើលការជជែក។</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>សារដែលបានកំណត់ពេលមិនត្រូវបានផ្ញើទេ</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>សូមពិនិត្យមើលថាតើសារដែលបានកំណត់ពេលនេះត្រូវបានផ្ញើឬនៅ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>កំពុងរង់ចាំ</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>ការជជែកមិនបានបើកទេ។ សូមពិនិត្យលេខទូរសព្ទ និងការតភ្ជាប់របស់អ្នក។</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>មិនមានបង្អួច WhatsApp បើកនៅឡើយទេ</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>ពេលវេលាគឺនៅអតីតកាល — ផ្ញើសារនេះឥឡូវឬ?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ព្យាយាមម្ដងទៀត</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>សារនេះប្រហែលជាត្រូវបានផ្ញើរួចហើយ។ សូមពិនិត្យការជជែកជាមុនសិន។ ផ្ញើវាម្ដងទៀតឬ?</translation>
     </message>
 </context>
 <context>

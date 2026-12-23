@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Ba a iya aika saƙon da ka amince da shi ba. Duba hirar.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ba a aika saƙon da aka tsara ba</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Duba ko an aika wannan saƙon da aka tsara</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ana jira</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Hirar ba ta buɗe ba. Duba lambar da haɗin intanet ɗinka.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Babu tagar WhatsApp da take a buɗe</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Lokacin ya wuce - a aika wannan saƙon yanzu?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Sake gwadawa</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Wataƙila an riga an aika wannan saƙon. Duba hirar tukuna. A sake aika shi?</translation>
     </message>
 </context>
 <context>

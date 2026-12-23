@@ -1640,6 +1640,14 @@ Anda dapat menarik akun mana pun ke jendelanya sendiri: klik kanan tabnya dan pi
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Pesan yang Anda setujui tidak dapat dikirim. Periksa obrolannya.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Pesan terjadwal tidak terkirim</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Periksa apakah pesan terjadwal ini sudah terkirim</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
         <source>Pending</source>
         <translation>Menunggu</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Obrolan tidak terbuka. Periksa nomor dan koneksi Anda.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Tidak ada jendela WhatsApp yang terbuka</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Waktunya sudah lewat — kirim pesan ini sekarang?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Coba lagi</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Pesan ini mungkin sudah terkirim. Periksa obrolan terlebih dahulu. Kirim lagi?</translation>
     </message>
 </context>
 <context>

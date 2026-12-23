@@ -1640,6 +1640,14 @@ Je kunt elk account naar een eigen venster slepen: klik met de rechtermuisknop o
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Het bericht dat je hebt geaccepteerd, kon niet worden verzonden. Controleer het gesprek.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Gepland bericht niet verzonden</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Controleer of dit geplande bericht is verzonden</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Stel eerst het wachtwoord in bij de instellingen.</translation>
         <source>Pending</source>
         <translation>In behandeling</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>De chat is niet geopend. Controleer het nummer en je verbinding.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Er is geen WhatsApp-venster geopend</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Stel eerst het wachtwoord in bij de instellingen.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Het tijdstip ligt in het verleden — dit bericht nu verzenden?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Opnieuw proberen</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Dit bericht is mogelijk al verzonden. Controleer eerst de chat. Opnieuw verzenden?</translation>
     </message>
 </context>
 <context>

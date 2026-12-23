@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Mesajul pe care l-ați acceptat nu a putut fi trimis. Verificați conversația.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Mesajul programat nu a fost trimis</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Verificați dacă acest mesaj programat a fost trimis</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>În așteptare</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Conversația nu s-a deschis. Verificați numărul și conexiunea.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nu este deschisă nicio fereastră WhatsApp</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Ora este în trecut — trimiteți acest mesaj acum?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Încercați din nou</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Este posibil ca acest mesaj să fi fost deja trimis. Verificați mai întâi conversația. Îl trimiteți din nou?</translation>
     </message>
 </context>
 <context>

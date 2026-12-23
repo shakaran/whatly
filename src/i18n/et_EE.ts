@@ -1625,6 +1625,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Sinu kinnitatud sõnumit ei õnnestunud saata. Kontrolli vestlust.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ajastatud sõnumit ei saadetud</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Kontrolli, kas see ajastatud sõnum saadeti</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2527,6 +2535,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ootel</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Vestlus ei avanenud. Kontrolli numbrit ja ühendust.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Ühtegi WhatsAppi akent pole avatud</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2644,6 +2660,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Aeg on minevikus — kas saata see sõnum kohe?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Proovi uuesti</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>See sõnum võib olla juba saadetud. Kontrolli esmalt vestlust. Kas saata uuesti?</translation>
     </message>
 </context>
 <context>

@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>თქვენ მიერ დადასტურებული შეტყობინების გაგზავნა ვერ მოხერხდა. შეამოწმეთ ჩატი.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>დაგეგმილი შეტყობინება არ გაიგზავნა</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>შეამოწმეთ, გაიგზავნა თუ არა ეს დაგეგმილი შეტყობინება</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>მოლოდინშია</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>ჩატი არ გაიხსნა. შეამოწმეთ ნომერი და კავშირი.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>WhatsApp-ის ფანჯარა არ არის გახსნილი</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>მითითებული დრო წარსულშია — გავგზავნოთ ეს შეტყობინება ახლავე?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ხელახლა ცდა</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>ეს შეტყობინება შესაძლოა უკვე გაგზავნილია. ჯერ შეამოწმეთ ჩატი. გაიგზავნოს ხელახლა?</translation>
     </message>
 </context>
 <context>

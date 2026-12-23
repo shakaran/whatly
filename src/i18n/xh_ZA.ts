@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Umyalezo owamkeleyo awukwazanga ukuthunyelwa. Jonga incoko.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Umyalezo ocwangcisiweyo awuthunyelwanga</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Jonga ukuba lo myalezo ucwangcisiweyo uthunyelwe na</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ilindile</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Incoko ayivulekanga. Jonga inombolo noqhagamshelo lwakho.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Akukho festile ye-WhatsApp ivuliweyo</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Ixesha lisedlulile — thumela lo myalezo ngoku?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Zama kwakhona</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Lo myalezo usenokuba sele uthunyelwe. Jonga incoko kuqala. Uthunyelwe kwakhona?</translation>
     </message>
 </context>
 <context>

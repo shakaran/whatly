@@ -1640,6 +1640,14 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>承認したメッセージを送信できませんでした。チャットを確認してください。</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>予約メッセージは送信されませんでした</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>この予約メッセージが送信されたか確認してください</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>保留中</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>チャットを開けませんでした。電話番号と接続を確認してください。</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>WhatsApp のウィンドウが開いていません</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>指定時刻は過去です。今このメッセージを送信しますか？</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>再試行</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>このメッセージはすでに送信されている可能性があります。先にチャットを確認してください。もう一度送信しますか？</translation>
     </message>
 </context>
 <context>

@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Паёмеро, ки шумо қабул кардед, фиристодан ғайриимкон шуд. Чатро тафтиш кунед.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Паёми ба нақша гирифташуда фиристода нашуд</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Санҷед, ки оё ин паёми ба нақша гирифташуда фиристода шудааст</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Дар интизорӣ</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Чат кушода нашуд. Рақам ва пайвасти худро санҷед.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Ягон равзанаи WhatsApp кушода нест</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Вақт дар гузашта аст — ин паёмро ҳоло фиристем?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Аз нав кӯшиш кунед</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Шояд ин паём аллакай фиристода шудааст. Аввал чатро санҷед. Онро бори дигар мефиристед?</translation>
     </message>
 </context>
 <context>

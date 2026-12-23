@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>De Message, deen Dir ugeholl hutt, konnt net geschéckt ginn. Kontrolléiert de Chat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Geplangt Noriicht net geschéckt</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Kontrolléiert, ob dës geplangt Noriicht geschéckt gouf</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ausstoend</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>De Chat gouf net opgemaach. Kontrolléiert d&apos;Nummer an Är Verbindung.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Et ass keng WhatsApp-Fënster op</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>D'Zäit läit an der Vergaangenheet — dës Noriicht elo schécken?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Nach eng Kéier probéieren</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Dës Noriicht gouf vläicht scho geschéckt. Kuckt fir d&apos;éischt am Chat no. Nach eng Kéier schécken?</translation>
     </message>
 </context>
 <context>

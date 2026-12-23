@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Jūsu apstiprināto ziņojumu neizdevās nosūtīt. Pārbaudiet tērzēšanu.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ieplānotais ziņojums nav nosūtīts</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Pārbaudiet, vai šis ieplānotais ziņojums tika nosūtīts</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Gaida</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Tērzēšana netika atvērta. Pārbaudiet numuru un savienojumu.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nav atvērts neviens WhatsApp logs</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Norādītais laiks ir pagātnē — nosūtīt šo ziņojumu tūlīt?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Mēģināt vēlreiz</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Šis ziņojums, iespējams, jau ir nosūtīts. Vispirms pārbaudiet tērzēšanu. Vai sūtīt to vēlreiz?</translation>
     </message>
 </context>
 <context>

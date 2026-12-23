@@ -1640,6 +1640,14 @@ Você pode puxar qualquer conta para sua própria janela: clique com o botão di
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Não foi possível enviar a mensagem que aceitou. Verifique a conversa.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Mensagem agendada não enviada</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Verifique se esta mensagem agendada foi enviada</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Defina primeiro a senha nas configurações.</translation>
         <source>Pending</source>
         <translation>Pendente</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>A conversa não abriu. Verifique o número e a sua ligação.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nenhuma janela do WhatsApp está aberta</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Defina primeiro a senha nas configurações.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>O horário já passou — enviar esta mensagem agora?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Tentar novamente</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Esta mensagem pode já ter sido enviada. Verifique primeiro a conversa. Enviar novamente?</translation>
     </message>
 </context>
 <context>

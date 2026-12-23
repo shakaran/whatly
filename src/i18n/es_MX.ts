@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>No se pudo enviar el mensaje que aceptaste. Revisa el chat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Mensaje programado no enviado</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Verifica si se envió este mensaje programado</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Pendiente</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>El chat no se abrió. Verifica el número y tu conexión.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>No hay ninguna ventana de WhatsApp abierta</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>La hora ya pasó, ¿enviar este mensaje ahora?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Reintentar</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Es posible que este mensaje ya se haya enviado. Revisa primero el chat. ¿Quieres enviarlo de nuevo?</translation>
     </message>
 </context>
 <context>

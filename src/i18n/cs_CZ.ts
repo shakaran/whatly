@@ -1625,6 +1625,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Zprávu, kterou jste přijali, se nepodařilo odeslat. Zkontrolujte chat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Naplánovaná zpráva nebyla odeslána</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Zkontrolujte, zda byla tato naplánovaná zpráva odeslána</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2527,6 +2535,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Čeká</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Chat se neotevřel. Zkontrolujte číslo a připojení.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Není otevřeno žádné okno WhatsApp</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2644,6 +2660,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Zadaný čas je v minulosti — odeslat tuto zprávu nyní?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Zkusit znovu</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Tato zpráva už mohla být odeslána. Nejprve zkontrolujte chat. Odeslat ji znovu?</translation>
     </message>
 </context>
 <context>

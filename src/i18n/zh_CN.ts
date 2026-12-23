@@ -1640,6 +1640,14 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>您接受的消息未能发送。请检查聊天。</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>定时消息未发送</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>请检查此定时消息是否已发送</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>待处理</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>聊天未能打开。请检查号码和网络连接。</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>没有打开的 WhatsApp 窗口</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>该时间已过——现在发送这条消息吗？</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>此消息可能已经发送。请先查看聊天。要再次发送吗？</translation>
     </message>
 </context>
 <context>

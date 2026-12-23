@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>તમે સ્વીકારેલો સંદેશ મોકલી શકાયો નથી. ચૅટ તપાસો.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>નિર્ધારિત સંદેશ મોકલાયો નથી</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>આ નિર્ધારિત સંદેશ મોકલાયો છે કે નહીં તે તપાસો</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>બાકી</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>ચૅટ ખૂલી નહીં. નંબર અને તમારું કનેક્શન તપાસો.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>કોઈ WhatsApp વિન્ડો ખુલ્લી નથી</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>સમય વીતી ગયો છે — આ સંદેશ હમણાં મોકલવો છે?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ફરી પ્રયાસ કરો</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>આ સંદેશ કદાચ પહેલેથી જ મોકલાઈ ગયો છે. પહેલા ચૅટ તપાસો. ફરીથી મોકલવો છે?</translation>
     </message>
 </context>
 <context>

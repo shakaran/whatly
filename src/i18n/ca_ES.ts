@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>No s&apos;ha pogut enviar el missatge que has acceptat. Comprova el xat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>No s&apos;ha enviat el missatge programat</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Comproveu si s&apos;ha enviat aquest missatge programat</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Pendent</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>El xat no s&apos;ha obert. Comproveu el número i la connexió.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>No hi ha cap finestra del WhatsApp oberta</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>L&apos;hora ja ha passat: voleu enviar aquest missatge ara?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Torna-ho a provar</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>És possible que aquest missatge ja s&apos;hagi enviat. Comproveu primer el xat. Voleu tornar-lo a enviar?</translation>
     </message>
 </context>
 <context>

@@ -1640,6 +1640,14 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Не удалось отправить подтверждённое вами сообщение. Проверьте чат.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Запланированное сообщение не отправлено</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Проверьте, было ли отправлено это запланированное сообщение</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ожидание</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Чат не открылся. Проверьте номер и подключение.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Нет открытого окна WhatsApp</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Время уже прошло — отправить это сообщение сейчас?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Повторить попытку</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Возможно, это сообщение уже отправлено. Сначала проверьте чат. Отправить его ещё раз?</translation>
     </message>
 </context>
 <context>

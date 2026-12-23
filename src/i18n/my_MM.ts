@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>သင်လက်ခံခဲ့သော မက်ဆေ့ချ်ကို ပေးပို့၍မရခဲ့ပါ။ ချတ်ကို စစ်ဆေးပါ။</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>အချိန်ဇယားချ မက်ဆေ့ချ်ကို မပေးပို့ခဲ့ပါ</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>ဤအချိန်ဇယားချ မက်ဆေ့ချ်ကို ပေးပို့ခဲ့ခြင်း ရှိမရှိ စစ်ဆေးပါ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>စောင့်ဆိုင်းဆဲ</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>ချတ် မပွင့်ပါ။ ဖုန်းနံပါတ်နှင့် သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>WhatsApp ဝင်းဒိုး ဖွင့်ထားခြင်း မရှိပါ</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>အချိန်သည် အတိတ်တွင် ကျန်ခဲ့ပြီဖြစ်သည် — ဤမက်ဆေ့ချ်ကို ယခုပေးပို့မလား?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>ထပ်ကြိုးစားရန်</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>ဤမက်ဆေ့ချ်ကို ပေးပို့ပြီး ဖြစ်နိုင်ပါသည်။ ချတ်ကို ဦးစွာ စစ်ဆေးပါ။ ထပ်မံပေးပို့မလား။</translation>
     </message>
 </context>
 <context>

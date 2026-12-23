@@ -1640,6 +1640,14 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>수락한 메시지를 보내지 못했습니다. 채팅을 확인하세요.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>예약 메시지가 전송되지 않음</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>이 예약 메시지가 전송되었는지 확인하세요</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>대기 중</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>채팅이 열리지 않았습니다. 전화번호와 연결 상태를 확인하세요.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>열려 있는 WhatsApp 창이 없습니다</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>지정한 시간이 지났습니다 — 이 메시지를 지금 보낼까요?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>다시 시도</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>이 메시지는 이미 전송되었을 수 있습니다. 먼저 채팅을 확인하세요. 다시 보내시겠습니까?</translation>
     </message>
 </context>
 <context>

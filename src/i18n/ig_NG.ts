@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Enweghị ike izipu ozi ị nabatara. Lelee mkparịta ụka ahụ.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Ezigaghị ozi ahaziri</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Lelee ma ezigara ozi a ahaziri</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Na-eche</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Mkparịta ụka ahụ emegheghị. Lelee nọmba ahụ na njikọ gị.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Enweghị windo WhatsApp mepere emepe</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Oge ahụ agafeela, zipu ozi a ugbu a?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Nwaa ọzọ</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>O nwere ike ịbụ na ezigalarị ozi a. Buru ụzọ lelee mkparịta ụka ahụ. Zigharịa ya?</translation>
     </message>
 </context>
 <context>

@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>A kò lè fi ìfiránṣẹ́ tí o gbà ránṣẹ́. Ṣàyẹ̀wò ìfọ̀rọ̀wérọ̀ náà.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>A kò fi ìfiranṣẹ́ tí a ṣètò ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Ṣàyẹ̀wò bóyá a ti fi ìfiranṣẹ́ tí a ṣètò yìí ránṣẹ́</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Ń dúró</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Ìfọ̀rọ̀wérọ̀ náà kò ṣí. Ṣàyẹ̀wò nọ́ńbà náà àti ìsopọ̀ rẹ.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Kò sí fèrèsé WhatsApp tí ó ṣí</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Àkókò náà ti kọjá — fi ìfiranṣẹ́ yìí ránṣẹ́ báyìí?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Gbìyànjú lẹ́ẹ̀kan sí i</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ó ṣeé ṣe kí a ti fi ìfiranṣẹ́ yìí ránṣẹ́ tẹ́lẹ̀. Kọ́kọ́ ṣàyẹ̀wò ìfọ̀rọ̀wérọ̀ náà. Ṣé kí a tún un fi ránṣẹ́?</translation>
     </message>
 </context>
 <context>

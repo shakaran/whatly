@@ -1640,6 +1640,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Не вдалося надіслати прийняте вами повідомлення. Перевірте чат.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Заплановане повідомлення не надіслано</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Перевірте, чи було надіслано це заплановане повідомлення</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Очікується</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Чат не відкрився. Перевірте номер і з’єднання.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Немає відкритого вікна WhatsApp</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Час у минулому — надіслати це повідомлення зараз?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Спробувати ще раз</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Можливо, це повідомлення вже надіслано. Спочатку перевірте чат. Надіслати його ще раз?</translation>
     </message>
 </context>
 <context>

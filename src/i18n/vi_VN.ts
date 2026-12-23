@@ -1640,6 +1640,14 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Không thể gửi tin nhắn mà bạn đã chấp nhận. Hãy kiểm tra cuộc trò chuyện.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Tin nhắn đã lên lịch chưa được gửi</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Hãy kiểm tra xem tin nhắn đã lên lịch này đã được gửi hay chưa</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
         <source>Pending</source>
         <translation>Đang chờ</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Cuộc trò chuyện không mở được. Hãy kiểm tra số điện thoại và kết nối của bạn.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Không có cửa sổ WhatsApp nào đang mở</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Thời gian đã ở trong quá khứ — gửi tin nhắn này ngay bây giờ?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Thử lại</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Tin nhắn này có thể đã được gửi. Hãy kiểm tra cuộc trò chuyện trước. Gửi lại?</translation>
     </message>
 </context>
 <context>

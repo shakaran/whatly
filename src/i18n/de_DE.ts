@@ -1640,6 +1640,14 @@ Sie können jedes Konto in ein eigenes Fenster ziehen: Klicken Sie mit der recht
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Die von dir akzeptierte Nachricht konnte nicht gesendet werden. Prüfe den Chat.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Geplante Nachricht nicht gesendet</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Prüfen Sie, ob diese geplante Nachricht gesendet wurde</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2543,6 +2551,14 @@ Bitte legen Sie zuerst das Passwort in den Einstellungen fest.</translation>
         <source>Pending</source>
         <translation>Ausstehend</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Der Chat wurde nicht geöffnet. Überprüfen Sie die Nummer und Ihre Verbindung.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Kein WhatsApp-Fenster ist geöffnet</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2660,6 +2676,14 @@ Bitte legen Sie zuerst das Passwort in den Einstellungen fest.</translation>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Der Zeitpunkt liegt in der Vergangenheit – diese Nachricht jetzt senden?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Erneut versuchen</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Diese Nachricht wurde möglicherweise bereits gesendet. Prüfen Sie zuerst den Chat. Erneut senden?</translation>
     </message>
 </context>
 <context>

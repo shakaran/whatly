@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Poruka koju ste prihvatili nije se mogla poslati. Provjerite razgovor.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Zakazana poruka nije poslana</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Provjerite je li ova zakazana poruka poslana</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Na čekanju</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Razgovor se nije otvorio. Provjerite broj i vezu.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Nijedan prozor WhatsAppa nije otvoren</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Vrijeme je u prošlosti — poslati ovu poruku sada?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Pokušaj ponovno</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ova je poruka možda već poslana. Najprije provjerite razgovor. Poslati je ponovno?</translation>
     </message>
 </context>
 <context>

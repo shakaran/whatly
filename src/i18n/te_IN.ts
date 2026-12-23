@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>మీరు ఆమోదించిన సందేశాన్ని పంపలేకపోయాము. చాట్‌ను తనిఖీ చేయండి.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>షెడ్యూల్ చేసిన సందేశం పంపబడలేదు</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>షెడ్యూల్ చేసిన ఈ సందేశం పంపబడిందో లేదో తనిఖీ చేయండి</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>పెండింగ్‌లో ఉంది</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>చాట్ తెరుచుకోలేదు. నంబర్‌ను మరియు మీ కనెక్షన్‌ను తనిఖీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>WhatsApp విండో ఏదీ తెరిచి లేదు</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>సమయం గడిచిపోయింది — ఈ సందేశాన్ని ఇప్పుడే పంపాలా?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>మళ్లీ ప్రయత్నించండి</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>ఈ సందేశం ఇప్పటికే పంపబడి ఉండవచ్చు. ముందుగా చాట్‌ను తనిఖీ చేయండి. దీన్ని మళ్లీ పంపాలా?</translation>
     </message>
 </context>
 <context>

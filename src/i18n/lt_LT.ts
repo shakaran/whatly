@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Nepavyko išsiųsti jūsų patvirtintos žinutės. Patikrinkite pokalbį.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Suplanuota žinutė neišsiųsta</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Patikrinkite, ar ši suplanuota žinutė buvo išsiųsta</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Laukiama</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Pokalbis neatsivėrė. Patikrinkite numerį ir interneto ryšį.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Neatvertas joks WhatsApp langas</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Nurodytas laikas jau praėjo. Išsiųsti šią žinutę dabar?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Bandyti dar kartą</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Ši žinutė galėjo būti jau išsiųsta. Pirmiausia patikrinkite pokalbį. Siųsti ją dar kartą?</translation>
     </message>
 </context>
 <context>

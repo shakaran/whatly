@@ -1626,6 +1626,14 @@ Open Settings now?</source>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Siziň kabul eden habaryňyzy iberip bolmady. Söhbeti barlaň.</translation>
     </message>
+    <message>
+        <source>Scheduled message not sent</source>
+        <translation>Meýilleşdirilen hat iberilmedi</translation>
+    </message>
+    <message>
+        <source>Check whether this scheduled message was sent</source>
+        <translation>Bu meýilleşdirilen hatyň iberilendigini ýa-da iberilmändigini barlaň</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2528,6 +2536,14 @@ Please setup the password in the Settings first.</source>
         <source>Pending</source>
         <translation>Garaşylýar</translation>
     </message>
+    <message>
+        <source>The chat did not open. Check the number and your connection.</source>
+        <translation>Söhbet açylmady. Belgini we birikmäňizi barlaň.</translation>
+    </message>
+    <message>
+        <source>No WhatsApp window is open</source>
+        <translation>Açyk WhatsApp penjiresi ýok</translation>
+    </message>
 </context>
 <context>
     <name>ScheduledMessagesDialog</name>
@@ -2645,6 +2661,14 @@ Please setup the password in the Settings first.</source>
         <location filename="../scheduledmessagesdialog.cpp" line="121" />
         <source>The time is in the past — send this message now?</source>
         <translation>Wagt geçmişde — bu haty häzir ibermelimi?</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Gaýtadan synanyşyň</translation>
+    </message>
+    <message>
+        <source>This message may already have been sent. Check the chat first. Send it again?</source>
+        <translation>Bu hat eýýäm iberilen bolmagy mümkin. Ilki söhbeti barlaň. Ony ýene ibermelimi?</translation>
     </message>
 </context>
 <context>
