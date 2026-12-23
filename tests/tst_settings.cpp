@@ -34,9 +34,11 @@
 #include <QTimer>
 #include <QToolButton>
 #include <QUrl>
+#include <QWebEnginePage>
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
 
+#include "chatnav.h"
 #include "customtitlebar.h"
 #include "dictionaries.h"
 #include "dictionaryrows.h"
@@ -826,6 +828,23 @@ private slots:
     for (const QString &account : {QString(), QStringLiteral("capture-test")})
       QVERIFY(manager.profileFor(account)->settings()->testAttribute(
           QWebEngineSettings::ScreenCaptureEnabled));
+  }
+
+  // WhatsApp Web's header carries the chat's name without a title attribute, and
+  // a titled subtitle under it; emoji are images. A reminder needs the name.
+  void chatNameComesFromTheHeaderTitle() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    const char *html = R"HTML(<div id="main"><header>
+<span data-testid="conversation-info-header-chat-title" dir="auto">Bob <img alt="🎉"></span>
+<span title="last seen today">last seen today</span></header></div>)HTML";
+    page.setHtml(QString::fromUtf8(html));
+    QVERIFY(loaded.wait(15000));
+    QString name;
+    page.runJavaScript(ChatNav::currentChatNameScript(),
+                       [&](const QVariant &v) { name = v.toString(); });
+    QTRY_COMPARE_WITH_TIMEOUT(name, QStringLiteral("Bob 🎉"), 15000);
   }
 };
 
