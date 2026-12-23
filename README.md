@@ -91,7 +91,8 @@ On top of upstream WhatSie, this fork adds:
   later. The schedule is saved to disk, so a message still goes out even if the
   app was closed when it came due: the next time you open Whatly, anything overdue
   is sent as a catch-up, and while the app is open a timer sends due messages on
-  time. Manage the queue from **Scheduled messages…** in the tray menu.
+  time. If the chat does not open, it tries again twice and then tells you.
+  Manage the queue from **Scheduled messages…** in the tray menu.
 - **Pick the font family** — render WhatsApp Web's text in any font installed on
   your system (Settings → Appearance). Emoji, icons and monospaced message
   formatting are left untouched.
