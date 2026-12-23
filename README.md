@@ -239,6 +239,13 @@ On top of upstream WhatSie, this fork adds:
   propose a message that is sent only when you accept it. What it reads
   goes to that client's AI provider. Read the limits, the risks and the
   disclaimer in [`docs/MCP.md`](docs/MCP.md) first.
+- **Notification buttons**: *Mark as read* and *Remind me in 1 hour*, without
+  opening the chat. On Windows and macOS they need Whatly's popup style, because
+  the system's notifications cannot show buttons.
+- **Device test**: check the camera, microphone, speakers and screen sharing
+  before a call (*Settings → Advanced*).
+- **Links without trackers**: `utm_source`, `fbclid` and similar are removed when
+  a link opens in your browser (*Settings → Privacy & Lock* turns it off).
 - **Inline translation** — translate the message box or a selection through a
   **LibreTranslate**-compatible service, into the app's language or a target you
   set. Same privacy shape: the request comes from the app, not WhatsApp Web.
