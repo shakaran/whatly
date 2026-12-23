@@ -6,28 +6,32 @@ Portage uses to build Whatly against your system Qt.
 
 ## Use it as a local overlay
 
+The overlay lives in `packaging/gentoo/`, not at the root of the repository, so
+Portage cannot sync the Whatly repository directly (`eselect repository add` and
+`sync-type = git` will not find it). Copy the directory instead:
+
 ```bash
-# Point eselect-repository at this directory (or clone the repo and add it):
-eselect repository add whatly-overlay git https://github.com/shakaran/whatly.git
-# then symlink / configure it to use packaging/gentoo, or simply:
-sudo mkdir -p /etc/portage/repos.conf
-cat <<'EOF' | sudo tee /etc/portage/repos.conf/whatly.conf
+git clone --depth 1 https://github.com/shakaran/whatly.git
+sudo mkdir -p /var/db/repos/whatly /etc/portage/repos.conf
+sudo cp -r whatly/packaging/gentoo/. /var/db/repos/whatly/
+
+sudo tee /etc/portage/repos.conf/whatly.conf <<'EOF'
 [whatly]
 location = /var/db/repos/whatly
-sync-type = git
-sync-uri = https://github.com/shakaran/whatly.git
+auto-sync = no
 EOF
 ```
 
-Because the overlay lives under `packaging/gentoo/` in the main repo rather than
-at the repo root, the simplest route is to copy that subtree into a repo whose
-root is the overlay (or maintain a dedicated overlay repo). Then:
+Then accept the live ebuild, which has no keywords, and install it:
 
 ```bash
-sudo emerge --ask net-im/whatly        # latest tagged version
-# or the live build straight from git (pulls the libnotify-qt submodule):
+sudo mkdir -p /etc/portage/package.accept_keywords
+echo '=net-im/whatly-9999 **' | sudo tee /etc/portage/package.accept_keywords/whatly
 sudo emerge --ask =net-im/whatly-9999
 ```
+
+To update later, run the same `emerge` command again: it fetches the latest
+commit. Copy the directory again only when the ebuild itself changes.
 
 ## MP4 / H.264 video
 
@@ -40,13 +44,15 @@ sudo emerge --ask --changed-use dev-qt/qtwebengine
 
 Photos and WebM/VP9 video work without it. See [`../../docs/MEDIA_CODECS.md`](../../docs/MEDIA_CODECS.md).
 
-## Submodule note
+## notify-qt6
 
-The plain GitHub source tarball does **not** include the bundled `libnotify-qt`
-git submodule, which the build needs when no system `notify-qt6` is present. The
-`-9999` (live) ebuild pulls submodules via `git-r3`, so it always works. For the
-versioned ebuild, either build `-9999`, or provide a release tarball that bundles
-submodules (produced with `git submodule update --init` then `git archive`).
+Gentoo has no `notify-qt6` package, and you do not need one. Whatly bundles the
+library as the `libnotify-qt` git submodule and builds it when no system
+`notify-qt6` is found.
+
+Only the `-9999` ebuild fetches that submodule. The versioned ebuild downloads
+GitHub's source archive, which leaves submodules out, so it stops with
+`notify-qt6 package not found`. Use `-9999` for now.
 
 ## Publishing
 
