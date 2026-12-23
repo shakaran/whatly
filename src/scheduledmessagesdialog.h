@@ -22,6 +22,7 @@ public:
 private slots:
   void addFromForm();
   void removeSelected();
+  void retrySelected();
   void refresh();
 
 private:

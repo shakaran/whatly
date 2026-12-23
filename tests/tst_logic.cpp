@@ -6194,6 +6194,63 @@ private slots:
     QVERIFY(!ScheduledMessages::statusLabel(Status::Failed).isEmpty());
   }
 
+  // Tried again by itself only when it certainly did not go out.
+  void retriesOnlyWhatWasNotSent() {
+    ScheduledMessages sm;
+    for (const auto &e : sm.entries())
+      sm.remove(e.id);
+    sm.start();
+    QSignalSpy sends(&sm, &ScheduledMessages::sendRequested);
+    QSignalSpy failed(&sm, &ScheduledMessages::failed);
+    const QDateTime past = QDateTime::currentDateTime().addSecs(-60);
+    const auto entry = [&](const QString &id) {
+      for (const auto &e : sm.entries())
+        if (e.id == id)
+          return e;
+      return ScheduledMessages::Entry();
+    };
+    const QString id = sm.add("34600000000", "Me", "hola", past);
+    sm.reportResult(id, false, ScheduledMessages::kNotOpened);
+    QCOMPARE(entry(id).status, Status::Pending);
+    QVERIFY(entry(id).nextTry() > QDateTime::currentDateTime().addSecs(60));
+    QCOMPARE(entry(id).dueAt, past);
+    QCOMPARE(sends.count(), 1); // not straight away
+    {
+      ScheduledMessages reloaded; // the wait survives a restart
+      QCOMPARE(reloaded.entries().first().retries, 1);
+      QVERIFY(reloaded.entries().first().retryAt.isValid());
+    }
+    sm.reportResult(id, false, ScheduledMessages::kNoWindow);
+    QCOMPARE(failed.count(), 0);
+    sm.reportResult(id, false, ScheduledMessages::kNotOpened);
+    QCOMPARE(entry(id).status, Status::Failed); // two retries and no more
+    QVERIFY(!entry(id).maybeSent);
+    QCOMPARE(failed.count(), 1);
+
+    sm.retry(id);
+    QCOMPARE(sends.count(), 2);
+    sm.reportResult(id, false, "no idea");
+    QCOMPARE(entry(id).status, Status::Failed); // may have gone out: not again
+    QVERIFY(entry(id).maybeSent);
+    QCOMPARE(failed.count(), 2);
+    sm.reportResult(id, true, QString()); // a late answer settles it
+    QCOMPARE(entry(id).status, Status::Sent);
+    sm.retry(id);
+    QCOMPARE(sends.count(), 2);
+
+    // A repeating message goes on with its next occurrence.
+    const QString daily = sm.add("34600000000", "", "hola",
+                                 QDateTime::currentDateTime().addSecs(-1),
+                                 Recurrence::Daily);
+    sm.reportResult(daily, false, "no idea");
+    QCOMPARE(entry(daily).status, Status::Pending);
+    QVERIFY(entry(daily).dueAt > QDateTime::currentDateTime().addSecs(3600));
+    QCOMPARE(entry(daily).error, QStringLiteral("no idea"));
+    QCOMPARE(failed.count(), 3);
+    sm.remove(id);
+    sm.remove(daily);
+  }
+
   void firesDueRemindersAndSends() {
     ScheduledMessages sm;
     // Start from a known-empty state so a stray entry from another test cannot

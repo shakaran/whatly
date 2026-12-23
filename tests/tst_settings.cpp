@@ -52,6 +52,7 @@
 #include "mainwindow.h"
 #include "messageproposal.h"
 #include "safemode.h"
+#include "scheduledmessages.h"
 #include "waselectors.h"
 #include "dictionaries.h"
 #include "dictionaryrows.h"
@@ -1023,6 +1024,60 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
              QStringLiteral(R"([["Ana:hello"],["p1|true|"]])"));
     QCOMPARE(send("half written", "p2"),
              QStringLiteral(R"([[],["p2|false|draft"]])"));
+  }
+
+  // Sent, never opened and "cannot tell" have to come back as three things.
+  void aScheduledSendSaysWhatHappened() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QWebEngineView view;
+    view.setPage(&page);
+    view.resize(800, 600);
+    view.show();
+    const auto run = [&](const QString &onClick, bool chat, int deadlineMs) {
+      QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+      page.setHtml(QStringLiteral(
+          "<div id='main'>%1</div><script>window.results=[];window.clicks=0;"
+          "window.__whatlyBridge={scheduledMessageResult:function(i,ok,e){"
+          "results.push(i+'|'+ok+'|'+e);}};"
+          "sessionStorage.setItem('whatlyScheduledJob',JSON.stringify({id:'s1',"
+          "text:'hola',deadline:Date.now()+%2}));"
+          "var b=document.querySelector('button');if(b)b.onclick=function(){"
+          "clicks++;window.kept=sessionStorage.getItem('whatlyScheduledJob');"
+          "var c=document.querySelector('[role=textbox]');%3};</script>")
+                       .arg(chat ? "<footer><div role='textbox' data-tab='10' "
+                                   "contenteditable='true'>hola</div><button>"
+                                   "<span data-icon='wds-ic-send-filled'>s</span>"
+                                   "</button></footer>"
+                                 : "")
+                       .arg(deadlineMs)
+                       .arg(onClick),
+                   QUrl("https://example.org/"));
+      [&] { QVERIFY(loaded.wait(15000)); }();
+      page.runJavaScript(ScheduledMessages::senderScriptSource());
+      const auto out = std::make_shared<QString>();
+      [&] {
+        QTRY_VERIFY_WITH_TIMEOUT(
+            (page.runJavaScript(
+                 QStringLiteral("results.length?JSON.stringify([results,clicks,"
+                                "window.kept||null]):''"),
+                 [out](const QVariant &v) { *out = v.toString(); }),
+             !out->isEmpty()),
+            20000);
+      }();
+      return *out;
+    };
+    // Raw strings stay out of the macros: moc cannot parse them there.
+    const QString sent = QStringLiteral("[[\"s1|true|\"],1,null]");
+    const QString notOpened = QStringLiteral("[[\"s1|false|%1\"],0,null]")
+                                  .arg(ScheduledMessages::kNotOpened);
+    const QString first = run("c.textContent=''", true, 9000);
+    QCOMPARE(first, sent);
+    const QString second = run(QString(), false, 500);
+    QCOMPARE(second, notOpened);
+    const QString third = run(QString(), true, 9000);
+    QVERIFY2(third.startsWith("[[\"s1|false|Send was pressed"), qPrintable(third));
+    QVERIFY2(third.endsWith("],1,null]"), qPrintable(third));
   }
 
   void aProposalIsHardToAcceptByAccident() {

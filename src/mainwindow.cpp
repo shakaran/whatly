@@ -129,8 +129,16 @@ MainWindow::MainWindow(QWidget *parent)
               m_webEngine->page()->runJavaScript(
                   ScheduledMessages::startJobScript(id, number, text));
             else
-              m_scheduledMessages->reportResult(
-                  id, false, tr("No WhatsApp window is open"));
+              m_scheduledMessages->reportResult(id, false,
+                                                ScheduledMessages::kNoWindow);
+          });
+  connect(m_scheduledMessages, &ScheduledMessages::failed, this,
+          [this](const QString &to, const QString &error, bool maybeSent) {
+            if (m_systemTrayIcon && QSystemTrayIcon::supportsMessages())
+              m_systemTrayIcon->showMessage(
+                  maybeSent ? tr("Check whether this scheduled message was sent")
+                            : tr("Scheduled message not sent"),
+                  to + QLatin1Char('\n') + error, windowIcon(), 15000);
           });
   connect(m_scheduledMessages, &ScheduledMessages::reminderDue, this,
           [this](const QString &, const QString &name, const QString &text) {

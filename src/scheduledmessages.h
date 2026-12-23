@@ -37,6 +37,11 @@ public:
     QString error; // set when status == Failed
     Recurrence recurrence = Recurrence::None;
     bool reminder = false; // true = notify me instead of sending a message
+    int retries = 0;       // automatic ones already used for this occurrence
+    QDateTime retryAt;     // set while waiting for one
+    bool maybeSent = false; // the last failure came after pressing Send
+
+    QDateTime nextTry() const { return retryAt.isValid() ? retryAt : dueAt; }
   };
 
   explicit ScheduledMessages(QObject *parent = nullptr);
@@ -56,8 +61,15 @@ public:
   void remove(const QString &id);
   void removeCompleted(); // drop everything already Sent or Failed
 
-  // MainWindow reports the outcome of a send it was asked to perform.
+  // MainWindow reports the outcome of a send it was asked to perform. A failure
+  // is tried again by itself only when `error` is one of these, which mean that
+  // nothing was sent: anything else could end in the message going out twice.
+  static const QString kNotOpened; // the chat never opened
+  static const QString kNoWindow;  // there was no page to send it from
   void reportResult(const QString &id, bool ok, const QString &error);
+
+  // The user asks for a Failed message to be sent again, now.
+  void retry(const QString &id);
 
   // Begin polling and immediately process anything already overdue. Safe to
   // call more than once (only the first call starts the timer).
@@ -79,6 +91,9 @@ signals:
   // Emitted when a reminder (not a message) comes due: MainWindow should show a
   // desktop notification. Reminders never touch the page.
   void reminderDue(const QString &id, const QString &name, const QString &text);
+  // Emitted when a message is given up on, for MainWindow to tell the user. By
+  // then a recurring one is already waiting for its next occurrence.
+  void failed(const QString &to, const QString &error, bool maybeSent);
   // Emitted whenever the list or a status changes (the dialog listens).
   void changed();
 
@@ -87,6 +102,7 @@ private:
   void save() const;
   void checkDue();
   void advanceOrComplete(Entry &e);
+  void handleFailure(Entry &e, const QString &error);
   QString storagePath() const;
   Entry *find(const QString &id);
 

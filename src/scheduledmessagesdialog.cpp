@@ -83,10 +83,14 @@ ScheduledMessagesDialog::ScheduledMessagesDialog(ScheduledMessages *manager,
   // ── Buttons ───────────────────────────────────────────────────────────────
   auto *buttons = new QHBoxLayout;
   auto *schedule = new QPushButton(tr("Schedule"), this);
+  auto *retryBtn = new QPushButton(tr("Try again"), this);
+  retryBtn->setObjectName(QStringLiteral("retryScheduled"));
+  retryBtn->setEnabled(false);
   auto *removeBtn = new QPushButton(tr("Remove selected"), this);
   auto *clearBtn = new QPushButton(tr("Clear sent/failed"), this);
   auto *closeBtn = new QPushButton(tr("Close"), this);
   buttons->addWidget(schedule);
+  buttons->addWidget(retryBtn);
   buttons->addWidget(removeBtn);
   buttons->addWidget(clearBtn);
   buttons->addStretch();
@@ -97,12 +101,25 @@ ScheduledMessagesDialog::ScheduledMessagesDialog(ScheduledMessages *manager,
           &ScheduledMessagesDialog::addFromForm);
   connect(removeBtn, &QPushButton::clicked, this,
           &ScheduledMessagesDialog::removeSelected);
+  connect(retryBtn, &QPushButton::clicked, this,
+          &ScheduledMessagesDialog::retrySelected);
+  // Only a failed message can be tried again.
+  const auto updateRetry = [this, retryBtn] {
+    const auto *item = m_table->item(m_table->currentRow(), 0);
+    const QString id = item ? item->data(Qt::UserRole).toString() : QString();
+    bool failed = false;
+    for (const auto &e : m_manager->entries())
+      failed |= e.id == id && e.status == ScheduledMessages::Status::Failed;
+    retryBtn->setEnabled(failed);
+  };
+  connect(m_table, &QTableWidget::itemSelectionChanged, this, updateRetry);
   connect(clearBtn, &QPushButton::clicked, this, [this]() {
     m_manager->removeCompleted();
   });
   connect(closeBtn, &QPushButton::clicked, this, &QDialog::accept);
   connect(m_manager, &ScheduledMessages::changed, this,
           &ScheduledMessagesDialog::refresh);
+  connect(m_manager, &ScheduledMessages::changed, this, updateRetry);
 
   refresh();
 }
@@ -144,6 +161,21 @@ void ScheduledMessagesDialog::removeSelected() {
     m_manager->remove(id);
 }
 
+void ScheduledMessagesDialog::retrySelected() {
+  const auto *item = m_table->item(m_table->currentRow(), 0);
+  if (!item)
+    return;
+  const QString id = item->data(Qt::UserRole).toString();
+  for (const auto &e : m_manager->entries())
+    if (e.id == id && e.maybeSent &&
+        QMessageBox::question(
+            this, tr("Scheduled messages"),
+            tr("This message may already have been sent. Check the chat first. "
+               "Send it again?")) != QMessageBox::Yes)
+      return;
+  m_manager->retry(id);
+}
+
 void ScheduledMessagesDialog::refresh() {
   const auto entries = m_manager->entries();
   m_table->setRowCount(entries.size());
@@ -157,14 +189,14 @@ void ScheduledMessagesDialog::refresh() {
     m_table->setItem(i, 0, toItem);
     m_table->setItem(
         i, 1,
-        new QTableWidgetItem(e.dueAt.toString(QStringLiteral("yyyy-MM-dd HH:mm"))));
+        new QTableWidgetItem(e.nextTry().toString(QStringLiteral("yyyy-MM-dd HH:mm"))));
     QString preview = e.text;
     preview.replace(QLatin1Char('\n'), QLatin1Char(' '));
     if (preview.size() > 60)
       preview = preview.left(57) + QStringLiteral("…");
     m_table->setItem(i, 2, new QTableWidgetItem(preview));
     QString status = ScheduledMessages::statusLabel(e.status);
-    if (e.status == ScheduledMessages::Status::Failed && !e.error.isEmpty())
+    if (!e.error.isEmpty()) // also while it waits to be tried again
       status += QStringLiteral(" — ") + e.error;
     m_table->setItem(i, 3, new QTableWidgetItem(status));
   }

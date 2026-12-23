@@ -13,6 +13,8 @@
 #include <QTimer>
 #include <QUrl>
 
+#include <iterator>
+
 namespace {
 
 // How often the timer wakes to look for due messages.
@@ -20,6 +22,9 @@ constexpr int kPollMs = 30 * 1000;
 // A send that has not reported back within this long is treated as failed so
 // the queue can move on.
 constexpr qint64 kSendTimeoutMs = 120 * 1000;
+// Waits before trying again a message that certainly did not go out. Few, since
+// each try takes over the page.
+constexpr int kRetryMinutes[] = {2, 10};
 
 QString digitsOnly(const QString &number) {
   QString out;
@@ -91,6 +96,9 @@ QString jsString(const QString &value) {
 
 } // namespace
 
+const QString ScheduledMessages::kNotOpened = QStringLiteral("not-opened");
+const QString ScheduledMessages::kNoWindow = QStringLiteral("no-window");
+
 ScheduledMessages::ScheduledMessages(QObject *parent) : QObject(parent) {
   load();
 }
@@ -124,6 +132,12 @@ void ScheduledMessages::load() {
     e.error = o.value("error").toString();
     e.recurrence = recurrenceFromString(o.value("recurrence").toString());
     e.reminder = o.value("reminder").toBool(false);
+    e.retries = o.value("retries").toInt();
+    if (o.contains("retryAt"))
+      e.retryAt = QDateTime::fromMSecsSinceEpoch(
+          qint64(o.value("retryAt").toDouble()));
+    // A failure saved by an older version does not say; assume the worst.
+    e.maybeSent = o.value("maybeSent").toBool(e.status == Status::Failed);
     if (!e.id.isEmpty())
       m_entries.append(e);
   }
@@ -143,6 +157,10 @@ void ScheduledMessages::save() const {
     o["error"] = e.error;
     o["recurrence"] = recurrenceToString(e.recurrence);
     o["reminder"] = e.reminder;
+    o["retries"] = e.retries;
+    if (e.retryAt.isValid())
+      o["retryAt"] = double(e.retryAt.toMSecsSinceEpoch());
+    o["maybeSent"] = e.maybeSent;
     arr.append(o);
   }
   QSaveFile f(storagePath());
@@ -210,9 +228,8 @@ void ScheduledMessages::reportResult(const QString &id, bool ok,
     if (ok) {
       // A recurring message reschedules itself; a one-shot is marked Sent.
       advanceOrComplete(*e);
-    } else {
-      e->status = Status::Failed;
-      e->error = error;
+    } else if (e->status != Status::Sent) {
+      handleFailure(*e, error);
     }
     save();
     emit changed();
@@ -222,6 +239,44 @@ void ScheduledMessages::reportResult(const QString &id, bool ok,
     // Immediately look for the next due message rather than waiting a tick.
     checkDue();
   }
+}
+
+void ScheduledMessages::handleFailure(Entry &e, const QString &error) {
+  const bool notSent = error == kNotOpened || error == kNoWindow;
+  e.maybeSent = !notSent;
+  e.error = error == kNotOpened
+                ? tr("The chat did not open. Check the number and your connection.")
+            : error == kNoWindow ? tr("No WhatsApp window is open")
+                                 : error;
+  if (notSent && e.retries < int(std::size(kRetryMinutes))) {
+    e.status = Status::Pending;
+    e.retryAt = QDateTime::currentDateTime().addSecs(
+        60 * kRetryMinutes[e.retries++]);
+    return;
+  }
+  e.status = Status::Failed;
+  e.retryAt = QDateTime();
+  const QString why = e.error;
+  // One bad day must not end a message that repeats.
+  if (e.recurrence != Recurrence::None) {
+    advanceOrComplete(e);
+    e.error = why;
+  }
+  emit failed(e.name.isEmpty() ? e.number : e.name, why, !notSent);
+}
+
+void ScheduledMessages::retry(const QString &id) {
+  Entry *e = find(id);
+  if (!e || e->status != Status::Failed)
+    return;
+  e->status = Status::Pending;
+  e->error.clear();
+  e->maybeSent = false;
+  e->retries = 0;
+  e->retryAt = QDateTime();
+  save();
+  emit changed();
+  checkDue();
 }
 
 void ScheduledMessages::start() {
@@ -269,9 +324,9 @@ void ScheduledMessages::checkDue() {
 
   Entry *due = nullptr;
   for (Entry &e : m_entries) {
-    if (e.reminder || e.status != Status::Pending || e.dueAt > now)
+    if (e.reminder || e.status != Status::Pending || e.nextTry() > now)
       continue;
-    if (!due || e.dueAt < due->dueAt)
+    if (!due || e.nextTry() < due->nextTry())
       due = &e;
   }
   if (!due)
@@ -285,12 +340,15 @@ void ScheduledMessages::checkDue() {
 // After a successful fire: a recurring entry is rescheduled to its next
 // occurrence and stays Pending; a one-shot is marked Sent.
 void ScheduledMessages::advanceOrComplete(Entry &e) {
+  e.retries = 0;
+  e.retryAt = QDateTime();
+  e.maybeSent = false;
+  e.error.clear();
   if (e.recurrence != Recurrence::None) {
     const QDateTime next = nextOccurrence(e.dueAt, e.recurrence);
     if (next.isValid()) {
       e.dueAt = next;
       e.status = Status::Pending;
-      e.error.clear();
       return;
     }
   }
@@ -394,7 +452,7 @@ QString ScheduledMessages::senderScriptSource() {
     var timer = setInterval(function () {
       try {
         if (Date.now() > deadline) {
-          finish(false, 'timeout waiting for the chat to open');
+          finish(false, 'not-opened'); // kNotOpened: Send was never pressed
           return;
         }
         var box = composer();
@@ -406,12 +464,25 @@ QString ScheduledMessages::senderScriptSource() {
           try { document.execCommand('insertText', false, job.text); } catch (e) {}
         }
         if (btn) {
+          // Forget the job before pressing: if the page dies now, a reload must
+          // not send it again. The C++ side then reports that it cannot tell.
+          clearInterval(timer);
+          try { sessionStorage.removeItem(KEY); } catch (e) {}
+          var before = box ? box.textContent : '';
           btn.click();
-          // Confirm it actually sent: the composer should clear shortly after.
-          setTimeout(function () {
+          // It went out once the message box no longer holds it.
+          var checks = 0;
+          var confirm = setInterval(function () {
             var b = composer();
-            finish(true, '');
-          }, 400);
+            var left = b ? b.textContent : '';
+            if (!before.trim() || left !== before) {
+              clearInterval(confirm);
+              finish(true, '');
+            } else if (++checks > 40) {
+              clearInterval(confirm);
+              finish(false, 'Send was pressed, but the message is still in the box');
+            }
+          }, 250);
           return;
         }
         // No send button and no composer means the number was likely invalid,
