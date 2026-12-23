@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Incoko ayikwazanga ukuphawulwa njengefundiweyo.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Thumela ngaphandle iincoko eziliqela</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Thumela ngaphandle iincoko eziliqela…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Kulindwe impendulo</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Kulindwe impendulo…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Ivula amakhonkco ngaphandle kweendawo ezisetyenziselwa ukukulandelela kuphela, ezifana ne-utm_source okanye i-fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Ngohlobo: imifanekiso, iividiyo, izandi, amaxwebhu</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Akufunyenwanga ndawo yokugcina izitshixo yenkqubo, ngoko izitshixo zakho zokufikelela kunye negama lokugqitha le-proxy zigcinwa kwifayile yeesetingi ye-Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Hayi, zonke kunye</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Uvimba omnye kwincoko nganye</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Hlela okukhutshelweyo koovimba</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Izitshixo zakho zokufikelela kunye negama lokugqitha le-proxy zigcinwa kwindawo yokugcina izitshixo yenkqubo.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Akukho nto irekhodwayo okanye ithunyelwayo.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Incoko</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Iincoko ezilindileyo: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Iintsuku ngaphandle kwempendulo:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Quka amaqela</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Akukho mntu unetyala lempendulo kuwe.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Vula incoko</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Kufundwa iincoko zakho…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Ndikhumbuze ngomso</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Kulindwe impendulo</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>I-WhatsApp ayilinikanga uluhlu lweencoko. Linda de ilayishe.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Umyalezo wakho wokugqibela</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: imiyalezo eyi-%2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Tshintsha…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Iincoko</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Iincoko ezithunyelwe ngaphandle: %1. Imiyalezo emitsha: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Khetha uvimba weencoko ezithunyelwe ngaphandle</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Incoko nganye iya kuvimba wayo. Iincoko azivulwa kwaye aziphawulwa njengezifundiweyo. Imiyalezo egcinwa yi-WhatsApp kwifowuni yakho kuphela ayiqukwa.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Thumela ngaphandle</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Thumela ngaphandle iincoko eziliqela</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Hluza iincoko</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Uvimba</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Quka iifoto, iividiyo, izandi namaxwebhu</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Azithunyelwanga ngaphandle:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Okutsha kuphela ukususela ekuthumeleni ngaphandle kokugqibela</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Vula uvimba</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Khetha konke</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Ungakhethi nto</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Misa</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>I-WhatsApp ayilinikanga uluhlu lweencoko. Linda de ilayishe.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>I-akhawunti ivaliwe.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Iifayile azikwazanga ukubhalwa.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Uvimba akakwazanga ukwenziwa.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Ukuthumela ngaphandle kwangaphambili akukwazanga ukufundwa, ngoko kushiywe kunjalo.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>I-WhatsApp ilayishwe kwakhona.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Izandi</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Amaxwebhu</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Imifanekiso</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Iividiyo</translation>
     </message>
 </context>
 </TS>

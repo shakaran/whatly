@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Wada sheekaysiga looma calaamadayn karin in la akhriyay.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Dhoofi dhowr sheeko</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Dhoofi dhowr sheeko…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Jawaab la sugayo</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Jawaab la sugayo…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Wuxuu furaa xiriiriyeyaasha iyada oo laga saaray qaybaha loo adeegsado oo keliya in lagugu raadraaco, sida utm_source ama fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Nooc ahaan: sawirro, fiidiyowyo, codad, dukumeentiyo</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Lama helin kaydka furayaasha ee nidaamka, sidaas darteed furayaashaada gelitaanka iyo erayga sirta ee wakiilka (proxy) waxaa lagu hayaa faylka dejinta ee Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Maya, dhammaan meel wada dhig</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Hal gal sheeko kasta</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>U kala sooc soo dejimaha galal</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Furayaashaada gelitaanka iyo erayga sirta ee wakiilka (proxy) waxaa lagu hayaa kaydka furayaasha ee nidaamka.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Waxba lama duubo lamana diro.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Sheeko</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Sheekooyinka sugaya: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Maalmaha aan jawaab la helin:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Ku dar kooxaha</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Cidna jawaab kuguma laha.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fur sheekada</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Sheekooyinkaaga waa la akhrinayaa…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>I xusuusi berri</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Jawaab la sugayo</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ma bixin liiska sheekooyinka. Sug ilaa uu ka soo dhammaado rarista.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Farriintaadii ugu dambaysay</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 farriimood</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Beddel…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Sheekooyin</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Sheekooyinka la dhoofiyay: %1. Farriimaha cusub: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Dooro gal loogu talagalay sheekooyinka la dhoofiyay</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Sheeko kasta waxay gashaa gal u gaar ah. Sheekooyinka lama furo, loomana calaamadeeyo in la akhriyay. Farriimaha WhatsApp uu ku hayo taleefankaaga oo keliya laguma daro.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Dhoofi</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Dhoofi dhowr sheeko</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Shaandhee sheekooyinka</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Gal</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Ku dar sawirrada, fiidiyowyada, codadka iyo dukumeentiyada</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Lama dhoofin:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Kaliya waxa cusub tan iyo dhoofintii ugu dambaysay</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fur galka</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Dooro dhammaan</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Waxba ha dooran</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Jooji</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ma bixin liiska sheekooyinka. Sug ilaa uu ka soo dhammaado rarista.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Koontada waa la xiray.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Faylasha lama qori karin.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Galka lama abuuri karin.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Dhoofintii hore lama akhrin karin, sidaas darteed sideedii ayaa loo daayay.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp dib ayaa loo raray.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Codad</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dukumeentiyo</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Sawirro</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Fiidiyowyo</translation>
     </message>
 </context>
 </TS>

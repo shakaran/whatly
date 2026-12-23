@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>చాట్‌ను చదివినట్లుగా గుర్తించడం సాధ్యపడలేదు.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>పలు చాట్‌లను ఎగుమతి చేయి</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>పలు చాట్‌లను ఎగుమతి చేయి…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ప్రత్యుత్తరం కోసం వేచి ఉన్నవి</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>ప్రత్యుత్తరం కోసం వేచి ఉన్నవి…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source లేదా fbclid వంటి, మిమ్మల్ని ట్రాక్ చేయడానికి మాత్రమే ఉపయోగపడే భాగాలు లేకుండా లింక్‌లను తెరుస్తుంది.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>రకం ప్రకారం: చిత్రాలు, వీడియోలు, ఆడియో, పత్రాలు</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>సిస్టమ్ కీరింగ్ ఏదీ కనుగొనబడలేదు, కాబట్టి మీ యాక్సెస్ కీలు మరియు ప్రాక్సీ పాస్‌వర్డ్ Whatly సెట్టింగ్‌ల ఫైల్‌లో ఉంచబడతాయి.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>వద్దు, అన్నీ కలిపి</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ప్రతి చాట్‌కు ఒక ఫోల్డర్</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>డౌన్‌లోడ్‌లను ఫోల్డర్‌లుగా వర్గీకరించు</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>మీ యాక్సెస్ కీలు మరియు ప్రాక్సీ పాస్‌వర్డ్ సిస్టమ్ కీరింగ్‌లో ఉంచబడతాయి.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>ఏదీ రికార్డ్ చేయబడదు లేదా పంపబడదు.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>చాట్</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>వేచి ఉన్న చాట్‌లు: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయి</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>సమాధానం లేని రోజులు:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>గ్రూప్‌లను చేర్చు</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>మీకు ఎవరూ ప్రత్యుత్తరం ఇవ్వాల్సి లేదు.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>చాట్‌ను తెరువు</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>మీ చాట్‌లను చదువుతోంది…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>రేపు నాకు గుర్తు చేయి</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ప్రత్యుత్తరం కోసం వేచి ఉన్నవి</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp చాట్‌ల జాబితాను ఇవ్వలేదు. అది లోడ్ అయ్యే వరకు వేచి ఉండండి.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>మీ చివరి సందేశం</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 సందేశాలు</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>మార్చు…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>చాట్‌లు</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లు: %1. కొత్త సందేశాలు: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>ఎగుమతి చేసే చాట్‌ల కోసం ఒక ఫోల్డర్‌ను ఎంచుకోండి</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయి</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ప్రతి చాట్ దాని స్వంత ఫోల్డర్‌లోకి వెళ్తుంది. చాట్‌లు తెరవబడవు, చదివినట్లుగా గుర్తించబడవు. WhatsApp మీ ఫోన్‌లో మాత్రమే ఉంచే సందేశాలు చేర్చబడవు.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ఎగుమతి చేయి</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>పలు చాట్‌లను ఎగుమతి చేయి</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>చాట్‌లను ఫిల్టర్ చేయి</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>ఫోల్డర్</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>ఫోటోలు, వీడియోలు, ఆడియో మరియు పత్రాలను చేర్చు</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>ఎగుమతి కానివి:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>చివరి ఎగుమతి తర్వాత వచ్చిన కొత్తవి మాత్రమే</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ఫోల్డర్‌ను తెరువు</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>అన్నీ ఎంచుకో</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>ఏదీ ఎంచుకోవద్దు</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ఆపు</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp చాట్‌ల జాబితాను ఇవ్వలేదు. అది లోడ్ అయ్యే వరకు వేచి ఉండండి.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>ఖాతా మూసివేయబడింది.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ఫైల్‌లను వ్రాయలేకపోయాము.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>ఫోల్డర్‌ను సృష్టించలేకపోయాము.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>మునుపటి ఎగుమతిని చదవలేకపోయాము, కాబట్టి దాన్ని అలాగే వదిలేశాము.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp మళ్లీ లోడ్ చేయబడింది.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>ఆడియో</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>పత్రాలు</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>చిత్రాలు</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>వీడియోలు</translation>
     </message>
 </context>
 </TS>

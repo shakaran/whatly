@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Gumzo halikuweza kuwekwa alama kuwa limesomwa.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Hamisha mazungumzo kadhaa</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Hamisha mazungumzo kadhaa…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Kusubiri jibu</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Kusubiri jibu…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Hufungua viungo bila sehemu zinazotumika tu kukufuatilia, kama vile utm_source au fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Kwa aina: picha, video, sauti, hati</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Hakuna hifadhi ya funguo ya mfumo iliyopatikana, kwa hivyo funguo zako za ufikiaji na nenosiri la proksi zinahifadhiwa kwenye faili ya mipangilio ya Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Hapana, zote pamoja</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Folda moja kwa kila mazungumzo</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Panga vipakuliwa katika folda</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Funguo zako za ufikiaji na nenosiri la proksi zinahifadhiwa kwenye hifadhi ya funguo ya mfumo.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Hakuna kinachorekodiwa wala kutumwa.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Mazungumzo</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Mazungumzo yanayosubiri: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Funga</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Siku bila jibu:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Jumuisha vikundi</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Hakuna anayedaiwa jibu nawe.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fungua mazungumzo</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Inasoma mazungumzo yako…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Nikumbushe kesho</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Kusubiri jibu</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp haikutoa orodha ya mazungumzo. Subiri hadi imalize kupakia.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ujumbe wako wa mwisho</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: ujumbe %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Badilisha…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Mazungumzo</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Mazungumzo yaliyohamishwa: %1. Ujumbe mpya: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Chagua folda ya mazungumzo yatakayohamishwa</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Funga</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Kila mazungumzo huwekwa kwenye folda yake. Mazungumzo hayafunguliwi wala kuwekwa alama kuwa yamesomwa. Ujumbe ambao WhatsApp huhifadhi kwenye simu yako pekee haujumuishwi.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Hamisha</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Hamisha mazungumzo kadhaa</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Chuja mazungumzo</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Folda</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Jumuisha picha, video, sauti na hati</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Hayakuhamishwa:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Mapya pekee tangu uhamishaji wa mwisho</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fungua folda</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Chagua yote</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Usichague yoyote</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Simamisha</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp haikutoa orodha ya mazungumzo. Subiri hadi imalize kupakia.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Akaunti ilifungwa.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Faili hazikuweza kuandikwa.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Folda haikuweza kuundwa.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Uhamishaji uliotangulia haukuweza kusomwa, kwa hivyo uliachwa kama ulivyo.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp ilipakiwa upya.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Sauti</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Hati</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Picha</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Video</translation>
     </message>
 </context>
 </TS>

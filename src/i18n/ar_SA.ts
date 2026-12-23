@@ -1664,6 +1664,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The chat could not be marked as read.</source>
         <translation>تعذّر تحديد المحادثة كمقروءة.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>تصدير عدة محادثات</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>تصدير عدة محادثات…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>في انتظار الرد</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>في انتظار الرد…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>يفتح الروابط من دون الأجزاء التي لا غرض لها سوى تتبعك، مثل utm_source أو fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>حسب النوع: الصور، مقاطع الفيديو، الصوتيات، المستندات</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>لم يُعثر على حافظة مفاتيح في النظام، لذلك تُحفظ مفاتيح الوصول وكلمة مرور الوكيل في ملف إعدادات Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>لا، كلها معًا</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>مجلد لكل محادثة</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>فرز التنزيلات في مجلدات</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>تُحفظ مفاتيح الوصول وكلمة مرور الوكيل في حافظة مفاتيح النظام.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>لا يتم تسجيل أي شيء أو إرساله.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>المحادثة</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>المحادثات المنتظرة: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>إغلاق</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>الأيام دون رد:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>تضمين المجموعات</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>لا أحد مدين لك برد.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>فتح المحادثة</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>جارٍ قراءة محادثاتك…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ذكّرني غدًا</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>في انتظار الرد</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>لم يقدّم WhatsApp قائمة المحادثات. انتظر حتى يكتمل تحميله.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>رسالتك الأخيرة</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: عدد الرسائل %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>تغيير…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>المحادثات</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>المحادثات المُصدَّرة: %1. الرسائل الجديدة: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>اختر مجلدًا للمحادثات المُصدَّرة</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>إغلاق</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>تُحفظ كل محادثة في مجلد خاص بها. لا تُفتح المحادثات ولا تُحدَّد كمقروءة. تُستثنى الرسائل التي يحتفظ بها WhatsApp على هاتفك فقط.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>تصدير</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>تصدير عدة محادثات</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>تصفية المحادثات</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>المجلد</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>تضمين الصور ومقاطع الفيديو والملفات الصوتية والمستندات</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>لم يُصدَّر:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>الجديد فقط منذ آخر تصدير</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>فتح المجلد</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>تحديد الكل</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>إلغاء تحديد الكل</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>إيقاف</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>لم يقدّم WhatsApp قائمة المحادثات. انتظر حتى يكتمل تحميله.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>أُغلق الحساب.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>تعذّرت كتابة الملفات.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>تعذّر إنشاء المجلد.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>تعذّرت قراءة التصدير السابق، لذلك تُرك كما هو.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>أُعيد تحميل WhatsApp.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>الصوتيات</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>المستندات</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>الصور</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>مقاطع الفيديو</translation>
     </message>
 </context>
 </TS>

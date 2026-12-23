@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Δεν ήταν δυνατή η σήμανση της συνομιλίας ως αναγνωσμένης.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Εξαγωγή πολλών συνομιλιών</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Εξαγωγή πολλών συνομιλιών…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Αναμονή απάντησης</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Αναμονή απάντησης…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Ανοίγει τους συνδέσμους χωρίς τα τμήματα που χρησιμεύουν μόνο για να σας παρακολουθούν, όπως utm_source ή fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Ανά τύπο: εικόνες, βίντεο, ήχος, έγγραφα</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Δεν βρέθηκε κλειδοθήκη συστήματος, γι&apos; αυτό τα κλειδιά πρόσβασής σας και ο κωδικός πρόσβασης του διακομιστή μεσολάβησης φυλάσσονται στο αρχείο ρυθμίσεων του Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Όχι, όλα μαζί</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Ένας φάκελος ανά συνομιλία</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Ταξινόμηση λήψεων σε φακέλους</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Τα κλειδιά πρόσβασής σας και ο κωδικός πρόσβασης του διακομιστή μεσολάβησης φυλάσσονται στην κλειδοθήκη του συστήματος.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Τίποτα δεν εγγράφεται ούτε αποστέλλεται.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Συνομιλία</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Συνομιλίες σε αναμονή: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Ημέρες χωρίς απάντηση:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Συμπερίληψη ομάδων</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Κανείς δεν σας χρωστάει απάντηση.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Άνοιγμα συνομιλίας</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Ανάγνωση των συνομιλιών σας…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Υπενθύμιση αύριο</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Αναμονή απάντησης</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Το WhatsApp δεν έδωσε τη λίστα των συνομιλιών. Περιμένετε μέχρι να φορτωθεί.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Το τελευταίο σας μήνυμα</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 μηνύματα</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Αλλαγή…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Συνομιλίες που εξήχθησαν: %1. Νέα μηνύματα: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Επιλέξτε έναν φάκελο για τις εξαγόμενες συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Κάθε συνομιλία αποθηκεύεται στον δικό της φάκελο. Οι συνομιλίες δεν ανοίγονται ούτε επισημαίνονται ως αναγνωσμένες. Τα μηνύματα που το WhatsApp διατηρεί μόνο στο τηλέφωνό σας παραλείπονται.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Εξαγωγή</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Εξαγωγή πολλών συνομιλιών</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Φιλτράρισμα συνομιλιών</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Φάκελος</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Συμπερίληψη φωτογραφιών, βίντεο, ήχου και εγγράφων</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Δεν εξήχθησαν:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Μόνο ό,τι είναι νέο από την τελευταία εξαγωγή</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Άνοιγμα φακέλου</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Επιλογή όλων</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Αποεπιλογή όλων</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Διακοπή</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Το WhatsApp δεν έδωσε τη λίστα των συνομιλιών. Περιμένετε μέχρι να φορτωθεί.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Ο λογαριασμός έκλεισε.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Δεν ήταν δυνατή η εγγραφή των αρχείων.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Δεν ήταν δυνατή η δημιουργία του φακέλου.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Δεν ήταν δυνατή η ανάγνωση της προηγούμενης εξαγωγής, γι&apos; αυτό παρέμεινε ως έχει.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>Έγινε επαναφόρτωση του WhatsApp.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Ήχος</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Έγγραφα</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Εικόνες</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Βίντεο</translation>
     </message>
 </context>
 </TS>

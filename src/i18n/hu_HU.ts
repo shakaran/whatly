@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>A csevegést nem sikerült olvasottként megjelölni.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Több csevegés exportálása</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Több csevegés exportálása…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Válaszra vár</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Válaszra vár…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>A hivatkozásokat azon részek nélkül nyitja meg, amelyek csak az Ön követésére szolgálnak, például utm_source vagy fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Típus szerint: képek, videók, hang, dokumentumok</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Nem található rendszerszintű kulcstartó, ezért a hozzáférési kulcsai és a proxy jelszava a Whatly beállításfájljában tárolódnak.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Nem, minden együtt</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Csevegésenként egy mappa</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Letöltések mappákba rendezése</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>A hozzáférési kulcsai és a proxy jelszava a rendszer kulcstartójában tárolódnak.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Semmit sem rögzítünk vagy küldünk el.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Csevegés</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Várakozó csevegések: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Válasz nélküli napok:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Csoportokkal együtt</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Senki sem tartozik Önnek válasszal.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Csevegés megnyitása</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Csevegések beolvasása…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Emlékeztessen holnap</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Válaszra vár</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Az Ön utolsó üzenete</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 üzenet</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Módosítás…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Csevegések</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Exportált csevegések: %1. Új üzenetek: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Válasszon mappát az exportált csevegéseknek</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Minden csevegés a saját mappájába kerül. A csevegések nem nyílnak meg, és nem lesznek olvasottnak jelölve. Azok az üzenetek, amelyeket a WhatsApp csak a telefonján tárol, kimaradnak.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportálás</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Több csevegés exportálása</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Csevegések szűrése</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Mappa</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Fényképekkel, videókkal, hangfájlokkal és dokumentumokkal együtt</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Nem exportált:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Csak az utolsó exportálás óta érkezett újdonságok</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Mappa megnyitása</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Összes kijelölése</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Kijelölés törlése</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Leállítás</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>A fiókot bezárták.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Nem sikerült írni a fájlokat.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Nem sikerült létrehozni a mappát.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Az előző exportálást nem sikerült beolvasni, ezért változatlan maradt.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>A WhatsApp újratöltődött.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Hang</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumentumok</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Képek</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videók</translation>
     </message>
 </context>
 </TS>

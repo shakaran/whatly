@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>A kò lè sàmì sí ìtàkùrọ̀sọ náà pé a ti kà á.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Kó ọ̀pọ̀ ìfọ̀rọ̀wérọ̀ jáde</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Kó ọ̀pọ̀ ìfọ̀rọ̀wérọ̀ jáde…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Ó ń dúró de ìdáhùn</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Ó ń dúró de ìdáhùn…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Ó ń ṣí àwọn ìjápọ̀ láìsí àwọn apá tó wà fún títọpinpin rẹ nìkan, bíi utm_source tàbí fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Nípa irú: àwòrán, fídíò, ohùn, ìwé</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>A kò rí ibi ìpamọ́ kọ́kọ́rọ́ ti ètò kọ̀ǹpútà, nítorí náà a ń tọ́jú àwọn kọ́kọ́rọ́ ìwọlé rẹ àti ọ̀rọ̀ aṣínà proxy sínú fáìlì ètò Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Rárá, gbogbo rẹ̀ pọ̀</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Fódà kan fún ìfọ̀rọ̀wérọ̀ kọ̀ọ̀kan</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Ṣètò àwọn ìgbàsílẹ̀ sínú àwọn fódà</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>A ń tọ́jú àwọn kọ́kọ́rọ́ ìwọlé rẹ àti ọ̀rọ̀ aṣínà proxy sínú ibi ìpamọ́ kọ́kọ́rọ́ ti ètò kọ̀ǹpútà.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>A kò gba ohunkóhun sílẹ̀, a kò sì fi ohunkóhun ránṣẹ́.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Àwọn ìfọ̀rọ̀wérọ̀ tó ń dúró: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pa dé</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Iye ọjọ́ láìsí ìdáhùn:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Fi àwọn ẹgbẹ́ kún un</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Kò sí ẹni tó jẹ ọ́ ní ìdáhùn.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ṣí ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Ó ń ka àwọn ìfọ̀rọ̀wérọ̀ rẹ…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Rán mi létí ní ọ̀la</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Ó ń dúró de ìdáhùn</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp kò fúnni ní àtòkọ àwọn ìfọ̀rọ̀wérọ̀. Dúró títí yóò fi gbé jáde tán.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ìfiranṣẹ́ rẹ tó kẹ́yìn</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: ìfiranṣẹ́ %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Yí padà…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Àwọn ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde: %1. Àwọn ìfiranṣẹ́ tuntun: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Yan fódà kan fún àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pa dé</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Ìfọ̀rọ̀wérọ̀ kọ̀ọ̀kan ń lọ sínú fódà tirẹ̀. A kì í ṣí àwọn ìfọ̀rọ̀wérọ̀ náà, a kì í sì í sàmì sí wọn pé a ti kà wọ́n. A kò fi àwọn ìfiranṣẹ́ tí WhatsApp ń tọ́jú sórí fóònù rẹ nìkan kún un.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Kó jáde</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Kó ọ̀pọ̀ ìfọ̀rọ̀wérọ̀ jáde</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Ṣe àsẹ́ àwọn ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Fódà</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Fi àwọn fọ́tò, fídíò, ohùn àti ìwé kún un</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>A kò kó jáde:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Kìkì ohun tó jẹ́ tuntun láti ìgbà ìkójáde tó kẹ́yìn</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Ṣí fódà</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Yan gbogbo rẹ̀</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Má yan ìkankan</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dúró</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp kò fúnni ní àtòkọ àwọn ìfọ̀rọ̀wérọ̀. Dúró títí yóò fi gbé jáde tán.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>A ti pa àkọọ́lẹ̀ náà dé.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>A kò lè kọ àwọn fáìlì náà sílẹ̀.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>A kò lè dá fódà náà sílẹ̀.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>A kò lè ka ìkójáde ti tẹ́lẹ̀, nítorí náà a fi í sílẹ̀ bó ṣe wà.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>A ti tún WhatsApp gbé jáde.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Ohùn</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Àwọn ìwé</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Àwọn àwòrán</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Àwọn fídíò</translation>
     </message>
 </context>
 </TS>

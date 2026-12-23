@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Keskustelua ei voitu merkitä luetuksi.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Vie useita keskusteluja</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Vie useita keskusteluja…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Odottaa vastausta</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Odottaa vastausta…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Avaa linkit ilman osia, joiden ainoa tarkoitus on seurata sinua, kuten utm_source tai fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Tyypin mukaan: kuvat, videot, äänet, asiakirjat</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Järjestelmän avainnippua ei löytynyt, joten käyttöavaimesi ja välityspalvelimen salasana säilytetään Whatlyn asetustiedostossa.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ei, kaikki yhdessä</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Yksi kansio keskustelua kohti</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Lajittele lataukset kansioihin</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Käyttöavaimesi ja välityspalvelimen salasana säilytetään järjestelmän avainnipussa.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Mitään ei tallenneta eikä lähetetä.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Odottavat keskustelut: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Päiviä ilman vastausta:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Sisällytä ryhmät</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Kukaan ei ole sinulle vastausta velkaa.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Luetaan keskustelujasi…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Muistuta huomenna</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Odottaa vastausta</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Viimeisin viestisi</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 viestiä</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Vaihda…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Keskustelut</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Vietyjä keskusteluja: %1. Uusia viestejä: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Valitse kansio viedyille keskusteluille</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Jokainen keskustelu tallennetaan omaan kansioonsa. Keskusteluja ei avata eikä merkitä luetuiksi. Viestit, jotka WhatsApp säilyttää vain puhelimessasi, jätetään pois.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Vie</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Vie useita keskusteluja</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Suodata keskusteluja</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Kansio</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Sisällytä kuvat, videot, äänet ja asiakirjat</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ei viety:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Vain edellisen viennin jälkeen tulleet uudet</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Avaa kansio</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Valitse kaikki</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Poista valinnat</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Pysäytä</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Tili suljettiin.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Tiedostoja ei voitu kirjoittaa.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Kansiota ei voitu luoda.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Edellistä vientiä ei voitu lukea, joten se jätettiin ennalleen.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp ladattiin uudelleen.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Äänet</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Asiakirjat</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Kuvat</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videot</translation>
     </message>
 </context>
 </TS>

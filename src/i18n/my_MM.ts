@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>ချတ်ကို ဖတ်ပြီးအဖြစ် မှတ်သား၍ မရပါ။</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ချတ်အများအပြား ထုတ်ယူရန်</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>ချတ်အများအပြား ထုတ်ယူရန်…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ပြန်စာ စောင့်နေသည်</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>ပြန်စာ စောင့်နေသည်…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source သို့မဟုတ် fbclid ကဲ့သို့ သင့်ကို ခြေရာခံရန်သာ အသုံးပြုသော အပိုင်းများ မပါဘဲ လင့်ခ်များကို ဖွင့်ပေးသည်။</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>အမျိုးအစားအလိုက်: ပုံများ၊ ဗီဒီယိုများ၊ အသံ၊ စာရွက်စာတမ်းများ</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>စနစ်၏ သော့တွဲကို ရှာမတွေ့သောကြောင့် သင်၏ ဝင်ရောက်ခွင့်သော့များနှင့် ပရောက်ဆီစကားဝှက်ကို Whatly ၏ ဆက်တင်ဖိုင်တွင် သိမ်းထားသည်။</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>မခွဲပါ၊ အားလုံးအတူတူ</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ချတ်တစ်ခုလျှင် ဖိုလ်ဒါတစ်ခု</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ဒေါင်းလုဒ်များကို ဖိုလ်ဒါများဖြင့် ခွဲရန်</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>သင်၏ ဝင်ရောက်ခွင့်သော့များနှင့် ပရောက်ဆီစကားဝှက်ကို စနစ်၏ သော့တွဲတွင် သိမ်းထားသည်။</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>မည်သည့်အရာကိုမျှ အသံဖမ်း၊ ရိုက်ကူးခြင်း သို့မဟုတ် ပေးပို့ခြင်း မပြုပါ။</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>ချတ်</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>စောင့်ဆိုင်းနေသော ချတ်များ- %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ပိတ်ရန်</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>ပြန်စာမရသေးသော ရက်များ:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>အဖွဲ့များ ထည့်သွင်းရန်</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>သင့်ကို စာပြန်ရန် ကျန်သူ မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ချတ်ဖွင့်ရန်</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>သင့်ချတ်များကို ဖတ်နေသည်…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>မနက်ဖြန် သတိပေးပါ</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ပြန်စာ စောင့်နေသည်</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp က ချတ်စာရင်းကို မပေးပါ။ ၎င်း ဖွင့်ပြီးသည်အထိ စောင့်ပါ။</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>သင်၏ နောက်ဆုံးမက်ဆေ့ချ်</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: မက်ဆေ့ချ် %2 ခု</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>ပြောင်းရန်…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>ချတ်များ</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>ထုတ်ယူပြီးသော ချတ်များ: %1။ မက်ဆေ့ချ်အသစ်များ: %2။</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>ထုတ်ယူမည့် ချတ်များအတွက် ဖိုလ်ဒါတစ်ခု ရွေးချယ်ပါ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ပိတ်ရန်</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ချတ်တစ်ခုစီကို သီးသန့်ဖိုလ်ဒါတွင် သိမ်းပါမည်။ ချတ်များကို ဖွင့်မည်မဟုတ်သလို ဖတ်ပြီးအဖြစ်လည်း မှတ်သားမည်မဟုတ်ပါ။ WhatsApp က သင့်ဖုန်းတွင်သာ သိမ်းထားသော မက်ဆေ့ချ်များ မပါဝင်ပါ။</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ထုတ်ယူရန်</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ချတ်အများအပြား ထုတ်ယူရန်</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>ချတ်များကို စစ်ထုတ်ရန်</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>ဖိုလ်ဒါ</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>ဓာတ်ပုံ၊ ဗီဒီယို၊ အသံနှင့် စာရွက်စာတမ်းများ ထည့်သွင်းရန်</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>မထုတ်ယူရသေးသည်များ:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>နောက်ဆုံးထုတ်ယူပြီးနောက် အသစ်များသာ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ဖိုလ်ဒါဖွင့်ရန်</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>အားလုံးရွေးရန်</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>ဘာမျှမရွေးရန်</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ရပ်ရန်</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp က ချတ်စာရင်းကို မပေးပါ။ ၎င်း ဖွင့်ပြီးသည်အထိ စောင့်ပါ။</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>အကောင့်ကို ပိတ်လိုက်ပါပြီ။</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ဖိုင်များကို ရေးသား၍မရပါ။</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>ဖိုလ်ဒါကို ဖန်တီး၍မရပါ။</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>ယခင်ထုတ်ယူမှုကို ဖတ်၍မရသောကြောင့် မူလအတိုင်း ထားခဲ့သည်။</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp ကို ပြန်လည်ဖွင့်လိုက်ပါပြီ။</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>အသံ</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>စာရွက်စာတမ်းများ</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>ပုံများ</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>ဗီဒီယိုများ</translation>
     </message>
 </context>
 </TS>

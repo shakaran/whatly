@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>چیٹ کو پڑھا ہوا نشان زد نہیں کیا جا سکا۔</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>متعدد چیٹس ایکسپورٹ کریں</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>متعدد چیٹس ایکسپورٹ کریں…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>جواب کا انتظار</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>جواب کا انتظار…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>لنکس کو ان حصوں کے بغیر کھولتا ہے جو صرف آپ کو ٹریک کرنے کے کام آتے ہیں، جیسے utm_source یا fbclid۔</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>قسم کے لحاظ سے: تصاویر، ویڈیوز، آڈیو، دستاویزات</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>سسٹم کا کلیدی ذخیرہ نہیں ملا، اس لیے آپ کی رسائی کیز اور پراکسی پاس ورڈ Whatly کی سیٹنگز فائل میں رکھے جاتے ہیں۔</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>نہیں، سب ایک ساتھ</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ہر چیٹ کے لیے ایک فولڈر</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ڈاؤن لوڈز کو فولڈرز میں ترتیب دیں</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>آپ کی رسائی کیز اور پراکسی پاس ورڈ سسٹم کے کلیدی ذخیرے میں رکھے جاتے ہیں۔</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>کچھ بھی ریکارڈ یا ارسال نہیں کیا جاتا۔</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>چیٹ</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>منتظر چیٹس: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بند کریں</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>بغیر جواب کے دن:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>گروپس شامل کریں</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>کسی کی طرف آپ کا جواب باقی نہیں ہے۔</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>چیٹ کھولیں</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>آپ کی چیٹس پڑھی جا رہی ہیں…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>مجھے کل یاد دلائیں</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>جواب کا انتظار</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp نے چیٹس کی فہرست نہیں دی۔ اس کے لوڈ ہونے تک انتظار کریں۔</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>آپ کا آخری پیغام</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 پیغامات</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>تبدیل کریں…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>چیٹس</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>ایکسپورٹ شدہ چیٹس: %1۔ نئے پیغامات: %2۔</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>ایکسپورٹ شدہ چیٹس کے لیے ایک فولڈر منتخب کریں</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بند کریں</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ہر چیٹ اپنے الگ فولڈر میں جاتی ہے۔ چیٹس نہ کھولی جاتی ہیں اور نہ پڑھا ہوا نشان زد کی جاتی ہیں۔ جو پیغامات WhatsApp صرف آپ کے فون پر رکھتا ہے وہ شامل نہیں کیے جاتے۔</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ایکسپورٹ کریں</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>متعدد چیٹس ایکسپورٹ کریں</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>چیٹس فلٹر کریں</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>فولڈر</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>تصاویر، ویڈیوز، آڈیو اور دستاویزات شامل کریں</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>ایکسپورٹ نہیں ہوئیں:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>صرف وہ جو پچھلے ایکسپورٹ کے بعد نیا ہے</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>فولڈر کھولیں</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>سب منتخب کریں</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>کوئی منتخب نہ کریں</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>روکیں</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp نے چیٹس کی فہرست نہیں دی۔ اس کے لوڈ ہونے تک انتظار کریں۔</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>اکاؤنٹ بند کر دیا گیا۔</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>فائلیں نہیں لکھی جا سکیں۔</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>فولڈر نہیں بنایا جا سکا۔</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>پچھلا ایکسپورٹ پڑھا نہیں جا سکا، اس لیے اسے ویسے ہی چھوڑ دیا گیا۔</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp دوبارہ لوڈ ہو گیا۔</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>آڈیو</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>دستاویزات</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>تصاویر</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>ویڈیوز</translation>
     </message>
 </context>
 </TS>

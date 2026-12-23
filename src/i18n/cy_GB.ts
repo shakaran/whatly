@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Nid oedd modd marcio&apos;r sgwrs fel wedi&apos;i darllen.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Allforio sawl sgwrs</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Allforio sawl sgwrs…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Aros am ateb</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Aros am ateb…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Yn agor dolenni heb y rhannau sydd ond yn bodoli i&apos;ch dilyn, megis utm_source neu fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Yn ôl math: delweddau, fideos, sain, dogfennau</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Ni chafwyd hyd i gylch allweddi system, felly cedwir eich allweddi mynediad a chyfrinair y dirprwy yn ffeil gosodiadau Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Na, popeth gyda&apos;i gilydd</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Un ffolder i bob sgwrs</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Trefnu lawrlwythiadau mewn ffolderi</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Cedwir eich allweddi mynediad a chyfrinair y dirprwy yng nghylch allweddi&apos;r system.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nid oes dim yn cael ei recordio na&apos;i anfon.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Sgwrs</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Sgyrsiau&apos;n aros: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Diwrnodau heb ateb:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Cynnwys grwpiau</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Does ar neb ateb i chi.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Agor y sgwrs</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Yn darllen eich sgyrsiau…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Atgoffwch fi yfory</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Aros am ateb</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Ni roddodd WhatsApp y rhestr o sgyrsiau. Arhoswch nes iddo lwytho.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Eich neges ddiwethaf</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 neges</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Newid…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Sgyrsiau</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Sgyrsiau a allforiwyd: %1. Negeseuon newydd: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Dewiswch ffolder ar gyfer y sgyrsiau a allforiwyd</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Mae pob sgwrs yn mynd i&apos;w ffolder ei hun. Nid yw&apos;r sgyrsiau&apos;n cael eu hagor na&apos;u marcio fel wedi&apos;u darllen. Caiff negeseuon y mae WhatsApp yn eu cadw ar eich ffôn yn unig eu hepgor.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Allforio</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Allforio sawl sgwrs</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Hidlo sgyrsiau</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Ffolder</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Cynnwys lluniau, fideos, sain a dogfennau</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Heb eu hallforio:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Dim ond yr hyn sy&apos;n newydd ers yr allforiad diwethaf</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Agor y ffolder</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Dewis popeth</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Dewis dim</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stopio</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Ni roddodd WhatsApp y rhestr o sgyrsiau. Arhoswch nes iddo lwytho.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Cafodd y cyfrif ei gau.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Methu ysgrifennu&apos;r ffeiliau.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Methu creu&apos;r ffolder.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Nid oedd modd darllen yr allforiad blaenorol, felly gadawyd ef fel yr oedd.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>Cafodd WhatsApp ei ail-lwytho.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Sain</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dogfennau</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Delweddau</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Fideos</translation>
     </message>
 </context>
 </TS>

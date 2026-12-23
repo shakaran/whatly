@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Tērzēšanu neizdevās atzīmēt kā izlasītu.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksportēt vairākas tērzēšanas</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Eksportēt vairākas tērzēšanas…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Gaida atbildi</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Gaida atbildi…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Atver saites bez daļām, kas kalpo tikai jūsu izsekošanai, piemēram, utm_source vai fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Pēc veida: attēli, video, audio, dokumenti</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Sistēmas atslēgu saišķis netika atrasts, tāpēc jūsu piekļuves atslēgas un starpniekservera parole tiek glabātas Whatly iestatījumu failā.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Nē, visu kopā</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Atsevišķa mape katrai tērzēšanai</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Kārtot lejupielādes mapēs</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Jūsu piekļuves atslēgas un starpniekservera parole tiek glabātas sistēmas atslēgu saišķī.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nekas netiek ierakstīts vai nosūtīts.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Tērzēšana</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Tērzēšanas, kas gaida: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Aizvērt</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dienas bez atbildes:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Iekļaut grupas</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Neviens nav jums parādā atbildi.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Atvērt tērzēšanu</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Notiek jūsu tērzēšanu lasīšana…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Atgādināt rīt</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Gaida atbildi</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp nesniedza tērzēšanu sarakstu. Uzgaidiet, līdz tas ir ielādēts.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Jūsu pēdējais ziņojums</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1 (ziņojumi: %2)</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Mainīt…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Tērzēšanas</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Eksportētās tērzēšanas: %1. Jauni ziņojumi: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Izvēlieties mapi eksportētajām tērzēšanām</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Aizvērt</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Katra tērzēšana tiek saglabāta savā mapē. Tērzēšanas netiek atvērtas vai atzīmētas kā izlasītas. Ziņojumi, ko WhatsApp glabā tikai jūsu tālrunī, netiek iekļauti.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Eksportēt</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksportēt vairākas tērzēšanas</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtrēt tērzēšanas</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Mape</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Iekļaut fotoattēlus, video, audio un dokumentus</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Nav eksportēts:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Tikai jaunais kopš pēdējās eksportēšanas</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Atvērt mapi</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Atlasīt visu</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Neatlasīt nevienu</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Apturēt</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp nesniedza tērzēšanu sarakstu. Uzgaidiet, līdz tas ir ielādēts.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Konts tika aizvērts.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Failus neizdevās ierakstīt.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Mapi neizdevās izveidot.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Iepriekšējo eksportu neizdevās nolasīt, tāpēc tas tika atstāts neskarts.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp tika pārlādēts.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Audio</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumenti</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Attēli</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Video</translation>
     </message>
 </context>
 </TS>

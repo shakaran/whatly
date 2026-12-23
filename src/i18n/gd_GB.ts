@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Cha b&apos; urrainnear comharra a chur gun deach an cabadaich a leughadh.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Às-phortaich iomadh cabadaich</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Às-phortaich iomadh cabadaich…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>A&apos; feitheamh ri freagairt</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>A&apos; feitheamh ri freagairt…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Fosglaidh seo ceanglaichean às aonais nam pàirtean nach eil ann ach gus do leantainn, mar utm_source no fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>A-rèir seòrsa: dealbhan, videothan, fuaim, sgrìobhainnean</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Cha deach dul-iuchrach an t-siostaim a lorg, is mar sin tha na h-iuchraichean inntrigidh agad agus facal-faire a&apos; phrogsaidh gan cumail ann am faidhle nan roghainnean aig Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Na seòrsaich, a h-uile rud còmhla</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Aon phasgan airson gach cabadaich</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Seòrsaich na luchdaidhean a-nuas ann am pasganan</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Tha na h-iuchraichean inntrigidh agad agus facal-faire a&apos; phrogsaidh gan cumail ann an dul-iuchrach an t-siostaim.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Cha tèid dad a chlàradh no a chur.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Cabadaich</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Cabadaichean a&apos; feitheamh: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Làithean gun fhreagairt:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Gabh a-steach buidhnean</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Chan eil duine sam bith gun fhreagairt a thoirt dhut.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fosgail a&apos; chabadaich</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>A&apos; leughadh nan cabadaichean agad…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Cuir nam chuimhne a-màireach</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>A&apos; feitheamh ri freagairt</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Cha tug WhatsApp seachad liosta nan cabadaichean. Fuirich gus am bi e air luchdadh.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>An teachdaireachd mu dheireadh agad</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 teachdaireachdan</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Atharraich…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Cabadaichean</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Cabadaichean air an às-phortadh: %1. Teachdaireachdan ùra: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Tagh pasgan airson nan cabadaichean às-phortaichte</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Thèid gach cabadaich dhan phasgan aice fhèin. Cha tèid na cabadaichean fhosgladh no comharradh mar air an leughadh. Thèid teachdaireachdan nach glèidh WhatsApp ach air an fhòn agad fhàgail às.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Às-phortaich</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Às-phortaich iomadh cabadaich</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Criathraich na cabadaichean</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Pasgan</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Gabh a-steach dealbhan, videothan, fuaim is sgrìobhainnean</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Gun às-phortadh:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Dìreach na tha ùr on às-phortadh mu dheireadh</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fosgail am pasgan</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Tagh na h-uile</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Na tagh gin</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Cuir stad air</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Cha tug WhatsApp seachad liosta nan cabadaichean. Fuirich gus am bi e air luchdadh.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Chaidh an cunntas a dhùnadh.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Cha b&apos; urrainn dhuinn na faidhlichean a sgrìobhadh.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Cha b&apos; urrainn dhuinn am pasgan a chruthachadh.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Cha b&apos; urrainn dhuinn an t-às-phortadh roimhe a leughadh, is mar sin chaidh fhàgail mar a bha e.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>Chaidh WhatsApp ath-luchdadh.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Fuaim</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Sgrìobhainnean</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Dealbhan</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videothan</translation>
     </message>
 </context>
 </TS>

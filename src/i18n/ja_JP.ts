@@ -1664,6 +1664,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The chat could not be marked as read.</source>
         <translation>チャットを既読にできませんでした。</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>複数のチャットをエクスポート</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>複数のチャットをエクスポート…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>返信待ち</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>返信待ち…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source や fbclid など、追跡のためだけに使われる部分を取り除いてリンクを開きます。</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>種類別: 画像、動画、音声、ドキュメント</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>システムのキーリングが見つからなかったため、アクセスキーとプロキシのパスワードは Whatly の設定ファイルに保存されます。</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>いいえ、すべてまとめる</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>チャットごとに 1 フォルダー</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ダウンロードをフォルダーに振り分ける</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>アクセスキーとプロキシのパスワードはシステムのキーリングに保存されます。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>録画、録音、送信は一切行われません。</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>チャット</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>返信待ちのチャット: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>返信がない日数:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>グループを含める</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>返信待ちのチャットはありません。</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>チャットを開く</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>チャットを読み込んでいます…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>明日通知</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>返信待ち</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp からチャットの一覧を取得できませんでした。読み込みが完了するまでお待ちください。</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>自分の最後のメッセージ</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: メッセージ %2 件</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>変更…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>チャット</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>エクスポートしたチャット: %1。新しいメッセージ: %2。</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>エクスポートするチャットの保存先フォルダーを選択</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>チャットはそれぞれ専用のフォルダーに保存されます。チャットが開かれたり、既読になったりすることはありません。WhatsApp がスマートフォンにのみ保存しているメッセージは含まれません。</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>エクスポート</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>複数のチャットをエクスポート</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>チャットを絞り込む</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>フォルダー</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>写真、動画、音声、ドキュメントを含める</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>エクスポートされなかったチャット:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>前回のエクスポート以降の新しい内容のみ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>フォルダーを開く</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>すべて選択</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>選択を解除</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp からチャットの一覧を取得できませんでした。読み込みが完了するまでお待ちください。</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>アカウントが閉じられました。</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ファイルを書き込めませんでした。</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>フォルダーを作成できませんでした。</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>前回のエクスポートを読み取れなかったため、変更せずそのまま残しました。</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp が再読み込みされました。</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>音声</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>ドキュメント</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>画像</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>動画</translation>
     </message>
 </context>
 </TS>

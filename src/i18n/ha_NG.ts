@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Ba a iya yi wa hirar alama an karanta ba.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Fitar da hirarraki da yawa</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Fitar da hirarraki da yawa…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Ana jiran amsa</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Ana jiran amsa…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Yana buɗe hanyoyin haɗi ba tare da sassan da aikinsu kawai shi ne bibiyar ku ba, kamar utm_source ko fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Ta nau&apos;i: hotuna, bidiyoyi, sauti, takardu</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Ba a sami ma&apos;ajiyar maɓallai ta tsarin ba, don haka ana ajiye maɓallan shiga naka da kalmar sirri ta proxy a fayil ɗin saituna na Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>A&apos;a, duka tare</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Jaka ɗaya ga kowace hira</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Jera abubuwan da aka sauke cikin jakunkuna</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Ana ajiye maɓallan shiga naka da kalmar sirri ta proxy a ma&apos;ajiyar maɓallai ta tsarin.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Ba a naɗar komai kuma ba a aika komai.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Hira</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Hirarrakin da ke jira: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Kwanaki ba tare da amsa ba:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Haɗa da rukunoni</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Babu wanda kake jiran amsarsa.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buɗe hira</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Ana karanta hirarrakinka…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Tuna mini gobe</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Ana jiran amsa</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp bai ba da jerin hirarraki ba. Jira har sai ya gama lodawa.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Saƙonka na ƙarshe</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: saƙonni %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Canja…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Hirarraki</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Hirarrakin da aka fitar: %1. Sababbin saƙonni: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Zaɓi jaka don hirarrakin da aka fitar</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Kowace hira tana shiga jakarta. Ba a buɗe hirarrakin ko a yi musu alamar an karanta. Ba a haɗa saƙonnin da WhatsApp ke ajiyewa a wayarka kaɗai ba.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Fitar</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Fitar da hirarraki da yawa</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Tace hirarraki</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Jaka</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Haɗa da hotuna, bidiyoyi, sauti da takardu</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ba a fitar ba:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Sababbi kawai tun fitarwar ƙarshe</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Buɗe jaka</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Zaɓi duka</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Kada a zaɓi komai</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Tsayar</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp bai ba da jerin hirarraki ba. Jira har sai ya gama lodawa.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>An rufe asusun.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Ba a iya rubuta fayilolin ba.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Ba a iya ƙirƙirar jakar ba.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Ba a iya karanta fitarwar da ta gabata ba, don haka an bar ta yadda take.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>An sake loda WhatsApp.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Sauti</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Takardu</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Hotuna</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Bidiyoyi</translation>
     </message>
 </context>
 </TS>

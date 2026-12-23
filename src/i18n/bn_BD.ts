@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>চ্যাটটি পঠিত হিসেবে চিহ্নিত করা যায়নি।</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>একাধিক চ্যাট এক্সপোর্ট করুন</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>একাধিক চ্যাট এক্সপোর্ট করুন…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>উত্তরের অপেক্ষায়</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>উত্তরের অপেক্ষায়…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source বা fbclid-এর মতো যেসব অংশ শুধু আপনাকে অনুসরণ করার কাজে লাগে, সেগুলো বাদ দিয়ে লিংক খোলে।</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>ধরন অনুযায়ী: ছবি, ভিডিও, অডিও, নথি</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>কোনো সিস্টেম কিরিং পাওয়া যায়নি, তাই আপনার অ্যাক্সেস কী ও প্রক্সি পাসওয়ার্ড Whatly-এর সেটিংস ফাইলে রাখা হয়।</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>না, সব একসঙ্গে</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>প্রতি চ্যাটের জন্য একটি ফোল্ডার</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ডাউনলোডগুলো ফোল্ডারে সাজান</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>আপনার অ্যাক্সেস কী ও প্রক্সি পাসওয়ার্ড সিস্টেম কিরিংয়ে রাখা হয়।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>কিছুই রেকর্ড করা বা পাঠানো হয় না।</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>চ্যাট</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>অপেক্ষমাণ চ্যাট: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>বন্ধ করুন</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>উত্তরহীন দিন:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>গ্রুপ অন্তর্ভুক্ত করুন</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>কারও কাছে আপনার কোনো উত্তর পাওনা নেই।</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>চ্যাট খুলুন</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>আপনার চ্যাটগুলো পড়া হচ্ছে…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>আগামীকাল মনে করিয়ে দিন</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>উত্তরের অপেক্ষায়</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp চ্যাটের তালিকা দেয়নি। এটি লোড হওয়া পর্যন্ত অপেক্ষা করুন।</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>আপনার শেষ বার্তা</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2টি বার্তা</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>পরিবর্তন করুন…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>চ্যাট</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>এক্সপোর্ট করা চ্যাট: %1। নতুন বার্তা: %2।</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>এক্সপোর্ট করা চ্যাটগুলোর জন্য একটি ফোল্ডার বাছুন</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>বন্ধ করুন</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>প্রতিটি চ্যাট নিজস্ব ফোল্ডারে রাখা হয়। চ্যাটগুলো খোলা হয় না বা পঠিত হিসেবে চিহ্নিত করা হয় না। যেসব বার্তা WhatsApp শুধু আপনার ফোনে রাখে, সেগুলো বাদ থাকে।</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>এক্সপোর্ট করুন</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>একাধিক চ্যাট এক্সপোর্ট করুন</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>চ্যাট ফিল্টার করুন</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>ফোল্ডার</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>ছবি, ভিডিও, অডিও ও নথি অন্তর্ভুক্ত করুন</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>এক্সপোর্ট করা হয়নি:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>শুধু শেষ এক্সপোর্টের পরের নতুন বার্তা</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ফোল্ডার খুলুন</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>সব নির্বাচন করুন</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>সব নির্বাচন বাতিল করুন</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>থামান</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp চ্যাটের তালিকা দেয়নি। এটি লোড হওয়া পর্যন্ত অপেক্ষা করুন।</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>অ্যাকাউন্টটি বন্ধ করা হয়েছে।</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ফাইলগুলো লেখা যায়নি।</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>ফোল্ডারটি তৈরি করা যায়নি।</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>আগের এক্সপোর্টটি পড়া যায়নি, তাই সেটি অপরিবর্তিত রাখা হয়েছে।</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp আবার লোড করা হয়েছে।</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>অডিও</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>নথি</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>ছবি</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>ভিডিও</translation>
     </message>
 </context>
 </TS>

@@ -1664,6 +1664,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The chat could not be marked as read.</source>
         <translation>无法将该聊天标记为已读。</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>导出多个聊天</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>导出多个聊天…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>等待回复</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>等待回复…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>打开链接时去除仅用于跟踪您的部分，例如 utm_source 或 fbclid。</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>按类型：图片、视频、音频、文档</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>未找到系统密钥环，因此你的访问密钥和代理密码保存在 Whatly 的设置文件中。</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>否，全部放在一起</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>每个聊天一个文件夹</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>将下载内容分类到文件夹</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>你的访问密钥和代理密码保存在系统密钥环中。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>不会录制或发送任何内容。</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>等待中的聊天：%1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>未回复天数：</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>包括群组</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>没有人欠你回复。</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>打开聊天</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>正在读取你的聊天…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>明天提醒我</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>等待回复</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp 未提供聊天列表。请等待其加载完成。</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>你的最后一条消息</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1：%2 条消息</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>更改…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>已导出聊天：%1。新消息：%2。</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>为导出的聊天选择一个文件夹</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>每个聊天保存到各自的文件夹。聊天不会被打开，也不会被标记为已读。WhatsApp 仅保存在你手机上的消息不会包含在内。</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>导出多个聊天</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>筛选聊天</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>包括照片、视频、音频和文档</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>未导出：</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>仅导出上次导出后的新内容</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>全选</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>全不选</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp 未提供聊天列表。请等待其加载完成。</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>账号已关闭。</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>无法写入文件。</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>无法创建文件夹。</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>无法读取上一次的导出，因此未对其做任何更改。</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp 已重新加载。</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>音频</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>文档</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>图片</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>视频</translation>
     </message>
 </context>
 </TS>

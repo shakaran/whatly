@@ -1664,6 +1664,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Не вдалося позначити чат як прочитаний.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Експортувати кілька чатів</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Експортувати кілька чатів…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Очікують на відповідь</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Очікують на відповідь…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Відкриває посилання без частин, які служать лише для стеження за вами, як-от utm_source або fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>За типом: зображення, відео, аудіо, документи</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Системне сховище ключів не знайдено, тому ваші ключі доступу та пароль проксі зберігаються у файлі налаштувань Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ні, усе разом</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Окрема тека для кожного чату</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Розкладати завантаження по теках</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Ваші ключі доступу та пароль проксі зберігаються в системному сховищі ключів.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Нічого не записується й не надсилається.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Чати в очікуванні: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Днів без відповіді:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Включити групи</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Ніхто не заборгував вам відповідь.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Відкрити чат</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Читання ваших чатів…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Нагадати завтра</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Очікують на відповідь</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp не надав список чатів. Зачекайте, доки він завантажиться.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ваше останнє повідомлення</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 повідомлень</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Змінити…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Чати</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Експортовано чатів: %1. Нових повідомлень: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Виберіть теку для експортованих чатів</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Кожен чат зберігається у власній теці. Чати не відкриваються й не позначаються як прочитані. Повідомлення, які WhatsApp зберігає лише на вашому телефоні, не включаються.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Експортувати</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Експортувати кілька чатів</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Фільтрувати чати</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Тека</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Включити фото, відео, аудіо та документи</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Не експортовано:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Лише нове з часу останнього експорту</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Відкрити теку</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Вибрати все</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Скасувати вибір</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Зупинити</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp не надав список чатів. Зачекайте, доки він завантажиться.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Обліковий запис закрито.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Не вдалося записати файли.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Не вдалося створити теку.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Не вдалося прочитати попередній експорт, тому його залишено без змін.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp було перезавантажено.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Аудіо</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Документи</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Зображення</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Відео</translation>
     </message>
 </context>
 </TS>

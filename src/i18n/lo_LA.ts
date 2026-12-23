@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>ບໍ່ສາມາດໝາຍແຊັດວ່າອ່ານແລ້ວໄດ້.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ສົ່ງອອກຫຼາຍແຊັດ</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>ສົ່ງອອກຫຼາຍແຊັດ…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ລໍຖ້າການຕອບກັບ</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>ລໍຖ້າການຕອບກັບ…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>ເປີດລິ້ງໂດຍບໍ່ມີສ່ວນທີ່ໃຊ້ເພື່ອຕິດຕາມທ່ານເທົ່ານັ້ນ ເຊັ່ນ utm_source ຫຼື fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>ຕາມປະເພດ: ຮູບພາບ, ວິດີໂອ, ສຽງ, ເອກະສານ</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>ບໍ່ພົບພວງກະແຈຂອງລະບົບ, ດັ່ງນັ້ນກະແຈເຂົ້າເຖິງ ແລະ ລະຫັດຜ່ານພຣັອກຊີຂອງທ່ານຈຶ່ງຖືກເກັບໄວ້ໃນໄຟລ໌ການຕັ້ງຄ່າຂອງ Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>ບໍ່, ໄວ້ລວມກັນທັງໝົດ</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ໜຶ່ງໂຟນເດີຕໍ່ແຊັດ</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ຈັດດາວໂຫຼດເຂົ້າໂຟນເດີ</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>ກະແຈເຂົ້າເຖິງ ແລະ ລະຫັດຜ່ານພຣັອກຊີຂອງທ່ານຖືກເກັບໄວ້ໃນພວງກະແຈຂອງລະບົບ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>ບໍ່ມີການບັນທຶກ ຫຼື ສົ່ງຫຍັງ.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>ແຊັດ</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>ແຊັດທີ່ລໍຖ້າ: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>ຈຳນວນມື້ທີ່ບໍ່ມີຄຳຕອບ:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>ລວມກຸ່ມ</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>ບໍ່ມີໃຜຄ້າງຕອບທ່ານ.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ເປີດແຊັດ</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>ກຳລັງອ່ານແຊັດຂອງທ່ານ…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ເຕືອນຂ້ອຍມື້ອື່ນ</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>ລໍຖ້າການຕອບກັບ</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ບໍ່ໄດ້ສົ່ງລາຍການແຊັດໃຫ້. ລໍຖ້າຈົນກວ່າມັນຈະໂຫຼດແລ້ວ.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>ຂໍ້ຄວາມຫຼ້າສຸດຂອງທ່ານ</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 ຂໍ້ຄວາມ</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>ປ່ຽນ…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>ແຊັດ</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>ແຊັດທີ່ສົ່ງອອກແລ້ວ: %1. ຂໍ້ຄວາມໃໝ່: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>ເລືອກໂຟນເດີສຳລັບແຊັດທີ່ສົ່ງອອກ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ແຕ່ລະແຊັດຈະຢູ່ໃນໂຟນເດີຂອງມັນເອງ. ແຊັດຈະບໍ່ຖືກເປີດ ຫຼື ໝາຍວ່າອ່ານແລ້ວ. ຂໍ້ຄວາມທີ່ WhatsApp ເກັບໄວ້ໃນໂທລະສັບຂອງທ່ານເທົ່ານັ້ນຈະບໍ່ຖືກລວມເຂົ້າ.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ສົ່ງອອກ</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ສົ່ງອອກຫຼາຍແຊັດ</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>ກັ່ນຕອງແຊັດ</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>ໂຟນເດີ</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>ລວມຮູບພາບ, ວິດີໂອ, ສຽງ ແລະ ເອກະສານ</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>ບໍ່ໄດ້ສົ່ງອອກ:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>ສະເພາະສິ່ງທີ່ໃໝ່ນັບແຕ່ການສົ່ງອອກຄັ້ງຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ເປີດໂຟນເດີ</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>ເລືອກທັງໝົດ</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>ບໍ່ເລືອກທັງໝົດ</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>ຢຸດ</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ບໍ່ໄດ້ສົ່ງລາຍການແຊັດໃຫ້. ລໍຖ້າຈົນກວ່າມັນຈະໂຫຼດແລ້ວ.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>ບັນຊີຖືກປິດແລ້ວ.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ບໍ່ສາມາດຂຽນໄຟລ໌ໄດ້.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>ບໍ່ສາມາດສ້າງໂຟນເດີໄດ້.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>ບໍ່ສາມາດອ່ານການສົ່ງອອກຄັ້ງກ່ອນໄດ້, ດັ່ງນັ້ນຈຶ່ງປະໄວ້ຄືເກົ່າ.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp ຖືກໂຫຼດຄືນໃໝ່ແລ້ວ.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>ສຽງ</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>ເອກະສານ</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>ຮູບພາບ</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>ວິດີໂອ</translation>
     </message>
 </context>
 </TS>

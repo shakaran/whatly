@@ -1649,6 +1649,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Chat se nepodařilo označit jako přečtený.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Exportovat více chatů</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Exportovat více chatů…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Čeká se na odpověď</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Čeká se na odpověď…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4552,6 +4568,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Otevírá odkazy bez částí, které slouží jen k vašemu sledování, například utm_source nebo fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Podle typu: obrázky, videa, zvuk, dokumenty</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Nebyla nalezena žádná systémová klíčenka, proto jsou vaše přístupové klíče a heslo k proxy uloženy v souboru nastavení aplikace Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ne, vše pohromadě</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Jedna složka na každý chat</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Třídit stažené soubory do složek</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Vaše přístupové klíče a heslo k proxy jsou uloženy v systémové klíčence.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4878,6 +4918,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nic se nenahrává ani neodesílá.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Čekající chaty: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zavřít</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dny bez odpovědi:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Zahrnout skupiny</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Nikdo vám nedluží odpověď.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otevřít chat</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Načítání vašich chatů…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Připomenout zítra</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Čeká se na odpověď</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp neposkytl seznam chatů. Počkejte, až se načte.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Vaše poslední zpráva</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1 (počet zpráv: %2)</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Změnit…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Chaty</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Exportované chaty: %1. Nové zprávy: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Vyberte složku pro exportované chaty</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zavřít</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Každý chat se uloží do vlastní složky. Chaty se neotevírají ani neoznačují jako přečtené. Zprávy, které WhatsApp uchovává jen v telefonu, se vynechají.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportovat</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Exportovat více chatů</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtrovat chaty</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Složka</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Zahrnout fotky, videa, zvuk a dokumenty</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Neexportováno:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Jen to, co je nové od posledního exportu</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Otevřít složku</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Vybrat vše</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Zrušit výběr</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Zastavit</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp neposkytl seznam chatů. Počkejte, až se načte.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Účet byl zavřen.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Soubory se nepodařilo zapsat.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Složku se nepodařilo vytvořit.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Předchozí export se nepodařilo přečíst, proto zůstal beze změny.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp byl znovu načten.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Zvuk</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumenty</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Obrázky</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videa</translation>
     </message>
 </context>
 </TS>

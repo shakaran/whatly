@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Haasaan akka dubbifameetti mallatteeffamuu hin dandeenye.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Haasaalee hedduu al-ergi</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Haasaalee hedduu al-ergi…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Deebii eegaa jira</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Deebii eegaa jira…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Geessituuwwan kutaalee si hordofuuf qofa tajaajilan, kan akka utm_source yookaan fbclid, malee bana.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Gosaan: suuraalee, viidiyoowwan, sagalee, sanadoota</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Kuusaan furtuu sirnaa hin argamne, kanaaf furtuuwwan seensaa kee fi jechi iccitii pirooksii faayilii qindaa&apos;ina Whatly keessa kaa&apos;amu.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Lakki, hunda walitti</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Haasaa tokkoof fooldarii tokko</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Buufamtoota fooldariitti qoodi</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Furtuuwwan seensaa kee fi jechi iccitii pirooksii kuusaa furtuu sirnaa keessa kaa&apos;amu.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Wanti waraabamu yookaan ergamu hin jiru.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Haasaa</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Haasaalee eegaa jiran: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cufi</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Guyyoota deebii malee:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Gareewwan dabalati</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Namni deebii si jalaa qabu hin jiru.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Haasaa bani</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Haasaalee kee dubbisaa jira…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Boru na yaadachiisi</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Deebii eegaa jira</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp tarree haasaalee hin kennine. Hanga inni fe&apos;amutti eegi.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ergaa kee isa dhumaa</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: ergaawwan %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Jijjiiri…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Haasaalee</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Haasaalee al-ergaman: %1. Ergaawwan haaraa: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Haasaalee al-ergamaniif fooldarii filadhu</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cufi</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Haasaan hundi fooldarii mataa isaa keessa gala. Haasaaleen hin banaman yookaan akka dubbifamaniitti hin mallatteeffaman. Ergaawwan WhatsApp bilbila kee irra qofa kaa&apos;u hin dabalaman.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Al-ergi</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Haasaalee hedduu al-ergi</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Haasaalee calali</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Fooldarii</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Suuraalee, viidiyoowwan, sagalee fi sanadoota dabalati</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Kan hin al-ergamne:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Al-ergii isa dhumaa booda kan haaraa qofa</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fooldarii bani</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Hunda filadhu</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Homaa hin filatin</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dhaabi</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp tarree haasaalee hin kennine. Hanga inni fe&apos;amutti eegi.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Herregni cufameera.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Faayiloota barreessuun hin danda&apos;amne.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Fooldarii uumuun hin danda&apos;amne.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Al-ergii duraanii dubbisuun hin danda&apos;amne, kanaaf akkuma jirutti dhiifame.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp irra deebiin fe&apos;ameera.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Sagalee</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Sanadoota</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Suuraalee</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Viidiyoowwan</translation>
     </message>
 </context>
 </TS>

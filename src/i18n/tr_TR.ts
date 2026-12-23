@@ -1664,6 +1664,22 @@ Herhangi bir hesabı kendi penceresine çıkarabilirsiniz: sekmesine sağ tıkla
         <source>The chat could not be marked as read.</source>
         <translation>Sohbet okundu olarak işaretlenemedi.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Birden fazla sohbeti dışa aktar</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Birden fazla sohbeti dışa aktar…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Yanıt bekleniyor</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Yanıt bekleniyor…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Bağlantıları, utm_source veya fbclid gibi yalnızca sizi izlemeye yarayan bölümler olmadan açar.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Türe göre: resimler, videolar, ses, belgeler</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Sistem anahtarlığı bulunamadı, bu nedenle erişim anahtarlarınız ve vekil sunucu parolası Whatly&apos;nin ayarlar dosyasında tutuluyor.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Hayır, hepsi bir arada</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Her sohbet için bir klasör</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>İndirilenleri klasörlere ayır</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Erişim anahtarlarınız ve vekil sunucu parolası sistem anahtarlığında tutuluyor.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Sayfayı yeniden yüklemek ister misiniz?</translation>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Hiçbir şey kaydedilmez veya gönderilmez.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Sohbet</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Bekleyen sohbetler: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Kapat</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Yanıtsız geçen gün:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Grupları dahil et</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Size yanıt borcu olan kimse yok.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Sohbeti aç</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Sohbetleriniz okunuyor…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Yarın hatırlat</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Yanıt bekleniyor</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp sohbet listesini vermedi. Yüklenmesini bekleyin.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Son mesajınız</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 mesaj</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Değiştir…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Sohbetler</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Dışa aktarılan sohbetler: %1. Yeni mesajlar: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Dışa aktarılan sohbetler için bir klasör seçin</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Kapat</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Her sohbet kendi klasörüne kaydedilir. Sohbetler açılmaz ve okundu olarak işaretlenmez. WhatsApp&apos;ın yalnızca telefonunuzda tuttuğu mesajlar dahil edilmez.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Dışa aktar</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Birden fazla sohbeti dışa aktar</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Sohbetleri filtrele</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Klasör</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Fotoğrafları, videoları, sesleri ve belgeleri dahil et</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Dışa aktarılmayanlar:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Yalnızca son dışa aktarmadan bu yana yeni olanlar</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Klasörü aç</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Tümünü seç</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Hiçbirini seçme</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Durdur</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp sohbet listesini vermedi. Yüklenmesini bekleyin.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Hesap kapatıldı.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Dosyalar yazılamadı.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Klasör oluşturulamadı.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Önceki dışa aktarma okunamadığı için olduğu gibi bırakıldı.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp yeniden yüklendi.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Ses</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Belgeler</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Resimler</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videolar</translation>
     </message>
 </context>
 </TS>

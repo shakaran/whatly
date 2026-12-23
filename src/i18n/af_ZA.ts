@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Die klets kon nie as gelees gemerk word nie.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Voer verskeie kletse uit</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Voer verskeie kletse uit…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Wag vir &apos;n antwoord</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Wag vir &apos;n antwoord…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Maak skakels oop sonder die dele wat net dien om u te volg, soos utm_source of fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Volgens tipe: beelde, video&apos;s, oudio, dokumente</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Geen stelselsleutelring is gevind nie, daarom word jou toegangsleutels en die instaanbedienerwagwoord in Whatly se instellingslêer gehou.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Nee, alles saam</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Een gids per klets</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Sorteer aflaaie in gidse</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Jou toegangsleutels en die instaanbedienerwagwoord word in die stelselsleutelring gehou.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Niks word opgeneem of gestuur nie.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Kletse wat wag: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dae sonder antwoord:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Sluit groepe in</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Niemand skuld jou &apos;n antwoord nie.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Lees tans jou kletse…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Herinner my môre</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Wag vir &apos;n antwoord</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Jou laaste boodskap</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 boodskappe</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Verander…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Kletse</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Kletse uitgevoer: %1. Nuwe boodskappe: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Kies &apos;n gids vir die uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Elke klets gaan na sy eie gids. Die kletse word nie oopgemaak of as gelees gemerk nie. Boodskappe wat WhatsApp slegs op jou foon hou, word weggelaat.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Voer uit</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Voer verskeie kletse uit</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtreer kletse</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Gids</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Sluit foto&apos;s, video&apos;s, oudio en dokumente in</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Nie uitgevoer nie:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Slegs wat nuut is sedert die laaste uitvoer</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Maak gids oop</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Kies alles</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Kies niks</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Die rekening is gesluit.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Die lêers kon nie geskryf word nie.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Die gids kon nie geskep word nie.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Die vorige uitvoer kon nie gelees word nie, daarom is dit onveranderd gelaat.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp is herlaai.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Oudio</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumente</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Beelde</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Video&apos;s</translation>
     </message>
 </context>
 </TS>

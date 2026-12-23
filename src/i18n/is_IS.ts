@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Ekki tókst að merkja spjallið sem lesið.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Flytja út mörg spjöll</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Flytja út mörg spjöll…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Beðið eftir svari</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Beðið eftir svari…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Opnar tengla án þeirra hluta sem þjóna aðeins þeim tilgangi að rekja ferðir þínar, svo sem utm_source eða fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Eftir tegund: myndir, myndskeið, hljóð, skjöl</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Engin lyklakippa fannst í kerfinu, svo aðgangslyklarnir þínir og lykilorð milliþjónsins eru geymd í stillingaskrá Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Nei, allt saman</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Ein mappa fyrir hvert spjall</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Flokka niðurhal í möppur</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Aðgangslyklarnir þínir og lykilorð milliþjónsins eru geymd í lyklakippu kerfisins.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Ekkert er tekið upp eða sent.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Spjall</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Spjöll í bið: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Loka</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dagar án svars:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Hafa hópa með</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Enginn skuldar þér svar.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Opna spjall</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Les spjöllin þín…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Minna mig á á morgun</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Beðið eftir svari</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp gaf ekki upp spjallalistann. Bíddu þar til það hefur hlaðist.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Síðustu skilaboðin þín</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 skilaboð</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Breyta…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Spjöll</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Útflutt spjöll: %1. Ný skilaboð: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Veldu möppu fyrir útfluttu spjöllin</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Loka</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Hvert spjall fer í sína eigin möppu. Spjöllin eru hvorki opnuð né merkt sem lesin. Skilaboðum sem WhatsApp geymir aðeins í símanum þínum er sleppt.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Flytja út</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Flytja út mörg spjöll</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Sía spjöll</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Mappa</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Hafa myndir, myndskeið, hljóð og skjöl með</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ekki flutt út:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Aðeins það sem er nýtt frá síðasta útflutningi</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Opna möppu</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Velja allt</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Velja ekkert</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stöðva</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp gaf ekki upp spjallalistann. Bíddu þar til það hefur hlaðist.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Reikningnum var lokað.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Ekki tókst að skrifa skrárnar.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Ekki tókst að búa til möppuna.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Ekki tókst að lesa fyrri útflutning, svo hann var látinn óhreyfður.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp var endurhlaðið.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Hljóð</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Skjöl</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Myndir</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Myndskeið</translation>
     </message>
 </context>
 </TS>

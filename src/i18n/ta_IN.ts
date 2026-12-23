@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>அரட்டையைப் படித்ததாகக் குறிக்க முடியவில்லை.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>பல உரையாடல்களை ஏற்றுமதி செய்</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>பல உரையாடல்களை ஏற்றுமதி செய்…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>பதிலுக்காகக் காத்திருப்பவை</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>பதிலுக்காகக் காத்திருப்பவை…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source அல்லது fbclid போன்ற, உங்களைக் கண்காணிக்க மட்டுமே பயன்படும் பகுதிகள் இல்லாமல் இணைப்புகளைத் திறக்கும்.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>வகை வாரியாக: படங்கள், வீடியோக்கள், ஆடியோ, ஆவணங்கள்</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>கணினியின் சாவிக்கொத்து எதுவும் கிடைக்கவில்லை, எனவே உங்கள் அணுகல் சாவிகளும் பதிலி (proxy) கடவுச்சொல்லும் Whatly-இன் அமைப்புகள் கோப்பில் வைக்கப்படுகின்றன.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>வேண்டாம், அனைத்தும் ஒன்றாக</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ஒவ்வொரு உரையாடலுக்கும் ஒரு கோப்புறை</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>பதிவிறக்கங்களைக் கோப்புறைகளாக வகைப்படுத்து</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>உங்கள் அணுகல் சாவிகளும் பதிலி (proxy) கடவுச்சொல்லும் கணினியின் சாவிக்கொத்தில் வைக்கப்படுகின்றன.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>எதுவும் பதிவு செய்யப்படுவதோ அனுப்பப்படுவதோ இல்லை.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>உரையாடல்</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>காத்திருக்கும் உரையாடல்கள்: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>பதில் இல்லாத நாட்கள்:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>குழுக்களைச் சேர்</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>யாரிடமிருந்தும் பதில் நிலுவையில் இல்லை.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>உரையாடலைத் திற</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>உங்கள் உரையாடல்கள் படிக்கப்படுகின்றன…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>நாளை நினைவூட்டு</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>பதிலுக்காகக் காத்திருப்பவை</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp உரையாடல்களின் பட்டியலைத் தரவில்லை. அது ஏற்றப்படும் வரை காத்திருக்கவும்.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>உங்கள் கடைசி செய்தி</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 செய்திகள்</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>மாற்று…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>உரையாடல்கள்</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்கள்: %1. புதிய செய்திகள்: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>ஏற்றுமதி செய்யப்படும் உரையாடல்களுக்கான கோப்புறையைத் தேர்ந்தெடு</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ஒவ்வொரு உரையாடலும் அதற்கான தனிக் கோப்புறையில் சேமிக்கப்படும். உரையாடல்கள் திறக்கப்படாது, படித்ததாகவும் குறிக்கப்படாது. WhatsApp உங்கள் தொலைபேசியில் மட்டும் வைத்திருக்கும் செய்திகள் சேர்க்கப்படாது.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ஏற்றுமதி செய்</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>பல உரையாடல்களை ஏற்றுமதி செய்</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>உரையாடல்களை வடிகட்டு</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>கோப்புறை</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>படங்கள், வீடியோக்கள், ஆடியோ மற்றும் ஆவணங்களைச் சேர்</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>ஏற்றுமதி செய்யப்படாதவை:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>கடைசி ஏற்றுமதிக்குப் பின் வந்த புதியவை மட்டும்</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>கோப்புறையைத் திற</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>அனைத்தையும் தேர்ந்தெடு</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>எதையும் தேர்ந்தெடுக்காதே</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>நிறுத்து</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp உரையாடல்களின் பட்டியலைத் தரவில்லை. அது ஏற்றப்படும் வரை காத்திருக்கவும்.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>கணக்கு மூடப்பட்டது.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>கோப்புகளை எழுத முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>கோப்புறையை உருவாக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>முந்தைய ஏற்றுமதியைப் படிக்க முடியவில்லை, எனவே அது அப்படியே விடப்பட்டது.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp மீளேற்றப்பட்டது.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>ஆடியோ</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>ஆவணங்கள்</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>படங்கள்</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>வீடியோக்கள்</translation>
     </message>
 </context>
 </TS>

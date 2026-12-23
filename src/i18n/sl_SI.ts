@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Klepeta ni bilo mogoče označiti kot prebranega.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Izvozi več klepetov</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Izvozi več klepetov…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Čakanje na odgovor</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Čakanje na odgovor…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Odpre povezave brez delov, ki služijo samo sledenju, kot sta utm_source ali fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Po vrsti: slike, videoposnetki, zvok, dokumenti</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Sistemske shrambe ključev ni bilo mogoče najti, zato so vaši ključi za dostop in geslo posredniškega strežnika shranjeni v datoteki z nastavitvami programa Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ne, vse skupaj</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Ena mapa za vsak klepet</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Razvrsti prenose v mape</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Vaši ključi za dostop in geslo posredniškega strežnika so shranjeni v sistemski shrambi ključev.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nič se ne snema in ne pošilja.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Klepet</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Čakajoči klepeti: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zapri</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dni brez odgovora:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Vključi skupine</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Nihče vam ne dolguje odgovora.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Odpri klepet</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Branje vaših klepetov…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Opomni me jutri</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Čakanje na odgovor</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ni posredoval seznama klepetov. Počakajte, da se naloži.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Vaše zadnje sporočilo</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 sporočil</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Spremeni…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Klepeti</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Izvoženi klepeti: %1. Nova sporočila: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Izberite mapo za izvožene klepete</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zapri</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Vsak klepet se shrani v svojo mapo. Klepeti se ne odprejo in ne označijo kot prebrani. Sporočila, ki jih WhatsApp hrani samo v vašem telefonu, so izpuščena.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Izvozi</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Izvozi več klepetov</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtriraj klepete</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Mapa</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Vključi fotografije, videoposnetke, zvok in dokumente</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ni izvoženo:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Samo novosti od zadnjega izvoza</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Odpri mapo</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Izberi vse</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Počisti izbiro</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Ustavi</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ni posredoval seznama klepetov. Počakajte, da se naloži.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Račun je bil zaprt.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Datotek ni bilo mogoče zapisati.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Mape ni bilo mogoče ustvariti.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Prejšnjega izvoza ni bilo mogoče prebrati, zato je ostal nespremenjen.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp se je znova naložil.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Zvok</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumenti</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Slike</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videoposnetki</translation>
     </message>
 </context>
 </TS>

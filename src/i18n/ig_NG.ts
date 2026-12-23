@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Enweghị ike ịka nkata ahụ akara dị ka nke agụrụ.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Bupụ ọtụtụ mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Bupụ ọtụtụ mkparịta ụka…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Na-eche nzaghachi</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Na-eche nzaghachi…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Na-emeghe njikọ na-enweghị akụkụ ndị na-arụ naanị ọrụ iso gị, dị ka utm_source ma ọ bụ fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Dị ka ụdị si dị: onyonyo, vidiyo, ọdịyo, akwụkwọ</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Ahụghị ebe nchekwa igodo nke sistemụ, ya mere a na-edebe igodo nnweta gị na okwuntụghe proksi na faịlụ ntọala Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Mba, ha niile ọnụ</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Otu folda maka mkparịta ụka ọ bụla</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Hazie nbudata n&apos;ime folda</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>A na-edebe igodo nnweta gị na okwuntụghe proksi n&apos;ebe nchekwa igodo nke sistemụ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Ọ nweghị ihe a na-edekọ ma ọ bụ na-eziga.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Mkparịta ụka na-eche: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Ụbọchị na-enweghị azịza:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Gụnye otu</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Ọ dịghị onye ị na-eche nzaghachi ya.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Meghee mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Na-agụ mkparịta ụka gị…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Chetara m echi</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Na-eche nzaghachi</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp enyeghị ndepụta mkparịta ụka. Chere ruo mgbe o butesịrị.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ozi ikpeazụ gị</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: ozi %2</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Gbanwee…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Mkparịta ụka e bupụrụ: %1. Ozi ọhụrụ: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Họrọ folda maka mkparịta ụka ndị e bupụrụ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Mkparịta ụka ọ bụla na-aga na folda nke ya. A naghị emeghe mkparịta ụka ndị ahụ ma ọ bụ kaa ha akara dị ka nke a gụrụ. A naghị etinye ozi ndị WhatsApp na-edebe naanị na ekwentị gị.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Bupụ</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Bupụ ọtụtụ mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Zaa mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Folda</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Gụnye foto, vidiyo, ọdịyo na akwụkwọ</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ndị e bupụghị:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Naanị ihe ọhụrụ kemgbe mbupụ ikpeazụ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Meghee folda</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Họrọ ha niile</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Ahọrọla nke ọ bụla</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Kwụsị</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp enyeghị ndepụta mkparịta ụka. Chere ruo mgbe o butesịrị.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>E mechiri akaụntụ ahụ.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Enweghị ike ide faịlụ ndị ahụ.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Enweghị ike ịmepụta folda ahụ.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Enweghị ike ịgụ mbupụ gara aga, ya mere a hapụrụ ya otú ọ dị.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>E bugharịrị WhatsApp.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Ọdịyo</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Akwụkwọ</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Onyonyo</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Vidiyo</translation>
     </message>
 </context>
 </TS>

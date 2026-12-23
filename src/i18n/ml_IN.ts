@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>ചാറ്റ് വായിച്ചതായി അടയാളപ്പെടുത്താനായില്ല.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ഒന്നിലധികം ചാറ്റുകൾ എക്സ്‌പോർട്ട് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>ഒന്നിലധികം ചാറ്റുകൾ എക്സ്‌പോർട്ട് ചെയ്യുക…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>മറുപടിക്കായി കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>മറുപടിക്കായി കാത്തിരിക്കുന്നു…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source അല്ലെങ്കിൽ fbclid പോലുള്ള, നിങ്ങളെ പിന്തുടരാൻ മാത്രമുള്ള ഭാഗങ്ങൾ ഒഴിവാക്കി ലിങ്കുകൾ തുറക്കുന്നു.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>തരം അനുസരിച്ച്: ചിത്രങ്ങൾ, വീഡിയോകൾ, ഓഡിയോ, ഡോക്യുമെന്റുകൾ</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>സിസ്റ്റം കീറിംഗ് കണ്ടെത്താനായില്ല, അതിനാൽ നിങ്ങളുടെ ആക്‌സസ് കീകളും പ്രോക്സി പാസ്‌വേഡും Whatly-യുടെ ക്രമീകരണ ഫയലിൽ സൂക്ഷിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>വേണ്ട, എല്ലാം ഒരുമിച്ച്</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>ഓരോ ചാറ്റിനും ഒരു ഫോൾഡർ</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>ഡൗൺലോഡുകൾ ഫോൾഡറുകളായി തരംതിരിക്കുക</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>നിങ്ങളുടെ ആക്‌സസ് കീകളും പ്രോക്സി പാസ്‌വേഡും സിസ്റ്റം കീറിംഗിൽ സൂക്ഷിക്കുന്നു.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>ഒന്നും റെക്കോർഡ് ചെയ്യുകയോ അയയ്ക്കുകയോ ചെയ്യുന്നില്ല.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>ചാറ്റ്</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>കാത്തിരിക്കുന്ന ചാറ്റുകൾ: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>മറുപടിയില്ലാത്ത ദിവസങ്ങൾ:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>ഗ്രൂപ്പുകൾ ഉൾപ്പെടുത്തുക</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>ആരും നിങ്ങൾക്ക് മറുപടി തരാൻ ബാക്കിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ചാറ്റ് തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>നിങ്ങളുടെ ചാറ്റുകൾ വായിക്കുന്നു…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>നാളെ ഓർമ്മിപ്പിക്കുക</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>മറുപടിക്കായി കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ചാറ്റുകളുടെ പട്ടിക നൽകിയില്ല. അത് ലോഡ് ആകുന്നതുവരെ കാത്തിരിക്കുക.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>നിങ്ങളുടെ അവസാന സന്ദേശം</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 സന്ദേശങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>മാറ്റുക…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>ചാറ്റുകൾ</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകൾ: %1. പുതിയ സന്ദേശങ്ങൾ: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകൾക്കായി ഒരു ഫോൾഡർ തിരഞ്ഞെടുക്കുക</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>ഓരോ ചാറ്റും അതിന്റെ സ്വന്തം ഫോൾഡറിലേക്ക് പോകുന്നു. ചാറ്റുകൾ തുറക്കുകയോ വായിച്ചതായി അടയാളപ്പെടുത്തുകയോ ചെയ്യില്ല. WhatsApp നിങ്ങളുടെ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്ന സന്ദേശങ്ങൾ ഒഴിവാക്കപ്പെടും.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ഒന്നിലധികം ചാറ്റുകൾ എക്സ്‌പോർട്ട് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>ചാറ്റുകൾ ഫിൽട്ടർ ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>ഫോൾഡർ</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>ഫോട്ടോകൾ, വീഡിയോകൾ, ഓഡിയോ, ഡോക്യുമെന്റുകൾ എന്നിവ ഉൾപ്പെടുത്തുക</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്യാത്തവ:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>അവസാന എക്സ്‌പോർട്ടിന് ശേഷമുള്ള പുതിയവ മാത്രം</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ഫോൾഡർ തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>എല്ലാം തിരഞ്ഞെടുക്കുക</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>ഒന്നും തിരഞ്ഞെടുക്കരുത്</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>നിർത്തുക</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ചാറ്റുകളുടെ പട്ടിക നൽകിയില്ല. അത് ലോഡ് ആകുന്നതുവരെ കാത്തിരിക്കുക.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>അക്കൗണ്ട് അടച്ചു.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>ഫയലുകൾ എഴുതാനായില്ല.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>ഫോൾഡർ സൃഷ്ടിക്കാനായില്ല.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>മുമ്പത്തെ എക്സ്‌പോർട്ട് വായിക്കാനായില്ല, അതിനാൽ അത് മാറ്റമില്ലാതെ വിട്ടു.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp വീണ്ടും ലോഡ് ചെയ്തു.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>ഓഡിയോ</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>ഡോക്യുമെന്റുകൾ</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>ചിത്രങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>വീഡിയോകൾ</translation>
     </message>
 </context>
 </TS>

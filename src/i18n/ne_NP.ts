@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>च्याटलाई पढिएको भनी चिन्ह लगाउन सकिएन।</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>धेरै च्याट निर्यात गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>धेरै च्याट निर्यात गर्नुहोस्…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>जवाफको प्रतीक्षामा</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>जवाफको प्रतीक्षामा…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>utm_source वा fbclid जस्ता तपाईंलाई पछ्याउन मात्र प्रयोग हुने भागहरू बिना लिङ्कहरू खोल्छ।</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>प्रकारअनुसार: तस्बिर, भिडियो, अडियो, कागजात</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>प्रणालीको किरिङ फेला परेन, त्यसैले तपाईंका पहुँच कुञ्जीहरू र प्रोक्सी पासवर्ड Whatly को सेटिङ फाइलमा राखिएका छन्।</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>होइन, सबै एकै ठाउँमा</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>प्रत्येक च्याटका लागि एउटा फोल्डर</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>डाउनलोडहरू फोल्डरमा छुट्याउनुहोस्</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>तपाईंका पहुँच कुञ्जीहरू र प्रोक्सी पासवर्ड प्रणालीको किरिङमा राखिएका छन्।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>केही पनि रेकर्ड गरिँदैन वा पठाइँदैन।</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>च्याट</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>पर्खिरहेका च्याट: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बन्द गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>जवाफ नआएका दिन:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>समूहहरू समावेश गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>कसैले तपाईंलाई जवाफ दिन बाँकी छैन।</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>च्याट खोल्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>तपाईंका च्याटहरू पढ्दै…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>भोलि सम्झाउनुहोस्</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>जवाफको प्रतीक्षामा</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ले च्याटहरूको सूची दिएन। यो लोड नभएसम्म पर्खनुहोस्।</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>तपाईंको अन्तिम सन्देश</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 सन्देश</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>फेर्नुहोस्…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>च्याटहरू</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>निर्यात गरिएका च्याट: %1। नयाँ सन्देश: %2।</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>निर्यात गरिएका च्याटहरूका लागि फोल्डर छान्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बन्द गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>प्रत्येक च्याट आफ्नै फोल्डरमा जान्छ। च्याटहरू खोलिँदैनन् वा पढिएको भनी चिन्ह लगाइँदैनन्। WhatsApp ले तपाईंको फोनमा मात्र राखेका सन्देशहरू समावेश हुँदैनन्।</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>निर्यात गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>धेरै च्याट निर्यात गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>च्याटहरू फिल्टर गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>फोल्डर</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>फोटो, भिडियो, अडियो र कागजातहरू समावेश गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>निर्यात नभएका:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>अन्तिम निर्यातपछिका नयाँ मात्र</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>फोल्डर खोल्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>सबै चयन गर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>कुनै पनि चयन नगर्नुहोस्</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>रोक्नुहोस्</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ले च्याटहरूको सूची दिएन। यो लोड नभएसम्म पर्खनुहोस्।</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>खाता बन्द गरियो।</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>फाइलहरू लेख्न सकिएन।</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>फोल्डर सिर्जना गर्न सकिएन।</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>अघिल्लो निर्यात पढ्न सकिएन, त्यसैले त्यसलाई जस्ताको तस्तै छोडियो।</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp पुनः लोड गरियो।</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>अडियो</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>कागजातहरू</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>तस्बिरहरू</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>भिडियोहरू</translation>
     </message>
 </context>
 </TS>

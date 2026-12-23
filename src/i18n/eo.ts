@@ -1669,6 +1669,22 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>The chat could not be marked as read.</source>
         <translation>Ne eblis marki la babilejon kiel legitan.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksporti plurajn babilojn</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Eksporti plurajn babilojn…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Atendado de respondo</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Atendado de respondo…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4579,6 +4595,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Malfermas ligilojn sen la partoj, kiuj servas nur por spuri vin, ekzemple utm_source aŭ fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Laŭ tipo: bildoj, videoj, sono, dokumentoj</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Neniu sistema ŝlosilaro estis trovita, do viaj alirŝlosiloj kaj la pasvorto de la prokurilo estas konservataj en la agordodosiero de Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ne, ĉio kune</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Unu dosierujo por ĉiu babilo</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Ordigi elŝutojn en dosierujojn</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Viaj alirŝlosiloj kaj la pasvorto de la prokurilo estas konservataj en la sistema ŝlosilaro.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4908,6 +4948,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nenio estas registrata aŭ sendata.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Babilo</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Atendantaj babiloj: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermi</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Tagoj sen respondo:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Inkluzivi grupojn</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Neniu ŝuldas al vi respondon.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Malfermi babilon</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Legado de viaj babiloj…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Memorigi min morgaŭ</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Atendado de respondo</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ne donis la liston de babiloj. Atendu, ĝis ĝi ŝargiĝos.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Via lasta mesaĝo</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 mesaĝoj</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Ŝanĝi…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Babiloj</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Eksportitaj babiloj: %1. Novaj mesaĝoj: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Elektu dosierujon por la eksportitaj babiloj</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermi</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Ĉiu babilo iras en sian propran dosierujon. La babiloj ne estas malfermataj nek markataj kiel legitaj. Mesaĝoj, kiujn WhatsApp konservas nur en via telefono, estas preterlasataj.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Eksporti</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksporti plurajn babilojn</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtri babilojn</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Dosierujo</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Inkluzivi fotojn, videojn, sonon kaj dokumentojn</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Ne eksportitaj:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Nur tio, kio estas nova ekde la lasta eksporto</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Malfermi dosierujon</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Elekti ĉion</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Elekti nenion</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Haltigi</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ne donis la liston de babiloj. Atendu, ĝis ĝi ŝargiĝos.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>La konto estis fermita.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Ne eblis skribi la dosierojn.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Ne eblis krei la dosierujon.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Ne eblis legi la antaŭan eksporton, do ĝi restis netuŝita.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp estis reŝargita.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Sono</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumentoj</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Bildoj</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videoj</translation>
     </message>
 </context>
 </TS>

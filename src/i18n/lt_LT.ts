@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Nepavyko pažymėti pokalbio kaip skaityto.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksportuoti kelis pokalbius</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Eksportuoti kelis pokalbius…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Laukiama atsakymo</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Laukiama atsakymo…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Atveria nuorodas be dalių, skirtų tik jums sekti, pvz., utm_source ar fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Pagal tipą: paveikslėliai, vaizdo įrašai, garso įrašai, dokumentai</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Sistemos raktinė nerasta, todėl jūsų prieigos raktai ir tarpinio serverio slaptažodis laikomi Whatly nustatymų faile.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ne, viską kartu</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Atskiras aplankas kiekvienam pokalbiui</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Rūšiuoti atsisiuntimus į aplankus</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Jūsų prieigos raktai ir tarpinio serverio slaptažodis laikomi sistemos raktinėje.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Niekas neįrašoma ir nesiunčiama.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Pokalbis</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Laukiantys pokalbiai: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dienos be atsakymo:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Įtraukti grupes</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Niekas neskolingas jums atsakymo.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Atidaryti pokalbį</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Skaitomi jūsų pokalbiai…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Priminti rytoj</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Laukiama atsakymo</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp nepateikė pokalbių sąrašo. Palaukite, kol ji bus įkelta.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Jūsų paskutinė žinutė</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1 (žinučių: %2)</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Keisti…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Pokalbiai</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Eksportuota pokalbių: %1. Naujų žinučių: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Pasirinkite aplanką eksportuotiems pokalbiams</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Kiekvienas pokalbis įrašomas į atskirą aplanką. Pokalbiai neatidaromi ir nepažymimi kaip skaityti. Žinutės, kurias WhatsApp saugo tik jūsų telefone, neįtraukiamos.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Eksportuoti</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Eksportuoti kelis pokalbius</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtruoti pokalbius</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Aplankas</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Įtraukti nuotraukas, vaizdo įrašus, garso įrašus ir dokumentus</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Neeksportuota:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Tik tai, kas nauja nuo paskutinio eksporto</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Atidaryti aplanką</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Pasirinkti viską</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Nepasirinkti nieko</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stabdyti</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp nepateikė pokalbių sąrašo. Palaukite, kol ji bus įkelta.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Paskyra buvo uždaryta.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Nepavyko įrašyti failų.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Nepavyko sukurti aplanko.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Nepavyko perskaityti ankstesnio eksporto, todėl jis paliktas nepakeistas.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp buvo įkelta iš naujo.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Garso įrašai</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumentai</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Paveikslėliai</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Vaizdo įrašai</translation>
     </message>
 </context>
 </TS>

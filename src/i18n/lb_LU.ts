@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>De Chat konnt net als gelies markéiert ginn.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Méi wéi ee Chat exportéieren</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Méi wéi ee Chat exportéieren…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Waart op eng Äntwert</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Waart op eng Äntwert…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Mécht Linken op ouni déi Deeler, déi just dozou déngen, Iech ze verfollegen, wéi utm_source oder fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>No Typ: Biller, Videoen, Audio, Dokumenter</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Et gouf kee Schlësselbond vum System fonnt, dofir ginn Är Zougangsschlësselen an d&apos;Proxy-Passwuert an der Astellungsdatei vu Whatly gespäichert.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Nee, alles zesummen</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Een Dossier pro Chat</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Downloads an Dossieren zortéieren</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Är Zougangsschlësselen an d&apos;Proxy-Passwuert ginn am Schlësselbond vum System gespäichert.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Et gëtt näischt opgeholl oder geschéckt.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Chats an der Waard: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zoumaachen</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Deeg ouni Äntwert:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Gruppen abegräifen</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Kee schëllt Iech eng Äntwert.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chat opmaachen</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Är Chats gi gelies…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Mech muer drun erënneren</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Waart op eng Äntwert</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp huet d&apos;Lëscht vun de Chats net geliwwert. Waart, bis et gelueden ass.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Är lescht Noriicht</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 Noriichten</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Änneren…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Chats</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Exportéiert Chats: %1. Nei Noriichten: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Wielt en Dossier fir déi exportéiert Chats</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zoumaachen</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>All Chat kënnt a säin eegenen Dossier. D&apos;Chats ginn net opgemaach an net als gelies markéiert. Noriichten, déi WhatsApp nëmmen op Ärem Telefon späichert, ginn ewechgelooss.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportéieren</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Méi wéi ee Chat exportéieren</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Chats filteren</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Dossier</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Fotoen, Videoen, Audio an Dokumenter abegräifen</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Net exportéiert:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Nëmmen dat, wat zanter dem leschten Export nei ass</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Dossier opmaachen</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Alles auswielen</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Näischt auswielen</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Stoppen</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp huet d&apos;Lëscht vun de Chats net geliwwert. Waart, bis et gelueden ass.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>De Kont gouf zougemaach.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>D&apos;Fichiere konnten net geschriwwe ginn.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Den Dossier konnt net erstallt ginn.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>De viregten Export konnt net gelies ginn a gouf dofir net verännert.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp gouf nei gelueden.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Audio</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Dokumenter</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Biller</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Videoen</translation>
     </message>
 </context>
 </TS>

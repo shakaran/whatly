@@ -1664,6 +1664,22 @@ Você pode puxar qualquer conta para sua própria janela: clique com o botão di
         <source>The chat could not be marked as read.</source>
         <translation>Não foi possível marcar a conversa como lida.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Exportar várias conversas</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Exportar várias conversas…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Aguardando resposta</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Aguardando resposta…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Abre os links sem as partes que servem apenas para rastrear você, como utm_source ou fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Por tipo: imagens, vídeos, áudios, documentos</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Nenhum chaveiro do sistema foi encontrado, por isso suas chaves de acesso e a senha do proxy ficam guardadas no arquivo de configurações do Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Não, tudo junto</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Uma pasta por conversa</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Organizar downloads em pastas</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Suas chaves de acesso e a senha do proxy ficam guardadas no chaveiro do sistema.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Deseja recarregar a página?</translation>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Nada é gravado nem enviado.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Conversa</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Conversas aguardando: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Dias sem resposta:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Incluir grupos</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Ninguém está devendo uma resposta a você.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Abrir conversa</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Lendo suas conversas…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Lembrar amanhã</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Aguardando resposta</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>O WhatsApp não forneceu a lista de conversas. Espere até que ele termine de carregar.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Sua última mensagem</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 mensagens</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Mudar…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Conversas</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Conversas exportadas: %1. Novas mensagens: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Escolha uma pasta para as conversas exportadas</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Cada conversa vai para sua própria pasta. As conversas não são abertas nem marcadas como lidas. As mensagens que o WhatsApp mantém apenas no seu celular ficam de fora.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Exportar</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Exportar várias conversas</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Filtrar conversas</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Pasta</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Incluir fotos, vídeos, áudios e documentos</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Não exportadas:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Somente o que é novo desde a última exportação</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Abrir pasta</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Selecionar tudo</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Não selecionar nada</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Parar</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>O WhatsApp não forneceu a lista de conversas. Espere até que ele termine de carregar.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>A conta foi fechada.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Não foi possível gravar os arquivos.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Não foi possível criar a pasta.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Não foi possível ler a exportação anterior, por isso ela foi mantida como estava.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>O WhatsApp foi recarregado.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Áudios</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Documentos</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Imagens</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Vídeos</translation>
     </message>
 </context>
 </TS>

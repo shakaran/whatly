@@ -1649,6 +1649,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>לא ניתן היה לסמן את הצ&apos;אט כנקרא.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ייצוא של כמה צ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>ייצוא של כמה צ&apos;אטים…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>בהמתנה לתשובה</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>בהמתנה לתשובה…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4552,6 +4568,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>פתיחת קישורים ללא החלקים שנועדו רק לעקוב אחריכם, כגון utm_source או fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>לפי סוג: תמונות, סרטונים, אודיו, מסמכים</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>לא נמצא מאגר מפתחות במערכת, ולכן מפתחות הגישה שלכם וסיסמת הפרוקסי נשמרים בקובץ ההגדרות של Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>לא, הכול ביחד</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>תיקייה אחת לכל צ&apos;אט</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>מיון הורדות לתיקיות</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>מפתחות הגישה שלכם וסיסמת הפרוקסי נשמרים במאגר המפתחות של המערכת.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4878,6 +4918,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>דבר אינו מוקלט או נשלח.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>צ&apos;אט</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>צ&apos;אטים בהמתנה: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>סגירה</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>ימים ללא מענה:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>לכלול קבוצות</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>אף אחד לא חייב לכם תשובה.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>פתיחת הצ&apos;אט</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>קורא את הצ&apos;אטים שלכם…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>להזכיר לי מחר</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>בהמתנה לתשובה</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>לא התקבלה מ-WhatsApp רשימת הצ&apos;אטים. יש להמתין עד לסיום הטעינה.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>ההודעה האחרונה שלכם</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 הודעות</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>שינוי…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>צ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>צ&apos;אטים שיוצאו: %1. הודעות חדשות: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>בחירת תיקייה לצ&apos;אטים המיוצאים</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>סגירה</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>כל צ&apos;אט נשמר בתיקייה משלו. הצ&apos;אטים לא נפתחים ולא מסומנים כנקראו. הודעות ש-WhatsApp שומר רק בטלפון שלכם אינן נכללות.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>ייצוא</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>ייצוא של כמה צ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>סינון צ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>תיקייה</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>לכלול תמונות, סרטונים, אודיו ומסמכים</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>לא יוצאו:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>רק מה שחדש מאז הייצוא האחרון</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>פתיחת התיקייה</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>בחירת הכול</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>ביטול הבחירה</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>עצירה</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>לא התקבלה מ-WhatsApp רשימת הצ&apos;אטים. יש להמתין עד לסיום הטעינה.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>החשבון נסגר.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>לא ניתן לכתוב את הקבצים.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>לא ניתן ליצור את התיקייה.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>לא ניתן לקרוא את הייצוא הקודם, ולכן הוא נשאר ללא שינוי.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp נטען מחדש.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>אודיו</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>מסמכים</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>תמונות</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>סרטונים</translation>
     </message>
 </context>
 </TS>

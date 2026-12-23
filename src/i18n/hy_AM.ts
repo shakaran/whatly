@@ -1650,6 +1650,22 @@ Open Settings now?</source>
         <source>The chat could not be marked as read.</source>
         <translation>Չհաջողվեց զրույցը նշել որպես կարդացված։</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Արտահանել մի քանի զրույց</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Արտահանել մի քանի զրույց…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Պատասխանի սպասող</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Պատասխանի սպասող…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4553,6 +4569,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Բացում է հղումներն առանց այն մասերի, որոնք ծառայում են միայն ձեզ հետագծելուն, ինչպես՝ utm_source կամ fbclid։</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Ըստ տեսակի՝ պատկերներ, տեսանյութեր, ձայնագրություններ, փաստաթղթեր</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Համակարգի բանալիների պահոց չի գտնվել, ուստի ձեր մուտքի բանալիները և պրոքսիի գաղտնաբառը պահվում են Whatly-ի կարգավորումների ֆայլում։</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Ոչ, բոլորը միասին</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Մեկ պանակ յուրաքանչյուր զրույցի համար</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Դասավորել ներբեռնումներն ըստ պանակների</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Ձեր մուտքի բանալիները և պրոքսիի գաղտնաբառը պահվում են համակարգի բանալիների պահոցում։</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4879,6 +4919,178 @@ Do you want to reload the page ?</source>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Ոչինչ չի ձայնագրվում, տեսագրվում կամ ուղարկվում։</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Զրույց</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Սպասող զրույցներ՝ %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Փակել</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Օրեր առանց պատասխանի:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Ներառել խմբերը</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Ոչ ոք ձեզ պատասխան պարտք չէ։</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Բացել զրույցը</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Ձեր զրույցները կարդացվում են…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Հիշեցնել ինձ վաղը</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Պատասխանի սպասող</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp-ը չտրամադրեց զրույցների ցանկը։ Սպասեք, մինչև այն բեռնվի։</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Ձեր վերջին հաղորդագրությունը</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1՝ %2 հաղորդագրություն</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Փոխել…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Զրույցներ</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Արտահանված զրույցներ՝ %1։ Նոր հաղորդագրություններ՝ %2։</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Ընտրեք պանակ արտահանվող զրույցների համար</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Փակել</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Յուրաքանչյուր զրույց պահվում է իր պանակում։ Զրույցները չեն բացվում և չեն նշվում որպես կարդացված։ Այն հաղորդագրությունները, որոնք WhatsApp-ը պահում է միայն ձեր հեռախոսում, չեն ներառվում։</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Արտահանել</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Արտահանել մի քանի զրույց</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Զտել զրույցները</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Պանակ</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Ներառել լուսանկարները, տեսանյութերը, ձայնագրությունները և փաստաթղթերը</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Չարտահանված:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Միայն նորը՝ վերջին արտահանումից հետո</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Բացել պանակը</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Ընտրել բոլորը</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Չընտրել ոչ մեկը</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Կանգնեցնել</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp-ը չտրամադրեց զրույցների ցանկը։ Սպասեք, մինչև այն բեռնվի։</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Հաշիվը փակվեց։</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Չհաջողվեց գրել ֆայլերը։</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Չհաջողվեց ստեղծել պանակը։</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Չհաջողվեց կարդալ նախորդ արտահանումը, ուստի այն թողնվեց անփոփոխ։</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp-ը վերաբեռնվեց։</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Ձայնագրություններ</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Փաստաթղթեր</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Պատկերներ</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Տեսանյութեր</translation>
     </message>
 </context>
 </TS>

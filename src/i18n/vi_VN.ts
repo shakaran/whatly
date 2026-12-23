@@ -1664,6 +1664,22 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>The chat could not be marked as read.</source>
         <translation>Không thể đánh dấu cuộc trò chuyện là đã đọc.</translation>
     </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Xuất nhiều cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Export several chats…</source>
+        <translation>Xuất nhiều cuộc trò chuyện…</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Đang chờ trả lời</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply…</source>
+        <translation>Đang chờ trả lời…</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4571,6 +4587,30 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Mở liên kết mà không có những phần chỉ dùng để theo dõi bạn, chẳng hạn như utm_source hoặc fbclid.</translation>
     </message>
+    <message>
+        <source>By type: images, videos, audio, documents</source>
+        <translation>Theo loại: hình ảnh, video, âm thanh, tài liệu</translation>
+    </message>
+    <message>
+        <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
+        <translation>Không tìm thấy kho khóa của hệ thống nên các khóa truy cập và mật khẩu proxy của bạn được lưu trong tệp cài đặt của Whatly.</translation>
+    </message>
+    <message>
+        <source>No, all together</source>
+        <translation>Không, để chung tất cả</translation>
+    </message>
+    <message>
+        <source>One folder per chat</source>
+        <translation>Mỗi cuộc trò chuyện một thư mục</translation>
+    </message>
+    <message>
+        <source>Sort downloads into folders</source>
+        <translation>Sắp xếp tệp tải xuống vào thư mục</translation>
+    </message>
+    <message>
+        <source>Your access keys and the proxy password are kept in the system keyring.</source>
+        <translation>Các khóa truy cập và mật khẩu proxy của bạn được lưu trong kho khóa của hệ thống.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4900,6 +4940,178 @@ Bạn có muốn tải lại trang không?</translation>
     <message>
         <source>Nothing is recorded or sent.</source>
         <translation>Không có gì được ghi lại hoặc gửi đi.</translation>
+    </message>
+</context>
+<context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <source>Chat</source>
+        <translation>Cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Chats waiting: %1</source>
+        <translation>Cuộc trò chuyện đang chờ: %1</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Days without an answer:</source>
+        <translation>Số ngày chưa có trả lời:</translation>
+    </message>
+    <message>
+        <source>Include groups</source>
+        <translation>Bao gồm nhóm</translation>
+    </message>
+    <message>
+        <source>Nobody owes you a reply.</source>
+        <translation>Không ai còn nợ bạn câu trả lời.</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Mở cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Reading your chats…</source>
+        <translation>Đang đọc các cuộc trò chuyện của bạn…</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Nhắc tôi vào ngày mai</translation>
+    </message>
+    <message>
+        <source>Waiting for a reply</source>
+        <translation>Đang chờ trả lời</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp không cung cấp danh sách cuộc trò chuyện. Hãy đợi đến khi tải xong.</translation>
+    </message>
+    <message>
+        <source>Your last message</source>
+        <translation>Tin nhắn cuối của bạn</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 tin nhắn</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>Thay đổi…</translation>
+    </message>
+    <message>
+        <source>Chats</source>
+        <translation>Cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Số cuộc trò chuyện đã xuất: %1. Tin nhắn mới: %2.</translation>
+    </message>
+    <message>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Chọn thư mục để lưu các cuộc trò chuyện đã xuất</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Mỗi cuộc trò chuyện được lưu vào thư mục riêng. Các cuộc trò chuyện không bị mở hay đánh dấu là đã đọc. Những tin nhắn WhatsApp chỉ giữ trên điện thoại của bạn sẽ bị bỏ qua.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Xuất</translation>
+    </message>
+    <message>
+        <source>Export several chats</source>
+        <translation>Xuất nhiều cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Filter chats</source>
+        <translation>Lọc cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Thư mục</translation>
+    </message>
+    <message>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Bao gồm ảnh, video, âm thanh và tài liệu</translation>
+    </message>
+    <message>
+        <source>Not exported:</source>
+        <translation>Chưa xuất được:</translation>
+    </message>
+    <message>
+        <source>Only what is new since the last export</source>
+        <translation>Chỉ nội dung mới kể từ lần xuất trước</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Mở thư mục</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>Chọn tất cả</translation>
+    </message>
+    <message>
+        <source>Select none</source>
+        <translation>Bỏ chọn tất cả</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>Dừng</translation>
+    </message>
+    <message>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp không cung cấp danh sách cuộc trò chuyện. Hãy đợi đến khi tải xong.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <source>The account was closed.</source>
+        <translation>Tài khoản đã bị đóng.</translation>
+    </message>
+    <message>
+        <source>The files could not be written.</source>
+        <translation>Không thể ghi các tệp.</translation>
+    </message>
+    <message>
+        <source>The folder could not be created.</source>
+        <translation>Không thể tạo thư mục.</translation>
+    </message>
+    <message>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Không thể đọc bản xuất trước nên bản đó được giữ nguyên.</translation>
+    </message>
+    <message>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp đã được tải lại.</translation>
+    </message>
+</context>
+<context>
+    <name>DownloadFolders</name>
+    <message>
+        <source>Audio</source>
+        <translation>Âm thanh</translation>
+    </message>
+    <message>
+        <source>Documents</source>
+        <translation>Tài liệu</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Hình ảnh</translation>
+    </message>
+    <message>
+        <source>Videos</source>
+        <translation>Video</translation>
     </message>
 </context>
 </TS>
