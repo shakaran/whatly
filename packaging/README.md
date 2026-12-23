@@ -25,6 +25,10 @@ the **Release Artifacts** workflow and attached to the GitHub release.
 
 ## Two shared gotchas
 
+- **Bundled whisper.cpp.** The transcription of voice notes is built from
+  `src/whisper` on x86-64 and ARM64, with nothing to download. On x86-64 its files
+  use AVX2, and Whatly checks the processor before calling them.
+  `-DWHATLY_TRANSCRIBE=OFF` leaves it out.
 - **Qt version.** Whatly's CMake floor is 6.10, but the real API requirement is
   6.8 (`QWebEnginePermission`). The floor is overridable with
   `-DQT_VERSION_MINOR=9` for packaging environments pinned to a slightly older

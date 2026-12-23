@@ -32,6 +32,11 @@ Copyright: 2017-2023 Loup Vaillant
 License: BSD-2-Clause or CC0-1.0
  See src/monocypher/LICENCE.md.
 
+Files: src/whisper/*
+Copyright: 2023-2026 The ggml authors
+License: Expat
+ See src/whisper/LICENSE.
+
 Files: debian/*
 Copyright: 2021 Keshav Bhatt
            2026 Ángel Guzmán Maeso

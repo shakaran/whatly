@@ -57,7 +57,7 @@ jobs:
         run: xvfb-run -a dbus-run-session -- ctest --test-dir build --output-on-failure -R settings
 
       - name: Generate coverage report (Cobertura XML)
-        run: gcovr --root . --filter 'src/' --exclude 'src/monocypher/' --exclude 'src/singleapplication/' --cobertura --output coverage.xml --print-summary
+        run: gcovr --root . --filter 'src/' --exclude 'src/monocypher/' --exclude 'src/whisper/' --exclude 'src/singleapplication/' --cobertura --output coverage.xml --print-summary
 
       - name: Upload to Codecov
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1

@@ -18,7 +18,7 @@ find "$BUILD" -name '*.gcda' -delete 2>/dev/null || true
 xvfb-run -a ctest --test-dir "$BUILD" --parallel 3 --output-on-failure
 
 "$GCOVR" --root . --filter 'src/' --print-summary \
-         --exclude 'src/monocypher/' --exclude 'src/singleapplication/' \
+         --exclude 'src/monocypher/' --exclude 'src/whisper/' --exclude 'src/singleapplication/' \
          --html-details "$BUILD/coverage.html" "$BUILD"
 echo
 echo "HTML report: $BUILD/coverage.html"
