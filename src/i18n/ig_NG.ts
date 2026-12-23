@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Agbakere site na nkwụsị mmalite site n'ịgbanwe gaa na nkesa nchekwa. Ị nwere ike ịgbanwe nke a na Ntọala → Arụmọrụ.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Gbaa dịka sava MCP na stdin/stdout, maka ngwa AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Kwe ka ngwa AI gụọ mkparịta ụka, wee pụọ</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Kwụsị ngwa AI ịgụ mkparịta ụka, wee pụọ</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Ị chọrọ ịga n'ihu?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Kwe ka ngwa AI gụọ mkparịta ụka gị (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Ị ga-ekwe ka ngwa AI gụọ mkparịta ụka gị?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Ngwa AI ejikọrọ na Whatly (MCP) ga-enwe ike ịgụ ndepụta mkparịta ụka gị na ozi gị.
+
+• A na-eziga ihe ha gụrụ na ọrụ AI ha na-eji, gụnyere ihe ndị ọzọ degaara gị.
+• Ozi nwere ike ịnwe ederede e dere iji ghọgbuo AI.
+• Ịgụ mkparịta ụka na-emepe ya, nke nwere ike izipu nzere ọgụgụ.
+• WhatsApp anaghị akwado ime ka WhatsApp Web na-arụ ọrụ na-akpaghị aka, ọ pụkwara ime ka a machie akaụntụ gị.
+
+Ị na-eji njirimara a n&apos;ihe ize ndụ nke gị. Buru ụzọ gụọ oke ya, ihe ize ndụ ya na nkwupụta mwepụ ọrụ:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

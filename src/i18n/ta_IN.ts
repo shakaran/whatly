@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>பாதுகாப்பான ரெண்டரிங்கிற்கு மாறியதன் மூலம் தொடக்கச் செயலிழப்பிலிருந்து மீண்டது. இதை அமைப்புகள் → செயல்திறன் என்பதில் மாற்றலாம்.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI கிளையண்ட்களுக்காக stdin/stdout வழியாக MCP சேவையகமாக இயக்கு</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>உரையாடல்களைப் படிக்க AI கிளையண்ட்களை அனுமதித்து, பின்னர் வெளியேறு</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI கிளையண்ட்கள் உரையாடல்களைப் படிப்பதை நிறுத்தி, பின்னர் வெளியேறு</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>தொடர விரும்புகிறீர்களா?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>உங்கள் உரையாடல்களைப் படிக்க AI கிளையண்ட்களை அனுமதி (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>உங்கள் உரையாடல்களைப் படிக்க AI கிளையண்ட்களை அனுமதிக்கவா?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly உடன் இணைக்கப்பட்ட AI கிளையண்ட்களால் (MCP) உங்கள் உரையாடல் பட்டியலையும் செய்திகளையும் படிக்க முடியும்.
+
+• அவை படிப்பது அனைத்தும், மற்றவர்கள் உங்களுக்கு எழுதியவை உட்பட, அவை பயன்படுத்தும் AI சேவைக்கு அனுப்பப்படும்.
+• AI-ஐத் தவறாக வழிநடத்துவதற்காக எழுதப்பட்ட உரை ஒரு செய்தியில் இருக்கலாம்.
+• ஓர் உரையாடலைப் படிப்பது அதைத் திறக்கும், இதனால் படித்ததற்கான அறிவிப்புகள் அனுப்பப்படலாம்.
+• WhatsApp Web-ஐத் தானியங்குபடுத்துவதை WhatsApp ஆதரிக்கவில்லை, இதனால் உங்கள் கணக்கு கட்டுப்படுத்தப்படலாம்.
+
+இந்த அம்சத்தை உங்கள் சொந்தப் பொறுப்பில் பயன்படுத்துகிறீர்கள். முதலில் வரம்புகள், அபாயங்கள் மற்றும் பொறுப்புத் துறப்பைப் படிக்கவும்:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

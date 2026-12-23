@@ -2359,6 +2359,18 @@ Please setup the password in the Settings first.</source>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>ごみ箱で削除できます。再度ダウンロードできます。</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI クライアント向けに stdin/stdout で MCP サーバーとして実行する</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>AI クライアントにチャットの読み取りを許可して終了する</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI クライアントによるチャットの読み取りを停止して終了する</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>続行しますか？</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>AI クライアントにチャットの読み取りを許可する (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>AI クライアントにチャットの読み取りを許可しますか？</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly に接続された AI クライアント (MCP) が、チャット一覧とメッセージを読み取れるようになります。
+
+• 読み取られた内容は、他の人があなたに書いた内容も含めて、クライアントが使用する AI サービスに送信されます。
+• メッセージには、AI を操るために書かれたテキストが含まれている可能性があります。
+• チャットを読み取るとそのチャットが開かれ、既読通知が送信されることがあります。
+• WhatsApp Web の自動化は WhatsApp ではサポートされておらず、アカウントが制限される可能性があります。
+
+この機能は自己責任でご利用ください。最初に制限事項、リスク、免責事項をお読みください:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

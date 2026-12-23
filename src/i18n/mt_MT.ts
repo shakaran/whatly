@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Irkupra minn ħabta mal-ftuħ billi qaleb għal rendering sikur. Tista&apos; taġġusta dan fl-Issettjar → Prestazzjoni.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Ħaddem bħala server MCP fuq stdin/stdout, għall-klijenti tal-IA</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Ippermetti lill-klijenti tal-IA jaqraw iċ-chats, imbagħad oħroġ</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Waqqaf lill-klijenti tal-IA milli jaqraw iċ-chats, imbagħad oħroġ</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Trid tkompli?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Ħalli lill-klijenti tal-IA jaqraw iċ-chats tiegħek (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Tħalli lill-klijenti tal-IA jaqraw iċ-chats tiegħek?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Il-klijenti tal-IA konnessi ma&apos; Whatly (MCP) ikunu jistgħu jaqraw il-lista taċ-chats u l-messaġġi tiegħek.
+
+• Dak li jaqraw jintbagħat lis-servizz tal-IA li jużaw, inkluż dak li kitbulek persuni oħra.
+• Messaġġ jista&apos; jkun fih test miktub biex jimmanipula l-IA.
+• Il-qari ta&apos; chat jiftaħha, u dan jista&apos; jibgħat konfermi tal-qari.
+• L-awtomatizzazzjoni ta&apos; WhatsApp Web mhijiex appoġġjata minn WhatsApp u tista&apos; twassal biex il-kont tiegħek jiġi ristrett.
+
+Tuża din il-funzjoni għar-riskju tiegħek. L-ewwel aqra l-limiti, ir-riskji u ċ-ċaħda ta&apos; responsabbiltà:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

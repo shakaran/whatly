@@ -2119,8 +2119,9 @@ void SettingsWidget::on_mcpReadCheckBox_toggled(bool checked) {
            "• Reading a chat opens it, which can send read receipts.\n"
            "• Automating WhatsApp Web is not supported by WhatsApp and could get "
            "your account restricted.\n\n"
-           "You use this feature at your own risk. See docs/MCP.md for the "
-           "limits, the risks and the disclaimer."),
+           "You use this feature at your own risk. Read the limits, the risks "
+           "and the disclaimer first:\n"
+           "https://github.com/shakaran/whatly/blob/main/docs/MCP.md"),
         QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
     if (answer == QMessageBox::Yes)
       LocalApi::enableReading();

@@ -2359,6 +2359,18 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>Tempat sampah menghapusnya; dapat diunduh lagi.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Jalankan sebagai server MCP di stdin/stdout, untuk klien AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Izinkan klien AI membaca obrolan, lalu keluar</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Hentikan klien AI membaca obrolan, lalu keluar</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ Anda mungkin juga perlu memulai ulang aplikasi sepenuhnya!</translation>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Apakah Anda ingin melanjutkan?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Izinkan klien AI membaca obrolan Anda (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Izinkan klien AI membaca obrolan Anda?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Klien AI yang terhubung ke Whatly (MCP) akan dapat membaca daftar obrolan dan pesan Anda.
+
+• Apa yang mereka baca dikirim ke layanan AI yang mereka gunakan, termasuk apa yang ditulis orang lain kepada Anda.
+• Pesan dapat berisi teks yang ditulis untuk memanipulasi AI.
+• Membaca obrolan akan membukanya, sehingga laporan dibaca dapat terkirim.
+• Otomatisasi WhatsApp Web tidak didukung oleh WhatsApp dan dapat menyebabkan akun Anda dibatasi.
+
+Anda menggunakan fitur ini dengan risiko sendiri. Baca batasan, risiko, dan penafiannya terlebih dahulu:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

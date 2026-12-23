@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Återhämtade sig från en startkrasch genom att växla till säker rendering. Du kan justera detta i Inställningar → Prestanda.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Kör som MCP-server på stdin/stdout, för AI-klienter</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Tillåt AI-klienter att läsa chattar och avsluta sedan</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Hindra AI-klienter från att läsa chattar och avsluta sedan</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Vill du fortsätta?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Låt AI-klienter läsa dina chattar (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Vill du låta AI-klienter läsa dina chattar?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>AI-klienter som är anslutna till Whatly (MCP) kommer att kunna läsa din chattlista och dina meddelanden.
+
+• Det de läser skickas till den AI-tjänst de använder, även det som andra har skrivit till dig.
+• Ett meddelande kan innehålla text som är skriven för att manipulera AI:n.
+• När en chatt läses öppnas den, vilket kan skicka läskvitton.
+• Automatisering av WhatsApp Web stöds inte av WhatsApp och kan leda till att ditt konto begränsas.
+
+Du använder funktionen på egen risk. Läs först om begränsningarna, riskerna och ansvarsfriskrivningen:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Itholakele ekuphazamisekeni kokuqala ngokushintshela ekuhumusheni okuphephile. Ungakulungisa lokhu ku-Izilungiselelo → Ukusebenza.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Sebenza njengeseva ye-MCP ku-stdin/stdout, yezinhlelo ze-AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Vumela izinhlelo ze-AI zifunde izingxoxo, bese uyaphuma</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Vimbela izinhlelo ze-AI ukuthi zifunde izingxoxo, bese uyaphuma</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Uyafuna ukuqhubeka?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Vumela izinhlelo ze-AI zifunde izingxoxo zakho (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Vumela izinhlelo ze-AI zifunde izingxoxo zakho?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Izinhlelo ze-AI ezixhunywe ku-Whatly (MCP) zizokwazi ukufunda uhlu lwezingxoxo zakho nemilayezo yakho.
+
+• Lokho ezikufundayo kuthunyelwa kusevisi ye-AI eziyisebenzisayo, kuhlanganise nalokho abanye abantu abakubhalele khona.
+• Umlayezo ungaqukatha umbhalo obhalelwe ukukhohlisa i-AI.
+• Ukufunda ingxoxo kuyayivula, okungathumela iziqinisekiso zokufunda.
+• Ukusebenzisa i-WhatsApp Web ngokuzenzakalelayo akusekelwa yi-WhatsApp futhi kungabangela ukuthi i-akhawunti yakho ibekelwe imikhawulo.
+
+Usebenzisa lesi sici ngokuzibophezela kwakho. Funda kuqala imikhawulo, izingozi nesitatimende sokuzihlangula:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

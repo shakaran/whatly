@@ -2359,6 +2359,18 @@ Please setup the password in the Settings first.</source>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>回收筒會將其刪除；可以重新下載。</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>以 MCP 伺服器模式透過 stdin/stdout 執行，供 AI 用戶端使用</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>允許 AI 用戶端讀取聊天，然後結束程式</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>禁止 AI 用戶端讀取聊天，然後結束程式</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>要繼續嗎？</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>允許 AI 用戶端讀取您的聊天 (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>要允許 AI 用戶端讀取您的聊天嗎？</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>連線至 Whatly 的 AI 用戶端 (MCP) 將能讀取您的聊天清單和訊息。
+
+• 它們讀取的內容會傳送至其所使用的 AI 服務，包括其他人寫給您的內容。
+• 訊息中可能含有蓄意操控 AI 的文字。
+• 讀取聊天會將其開啟，這可能會傳送已讀回條。
+• WhatsApp 不支援將 WhatsApp Web 自動化，這可能導致您的帳號受到限制。
+
+使用此功能的風險由您自行承擔。請先閱讀相關限制、風險和免責聲明：
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

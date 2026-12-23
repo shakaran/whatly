@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Ti bọ̀ lọ́wọ́ ìjàmbá ìbẹ̀rẹ̀ nípa yíyí sí ìfihàn aláàbò. O lè ṣàtúnṣe èyí nínú Àwọn ètò → Ìṣiṣẹ́.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Ṣiṣẹ́ gẹ́gẹ́ bí sáfà MCP lórí stdin/stdout, fún àwọn ètò AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Gba àwọn ètò AI láàyè láti ka àwọn ìfọ̀rọ̀wérọ̀, lẹ́yìn náà jáde</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Dá àwọn ètò AI dúró láti má ka àwọn ìfọ̀rọ̀wérọ̀ mọ́, lẹ́yìn náà jáde</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Ṣé o fẹ́ tẹ̀síwájú?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Jẹ́ kí àwọn ètò AI ka àwọn ìfọ̀rọ̀wérọ̀ rẹ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Ṣé kí àwọn ètò AI máa ka àwọn ìfọ̀rọ̀wérọ̀ rẹ?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Àwọn ètò AI tí ó so mọ́ Whatly (MCP) yóò lè ka àtòjọ ìfọ̀rọ̀wérọ̀ rẹ àti àwọn ìfiránṣẹ́ rẹ.
+
+• Ohun tí wọ́n bá kà ni a ó fi ránṣẹ́ sí iṣẹ́ AI tí wọ́n ń lò, títí kan ohun tí àwọn ẹlòmíràn kọ sí ọ.
+• Ìfiránṣẹ́ kan lè ní ọ̀rọ̀ tí a kọ láti fi tan AI jẹ.
+• Kíka ìfọ̀rọ̀wérọ̀ kan máa ń ṣí i, èyí sì lè fi ìfitónilétí pé o ti kà á ránṣẹ́.
+• WhatsApp kò ṣe àtìlẹ́yìn fún lílo WhatsApp Web lọ́nà aládàáṣe, ó sì lè mú kí a fi ìdíwọ̀n sí àkọọ́lẹ̀ rẹ.
+
+Ìwọ fúnra rẹ ni o ru ewu lílo ẹ̀yà yìí. Kọ́kọ́ ka àwọn ìdíwọ̀n, àwọn ewu àti ìkéde àìgbà ojúṣe:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2359,6 +2359,18 @@ Please setup the password in the Settings first.</source>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>휴지통에서 제거하며, 다시 다운로드할 수 있습니다.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI 클라이언트용 MCP 서버로 stdin/stdout에서 실행</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>AI 클라이언트의 채팅 읽기를 허용한 후 종료</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI 클라이언트의 채팅 읽기를 중지한 후 종료</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>계속할까요?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>AI 클라이언트가 내 채팅을 읽도록 허용 (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>AI 클라이언트가 내 채팅을 읽도록 허용하시겠습니까?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly에 연결된 AI 클라이언트(MCP)가 채팅 목록과 메시지를 읽을 수 있게 됩니다.
+
+• 클라이언트가 읽은 내용은 다른 사람이 나에게 쓴 내용을 포함하여 클라이언트가 사용하는 AI 서비스로 전송됩니다.
+• 메시지에는 AI를 조종하기 위해 작성된 텍스트가 포함될 수 있습니다.
+• 채팅을 읽으면 해당 채팅이 열리며, 이로 인해 수신 확인이 전송될 수 있습니다.
+• WhatsApp Web 자동화는 WhatsApp에서 지원하지 않으며, 이로 인해 계정이 제한될 수 있습니다.
+
+이 기능의 사용에 따른 책임은 사용자 본인에게 있습니다. 먼저 제한 사항, 위험 및 면책 조항을 읽어 보세요:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

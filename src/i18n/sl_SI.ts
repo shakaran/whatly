@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Obnovljeno po sesutju ob zagonu s preklopom na varno izrisovanje. To lahko prilagodite v Nastavitve → Zmogljivost.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Zaženi kot strežnik MCP prek stdin/stdout za odjemalce UI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Dovoli odjemalcem UI branje klepetov, nato končaj</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Odjemalcem UI prepreči branje klepetov, nato končaj</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Želite nadaljevati?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Dovoli odjemalcem UI branje vaših klepetov (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Želite odjemalcem UI dovoliti branje vaših klepetov?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Odjemalci UI, povezani z aplikacijo Whatly (MCP), bodo lahko brali vaš seznam klepetov in sporočila.
+
+• Kar preberejo, se pošlje storitvi UI, ki jo uporabljajo, vključno s tem, kar so vam napisali drugi.
+• Sporočilo lahko vsebuje besedilo, napisano z namenom manipuliranja z UI.
+• Branje klepeta ga odpre, kar lahko pošlje potrdila o branju.
+• WhatsApp ne podpira avtomatizacije storitve WhatsApp Web, zato bi bil vaš račun lahko omejen.
+
+To funkcijo uporabljate na lastno odgovornost. Najprej preberite omejitve, tveganja in izjavo o omejitvi odgovornosti:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2359,6 +2359,18 @@ Please setup the password in the Settings first.</source>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>回收站会将其删除；可以重新下载。</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>作为 MCP 服务器通过 stdin/stdout 运行，供 AI 客户端使用</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>允许 AI 客户端读取聊天，然后退出</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>禁止 AI 客户端读取聊天，然后退出</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>要继续吗？</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>允许 AI 客户端读取您的聊天 (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>允许 AI 客户端读取您的聊天？</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>连接到 Whatly 的 AI 客户端 (MCP) 将能够读取您的聊天列表和消息。
+
+• 它们读取的内容会发送给其所使用的 AI 服务，包括其他人写给您的内容。
+• 消息中可能包含蓄意操纵 AI 的文字。
+• 读取聊天会将其打开，这可能会发送已读回执。
+• WhatsApp 不支持对 WhatsApp Web 进行自动化操作，这可能导致您的账号受到限制。
+
+使用此功能的风险由您自行承担。请先阅读相关限制、风险和免责声明：
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

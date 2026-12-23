@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Аз шикасти оғозёбӣ бо гузаштан ба рендеринги бехатар барқарор карда шуд. Шумо метавонед инро дар Танзимот → Самаранокӣ танзим кунед.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Иҷро кардан ҳамчун сервери MCP дар stdin/stdout барои барномаҳои зеҳни сунъӣ</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати хондани чатҳоро додан ва баромадан</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Хондани чатҳоро барои барномаҳои зеҳни сунъӣ манъ кардан ва баромадан</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Мехоҳед идома диҳед?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати хондани чатҳои шумо дода шавад (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Ба барномаҳои зеҳни сунъӣ иҷозати хондани чатҳоятонро медиҳед?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Барномаҳои зеҳни сунъӣ, ки ба Whatly пайвастанд (MCP), метавонанд рӯйхати чатҳо ва паёмҳои шуморо хонанд.
+
+• Он чи онҳо мехонанд, ба хидмати зеҳни сунъие, ки истифода мебаранд, фиристода мешавад, аз ҷумла он чи дигарон ба шумо навиштаанд.
+• Паём метавонад матнеро дар бар гирад, ки барои фиреб додани зеҳни сунъӣ навишта шудааст.
+• Хондани чат онро мекушояд ва ин метавонад боиси фиристодани тасдиқи хондан гардад.
+• Автоматикунонии WhatsApp Web аз ҷониби WhatsApp дастгирӣ намешавад ва метавонад ба маҳдуд шудани ҳисоби шумо оварда расонад.
+
+Шумо ин функсияро бо масъулияти худ истифода мебаред. Аввал маҳдудиятҳо, хатарҳо ва радди масъулиятро хонед:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Herstel vanaf &apos;n opstart-ineenstorting deur na veilige weergawe oor te skakel. Jy kan dit aanpas in Instellings → Werkverrigting.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Loop as &apos;n MCP-bediener op stdin/stdout, vir KI-kliënte</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Laat KI-kliënte toe om kletse te lees, en sluit dan af</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Keer dat KI-kliënte kletse lees, en sluit dan af</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Wil jy voortgaan?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Laat KI-kliënte toe om jou kletse te lees (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Laat KI-kliënte toe om jou kletse te lees?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>KI-kliënte wat aan Whatly gekoppel is (MCP), sal jou kletslys en boodskappe kan lees.
+
+• Wat hulle lees, word gestuur na die KI-diens wat hulle gebruik, insluitend wat ander mense aan jou geskryf het.
+• &apos;n Boodskap kan teks bevat wat geskryf is om die KI te manipuleer.
+• Wanneer &apos;n klets gelees word, word dit oopgemaak, en dit kan leesbewyse stuur.
+• Outomatisering van WhatsApp Web word nie deur WhatsApp ondersteun nie en kan daartoe lei dat jou rekening beperk word.
+
+Jy gebruik hierdie funksie op eie risiko. Lees eers die beperkings, die risiko&apos;s en die vrywaring:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

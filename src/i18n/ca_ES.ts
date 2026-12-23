@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>S&apos;ha recuperat d&apos;una fallada d&apos;inici canviant a la renderització segura. Podeu ajustar-ho a Configuració → Rendiment.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Executa com a servidor MCP per stdin/stdout, per a clients d&apos;IA</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Permet que els clients d&apos;IA llegeixin els xats i surt</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Impedeix que els clients d&apos;IA llegeixin els xats i surt</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Voleu continuar?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Permet que els clients d&apos;IA llegeixin els teus xats (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Vols permetre que els clients d&apos;IA llegeixin els teus xats?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Els clients d&apos;IA connectats a Whatly (MCP) podran llegir la teva llista de xats i els teus missatges.
+
+• El que llegeixen s&apos;envia al servei d&apos;IA que utilitzen, inclòs el que t&apos;han escrit altres persones.
+• Un missatge pot contenir text escrit per manipular la IA.
+• Llegir un xat l&apos;obre, i això pot enviar confirmacions de lectura.
+• WhatsApp no admet l&apos;automatització de WhatsApp Web, i fer-ho podria comportar que et restringissin el compte.
+
+Utilitzes aquesta funció sota la teva responsabilitat. Llegeix abans els límits, els riscos i l&apos;exempció de responsabilitat:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2359,6 +2359,18 @@ Lütfen önce ayarlardan parolayı belirleyin.</translation>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>Çöp kutusu onu kaldırır; yeniden indirilebilir.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Yapay zekâ istemcileri için stdin/stdout üzerinden MCP sunucusu olarak çalıştır</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Yapay zekâ istemcilerinin sohbetleri okumasına izin ver, ardından çık</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Yapay zekâ istemcilerinin sohbetleri okumasını engelle, ardından çık</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4388,6 +4400,34 @@ Uygulamanın tamamen yeniden başlatılması da gerekebilir!</translation>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Devam etmek istiyor musunuz?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Yapay zekâ istemcilerinin sohbetlerinizi okumasına izin ver (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Yapay zekâ istemcilerinin sohbetlerinizi okumasına izin verilsin mi?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly&apos;ye bağlı yapay zekâ istemcileri (MCP) sohbet listenizi ve mesajlarınızı okuyabilecek.
+
+• Okudukları her şey, başkalarının size yazdıkları dahil, kullandıkları yapay zekâ hizmetine gönderilir.
+• Bir mesaj, yapay zekâyı manipüle etmek için yazılmış metin içerebilir.
+• Bir sohbetin okunması o sohbeti açar ve bu da okundu bilgisi gönderebilir.
+• WhatsApp Web&apos;in otomatikleştirilmesi WhatsApp tarafından desteklenmez ve hesabınızın kısıtlanmasına neden olabilir.
+
+Bu özelliği kullanmanın riski size aittir. Önce sınırlamaları, riskleri ve sorumluluk reddi beyanını okuyun:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

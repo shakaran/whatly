@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Chaidh fhaighinn air ais o bhriseadh tòiseachaidh le bhith a' geàrr-leum gu reandaradh sàbhailte. Faodaidh tu seo atharrachadh ann an Roghainnean → Dèanadas.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Ruith mar fhrithealaiche MCP air stdin/stdout, do chliantan AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Leig le cliantan AI cabadaichean a leughadh, is fàg an uair sin</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Na leig le cliantan AI cabadaichean a leughadh tuilleadh, is fàg an uair sin</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>A bheil thu airson leantainn air adhart?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Leig le cliantan AI na cabadaichean agad a leughadh (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>An leig thu le cliantan AI na cabadaichean agad a leughadh?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Bidh e comasach do chliantan AI a tha ceangailte ri Whatly (MCP) liosta nan cabadaichean agus na teachdaireachdan agad a leughadh.
+
+• Thèid na leughas iad a chur gun t-seirbheis AI a chleachdas iad, a&apos; gabhail a-steach na sgrìobh daoine eile thugad.
+• Faodaidh teacsa a chaidh a sgrìobhadh gus buaidh mheallta a thoirt air an AI a bhith ann an teachdaireachd.
+• Nuair a thèid cabadaich a leughadh, thèid a fosgladh, agus dh&apos;fhaoidte gun cuir sin dearbhaidhean leughaidh.
+• Chan eil WhatsApp a&apos; cur taic ri fèin-obrachadh WhatsApp Web agus dh&apos;fhaoidte gun tèid an cunntas agad a chuingeachadh air sgàth sin.
+
+Tha thu a&apos; cleachdadh a&apos; ghleus seo air do chunnart fhèin. Leugh na crìochan, na cunnartan agus an àicheadh-uallaich an toiseach:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

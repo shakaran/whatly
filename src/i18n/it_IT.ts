@@ -2365,6 +2365,18 @@ Imposta la password nelle Impostazioni.</translation>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>Il cestino lo rimuove; può essere scaricato di nuovo.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Esegui come server MCP su stdin/stdout, per client IA</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Consenti ai client IA di leggere le chat, poi esci</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Impedisci ai client IA di leggere le chat, poi esci</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4395,6 +4407,34 @@ Potrebbe essere necessario anche un riavvio completo dell&apos;applicazione!</tr
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Vuoi procedere?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Consenti ai client IA di leggere le tue chat (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Consentire ai client IA di leggere le tue chat?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>I client IA connessi a Whatly (MCP) potranno leggere l&apos;elenco delle tue chat e i tuoi messaggi.
+
+• Ciò che leggono viene inviato al servizio di IA che utilizzano, compreso ciò che ti hanno scritto altre persone.
+• Un messaggio può contenere testo scritto per manipolare l&apos;IA.
+• Leggere una chat la apre, e questo può inviare conferme di lettura.
+• L&apos;automazione di WhatsApp Web non è supportata da WhatsApp e potrebbe comportare restrizioni al tuo account.
+
+Usi questa funzione a tuo rischio. Leggi prima i limiti, i rischi e l&apos;esclusione di responsabilità:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

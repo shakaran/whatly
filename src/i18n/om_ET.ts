@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Gara mul&apos;isa nagaa (safe rendering) tti jijjiiruun kufaatii jalqabaa irraa dandamateera. Kana Qindaa&apos;ina → Raawwii keessatti sirreessuu dandeessa.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Maamiltoota AI tiif akka sarvara MCP tti stdin/stdout irratti hojjechiisi</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Maamiltoonni AI haasaalee akka dubbisan hayyami, sana booda ba&apos;i</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Maamiltoonni AI haasaalee akka hin dubbisne dhorki, sana booda ba&apos;i</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Itti fufuu barbaaddaa?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Maamiltoonni AI haasaalee kee akka dubbisan hayyami (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Maamiltoonni AI haasaalee kee akka dubbisan ni hayyamtaa?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Maamiltoonni AI Whatly wajjin wal qabatan (MCP) tarree haasaa fi ergaawwan kee dubbisuu ni danda&apos;u.
+
+• Wanti isaan dubbisan, waan namoonni biroo siif barreessan dabalatee, gara tajaajila AI isaan fayyadamaniitti ni ergama.
+• Ergaan tokko barreeffama AI gowwoomsuuf barreeffame of keessaa qabaachuu danda&apos;a.
+• Haasaa dubbisuun haasicha ni bana, kunis mirkaneessa dubbisuu erguu danda&apos;a.
+• WhatsApp Web ofumaan akka hojjetu gochuun WhatsApp biratti deeggarsa hin qabu, herregni kee akka daangeffamu gochuus danda&apos;a.
+
+Amala kana kan fayyadamtu itti gaafatamummaa mataa keetiin. Dura daangaawwan, balaawwan fi ibsa itti gaafatamummaa irraa bilisa ta&apos;uu dubbisi:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

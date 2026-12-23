@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>An farfaɗo daga hatsarin farawa ta hanyar komawa zuwa nuni mai aminci. Za ka iya daidaita wannan a Saituna → Aiki.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Gudanar a matsayin sabar MCP a kan stdin/stdout, don manhajojin AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Ba manhajojin AI izinin karanta hirarraki, sannan a fita</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Hana manhajojin AI karanta hirarraki, sannan a fita</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Kana son ci gaba?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Bar manhajojin AI su karanta hirarrakinka (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>A bar manhajojin AI su karanta hirarrakinka?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Manhajojin AI da aka haɗa da Whatly (MCP) za su iya karanta jerin hirarrakinka da saƙonninka.
+
+• Ana aika abin da suka karanta zuwa sabis ɗin AI da suke amfani da shi, har da abin da wasu mutane suka rubuta maka.
+• Saƙo na iya ƙunsar rubutun da aka yi domin yaudarar AI.
+• Karanta hira yana buɗe ta, wanda zai iya aika tabbacin karantawa.
+• WhatsApp ba ya goyon bayan sarrafa WhatsApp Web ta atomatik, kuma hakan na iya sa a taƙaita asusunka.
+
+Kana amfani da wannan fasalin ne a kan haɗarinka. Da farko ka karanta iyakoki, haɗurra da sanarwar kauce wa alhaki:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Waxaa laga soo kabtay shil bilowgii ah iyadoo loo wareegay sawirid badbaado leh. Waxaad tan ka hagaajin kartaa Dejinta → Waxqabadka.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>U shaqee sida server-ka MCP ee stdin/stdout, loogu talagalay macaamiisha AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>U oggolow macaamiisha AI inay akhriyaan sheekooyinka, ka dibna ka bax</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Ka jooji macaamiisha AI akhrinta sheekooyinka, ka dibna ka bax</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Ma rabtaa inaad sii waddo?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>U oggolow macaamiisha AI inay akhriyaan sheekooyinkaaga (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Ma u oggolaanaysaa macaamiisha AI inay akhriyaan sheekooyinkaaga?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Barnaamijyada macaamiisha AI ee ku xiran Whatly (MCP) waxay awoodi doonaan inay akhriyaan liiska sheekooyinkaaga iyo fariimahaaga.
+
+• Waxa ay akhriyaan waxaa loo diraa adeegga AI ee ay isticmaalaan, oo ay ku jiraan waxa dadka kale kuu soo qoreen.
+• Fariintu waxay ka koobnaan kartaa qoraal loo qoray in lagu khaldo AI-ga.
+• Akhrinta sheeko way furtaa, taas oo diri karta caddaynta akhriska.
+• WhatsApp ma taageerto in WhatsApp Web si otomaatig ah loo maamulo, waxayna keeni kartaa in koontadaada la xaddido.
+
+Adiga ayaa mas&apos;uul ka ah khatarta isticmaalka sifadan. Marka hore akhri xaddidaadaha, khataraha iyo afeefta:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

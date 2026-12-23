@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>సురక్షిత రెండరింగ్‌కు మారడం ద్వారా స్టార్ట్-అప్ క్రాష్ నుండి కోలుకుంది. మీరు దీనిని సెట్టింగ్‌లు → పనితీరులో సర్దుబాటు చేయవచ్చు.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI క్లయింట్‌ల కోసం stdin/stdout ద్వారా MCP సర్వర్‌గా అమలు చేయి</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>చాట్‌లను చదవడానికి AI క్లయింట్‌లను అనుమతించి, ఆపై నిష్క్రమించు</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI క్లయింట్‌లు చాట్‌లను చదవకుండా ఆపి, ఆపై నిష్క్రమించు</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>మీరు కొనసాగాలనుకుంటున్నారా?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>మీ చాట్‌లను చదవడానికి AI క్లయింట్‌లను అనుమతించు (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>మీ చాట్‌లను చదవడానికి AI క్లయింట్‌లను అనుమతించాలా?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatlyకి కనెక్ట్ అయిన AI క్లయింట్‌లు (MCP) మీ చాట్ జాబితాను, సందేశాలను చదవగలవు.
+
+• అవి చదివేది, ఇతరులు మీకు రాసిన వాటితో సహా, అవి ఉపయోగించే AI సేవకు పంపబడుతుంది.
+• AIని తప్పుదారి పట్టించడానికి రాసిన వచనం సందేశంలో ఉండవచ్చు.
+• చాట్‌ను చదివినప్పుడు అది తెరవబడుతుంది, దీనివల్ల చదివినట్లు తెలిపే రసీదులు పంపబడవచ్చు.
+• WhatsApp Webను ఆటోమేట్ చేయడానికి WhatsApp మద్దతు ఇవ్వదు, దీనివల్ల మీ ఖాతాపై పరిమితులు విధించబడవచ్చు.
+
+ఈ ఫీచర్‌ను మీ స్వంత పూచీతో ఉపయోగిస్తున్నారు. ముందుగా పరిమితులు, ప్రమాదాలు మరియు నిరాకరణను చదవండి:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

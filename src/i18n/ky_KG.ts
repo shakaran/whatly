@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Башталуудагы бузулуудан кийин коопсуз рендерингге өтүү менен калыбына келтирилди. Муну Ырастоолор → Өндүрүмдүүлүк бөлүмүнөн тууралай аласыз.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>ЖИ кардарлары үчүн stdin/stdout аркылуу MCP сервери катары иштетүү</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>ЖИ кардарларына маектерди окууга уруксат берип, анан чыгуу</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>ЖИ кардарларына маектерди окууга тыюу салып, анан чыгуу</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Улантууну каалайсызбы?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>ЖИ кардарларына маектериңизди окууга уруксат берүү (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>ЖИ кардарларына маектериңизди окууга уруксат бересизби?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly колдонмосуна туташкан ЖИ кардарлары (MCP) маек тизмеңизди жана билдирүүлөрүңүздү окуй алышат.
+
+• Алар окуган нерселер, анын ичинде башка адамдар сизге жазгандар, алар колдонгон ЖИ кызматына жөнөтүлөт.
+• Билдирүүдө ЖИни алдап башкаруу үчүн жазылган текст болушу мүмкүн.
+• Маекти окуу аны ачат, натыйжада окулгандыгы тууралуу билдирмелер жөнөтүлүшү мүмкүн.
+• WhatsApp Web&apos;ди автоматташтырууну WhatsApp колдобойт жана бул аккаунтуңуздун чектелишине алып келиши мүмкүн.
+
+Бул функцияны өз тобокелиңизге салып колдоносуз. Адегенде чектөөлөрдү, тобокелдиктерди жана жоопкерчиликтен баш тартууну окуңуз:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

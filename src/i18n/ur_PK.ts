@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>محفوظ رینڈرنگ پر منتقل ہو کر ایک اسٹارٹ اپ کریش سے بحالی ہوئی۔ آپ اسے سیٹنگز → کارکردگی میں ایڈجسٹ کر سکتے ہیں۔</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI کلائنٹس کے لیے stdin/stdout پر MCP سرور کے طور پر چلائیں</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>AI کلائنٹس کو چیٹس پڑھنے کی اجازت دیں، پھر بند کریں</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI کلائنٹس کو چیٹس پڑھنے سے روکیں، پھر بند کریں</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>کیا آپ آگے بڑھنا چاہتے ہیں؟</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>AI کلائنٹس کو اپنی چیٹس پڑھنے دیں (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>کیا AI کلائنٹس کو اپنی چیٹس پڑھنے دیں؟</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly سے منسلک AI کلائنٹس (MCP) آپ کی چیٹ فہرست اور پیغامات پڑھ سکیں گے۔
+
+• وہ جو کچھ پڑھتے ہیں وہ ان کی زیرِ استعمال AI سروس کو بھیجا جاتا ہے، بشمول اس کے جو دوسرے لوگوں نے آپ کو لکھا ہے۔
+• کسی پیغام میں ایسا متن ہو سکتا ہے جو AI کو گمراہ کرنے کے لیے لکھا گیا ہو۔
+• چیٹ پڑھنے سے وہ کھل جاتی ہے، جس سے پڑھے جانے کی اطلاع بھیجی جا سکتی ہے۔
+• WhatsApp Web کو خودکار طور پر چلانا WhatsApp کی طرف سے معاونت یافتہ نہیں ہے اور اس سے آپ کے اکاؤنٹ پر پابندی لگ سکتی ہے۔
+
+آپ یہ فیچر اپنی ذمہ داری پر استعمال کرتے ہیں۔ پہلے حدود، خطرات اور اعلانِ لاتعلقی پڑھیں:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

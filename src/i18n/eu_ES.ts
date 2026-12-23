@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Abioko kraskatze batetik berreskuratu da errendatze segurura aldatuz. Hau Ezarpenak → Errendimendua atalean doi dezakezu.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Exekutatu MCP zerbitzari gisa stdin/stdout bidez, AA bezeroentzat</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Utzi AA bezeroei txatak irakurtzen, eta irten</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Galarazi AA bezeroei txatak irakurtzea, eta irten</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Jarraitu nahi duzu?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Utzi AA bezeroei zure txatak irakurtzen (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>AA bezeroei zure txatak irakurtzen utzi nahi diezu?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly-ra konektatutako AA bezeroek (MCP) zure txat-zerrenda eta mezuak irakurri ahal izango dituzte.
+
+• Irakurtzen dutena erabiltzen duten AA zerbitzura bidaltzen da, beste pertsona batzuek idatzi dizutena barne.
+• Mezu batek AA manipulatzeko idatzitako testua izan dezake.
+• Txat bat irakurtzeak ireki egiten du, eta horrek irakurketa-agiriak bidal ditzake.
+• WhatsApp-ek ez du onartzen WhatsApp Web automatizatzea, eta horrek zure kontua murriztea ekar lezake.
+
+Eginbide hau zure ardurapean erabiltzen duzu. Irakurri lehenik mugak, arriskuak eta erantzukizun-ukapena:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

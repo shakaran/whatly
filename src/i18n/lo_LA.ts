@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>ກູ້ຄືນຈາກການຄຣາສຕອນເປີດແອັບໂດຍສະຫຼັບໄປໃຊ້ການສະແດງຜົນທີ່ປອດໄພ. ທ່ານສາມາດປັບຄ່ານີ້ໄດ້ໃນ ການຕັ້ງຄ່າ → ປະສິດທິພາບ.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>ເຮັດວຽກເປັນເຊີບເວີ MCP ຜ່ານ stdin/stdout ສຳລັບໄຄລເອັນ AI</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>ອະນຸຍາດໃຫ້ໄຄລເອັນ AI ອ່ານແຊັດ, ແລ້ວອອກ</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>ຢຸດບໍ່ໃຫ້ໄຄລເອັນ AI ອ່ານແຊັດ, ແລ້ວອອກ</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>ທ່ານຕ້ອງການດຳເນີນການຕໍ່ບໍ?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>ອະນຸຍາດໃຫ້ໄຄລເອັນ AI ອ່ານແຊັດຂອງທ່ານ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>ອະນຸຍາດໃຫ້ໄຄລເອັນ AI ອ່ານແຊັດຂອງທ່ານບໍ?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>ໄຄລເອັນ AI ທີ່ເຊື່ອມຕໍ່ກັບ Whatly (MCP) ຈະສາມາດອ່ານລາຍການແຊັດ ແລະ ຂໍ້ຄວາມຂອງທ່ານໄດ້.
+
+• ສິ່ງທີ່ພວກມັນອ່ານຈະຖືກສົ່ງໄປຫາບໍລິການ AI ທີ່ພວກມັນໃຊ້, ລວມທັງສິ່ງທີ່ຄົນອື່ນຂຽນຫາທ່ານ.
+• ຂໍ້ຄວາມອາດມີເນື້ອໃນທີ່ຂຽນຂຶ້ນເພື່ອຫຼອກລວງ ຫຼື ຊັກຈູງ AI.
+• ການອ່ານແຊັດຈະເປີດແຊັດນັ້ນ, ເຊິ່ງອາດສົ່ງການແຈ້ງວ່າອ່ານແລ້ວ.
+• WhatsApp ບໍ່ຮອງຮັບການເຮັດວຽກແບບອັດຕະໂນມັດກັບ WhatsApp Web ແລະ ມັນອາດເຮັດໃຫ້ບັນຊີຂອງທ່ານຖືກຈຳກັດ.
+
+ທ່ານໃຊ້ຄຸນສົມບັດນີ້ໂດຍຮັບຜິດຊອບຄວາມສ່ຽງເອງ. ກະລຸນາອ່ານຂໍ້ຈຳກັດ, ຄວາມສ່ຽງ ແລະ ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບກ່ອນ:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

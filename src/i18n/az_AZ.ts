@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Təhlükəsiz göstərmə rejiminə keçərək başlanğıc qəzasından bərpa olundu. Bunu Ayarlar → Performans bölməsində tənzimləyə bilərsiniz.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Sİ müştəriləri üçün stdin/stdout üzərində MCP serveri kimi işə sal</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Sİ müştərilərinə çatları oxumağa icazə ver, sonra çıx</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Sİ müştərilərinin çatları oxumasını dayandır, sonra çıx</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Davam etmək istəyirsiniz?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Sİ müştərilərinə çatlarınızı oxumağa icazə verin (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Sİ müştərilərinə çatlarınızı oxumağa icazə verilsin?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly-yə qoşulmuş süni intellekt (Sİ) müştəriləri (MCP) çat siyahınızı və mesajlarınızı oxuya biləcək.
+
+• Oxuduqları məlumatlar, o cümlədən başqalarının sizə yazdıqları, istifadə etdikləri Sİ xidmətinə göndərilir.
+• Mesajda Sİ-ni manipulyasiya etmək üçün yazılmış mətn ola bilər.
+• Çatın oxunması onu açır, bu da oxundu bildirişlərinin göndərilməsinə səbəb ola bilər.
+• WhatsApp Web-in avtomatlaşdırılması WhatsApp tərəfindən dəstəklənmir və hesabınızın məhdudlaşdırılmasına səbəb ola bilər.
+
+Bu funksiyadan istifadənin riski sizin üzərinizdədir. Əvvəlcə məhdudiyyətləri, riskləri və məsuliyyətdən imtina bəyanatını oxuyun:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Atkurta po paleidimo strigties perjungiant į saugų atvaizdavimą. Tai galite pakoreguoti skiltyje Nustatymai → Našumas.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Veikti kaip MCP serveriui per stdin/stdout, skirtam DI klientams</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Leisti DI klientams skaityti pokalbius ir išeiti</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Neleisti DI klientams skaityti pokalbių ir išeiti</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Ar norite tęsti?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Leisti DI klientams skaityti jūsų pokalbius (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Leisti DI klientams skaityti jūsų pokalbius?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Prie Whatly prijungti DI klientai (MCP) galės skaityti jūsų pokalbių sąrašą ir žinutes.
+
+• Tai, ką jie perskaito, siunčiama jų naudojamai DI paslaugai, įskaitant tai, ką jums parašė kiti žmonės.
+• Žinutėje gali būti teksto, parašyto siekiant manipuliuoti DI.
+• Skaitant pokalbį jis atidaromas, todėl gali būti išsiųsti skaitymo patvirtinimai.
+• WhatsApp nepalaiko WhatsApp Web automatizavimo, todėl jūsų paskyra gali būti apribota.
+
+Šia funkcija naudojatės savo pačių rizika. Pirmiausia perskaitykite apie apribojimus, riziką ir atsakomybės atsisakymą:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

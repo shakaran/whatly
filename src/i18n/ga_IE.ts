@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Tháinig sé ar ais ó thuairt tosaithe trí athrú go rindreáil shábháilte. Is féidir leat é seo a choigeartú i Socruithe → Feidhmíocht.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Rith mar fhreastalaí MCP ar stdin/stdout, do chliaint IS</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Lig do chliaint IS comhráite a léamh, ansin scoir</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Cuir stop le cliaint IS comhráite a léamh, ansin scoir</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Ar mhaith leat dul ar aghaidh?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Lig do chliaint IS do chomhráite a léamh (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Lig do chliaint IS do chomhráite a léamh?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Beidh cliaint IS atá ceangailte le Whatly (MCP) in ann do liosta comhráite agus do theachtaireachtaí a léamh.
+
+• Seoltar an méid a léann siad chuig an tseirbhís IS a úsáideann siad, lena n-áirítear an méid a scríobh daoine eile chugat.
+• D&apos;fhéadfadh téacs a scríobhadh chun an IS a ionramháil a bheith i dteachtaireacht.
+• Nuair a léitear comhrá, osclaítear é, agus d&apos;fhéadfadh sé sin admhálacha léite a sheoladh.
+• Ní thacaíonn WhatsApp le huathoibriú WhatsApp Web, agus d&apos;fhéadfaí srian a chur ar do chuntas dá bharr.
+
+Is ar do phriacal féin a úsáideann tú an ghné seo. Léigh na teorainneacha, na rioscaí agus an séanadh ar dtús:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

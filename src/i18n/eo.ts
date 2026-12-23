@@ -2367,6 +2367,18 @@ Bonvolu unue agordi la pasvorton en la Agordoj.</translation>
         <source>The bin removes it; it can be downloaded again.</source>
         <translation>La rubujo forigas ĝin; oni povas reelŝuti ĝin.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Ruli kiel MCP-servilo per stdin/stdout, por AI-klientoj</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Permesi al AI-klientoj legi babilojn, poste eliri</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Malpermesi al AI-klientoj legi babilojn, poste eliri</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4396,6 +4408,34 @@ Eble vi ankaŭ bezonos kompletan restartigon de la aplikaĵo!</translation>
         <location filename="../settingswidget.ui" line="2223"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Kaŝi la titolbreton (postulas restartigon)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Permesi al AI-klientoj legi viajn babilojn (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Ĉu permesi al AI-klientoj legi viajn babilojn?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>AI-klientoj konektitaj al Whatly (MCP) povos legi vian liston de babiloj kaj viajn mesaĝojn.
+
+• Tio, kion ili legas, estas sendata al la AI-servo, kiun ili uzas, inkluzive de tio, kion aliaj homoj skribis al vi.
+• Mesaĝo povas enhavi tekston verkitan por manipuli la AI.
+• Legi babilon malfermas ĝin, kaj tio povas sendi legokonfirmojn.
+• Aŭtomatigo de WhatsApp Web ne estas subtenata de WhatsApp kaj povus kaŭzi limigon de via konto.
+
+Vi uzas ĉi tiun funkcion je via propra risko. Unue legu la limojn, la riskojn kaj la malgarantion:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

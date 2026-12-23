@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Howpsuz şekillendirmä geçip başlangyç çöküşinden dikeldildi. Muny Sazlamalar → Öndürijilik bölüminde sazlap bilersiňiz.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Emeli aň programmalary üçin stdin/stdout arkaly MCP serweri hökmünde işlet</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>Emeli aň programmalaryna söhbetleri okamaga rugsat ber, soňra çyk</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>Emeli aň programmalarynyň söhbetleri okamagyny bes et, soňra çyk</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291" />
         <source>Do you want to proceed?</source>
         <translation>Dowam etmek isleýärsiňizmi?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>Emeli aň programmalaryna söhbetleriňizi okamaga rugsat ber (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Emeli aň programmalaryna söhbetleriňizi okamaga rugsat berilsinmi?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly programmasyna birikdirilen emeli aň programmalary (MCP) söhbet sanawyňyzy we habarlaryňyzy okap biler.
+
+• Olaryň okaýan zatlary, şol sanda beýleki adamlaryň size ýazanlary, olaryň ulanýan emeli aň hyzmatyna iberilýär.
+• Habarda emeli aňy aldamak üçin ýazylan tekst bolup biler.
+• Söhbeti okamak ony açýar, bu bolsa okalandygy baradaky tassyklamalary iberip biler.
+• WhatsApp Web-i awtomatlaşdyrmak WhatsApp tarapyndan goldanylmaýar we hasabyňyzyň çäklendirilmegine getirip biler.
+
+Bu aýratynlygy öz jogapkärçiligiňiz bilen ulanýarsyňyz. Ilki çäklendirmeleri, töwekgelçilikleri we jogapkärçilikden boýun gaçyrma beýannamasyny okaň:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

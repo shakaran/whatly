@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>ਸੁਰੱਖਿਅਤ ਰੈਂਡਰਿੰਗ &apos;ਤੇ ਬਦਲ ਕੇ ਸ਼ੁਰੂਆਤੀ ਕਰੈਸ਼ ਤੋਂ ਉਭਰਿਆ। ਤੁਸੀਂ ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ → ਪ੍ਰਦਰਸ਼ਨ ਵਿੱਚ ਸਮਾਯੋਜਿਤ ਕਰ ਸਕਦੇ ਹੋ।</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>AI ਕਲਾਇੰਟਾਂ ਲਈ stdin/stdout &apos;ਤੇ MCP ਸਰਵਰ ਵਜੋਂ ਚਲਾਓ</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>AI ਕਲਾਇੰਟਾਂ ਨੂੰ ਚੈਟਾਂ ਪੜ੍ਹਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਬਾਹਰ ਜਾਓ</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>AI ਕਲਾਇੰਟਾਂ ਨੂੰ ਚੈਟਾਂ ਪੜ੍ਹਨ ਤੋਂ ਰੋਕੋ, ਫਿਰ ਬਾਹਰ ਜਾਓ</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>ਕੀ ਤੁਸੀਂ ਅੱਗੇ ਵਧਣਾ ਚਾਹੁੰਦੇ ਹੋ?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>AI ਕਲਾਇੰਟਾਂ ਨੂੰ ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਪੜ੍ਹਨ ਦਿਓ (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>ਕੀ AI ਕਲਾਇੰਟਾਂ ਨੂੰ ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਪੜ੍ਹਨ ਦੇਣੀਆਂ ਹਨ?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>Whatly ਨਾਲ ਜੁੜੇ AI ਕਲਾਇੰਟ (MCP) ਤੁਹਾਡੀ ਚੈਟ ਸੂਚੀ ਅਤੇ ਸੁਨੇਹੇ ਪੜ੍ਹ ਸਕਣਗੇ।
+
+• ਉਹ ਜੋ ਵੀ ਪੜ੍ਹਦੇ ਹਨ, ਉਹ ਉਹਨਾਂ ਵੱਲੋਂ ਵਰਤੀ ਜਾਂਦੀ AI ਸੇਵਾ ਨੂੰ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਹੋਰ ਲੋਕਾਂ ਵੱਲੋਂ ਤੁਹਾਨੂੰ ਲਿਖੀਆਂ ਗੱਲਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ।
+• ਕਿਸੇ ਸੁਨੇਹੇ ਵਿੱਚ AI ਨੂੰ ਗੁੰਮਰਾਹ ਕਰਕੇ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਲਈ ਲਿਖੀ ਲਿਖਤ ਹੋ ਸਕਦੀ ਹੈ।
+• ਚੈਟ ਪੜ੍ਹਨ ਨਾਲ ਉਹ ਖੁੱਲ੍ਹ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਪੜ੍ਹੇ ਜਾਣ ਦੀਆਂ ਰਸੀਦਾਂ ਭੇਜੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।
+• WhatsApp Web ਨੂੰ ਸਵੈਚਲਿਤ ਕਰਨਾ WhatsApp ਵੱਲੋਂ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ ਅਤੇ ਇਸ ਕਰਕੇ ਤੁਹਾਡੇ ਖਾਤੇ &apos;ਤੇ ਪਾਬੰਦੀ ਲੱਗ ਸਕਦੀ ਹੈ।
+
+ਤੁਸੀਂ ਇਹ ਵਿਸ਼ੇਸ਼ਤਾ ਆਪਣੇ ਜੋਖਮ &apos;ਤੇ ਵਰਤਦੇ ਹੋ। ਪਹਿਲਾਂ ਸੀਮਾਵਾਂ, ਜੋਖਮ ਅਤੇ ਬੇਦਾਅਵਾ ਪੜ੍ਹੋ:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>

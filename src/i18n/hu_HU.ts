@@ -2344,6 +2344,18 @@ Please setup the password in the Settings first.</source>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Indítási összeomlásból helyreállítva biztonságos megjelenítésre váltással. Ezt módosíthatja itt: Beállítások → Teljesítmény.</translation>
     </message>
+    <message>
+        <source>Run as an MCP server on stdin/stdout, for AI clients</source>
+        <translation>Futtatás MCP-kiszolgálóként a stdin/stdout csatornán, MI-kliensek számára</translation>
+    </message>
+    <message>
+        <source>Allow AI clients to read chats, then exit</source>
+        <translation>A csevegések olvasásának engedélyezése MI-kliensek számára, majd kilépés</translation>
+    </message>
+    <message>
+        <source>Stop AI clients from reading chats, then exit</source>
+        <translation>A csevegések olvasásának letiltása MI-kliensek számára, majd kilépés</translation>
+    </message>
 </context>
 <context>
     <name>QuickCompose</name>
@@ -4370,6 +4382,34 @@ You may also require a complete restart of Application!</source>
         <location filename="../settingswidget.cpp" line="3291"/>
         <source>Do you want to proceed?</source>
         <translation>Szeretné folytatni?</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats (MCP)</source>
+        <translation>MI-kliensek olvashatják a csevegéseit (MCP)</translation>
+    </message>
+    <message>
+        <source>Let AI clients read your chats?</source>
+        <translation>Engedélyezi, hogy MI-kliensek olvassák a csevegéseit?</translation>
+    </message>
+    <message>
+        <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
+
+• What they read is sent to the AI service they use, including what other people wrote to you.
+• A message can contain text written to manipulate the AI.
+• Reading a chat opens it, which can send read receipts.
+• Automating WhatsApp Web is not supported by WhatsApp and could get your account restricted.
+
+You use this feature at your own risk. Read the limits, the risks and the disclaimer first:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
+        <translation>A Whatlyhoz csatlakozó MI-kliensek (MCP) olvasni tudják majd a csevegéslistáját és az üzeneteit.
+
+• Amit elolvasnak, azt a rendszer elküldi az általuk használt MI-szolgáltatásnak, beleértve azt is, amit mások írtak Önnek.
+• Egy üzenet tartalmazhat olyan szöveget, amelyet az MI manipulálására írtak.
+• Egy csevegés olvasása megnyitja azt, ami olvasási visszaigazolást küldhet.
+• A WhatsApp Web automatizálását a WhatsApp nem támogatja, és ez a fiókja korlátozásához vezethet.
+
+Ezt a funkciót saját felelősségére használja. Előbb olvassa el a korlátokat, a kockázatokat és a felelősségkizárást:
+https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
 </context>
 <context>
