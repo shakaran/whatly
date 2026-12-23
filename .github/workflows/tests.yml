@@ -44,6 +44,9 @@ jobs:
           QT_QPA_PLATFORM: offscreen
         run: ctest --test-dir build --output-on-failure -E settings
 
+      - name: Test the tools
+        run: cd tools && python3 -m unittest test_perf_check
+
   # The whole app in one test, with a real engine and made-up pages. It used to
   # abort early on these runners, so for now it tells and does not block.
   app:
