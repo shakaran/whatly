@@ -1,4 +1,5 @@
 #include "bulkexport.h"
+#include "mediafetch.h"
 #include "settingsmanager.h"
 
 #include <QCheckBox>
@@ -119,46 +120,24 @@ QString pageScript(int from) {
 }
 
 QString mediaScript(int i) {
-  return QStringLiteral(R"JS(
+  return MediaFetch::jsFunction() + QStringLiteral(R"JS(
 (function () {
-  var job = window.__whatlyBulk, m = job && job.models[%1];
+  var job = window.__whatlyBulk;
   if (!job) return;
-  var out = job.media = { status: 'running', data: '' };
-  var stop = new AbortController();
-  var timer = setTimeout(function () { stop.abort(); out.status = 'error'; }, 120000);
-  var quiet = { addAnnotations: function () { return quiet; },
-                addPoint: function () { return quiet; } };
-  (async function () {
-    if (!m.directPath || !m.mediaKey || m.size > 200e6) throw new Error('no file');
-    var bytes = await window.require('WAWebDownloadManager').downloadManager
-      .downloadAndMaybeDecrypt({
-        directPath: m.directPath, encFilehash: m.encFilehash, filehash: m.filehash,
-        mediaKey: m.mediaKey, mediaKeyTimestamp: m.mediaKeyTimestamp, type: m.type,
-        signal: stop.signal, downloadQpl: quiet });
-    var url = await new Promise(function (ok, no) {
-      var r = new FileReader();
-      r.onload = function () { ok(r.result); };
-      r.onerror = no;
-      r.readAsDataURL(new Blob([bytes]));
-    });
-    if (out.status !== 'running') return;
-    out.data = url.slice(url.indexOf(',') + 1);
-    out.status = 'done';
-  })().catch(function () { out.status = 'error'; })
-    .then(function () { clearTimeout(timer); });
+  var out = job.media = { data: '' };
+  whatlyFetch(job.models[%1]).then(function (d) { out.data = d || '!'; })
+    .catch(function () { out.data = '!'; });
 })();
-)JS")
-      .arg(i);
+)JS").arg(i);
 }
 
 // '' while it runs; '!' when there is no file; otherwise the file in base64.
 const char kTakeMedia[] = R"JS(
 (function () {
   var j = window.__whatlyBulk, m = j && j.media;
-  if (!m || m.status === 'error') return '!';
-  if (m.status !== 'done') return '';
-  j.media = null;
-  return m.data || '!';
+  if (!m) return '!';
+  if (m.data) j.media = null;
+  return m.data;
 })();
 )JS";
 

@@ -1,3 +1,5 @@
+#include <QTimer>
+#include <QPointer>
 #include <QDateTime>
 #include "webenginepage.h"
 #include <QDialog>
@@ -9,6 +11,7 @@
 #include "common.h"
 #include "debuglog.h"
 #include "linkcleaner.h"
+#include "mediafetch.h"
 #include "mediastuck.h"
 #include "translator.h"
 #include "utils.h"
@@ -289,7 +292,35 @@ void WebEnginePage::handleLoadFinished(bool ok) {
   if (ok) {
     injectNewChatJavaScript();
     runJavaScript(MediaStuck::watcherScript());
+    runJavaScript(MediaFetch::offerScript());
   }
+}
+
+void WebEnginePage::openVideoOutside(const QString &messageId) {
+  if (m_fetchingVideo)
+    return;
+  m_fetchingVideo = true;
+  runJavaScript(MediaFetch::videoScript(messageId));
+  auto *poll = new QTimer(this);
+  poll->setInterval(250);
+  connect(poll, &QTimer::timeout, this, [this, poll] {
+    runJavaScript(MediaFetch::takeVideoScript(), [this, poll = QPointer(poll)](
+                                                     const QVariant &v) {
+      const QString answer = v.toString();
+      if (answer.isEmpty() || !poll)
+        return; // still downloading, or answered already
+      delete poll;
+      m_fetchingVideo = false;
+      runJavaScript(MediaFetch::closeOfferScript());
+      const QString path = MediaFetch::saveVideo(answer);
+      if (path.isEmpty())
+        runJavaScript(Translate::toastScript(
+            tr("The video could not be downloaded. (Click to dismiss.)")));
+      else
+        emit videoReady(path);
+    });
+  });
+  poll->start();
 }
 
 void WebEnginePage::fullScreenRequestedByPage(
@@ -491,6 +522,12 @@ void WebEnginePage::javaScriptConsoleMessage(
   // log or the console.
   if (Utils::isBenignWebConsoleNoise(message))
     return;
+
+  // Before the log, which ends up in bug reports: the id has a phone number in it.
+  if (message.startsWith(MediaFetch::kOpenVideo)) {
+    openVideoOutside(message.mid(MediaFetch::kOpenVideo.size()));
+    return;
+  }
 
   // Into the ring buffer regardless of level: the line that explains a bug is
   // routinely the one nobody thought worth printing.

@@ -57,7 +57,7 @@ add_executable(tst_logic
     ${S}/accounttabbar.cpp
     ${S}/mprisplayer.cpp
     ${S}/imageannotator.cpp
-    ${S}/typingprobe.cpp
+    ${S}/typingprobe.cpp ${S}/mediafetch.cpp
     ${S}/downloadfolders.cpp ${S}/secretstore.cpp
     ${S}/linkcleaner.cpp ${S}/safemode.cpp ${S}/waselectors.cpp ${S}/sealedfile.cpp ${S}/monocypher/monocypher.c
     ${S}/icons.qrc

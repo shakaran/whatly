@@ -33,6 +33,10 @@ public:
   static void chooseDesktopMedia(const QWebEngineDesktopMediaRequest &request,
                                  QWidget *parent);
 
+signals:
+  // A video this engine cannot play was saved for the system's player.
+  void videoReady(const QString &path);
+
 protected:
   bool acceptNavigationRequest(const QUrl &url,
                                QWebEnginePage::NavigationType type,
@@ -96,6 +100,9 @@ private:
   // put us in a reload loop. See issue #43.
   bool m_attemptedSwRecovery = false;
   void recoverFromCorruptServiceWorker();
+
+  void openVideoOutside(const QString &messageId);
+  bool m_fetchingVideo = false;
 };
 
 #endif // WEBENGINEPAGE_H

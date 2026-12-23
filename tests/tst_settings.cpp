@@ -58,8 +58,11 @@
 #include "downloadfolders.h"
 #include "downloadmanagerwidget.h"
 #include "mediatest.h"
+#include "debuglog.h"
 #include "diagnostics.h"
+#include "mediafetch.h"
 #include "typingprobe.h"
+#include "webenginepage.h"
 #include "notificationpopup.h"
 #include "safemode.h"
 #include "scheduledmessages.h"
@@ -1173,6 +1176,52 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     ask(&page, TypingProbe::stopScript() + type);
     QTest::qWait(300);
     QVERIFY(ask(&page, TypingProbe::readbackScript()).contains("\"keys\":2"));
+  }
+
+  void aVideoThatCannotPlayIsHandedOver_data() {
+    QTest::addColumn<bool>("codec");
+    QTest::newRow("the engine has no codec") << false;
+    QTest::newRow("this one fails to play") << true;
+  }
+  void aVideoThatCannotPlayIsHandedOver() {
+    QFETCH(bool, codec);
+    QStandardPaths::setTestModeEnabled(true);
+    QWebEngineProfile profile;
+    WebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(
+        fakeStore() +
+            "<script>HTMLMediaElement.prototype.canPlayType=function(){return " +
+            (codec ? "'probably'" : "''") +
+            "};bob.push(M('false_34600@c.us_V',5,false,'video',{directPath:'/p',"
+            "mediaKey:'k',mimetype:'video/mp4',size:3}));</script>"
+            "<div data-id=b1><i id=text>x</i></div>"
+            "<div data-id='false_34600@c.us_V'><i id=play>x</i></div><video id=v></video>",
+        QUrl("https://web.whatsapp.com/"));
+    QVERIFY(loaded.wait(15000));
+    const QString there =
+        QStringLiteral("String(!!document.getElementById('whatly-open-video'))");
+    const QString fail = QStringLiteral(
+        "var v=document.getElementById('v');Object.defineProperty(v,'error',"
+        "{value:{code:4},configurable:true});v.dispatchEvent(new Event('error'));");
+    ask(&page, "document.getElementById('text').click();" + fail + "''");
+    QCOMPARE(ask(&page, there), QStringLiteral("false"));
+    ask(&page, "document.getElementById('play').click();''");
+    QCOMPARE(ask(&page, there), codec ? QStringLiteral("false") : QStringLiteral("true"));
+    if (codec)
+      ask(&page, fail + "''");
+    QCOMPARE(ask(&page, there), QStringLiteral("true"));
+
+    QSignalSpy ready(&page, &WebEnginePage::videoReady);
+    ask(&page, "document.querySelector('#whatly-open-video button').click();''");
+    QTRY_COMPARE_WITH_TIMEOUT(ready.count(), 1, 15000);
+    const QString path = ready.first().first().toString();
+    QVERIFY(path.endsWith(".mp4"));
+    QCOMPARE(contents(path), QByteArray("\x01\x02\x03"));
+    QTRY_COMPARE(ask(&page, there), QStringLiteral("false"));
+    QVERIFY(!DebugLog::recent().contains("34600"));
+    MediaFetch::removeSavedVideos();
+    QStandardPaths::setTestModeEnabled(false);
   }
 
   void severalChatsAreExportedAndAddedTo() {

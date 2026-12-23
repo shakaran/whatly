@@ -53,6 +53,7 @@
 #include "mediastuck.h"
 #include "downloadfolders.h"
 #include "linkcleaner.h"
+#include "mediafetch.h"
 #include "typingprobe.h"
 #include "secretstore.h"
 #include "safemode.h"
@@ -2639,6 +2640,35 @@ private slots:
     TypingProbe::remember(json);
     QVERIFY(Utils::appDebugInfoMarkdown().contains("| Typing delay | 12 keys"));
     TypingProbe::remember(QString());
+  }
+};
+
+class TstMediaFetch : public QObject {
+  Q_OBJECT
+private slots:
+  void initTestCase() { QStandardPaths::setTestModeEnabled(true); }
+  void cleanupTestCase() {
+    MediaFetch::removeSavedVideos();
+    QStandardPaths::setTestModeEnabled(false);
+  }
+  void savesTheVideoUnderANameOfItsOwn() {
+    const QString path = MediaFetch::saveVideo("video/webm,aGk=");
+    QVERIFY(path.endsWith(".webm"));
+    QFile f(path);
+    QVERIFY(f.open(QIODevice::ReadOnly));
+    QCOMPARE(f.readAll(), QByteArray("hi"));
+#ifdef Q_OS_UNIX
+    QVERIFY(!(f.permissions() & (QFile::ReadGroup | QFile::ReadOther)));
+#endif
+    // Whatever the message claims to be, it is opened as a video.
+    QVERIFY(MediaFetch::saveVideo("application/x-sh;/../../x,aGk=").endsWith(".mp4"));
+    MediaFetch::removeSavedVideos();
+    QVERIFY(!QFile::exists(path));
+  }
+  void savesNothingWithoutAFile() {
+    QVERIFY(MediaFetch::saveVideo("!").isEmpty());
+    QVERIFY(MediaFetch::saveVideo("").isEmpty());
+    QVERIFY(MediaFetch::saveVideo("video/mp4,").isEmpty());
   }
 };
 
@@ -7572,6 +7602,7 @@ int main(int argc, char *argv[]) {
   { TstSecretStore t;         run(&t); }
   { TstDownloadFolders t;     run(&t); }
   { TstTypingProbe t;         run(&t); }
+  { TstMediaFetch t;          run(&t); }
   { TstLinkCleaner t;         run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }

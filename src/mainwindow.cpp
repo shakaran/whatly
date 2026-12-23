@@ -46,6 +46,7 @@
 #include "customcss.h"
 #include "customjs.h"
 #include "diagnostics.h"
+#include "mediafetch.h"
 #include "typingprobe.h"
 #include "debuglog.h"
 #include "setupwizard.h"
@@ -154,6 +155,7 @@ MainWindow::MainWindow(QWidget *parent)
                   ChatNav::openChatByNameScript(name));
           });
 
+  connect(qApp, &QCoreApplication::aboutToQuit, this, &MediaFetch::removeSavedVideos);
   createWebEngine();
   initSettingWidget();
   initRateWidget();

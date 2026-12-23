@@ -38,6 +38,14 @@ document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"')
 
 `"probably"`/`"maybe"` = H.264 present; `""` = missing (MP4 will be rejected).
 
+## Opening a video in the system's player
+
+When a received video cannot be played, Whatly offers **Open with the system
+player**. It downloads that one video, saves it in its cache folder (`videos`)
+and opens it with the player the system has for that kind of file. The copies are
+deleted when Whatly closes. This is only for watching: sending an MP4 and making
+calls still need the codecs in the engine.
+
 ## Fedora: install `libavcodec-freeworld`
 
 Fedora's Qt WebEngine uses the system FFmpeg, and Fedora's `ffmpeg-free` leaves
@@ -111,6 +119,37 @@ cmake --install qtwebengine-build
 ```
 
 Then bundle that Qt WebEngine as in Option A.
+
+### Windows: why the CI build of the engine never finished
+
+`windows-codecs.yml` tried to do Option B for Windows on GitHub's runners in July
+2026. It never produced an engine, and it is not going to by running it again.
+
+A job there may last 6 hours at most, so the build was split in two: `warm`
+compiles for 285 minutes and leaves its results in a compiler cache (sccache), and
+`finish` starts from that cache with a budget of 330 minutes.
+
+| Run | Result |
+|---|---|
+| 30076150164 | `finish` failed after 5 h 41 min: 9456 cache hits, 1089 misses (90 %) |
+| 30121834605 | `finish` failed after 5 h 42 min: 10539 hits, 519 misses (95 %), and the cache could not be saved |
+
+Both ran out of time; neither stopped at a compile error that we know of (the full
+logs have expired). The likely reason is that the cache only saves compiling. Each
+job starts with an empty build folder, so it configures, generates code and asks
+the cache for every file again, and that alone fills the budget: the second run got
+through about 11,060 files against 10,550 in the first. At 500 files more per run,
+and with the cache at GitHub's limit of about 10 GB, repeating it does not get
+there.
+
+What could work:
+
+- a machine without the 6-hour limit (a self-hosted or larger runner), building in
+  one go;
+- keeping the whole build folder between jobs, so that Ninja carries on where it
+  stopped. It takes tens of GB, more than the Actions cache allows.
+
+The licensing note below would still apply to publishing the result.
 
 ## Licensing note
 

@@ -1,6 +1,7 @@
 // WebEngine page/profile lifecycle, reload, download, and page-theme handling.
 #include "awaitingreply.h"
 #include "bulkexport.h"
+#include "utils.h"
 #include "waselectors.h"
 #include "mainwindow.h"
 
@@ -137,7 +138,8 @@ void MainWindow::createPageFor(WebView *view, const QString &accountId) {
 
   setNotificationPresenter(profile, accountId);
 
-  QWebEnginePage *page = new WebEnginePage(profile, view);
+  auto *page = new WebEnginePage(profile, view);
+  connect(page, &WebEnginePage::videoReady, this, &Utils::desktopOpenUrl);
   installPageBridge(page);
   const QString globalTheme = SettingsManager::instance()
                                   .settings()
