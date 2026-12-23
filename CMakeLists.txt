@@ -272,6 +272,7 @@ set(SOURCES
     src/localapi.cpp
     src/mcpserver.cpp
     src/chatreader.cpp
+    src/safemode.cpp
     src/waselectors.cpp
     src/cloudwebhook.cpp
     src/scheduledmessages.cpp
@@ -365,6 +366,7 @@ set(HEADERS
     src/localapi.h
     src/mcpserver.h
     src/chatreader.h
+    src/safemode.h
     src/waselectors.h
     src/cloudwebhook.h
     src/scheduledmessages.h

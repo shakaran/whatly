@@ -51,6 +51,7 @@
 #include <QSet>
 
 #include "mediastuck.h"
+#include "safemode.h"
 #include "waselectors.h"
 #include "utils.h"
 #include "common.h"
@@ -2401,6 +2402,36 @@ private slots:
     QVERIFY(Utils::appDebugInfoMarkdown().contains(
         QLatin1String("| WhatsApp Web page | not found: chat title |")));
     WaSelectors::setLastSummary(QString());
+  }
+};
+
+class TstSafeMode : public QObject {
+  Q_OBJECT
+private slots:
+  void cleanup() { SafeMode::setOnForTesting(false); }
+  void isReadFromTheArguments() {
+    char a[] = "whatly", b[] = "--profile=x", c[] = "--safe-mode";
+    char *plain[] = {a, b}, *safe[] = {a, b, c};
+    SafeMode::initFromArgs(2, plain);
+    QVERIFY(!SafeMode::isOn());
+    SafeMode::initFromArgs(3, safe);
+    QVERIFY(SafeMode::isOn());
+    QVERIFY(AppProfile::label().contains(QLatin1String("Safe mode")));
+  }
+  void ignoresPerformanceSettingsWithoutChangingThem() {
+    Performance::setInProcessGpu(true);
+    Performance::setDisableGpu(false);
+    QVERIFY(Performance::chromiumFlagFragment().contains("--in-process-gpu"));
+    SafeMode::setOnForTesting(true);
+    QCOMPARE(Performance::chromiumFlagFragment(),
+             QStringLiteral("--disable-gpu --disable-gpu-compositing"));
+    // A crash here must not count against the next normal start.
+    Performance::armStartupWatch();
+    SafeMode::setOnForTesting(false);
+    QVERIFY(!Performance::settings().value("perf/startupPending").toBool());
+    QVERIFY(Performance::inProcessGpu());
+    Performance::setInProcessGpu(false);
+    Performance::setDisableGpu(true);
   }
 };
 
@@ -7134,6 +7165,7 @@ int main(int argc, char *argv[]) {
   { TstShortcuts t;           run(&t); }
   { TstBackup t;              run(&t); }
   { TstPageCheck t;           run(&t); }
+  { TstSafeMode t;            run(&t); }
   { TstSessionBackup t;       run(&t); }
   { TstScreenLock t;          run(&t); }
   { TstQuickReply t;          run(&t); }

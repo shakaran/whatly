@@ -37,6 +37,7 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QWebEngineScriptCollection>
 #include <QWebEnginePage>
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
@@ -44,6 +45,7 @@
 #include "chatnav.h"
 #include "chatreader.h"
 #include "customtitlebar.h"
+#include "safemode.h"
 #include "waselectors.h"
 #include "dictionaries.h"
 #include "dictionaryrows.h"
@@ -961,6 +963,21 @@ document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
     // A channel has no message box at all, and that is fine.
     QCOMPARE(check("document.querySelector('footer').innerHTML=''"),
              QStringList{"chat title"});
+  }
+
+  void safeModeInstallsNoCustomisation() {
+    QWebEngineProfile *profile = WebEngineProfileManager::instance().profile();
+    const auto count = [&] { return profile->scripts()->count(); };
+    WebEngineProfileManager::instance().applyUserSettings();
+    const int normal = count();
+    profile->scripts()->clear();
+    SafeMode::setOnForTesting(true);
+    WebEngineProfileManager::instance().applyUserSettings();
+    const int safe = count();
+    QVERIFY(!profile->isSpellCheckEnabled());
+    SafeMode::setOnForTesting(false);
+    WebEngineProfileManager::instance().applyUserSettings();
+    QVERIFY2(safe < normal, qPrintable(QString("%1 %2").arg(safe).arg(normal)));
   }
 
   // Declining the warning must leave everything as it was (the test's modal

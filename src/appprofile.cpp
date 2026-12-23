@@ -1,4 +1,7 @@
 #include "appprofile.h"
+#include "safemode.h"
+
+#include <QObject>
 
 #include <QRegularExpression>
 
@@ -49,8 +52,12 @@ QString suffix() {
 }
 
 QString label() {
-  return g_id.isEmpty() ? QString()
-                        : QStringLiteral(" (") + g_id + QLatin1Char(')');
+  const QString account =
+      g_id.isEmpty() ? QString() : QStringLiteral(" (") + g_id + QLatin1Char(')');
+  return SafeMode::isOn()
+             ? account + QStringLiteral(" [") + QObject::tr("Safe mode") +
+                   QLatin1Char(']')
+             : account;
 }
 
 } // namespace AppProfile

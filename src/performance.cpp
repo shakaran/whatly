@@ -1,4 +1,5 @@
 #include "performance.h"
+#include "safemode.h"
 #include "common.h"
 
 #include <QSettings>
@@ -148,6 +149,8 @@ void setInterfaceScaleFactor(double factor) {
 }
 
 void evaluateStartup() {
+  if (SafeMode::isOn())
+    return; // already the safest start; leave the record for the next one
   QSettings &s = settings();
   if (!s.value(QStringLiteral("perf/startupPending"), false).toBool())
     return;
@@ -163,17 +166,23 @@ void evaluateStartup() {
 }
 
 int recoveryLevel() {
+  if (SafeMode::isOn())
+    return 0;
   return qBound(
       0, settings().value(QStringLiteral("perf/recoveryLevel"), 0).toInt(),
       kMaxRecoveryLevel);
 }
 
 void armStartupWatch() {
+  if (SafeMode::isOn())
+    return;
   settings().setValue(QStringLiteral("perf/startupPending"), true);
   settings().sync();
 }
 
 void markStartupSucceeded() {
+  if (SafeMode::isOn())
+    return;
   QSettings &s = settings();
   s.setValue(QStringLiteral("perf/startupPending"), false);
   s.setValue(QStringLiteral("perf/recoveryLevel"), 0);
@@ -181,6 +190,8 @@ void markStartupSucceeded() {
 }
 
 QString chromiumFlagFragment() {
+  if (SafeMode::isOn())
+    return QStringLiteral("--disable-gpu --disable-gpu-compositing");
   QStringList f;
   if (disableGpu())
     f << QStringLiteral("--disable-gpu");

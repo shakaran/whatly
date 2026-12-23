@@ -1,7 +1,10 @@
+#include <qtwebenginecoreglobal.h>
+#include <QWebEngineView>
 #include <QApplication>
 #include <QFont>
 #include <QSocketNotifier>
 
+#include "safemode.h"
 #include "customtitlebar.h"
 #include "performance.h"
 #include "networkproxy.h"
@@ -521,6 +524,42 @@ static void waitForPreviousInstance(int argc, char *argv[]) {
   QThread::msleep(300);
 }
 
+// `--self-test`, for checking a package on a clean system: exit code 0 once
+// WhatsApp Web has loaded, 1 if it fails or takes too long. Give it a throwaway
+// home or --profile; it is a normal start in every other way.
+static void startSelfTest(MainWindow *window) {
+  const auto finish = [](bool ok, const QString &detail) {
+    QTextStream(stdout) << "self-test: " << (ok ? "ok" : "FAILED") << ", "
+                        << detail << "\n";
+    QCoreApplication::exit(ok ? 0 : 1);
+  };
+  auto *view = window->findChild<QWebEngineView *>();
+  if (!view) {
+    QTimer::singleShot(0, window, [finish] {
+      finish(false, QStringLiteral("there is no web view"));
+    });
+    return;
+  }
+  QTimer::singleShot(90000, window, [finish] {
+    finish(false, QStringLiteral("the page did not load in 90 seconds"));
+  });
+  QObject::connect(view, &QWebEngineView::loadFinished, window, [=](bool ok) {
+    const QString host = view->url().host();
+    if (!ok || host != QLatin1String("web.whatsapp.com"))
+      return finish(false, QStringLiteral("could not load the page (%1)").arg(host));
+    view->page()->runJavaScript(
+        QStringLiteral("!!(window.MediaSource&&MediaSource.isTypeSupported("
+                       "'video/mp4; codecs=\"avc1.42E01E, mp4a.40.2\"'))"),
+        [finish](const QVariant &mp4) {
+          finish(true, QStringLiteral("Qt %1, Chromium %2, MP4 video %3")
+                           .arg(QLatin1String(qVersion()),
+                                QLatin1String(qWebEngineChromiumVersion()),
+                                mp4.toBool() ? QStringLiteral("supported")
+                                             : QStringLiteral("not supported")));
+        });
+  });
+}
+
 int main(int argc, char *argv[]) {
   quietFontFallbackWarnings(); // before the first log; the rules are read once
   DebugLog::install();   // before anything can log
@@ -546,6 +585,7 @@ int main(int argc, char *argv[]) {
   // from argv because QCommandLineParser needs a QApplication that does not
   // exist yet.
   AppProfile::initFromArgs(argc, argv);
+  SafeMode::initFromArgs(argc, argv); // the Chromium flags below depend on it
 
   // Qt6 on Linux routes qDebug/qWarning to journald when the process is not
   // attached to a TTY (e.g. when launched from an IDE).  Force stderr output
@@ -926,6 +966,14 @@ int main(int argc, char *argv[]) {
       QStringList() << "mcp-disable",
       QObject::tr("Stop AI clients from reading chats, then exit"));
   // Cloud API webhook (incoming messages) configuration.
+  QCommandLineOption safeModeOption(
+      QStringList() << QStringLiteral("safe-mode"),
+      QObject::tr("Start without GPU, custom CSS, addons, themes or spell "
+                  "checking, to find the cause of a problem"));
+  // For packaging: does this build start and load the page here?
+  QCommandLineOption selfTestOption(
+      QStringList() << QStringLiteral("self-test"),
+      QObject::tr("Load WhatsApp Web, report whether it worked, and exit"));
   QCommandLineOption webhookOnOption(
       QStringList() << "webhook-on",
       QObject::tr("Enable receiving Cloud API webhooks, then exit"));
@@ -977,6 +1025,8 @@ int main(int argc, char *argv[]) {
   parser.addOption(mcpOption); // handled above; here for --help
   parser.addOption(mcpEnableOption);
   parser.addOption(mcpDisableOption);
+  parser.addOption(safeModeOption);
+  parser.addOption(selfTestOption);
   parser.addOption(webhookOnOption);
   parser.addOption(webhookOffOption);
   parser.addOption(webhookVerifyTokenOption);
@@ -1297,6 +1347,10 @@ int main(int argc, char *argv[]) {
 
   // if secondary instance is invoked
   if (instance.isSecondary()) {
+    if (SafeMode::isOn() || parser.isSet(selfTestOption)) {
+      QTextStream(stderr) << "Whatly is already running. Quit it first.\n";
+      return 1;
+    }
     instance.sendMessage(instance.arguments().join(' ').toUtf8());
     qInfo().noquote() << QApplication::applicationDisplayName() +
                              " is already running with PID: " +
@@ -1315,6 +1369,8 @@ int main(int argc, char *argv[]) {
   WebEngineProfileManager::instance();
 
   MainWindow whatly;
+  if (parser.isSet(selfTestOption))
+    startSelfTest(&whatly);
 
   // First-run spell-check dictionary fetch (issue #110). When the install ships
   // no dictionary, pull the one matching the system locale so a non-English user

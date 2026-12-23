@@ -1,4 +1,5 @@
 #include "utils.h"
+#include "safemode.h"
 #include "waselectors.h"
 #include "debuglog.h"
 #include "def.h"
@@ -499,7 +500,9 @@ QString Utils::appDebugInfoMarkdown() {
     out << QStringLiteral("| Snap revision | %1 |")
                .arg(qEnvironmentVariable("SNAP_REVISION",
                                          QStringLiteral("unknown")));
-  out << QStringLiteral("| WhatsApp Web page | %1 |")
+  out << QStringLiteral("| Safe mode | %1 |")
+             .arg(SafeMode::isOn() ? QStringLiteral("yes") : QStringLiteral("no"))
+      << QStringLiteral("| WhatsApp Web page | %1 |")
              .arg(WaSelectors::lastSummary())
       << QStringLiteral("| Memory | %1 |").arg(Utils::processMemoryInfo())
       << QStringLiteral("");

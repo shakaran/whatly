@@ -1,4 +1,5 @@
 #include "webengineprofilemanager.h"
+#include "safemode.h"
 #include "appprofile.h"
 #include "common.h"
 #include "linkeddevicename.h"
@@ -265,8 +266,11 @@ void WebEngineProfileManager::applyUserSettingsTo(QWebEngineProfile *profile,
                                                   const QString &accountId) {
     QSettings &s = SettingsManager::instance().settings();
 
+    const bool safe = SafeMode::isOn();
     profile->setHttpUserAgent(
-        s.value(QStringLiteral("useragent"), defaultUserAgentStr).toString());
+        safe ? defaultUserAgentStr
+             : s.value(QStringLiteral("useragent"), defaultUserAgentStr)
+                   .toString());
 
     profile->settings()->setAttribute(
         QWebEngineSettings::PlaybackRequiresUserGesture,
@@ -285,11 +289,20 @@ void WebEngineProfileManager::applyUserSettingsTo(QWebEngineProfile *profile,
     // letting more than one be selected — and the reason a single one of them can
     // be focused while writing in that language (see activeDictionaries()).
     const QStringList dictionaries = Dictionaries::activeDictionaries();
-    const bool spellCheck =
+    const bool spellCheck = !safe &&
         s.value(QStringLiteral("spellCheckEnabled"), true).toBool() &&
         !dictionaries.isEmpty();
     profile->setSpellCheckEnabled(spellCheck);
     profile->setSpellCheckLanguages(spellCheck ? dictionaries : QStringList{});
+
+    if (safe) {
+        // See safemode.h for why these stay.
+        FocusMode::install(profile);
+        UndoSend::install(profile);
+        PrivacyBlur::install(profile);
+        LinkedDeviceName::install(profile, accountLabel(accountId));
+        return;
+    }
 
     WebTweaks::install(profile);
     ChatWallpaper::install(profile);
