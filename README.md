@@ -256,6 +256,15 @@ On top of upstream WhatSie, this fork adds:
   window at once and suppresses message popups while hidden; press it again (or
   use the tray) to bring them back. Unread badges keep updating meanwhile.
 - **Export a chat** — save a whole conversation, media included, to a folder.
+- **Export several chats**: each to its own folder, without opening them or marking
+  them as read. Exporting again adds only what is new. Messages that WhatsApp keeps
+  only on your phone are left out.
+- **Waiting for a reply**: the chats where you wrote last and nobody has answered
+  for some days. Open them, or get a reminder the next morning.
+- **Downloads in folders**: one per chat, or by type of file (*Settings*).
+- **Keys in the system keyring**: access keys and the proxy password are kept in the
+  system keyring (Secret Service, Windows Credential Manager or macOS Keychain). If
+  there is none, they stay in the settings file. `WHATLY_NO_KEYRING=1` turns it off.
 - **In-app self-update for the AppImage** — the portable build can update itself
   in place with AppImageUpdate, fetching only the parts that changed and
   **verifying the new image's GPG signature** against the key compiled into the
@@ -361,6 +370,7 @@ sudo snap connect whatly:screen-inhibit-control
 sudo snap connect whatly:hardware-observe
 sudo snap connect whatly:mount-observe
 sudo snap connect whatly:network-observe
+sudo snap connect whatly:password-manager-service   # keys in the system keyring
 # optional: access removable drives when attaching files
 sudo snap connect whatly:removable-media
 ```

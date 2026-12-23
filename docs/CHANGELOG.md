@@ -9,6 +9,12 @@
 - **Notifications have *Mark as read* and *Remind me in 1 hour*.** They work without opening the chat. On Windows and macOS the system's own notifications cannot show buttons, so there they appear only with Whatly's popup style.
 - **Test your camera, microphone, speakers and screen sharing before a call.** *Settings → Advanced* has a test that uses the same engine as the calls, and says whether WhatsApp was denied access. Nothing is recorded or sent.
 - **Links open without trackers.** Whatly removes parts such as `utm_source` and `fbclid` before it hands a link to the browser. On by default; *Settings → Privacy & Lock* turns it off.
+- **Export several chats at once.** Pick them from a list and each goes to its own folder, with its files. The next export adds only what is new, and never removes what was already saved. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.
+- **See who owes you a reply.** *Waiting for a reply* lists the chats where you wrote last and nobody has answered for a number of days. You can open the chat or get a reminder the next morning.
+- **Downloads sorted into folders.** One folder per chat, or by type of file. Off by default, in *Settings*.
+- **Access keys go to the system keyring.** The Cloud API, webhook, local API, AI and translation keys and the proxy password were plain text in the settings file. They move to the keyring the first time they are used. Without a keyring they stay in the file, and *Settings → Privacy & Lock* says which one applies. The profile backup still includes them. `WHATLY_NO_KEYRING=1` turns the keyring off.
+- **The download speed is right.** Its timer was never started, and the progress divided by zero until the first bytes arrived.
+- **Reminders open old chats too.** A chat far down the list did not open, because WhatsApp Web only draws the rows on screen.
 - **`whatly --safe-mode`.** Starts without GPU, custom CSS, addons, themes, spell checking or a custom user agent, and changes no setting, to find out whether one of them causes a problem. The privacy blur, focus mode and undo send stay on.
 - **Whatly notices when WhatsApp Web changes.** It checks that the parts of the page it relies on are still there, logs any that are not, and adds the result to *Report a Bug*. No text from your chats is included. The scripts now share a single definition of those parts.
 - **Sending by name waits for the right chat.** `--send` to a contact or group could type into the chat that was open before, if WhatsApp was slow to switch.
