@@ -280,6 +280,7 @@ void MainWindow::showCommandPalette() {
       m_checkUpdatesAction,
       m_translateSelectionAction, m_translateComposerAction,
       m_exportChatAction, m_exportChatsAction, m_awaitingReplyAction,
+      m_unreadInboxAction,
       m_aiSummarizeAction, m_aiImproveAction,
       m_aiSuggestAction,   m_aiUnreadDigestAction,
       m_aiFormalAction,    m_aiFriendlyAction, m_aiShorterAction,
@@ -466,6 +467,7 @@ WebView *MainWindow::addAccount(const QString &id, const QString &name,
       {m_translateSelectionAction},
       {m_aiSummarizeAction, m_aiUnreadDigestAction, m_remind1hAction,
        m_remind3hAction, m_remindTomorrowAction, m_awaitingReplyAction,
+       m_unreadInboxAction,
        m_exportChatAction, m_exportChatsAction});
 
   // Watched so that whatever eventually puts this view on screen — a tab switch,

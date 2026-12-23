@@ -421,7 +421,9 @@ private:
   // What each entry in that menu points at (account id, chat name), in the same
   // order — the entries are reused, so this is how a click finds its chat.
   QList<QPair<QString, QString>> m_recentUnreadTargets;
-  void openChatByName(const QString &accountId, const QString &name);
+  // `chatId` picks the right one when two chats share a name.
+  void openChatByName(const QString &accountId, const QString &name,
+                      const QString &chatId = QString());
   // Every window in the tray menu, numbered by how recently it was used, so none
   // can be left with nothing pointing at it.
   QMenu *m_windowsMenu = nullptr;
@@ -513,6 +515,7 @@ private:
   QAction *m_exportChatAction = nullptr;
   QAction *m_exportChatsAction = nullptr;
   QAction *m_awaitingReplyAction = nullptr;
+  QAction *m_unreadInboxAction = nullptr;
   QTimer *m_exportPollTimer = nullptr;
   void exportCurrentChat();
   // Shows a dialog that lists chats: never while locked, and out of sight if the
@@ -521,6 +524,7 @@ private:
   QList<QPointer<QDialog>> m_chatDialogs;
   void exportSeveralChats();
   void showAwaitingReply();
+  void showUnreadInbox();
   // Reads the completed collector payload from the page and writes the
   // transcript, JSON and media files into a dated subfolder of `baseDir`.
   void writeChatExport(const QString &baseDir);

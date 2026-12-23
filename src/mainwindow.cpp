@@ -108,16 +108,29 @@ MainWindow::MainWindow(QWidget *parent)
                   to + QLatin1Char('\n') + error, windowIcon(), 15000);
           });
   connect(m_scheduledMessages, &ScheduledMessages::reminderDue, this,
-          [this](const QString &, const QString &name, const QString &text) {
+          [this](const QString &, const QString &name, const QString &text,
+                 const QString &account) {
             const QString title =
                 name.isEmpty() ? tr("Reminder") : tr("Reminder: %1").arg(name);
             if (m_systemTrayIcon && QSystemTrayIcon::supportsMessages())
               m_systemTrayIcon->showMessage(title, text, windowIcon(), 15000);
             // A reply reminder (snooze a chat) names the chat: reopen it so it is
             // waiting when the user returns. A no-op if that chat is not listed.
-            if (!name.isEmpty() && m_webEngine && m_webEngine->page())
-              m_webEngine->page()->runJavaScript(
-                  ChatNav::openChatByNameScript(name));
+            if (name.isEmpty())
+              return;
+            // In its own account. Reminders made before that was recorded, or
+            // by hand, use the one on screen.
+            const int i = account.isNull() ? accountIndexForView(m_webEngine)
+                                           : accountIndexForId(account);
+            if (i < 0)
+              return;
+            if (QWebEnginePage *page = pageOf(m_accounts[i]);
+                page && m_accounts[i].ready) {
+              page->runJavaScript(ChatNav::openChatByNameScript(name));
+            } else {
+              m_pendingChatAccount = m_accounts[i].id;
+              m_pendingChatName = name;
+            }
           });
 
   connect(qApp, &QCoreApplication::aboutToQuit, this, &MediaFetch::removeSavedVideos);

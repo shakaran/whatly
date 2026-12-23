@@ -125,7 +125,7 @@ void MainWindow::notificationButton(const QString &action,
     const QDateTime when = QDateTime::currentDateTime().addSecs(60 * 60);
     m_scheduledMessages->add(QString(), chat, tr("Time to reply to this chat."),
                              when, ScheduledMessages::Recurrence::None,
-                             /*reminder=*/true);
+                             /*reminder=*/true, accountId);
     showNotification(chat, tr("Reply reminder set for %1.")
                                .arg(QLocale().toString(when, QLocale::ShortFormat)));
     return;

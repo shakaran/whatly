@@ -37,6 +37,9 @@ public:
     QString error; // set when status == Failed
     Recurrence recurrence = Recurrence::None;
     bool reminder = false; // true = notify me instead of sending a message
+    // Reminders only: whose chat it is. Null when it was not recorded; empty is
+    // the default account.
+    QString account;
     int retries = 0;       // automatic ones already used for this occurrence
     QDateTime retryAt;     // set while waiting for one
     bool maybeSent = false; // the last failure came after pressing Send
@@ -51,7 +54,8 @@ public:
   // Adds a message and returns its id. number is normalised to digits only.
   QString add(const QString &number, const QString &name, const QString &text,
               const QDateTime &dueAt,
-              Recurrence recurrence = Recurrence::None, bool reminder = false);
+              Recurrence recurrence = Recurrence::None, bool reminder = false,
+              const QString &account = QString());
 
   // The next time a recurring schedule should fire after `from` (>= from's day).
   // Recurrence::None returns an invalid QDateTime. Pure and unit-tested.
@@ -90,7 +94,8 @@ signals:
                      const QString &text);
   // Emitted when a reminder (not a message) comes due: MainWindow should show a
   // desktop notification. Reminders never touch the page.
-  void reminderDue(const QString &id, const QString &name, const QString &text);
+  void reminderDue(const QString &id, const QString &name, const QString &text,
+                   const QString &account);
   // Emitted when a message is given up on, for MainWindow to tell the user. By
   // then a recurring one is already waiting for its next occurrence.
   void failed(const QString &to, const QString &error, bool maybeSent);

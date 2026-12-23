@@ -6487,6 +6487,18 @@ private slots:
                                QStringLiteral("Me"), QStringLiteral("ping"),
                                past, Recurrence::None, /*reminder=*/true);
     QVERIFY(reminders.count() >= 1);
+    QVERIFY(!reminders.last().at(3).toString().isNull()); // the default account
+    {
+      const QString other = sm.add(QString(), "Ana", "ping",
+                                   QDateTime::currentDateTime().addDays(1),
+                                   Recurrence::None, /*reminder=*/true, "work");
+      ScheduledMessages reloaded; // whose chat it is survives a restart
+      const auto all = reloaded.entries();
+      for (const auto &e : all)
+        if (e.id == other)
+          QCOMPARE(e.account, QStringLiteral("work"));
+      sm.remove(other);
+    }
 
     // A due recurring message asks to be sent; success reschedules it.
     const QString mid = sm.add(QStringLiteral("34600000000"), QString(),

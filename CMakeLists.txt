@@ -293,6 +293,7 @@ set(SOURCES
     src/mediafetch.cpp
     src/typingprobe.cpp
     src/awaitingreply.cpp
+    src/unreadinbox.cpp
     src/bulkexport.cpp
     src/downloadfolders.cpp
     src/secretstore.cpp
@@ -398,6 +399,7 @@ set(HEADERS
     src/mediafetch.h
     src/typingprobe.h
     src/awaitingreply.h
+    src/unreadinbox.h
     src/bulkexport.h
     src/downloadfolders.h
     src/secretstore.h

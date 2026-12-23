@@ -59,6 +59,7 @@
 #include "mainwindow.h"
 #include "messageproposal.h"
 #include "awaitingreply.h"
+#include "unreadinbox.h"
 #include <QTreeWidget>
 #include "bulkexport.h"
 #include "lock.h"
@@ -1374,6 +1375,52 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QCOMPARE(open.count(), 1);
     QCOMPARE(remind.count(), 1);
     SettingsManager::instance().settings().remove("awaiting/groups");
+  }
+
+  void everyAccountsUnreadInOneList() {
+    QWebEngineProfile profile;
+    QWebEnginePage work(&profile);
+    QSignalSpy loaded(&work, &QWebEnginePage::loadFinished);
+    work.setHtml(fakeStore() +
+                 "<script>chats[0].unreadCount=2;chats[0].t=50;"
+                 "chats[1].unreadCount=-1;chats[1].t=90;chats[1].muteExpiration=-1;"
+                 "chats[3].unreadCount=5;"  // locked
+                 "chats[2].unreadCount=1;chats[2].archive=true;"
+                 "mods.WAWebUpdateUnreadChatAction={sendSeen:function(o){"
+                 "o.chat.unreadCount=0}};</script>");
+    QVERIFY(loaded.wait(15000));
+    UnreadInboxDialog d([&] {
+      return QList<UnreadInboxDialog::Source>{
+          {"w", "Work", &work, {}}, {"h", "Home", nullptr, {{"Mum", 3}}}};
+    });
+    d.show();
+    auto *list = d.findChild<QTreeWidget *>();
+    auto *search = d.findChild<QLineEdit *>();
+    auto *account = d.findChild<QComboBox *>();
+    auto *read = d.findChild<QPushButton *>("read");
+    QTRY_COMPARE_WITH_TIMEOUT(list->topLevelItemCount(), 3, 15000);
+    QVERIFY(list->topLevelItem(0)->text(0).startsWith("Bob"));
+    QCOMPARE(list->topLevelItem(1)->text(0), QStringLiteral("Ana"));
+    QCOMPARE(list->topLevelItem(1)->text(2), QStringLiteral("2"));
+    QCOMPARE(list->topLevelItem(2)->text(1), QStringLiteral("Home"));
+
+    account->setCurrentIndex(account->findData("h"));
+    QCOMPARE(list->topLevelItemCount(), 1);
+    QVERIFY(!read->isEnabled()); // that account has no page to do it
+    account->setCurrentIndex(0);
+    search->setText("an");
+    QCOMPARE(list->topLevelItemCount(), 1);
+
+    QSignalSpy open(&d, &UnreadInboxDialog::openChat);
+    QSignalSpy remind(&d, &UnreadInboxDialog::remind);
+    d.findChild<QPushButton *>("open")->click();
+    d.findChild<QPushButton *>("remind")->click();
+    QCOMPARE(open.value(0), (QVariantList{"w", "Ana", "1@c.us"}));
+    QCOMPARE(remind.value(0), (QVariantList{"w", "Ana"}));
+    read->click();
+    QTRY_COMPARE_WITH_TIMEOUT(list->topLevelItemCount(), 0, 15000);
+    search->clear();
+    QCOMPARE(list->topLevelItemCount(), 2);
   }
 
   void anOldChatOpensWithoutItsRow() {

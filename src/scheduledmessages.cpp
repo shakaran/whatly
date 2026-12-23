@@ -132,6 +132,8 @@ void ScheduledMessages::load() {
     e.error = o.value("error").toString();
     e.recurrence = recurrenceFromString(o.value("recurrence").toString());
     e.reminder = o.value("reminder").toBool(false);
+    if (o.contains("account"))
+      e.account = o.value("account").toString(QLatin1String(""));
     e.retries = o.value("retries").toInt();
     if (o.contains("retryAt"))
       e.retryAt = QDateTime::fromMSecsSinceEpoch(
@@ -157,6 +159,8 @@ void ScheduledMessages::save() const {
     o["error"] = e.error;
     o["recurrence"] = recurrenceToString(e.recurrence);
     o["reminder"] = e.reminder;
+    if (!e.account.isNull())
+      o["account"] = e.account;
     o["retries"] = e.retries;
     if (e.retryAt.isValid())
       o["retryAt"] = double(e.retryAt.toMSecsSinceEpoch());
@@ -179,7 +183,8 @@ ScheduledMessages::Entry *ScheduledMessages::find(const QString &id) {
 
 QString ScheduledMessages::add(const QString &number, const QString &name,
                                const QString &text, const QDateTime &dueAt,
-                               Recurrence recurrence, bool reminder) {
+                               Recurrence recurrence, bool reminder,
+                               const QString &account) {
   Entry e;
   e.id = newId();
   e.number = digitsOnly(number);
@@ -190,6 +195,7 @@ QString ScheduledMessages::add(const QString &number, const QString &name,
   e.status = Status::Pending;
   e.recurrence = recurrence;
   e.reminder = reminder;
+  e.account = reminder && account.isNull() ? QStringLiteral("") : account;
   m_entries.append(e);
   save();
   emit changed();
@@ -312,7 +318,7 @@ void ScheduledMessages::checkDue() {
   bool firedReminder = false;
   for (Entry &e : m_entries) {
     if (e.reminder && e.status == Status::Pending && e.dueAt <= now) {
-      emit reminderDue(e.id, e.name, e.text);
+      emit reminderDue(e.id, e.name, e.text, e.account);
       advanceOrComplete(e);
       firedReminder = true;
     }

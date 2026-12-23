@@ -62,7 +62,8 @@ QString readMessagesScript(int limit);
 // the pointer/mouse sequence WhatsApp Web's list rows react to (a plain click is
 // ignored). Returns "ok" / "not-found" / "no-pane". The name is JSON-escaped, so
 // any characters are safe.
-QString openChatByNameScript(const QString &name);
+// With `id`, that chat is opened whatever else has the same name.
+QString openChatByNameScript(const QString &name, const QString &id = QString());
 
 // JS that marks a chat as read through WhatsApp Web's own action, without opening
 // it and without waiting for the window to get focus. The chat is looked up by

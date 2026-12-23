@@ -2,6 +2,7 @@
 #include "mainwindow.h"
 
 #include "awaitingreply.h"
+#include "unreadinbox.h"
 #include "bulkexport.h"
 #include "chatexport.h"
 #include "chatnav.h"
@@ -241,23 +242,28 @@ void MainWindow::dndSnoozeUntilMorning() {
 void MainWindow::scheduleChatReminder(const QDateTime &when) {
   if (!m_webEngine || !m_webEngine->page() || !m_scheduledMessages)
     return;
+  const int i = accountIndexForView(m_webEngine);
+  if (i < 0)
+    return;
   m_webEngine->page()->runJavaScript(
-      ChatNav::currentChatNameScript(), [this, when](const QVariant &v) {
+      ChatNav::currentChatNameScript(),
+      [this, when, account = m_accounts[i].id](const QVariant &v) {
         const QString name = v.toString().trimmed();
         if (name.isEmpty()) {
           dndToast(tr("Open a chat to set a reply reminder."));
           return;
         }
-        scheduleReminderFor(name, when);
+        scheduleReminderFor(account, name, when);
       });
 }
 
-void MainWindow::scheduleReminderFor(const QString &chat, const QDateTime &when) {
+void MainWindow::scheduleReminderFor(const QString &account, const QString &chat,
+                                     const QDateTime &when) {
   // A reminder (not a message): no number, never touches the page to send.
   // reminderDue reopens the chat by this name when it fires.
   m_scheduledMessages->add(QString(), chat, tr("Time to reply to this chat."), when,
                            ScheduledMessages::Recurrence::None,
-                           /*reminder=*/true);
+                           /*reminder=*/true, account);
   dndToast(tr("Reply reminder set for %1.")
                .arg(QLocale().toString(when, QLocale::ShortFormat)));
 }
@@ -287,9 +293,30 @@ void MainWindow::showAwaitingReply() {
   auto *dialog = new AwaitingReplyDialog(m_webEngine->page(), this);
   connect(dialog, &AwaitingReplyDialog::openChat, this,
           [this, account](const QString &name) { openChatByName(account, name); });
-  connect(dialog, &AwaitingReplyDialog::remind, this, [this](const QString &name) {
-    scheduleReminderFor(name,
+  connect(dialog, &AwaitingReplyDialog::remind, this, [this, account](const QString &name) {
+    scheduleReminderFor(account, name,
                         QDateTime(QDate::currentDate().addDays(1), QTime(9, 0)));
   });
+  showChatDialog(dialog);
+}
+
+void MainWindow::showUnreadInbox() {
+  if (m_lockWidget && m_lockWidget->getIsLocked())
+    return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
+  auto *dialog = new UnreadInboxDialog(
+      [this] {
+        QList<UnreadInboxDialog::Source> out;
+        for (const Account &a : std::as_const(m_accounts))
+          out << UnreadInboxDialog::Source{a.id, a.name, pageOf(a), a.recentUnread};
+        return out;
+      },
+      this);
+  connect(dialog, &UnreadInboxDialog::openChat, this, &MainWindow::openChatByName);
+  connect(dialog, &UnreadInboxDialog::remind, this,
+          [this](const QString &account, const QString &name) {
+            scheduleReminderFor(
+                account, name,
+                QDateTime(QDate::currentDate().addDays(1), QTime(9, 0)));
+          });
   showChatDialog(dialog);
 }

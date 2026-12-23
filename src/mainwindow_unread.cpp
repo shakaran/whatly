@@ -248,7 +248,8 @@ void MainWindow::rebuildRecentUnreadMenu() {
   m_recentUnreadMenu->menuAction()->setVisible(!labels.isEmpty());
 }
 
-void MainWindow::openChatByName(const QString &accountId, const QString &name) {
+void MainWindow::openChatByName(const QString &accountId, const QString &name,
+                                const QString &chatId) {
   const int idx = accountIndexForId(accountId);
   if (idx < 0)
     return;
@@ -279,7 +280,7 @@ void MainWindow::openChatByName(const QString &accountId, const QString &name) {
     m_pendingChatName = name;
     return;
   }
-  page->runJavaScript(ChatNav::openChatByNameScript(name));
+  page->runJavaScript(ChatNav::openChatByNameScript(name, chatId));
 }
 
 void MainWindow::updateTrayUnread() {

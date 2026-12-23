@@ -170,10 +170,20 @@ QString markReadScript(const QString &name, const QString &id) {
 )JS").arg(jsonString(name), jsonString(id));
 }
 
-QString openChatByNameScript(const QString &name) {
+QString openChatByNameScript(const QString &name, const QString &id) {
   return QStringLiteral(R"JS(
 (function(){
-  var NAME = %1;
+  var NAME = %1, ID = %2;
+  if (ID) {
+    try {
+      var exact = window.require('WAWebChatCollection').ChatCollection
+        .getModelsArray().filter(function (c) { return c.id._serialized === ID; });
+      if (exact.length === 1) {
+        window.require('WAWebCmd').Cmd.openChatBottom({ chat: exact[0] });
+        return 'ok';
+      }
+    } catch (e) {}
+  }
   var tries = 0;
   var attempt = function () {
     var pane = document.querySelector('#pane-side');
@@ -217,7 +227,7 @@ QString openChatByNameScript(const QString &name) {
   };
   return attempt();
 })()
-)JS").arg(jsonString(name));
+)JS").arg(jsonString(name), jsonString(id));
 }
 
 QString focusSearchScript() {

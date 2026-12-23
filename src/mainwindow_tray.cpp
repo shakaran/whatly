@@ -210,6 +210,11 @@ void MainWindow::createActions() {
           &MainWindow::showAwaitingReply);
   addAction(m_awaitingReplyAction);
 
+  m_unreadInboxAction = new QAction(tr("Unread in all accounts…"), this);
+  connect(m_unreadInboxAction, &QAction::triggered, this,
+          &MainWindow::showUnreadInbox);
+  addAction(m_unreadInboxAction);
+
   // AI assistant (idea #5). No default shortcuts; command palette / Shortcuts /
   // right-click menu. Icons make them explicit in the context menu.
   m_aiSummarizeAction = new QAction(tr("AI: Summarise chat"), this);
@@ -405,6 +410,7 @@ void MainWindow::createActions() {
       {m_exportChatAction, "exportChat", tr("Export chat")},
       {m_exportChatsAction, "exportChats", tr("Export several chats")},
       {m_awaitingReplyAction, "awaitingReply", tr("Waiting for a reply")},
+      {m_unreadInboxAction, "unreadInbox", tr("Unread in all accounts")},
       {m_aiSummarizeAction, "aiSummarize", tr("AI: Summarise chat")},
       {m_aiImproveAction, "aiImprove", tr("AI: Improve message")},
       {m_aiSuggestAction, "aiSuggest", tr("AI: Suggest a reply")},
