@@ -201,6 +201,17 @@ set(SOURCES
     src/main.cpp
     src/identicons.cpp
     src/mainwindow.cpp
+    src/mainwindow_ai.cpp
+    src/mainwindow_chattools.cpp
+    src/mainwindow_detached.cpp
+    src/mainwindow_grid.cpp
+    src/mainwindow_messages.cpp
+    src/mainwindow_notifications.cpp
+    src/mainwindow_suspend.cpp
+    src/mainwindow_theme.cpp
+    src/mainwindow_unread.cpp
+    src/mainwindow_update.cpp
+    src/mainwindow_window.cpp
     src/mainwindow_accounts.cpp
     src/mainwindow_lock.cpp
     src/mainwindow_tray.cpp
