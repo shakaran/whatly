@@ -33,6 +33,9 @@ public slots:
   // conversation, so MainWindow can evaluate the rules and reply.
   void incomingMessage(const QString &text) { emit incomingMessageReceived(text); }
 
+  // Invoked by MessageEvents for each message that arrives in any chat.
+  void messageArrived(const QString &json) { emit messageEvent(json); }
+
   // Invoked by the floating gear injected when there is no system tray, so
   // Settings is reachable without the tray menu (issue #103).
   void openSettings() { emit settingsRequested(); }
@@ -47,6 +50,7 @@ signals:
   void scheduledMessageFinished(const QString &id, bool ok,
                                 const QString &error);
   void incomingMessageReceived(const QString &text);
+  void messageEvent(const QString &json);
   void settingsRequested();
 };
 

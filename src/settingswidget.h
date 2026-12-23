@@ -215,6 +215,7 @@ private slots:
   void on_localApiEnabledCheckBox_toggled(bool checked);
   void on_mcpReadCheckBox_toggled(bool checked);
   void on_mcpProposeCheckBox_toggled(bool checked);
+  void on_localApiEventsCheckBox_toggled(bool checked);
   void on_localApiPortSpinBox_valueChanged(int value);
   void on_localApiTokenEdit_editingFinished();
   void on_webhookEnabledCheckBox_toggled(bool checked);

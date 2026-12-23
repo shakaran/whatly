@@ -59,6 +59,7 @@
 #include "mainwindow.h"
 #include "messageproposal.h"
 #include "awaitingreply.h"
+#include "messageevents.h"
 #include "unreadinbox.h"
 #include <QTreeWidget>
 #include "bulkexport.h"
@@ -1421,6 +1422,40 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QTRY_COMPARE_WITH_TIMEOUT(list->topLevelItemCount(), 0, 15000);
     search->clear();
     QCOMPARE(list->topLevelItemCount(), 2);
+  }
+
+  void eachNewMessageIsReportedOnce() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(fakeStore() +
+                 "<script>var hear,got=[],now=Date.now()/1000+5;"
+                 "mods.WAWebMsgCollection={MsgCollection:{on:function(e,f){hear=f}}};"
+                 "mods.WAWebChatCollection.ChatCollection.get=function(id){"
+                 "return chats.filter(function(c){return c.id._serialized===id})[0]};"
+                 "window.__whatlyBridge={messageArrived:function(j){"
+                 "got.push(JSON.parse(j))}};"
+                 "function say(id,chat,x){hear(Object.assign({id:{id:id,remote:chat,"
+                 "fromMe:false},t:now,type:'chat',body:'hi',notifyName:'Eve'},x))}"
+                 "</script>");
+    QVERIFY(loaded.wait(15000));
+    const auto out = std::make_shared<QString>();
+    page.runJavaScript(
+        MessageEvents::startScript("Work \"1\"") + MessageEvents::startScript("Work") +
+            "say('a','1@c.us');say('a','1@c.us');"          // once
+            "say('b','3@g.us',{type:'image',body:'thumb',caption:'look'});"
+            "say('c','1@c.us',{t:100});"                   // scrolled back
+            "say('d','4@c.us');"                           // locked
+            "say('e','1@c.us',{id:{id:'e',remote:'1@c.us',fromMe:true}});"
+            "say('f','1@c.us',{type:'gp2'});" +
+            MessageEvents::stopScript() +
+            "say('g','1@c.us');JSON.stringify(got.map(function(m){return "
+            "[m.account,m.chat,m.chatId,m.group,m.from,m.id,m.type,m.text]}))",
+        [out](const QVariant &v) { *out = v.toString(); });
+    QTRY_VERIFY_WITH_TIMEOUT(!out->isEmpty(), 15000);
+    QCOMPARE(*out, QStringLiteral(
+                       "[[\"Work\",\"Ana\",\"1@c.us\",false,\"Eve\",\"a\",\"chat\",\"hi\"],"
+                       "[\"Work\",\"Team\",\"3@g.us\",true,\"Eve\",\"b\",\"image\",\"look\"]]"));
   }
 
   void anOldChatOpensWithoutItsRow() {

@@ -5,6 +5,7 @@
 #include "autoreply.h"
 #include "cloudapi.h"
 #include "common.h"
+#include "messageevents.h"
 #include "localapi.h"
 #include "messageproposal.h"
 #include "messaging.h"
@@ -237,9 +238,24 @@ void MainWindow::handleCloudIncoming(const QString &from, const QString &text) {
                          << "failed:" << res.error;
 }
 
+void MainWindow::applyMessageEvents(int account) {
+  if (account < 0 || account >= m_accounts.size() || !m_accounts[account].ready)
+    return;
+  if (QWebEnginePage *page = pageOf(m_accounts[account]))
+    page->runJavaScript(LocalApi::isConfigured() && LocalApi::isEventsEnabled()
+                            ? MessageEvents::startScript(m_accounts[account].name)
+                            : MessageEvents::stopScript());
+}
+
+void MainWindow::applyMessageEvents() {
+  for (int i = 0; i < m_accounts.size(); ++i)
+    applyMessageEvents(i);
+}
+
 void MainWindow::startLocalApi() {
   if (!m_localApi)
     return;
+  applyMessageEvents();
   if (!LocalApi::isConfigured()) {
     m_localApi->stop();
     return;

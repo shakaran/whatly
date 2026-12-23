@@ -294,6 +294,7 @@ set(SOURCES
     src/typingprobe.cpp
     src/awaitingreply.cpp
     src/unreadinbox.cpp
+    src/messageevents.cpp
     src/bulkexport.cpp
     src/downloadfolders.cpp
     src/secretstore.cpp
@@ -400,6 +401,7 @@ set(HEADERS
     src/typingprobe.h
     src/awaitingreply.h
     src/unreadinbox.h
+    src/messageevents.h
     src/bulkexport.h
     src/downloadfolders.h
     src/secretstore.h

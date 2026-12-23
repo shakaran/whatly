@@ -122,6 +122,9 @@ void SettingsWidget::loadLocalApiSettings() {
   ui->mcpProposeCheckBox->blockSignals(true);
   ui->mcpProposeCheckBox->setChecked(LocalApi::isProposeEnabled());
   ui->mcpProposeCheckBox->blockSignals(false);
+  ui->localApiEventsCheckBox->blockSignals(true);
+  ui->localApiEventsCheckBox->setChecked(LocalApi::isEventsEnabled());
+  ui->localApiEventsCheckBox->blockSignals(false);
 
   ui->webhookEnabledCheckBox->blockSignals(true);
   ui->webhookEnabledCheckBox->setChecked(CloudWebhook::isEnabled());
@@ -155,6 +158,25 @@ void SettingsWidget::on_mcpProposeCheckBox_toggled(bool checked) {
       LocalApi::enableProposing();
   } else {
     LocalApi::setProposeEnabled(false);
+  }
+  loadLocalApiSettings();
+  emit localApiSettingsChanged();
+}
+
+void SettingsWidget::on_localApiEventsCheckBox_toggled(bool checked) {
+  if (checked) {
+    const auto answer = QMessageBox::warning(
+        this, tr("Tell other programs about new messages?"),
+        tr("Any program on this computer that has the bearer token will receive "
+           "each message as it arrives, from every chat and account, including "
+           "what other people wrote to you.\n\n"
+           "Nothing is sent while Whatly is locked, and no chat is opened or "
+           "marked as read. Give the token only to programs you trust."),
+        QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
+    if (answer == QMessageBox::Yes)
+      LocalApi::enableEvents();
+  } else {
+    LocalApi::setEventsEnabled(false);
   }
   loadLocalApiSettings();
   emit localApiSettingsChanged();

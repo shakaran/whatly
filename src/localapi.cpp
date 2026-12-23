@@ -13,6 +13,8 @@
 #include <QTimer>
 #include <QUrlQuery>
 
+#include <utility>
+
 namespace {
 QSettings &settings() { return SettingsManager::instance().settings(); }
 } // namespace
@@ -69,6 +71,17 @@ void setProposeEnabled(bool on) {
 void enableProposing() {
   enableWithToken();
   setProposeEnabled(true);
+}
+
+bool isEventsEnabled() {
+  return settings().value(QStringLiteral("localapi/events"), false).toBool();
+}
+void setEventsEnabled(bool on) {
+  settings().setValue(QStringLiteral("localapi/events"), on);
+}
+void enableEvents() {
+  enableWithToken();
+  setEventsEnabled(true);
 }
 
 QString bindAddress() { return QStringLiteral("127.0.0.1"); }
@@ -242,6 +255,14 @@ QByteArray buildResponse(int status, const QByteArray &body,
   return out;
 }
 
+QByteArray eventFrame(const QJsonObject &message) {
+  // An id with a line break in it would start a field of its own.
+  QByteArray id = message.value(QStringLiteral("id")).toString().toUtf8();
+  id.replace('\r', "").replace('\n', "");
+  return "event: message\nid: " + id + "\ndata: " +
+         QJsonDocument(message).toJson(QJsonDocument::Compact) + "\n\n";
+}
+
 QByteArray jsonField(const QString &key, const QString &value) {
   QJsonObject o;
   o.insert(key, value);
@@ -252,7 +273,40 @@ QByteArray jsonField(const QString &key, const QString &value) {
 
 // ── Server ──────────────────────────────────────────────────────────────────
 
-LocalApiServer::LocalApiServer(QObject *parent) : QObject(parent) {}
+LocalApiServer::LocalApiServer(QObject *parent) : QObject(parent) {
+  // A comment now and then, so that a client can tell a quiet connection from a
+  // dead one.
+  auto *alive = new QTimer(this);
+  connect(alive, &QTimer::timeout, this, [this] { writeToStreams(": alive\n\n"); });
+  alive->start(25000);
+}
+
+void LocalApiServer::writeToStreams(const QByteArray &bytes) {
+  const auto streams = m_streams; // abort() removes from the list
+  for (const QPointer<QTcpSocket> &s : streams) {
+    if (!s)
+      continue;
+    // Somebody who stopped reading must not make Whatly keep everything.
+    if (s->bytesToWrite() > 1024 * 1024) {
+      s->abort();
+      continue;
+    }
+    s->write(bytes);
+    s->flush();
+  }
+}
+
+void LocalApiServer::publishMessage(const QJsonObject &message) {
+  if (LocalApi::isEventsEnabled())
+    writeToStreams(LocalApi::eventFrame(message));
+}
+
+void LocalApiServer::closeEventStreams() {
+  const auto streams = std::exchange(m_streams, {});
+  for (const QPointer<QTcpSocket> &s : streams)
+    if (s)
+      s->disconnectFromHost();
+}
 
 bool LocalApiServer::start(QString *error) {
   stop();
@@ -279,6 +333,7 @@ bool LocalApiServer::start(QString *error) {
 }
 
 void LocalApiServer::stop() {
+  m_streams.clear(); // the sockets go with the server
   if (m_server) {
     m_server->close();
     m_server->deleteLater();
@@ -400,6 +455,30 @@ void LocalApiServer::serviceRequest(QTcpSocket *sock,
     if (!parseReadPath(req.path, &cmd, &error))
       return reply(400, jsonField(QStringLiteral("error"), error));
     m_readHandler(cmd, later);
+    return;
+  }
+  if (req.path == QStringLiteral("/events")) {
+    if (!isEventsEnabled())
+      return reply(403, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("Events are not allowed. The "
+                                                 "user can allow them in "
+                                                 "Whatly's settings.")));
+    if (req.method != QStringLiteral("GET"))
+      return reply(405, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("use GET")));
+    if (m_eventsAllowed && !m_eventsAllowed())
+      return reply(423, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("Whatly is locked.")));
+    if (m_streams.size() >= kMaxEventStreams)
+      return reply(503, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("too many event streams")));
+    m_streams.append(sock);
+    connect(sock, &QTcpSocket::disconnected, this,
+            [this, sock] { m_streams.removeAll(sock); });
+    sock->write("HTTP/1.1 200 OK\r\nContent-Type: text/event-stream\r\n"
+                "Cache-Control: no-store\r\nConnection: close\r\n\r\n"
+                ": connected\n\n");
+    sock->flush();
     return;
   }
   if (req.path == QStringLiteral("/proposals")) {

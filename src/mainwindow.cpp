@@ -164,6 +164,8 @@ MainWindow::MainWindow(QWidget *parent)
                                             QStringLiteral("Whatly is locked.")));
     m_chatReader->read(m_webEngine ? m_webEngine->page() : nullptr, cmd, reply);
   });
+  m_localApi->setEventsAllowed(
+      [this] { return !(m_lockWidget && m_lockWidget->getIsLocked()); });
   m_localApi->setProposeHandler([this](const LocalApi::ProposeCommand &cmd,
                                        const LocalApi::ReadReply &reply) {
     proposeMessage(cmd, reply);

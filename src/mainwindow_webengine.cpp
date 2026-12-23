@@ -156,6 +156,14 @@ void MainWindow::installPageBridge(QWebEnginePage *page) {
             });
     connect(m_pageBridge, &PageBridge::incomingMessageReceived, this,
             &MainWindow::handleIncomingMessage);
+    connect(m_pageBridge, &PageBridge::messageEvent, this,
+            [this](const QString &json) {
+              // The app lock hides the chats from other programs too.
+              const bool locked = m_lockWidget && m_lockWidget->getIsLocked();
+              const QJsonDocument doc = QJsonDocument::fromJson(json.toUtf8());
+              if (m_localApi && !locked && doc.isObject())
+                m_localApi->publishMessage(doc.object());
+            });
     connect(m_pageBridge, &PageBridge::settingsRequested, this,
             [this]() { showSettings(); });
   }
@@ -500,6 +508,8 @@ void MainWindow::handleLoadFinished(bool loaded) {
     if (const int idx = accountIndexForView(sender()); idx >= 0) {
       m_accounts[idx].ready = true;
       applyPageTheme(pageOf(m_accounts[idx]));
+      if (LocalApi::isConfigured() && LocalApi::isEventsEnabled())
+        applyMessageEvents(idx);
       // A chat picked from the tray while this account had no page: this is the
       // moment there is a chat list to find it in.
       if (!m_pendingChatName.isEmpty() &&

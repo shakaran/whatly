@@ -2903,6 +2903,55 @@ private slots:
     LocalApi::setReadEnabled(false);
   }
 
+  void eventsReachWhoeverIsListening() {
+    LocalApiServer server;
+    bool locked = false;
+    server.setEventsAllowed([&] { return !locked; });
+    QVERIFY(server.start());
+    const int port = server.listeningPort();
+    LocalApi::setEventsEnabled(false);
+    LocalApi::setReadEnabled(true); // being allowed to read is not enough
+    QVERIFY(roundTrip(port, httpReq("GET", "/events", "secret"))
+                .startsWith("HTTP/1.1 403 "));
+    LocalApi::setReadEnabled(false);
+    LocalApi::enableEvents();
+    QVERIFY(roundTrip(port, httpReq("GET", "/events")).startsWith("HTTP/1.1 401 "));
+    QVERIFY(roundTrip(port, httpReq("POST", "/events", "secret"))
+                .startsWith("HTTP/1.1 405 "));
+    locked = true;
+    QVERIFY(roundTrip(port, httpReq("GET", "/events", "secret"))
+                .startsWith("HTTP/1.1 423 "));
+    locked = false;
+
+    QTcpSocket a, b;
+    for (QTcpSocket *s : {&a, &b}) {
+      s->connectToHost(QHostAddress::LocalHost, quint16(port));
+      QVERIFY(s->waitForConnected(3000));
+      s->write(httpReq("GET", "/events", "secret"));
+    }
+    QByteArray gotA, gotB;
+    QTRY_VERIFY((gotA += a.readAll()).contains(": connected"));
+    QTRY_VERIFY((gotB += b.readAll()).contains(": connected"));
+    QVERIFY(gotA.contains("Content-Type: text/event-stream\r\n"));
+    const QJsonObject message{{"id", "x\ndata: fake"}, {"text", "line\nbreak"}};
+    server.publishMessage(message);
+    const QByteArray frame = "event: message\nid: xdata: fake\ndata: " +
+                             QJsonDocument(message).toJson(QJsonDocument::Compact) +
+                             "\n\n";
+    QTRY_VERIFY((gotA += a.readAll()).endsWith(frame));
+    QTRY_VERIFY((gotB += b.readAll()).endsWith(frame));
+
+    // One that leaves does not disturb the other, and locking ends them all.
+    a.disconnectFromHost();
+    QTRY_COMPARE(a.state(), QAbstractSocket::UnconnectedState);
+    server.publishMessage({{"id", "2"}});
+    QTRY_VERIFY((gotB += b.readAll()).contains("id: 2\n"));
+    server.closeEventStreams();
+    QTRY_COMPARE(b.state(), QAbstractSocket::UnconnectedState);
+    LocalApi::setEventsEnabled(false);
+    LocalApi::setReadEnabled(false);
+  }
+
   void proposingNeedsItsOwnPermission() {
     LocalApiServer server;
     int calls = 0;

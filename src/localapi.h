@@ -4,8 +4,11 @@
 #include "messaging.h"
 
 #include <QByteArray>
+#include <QJsonObject>
+#include <QList>
 #include <QMap>
 #include <QObject>
+#include <QPointer>
 #include <QString>
 
 #include <functional>
@@ -46,6 +49,12 @@ bool isProposeEnabled();
 void setProposeEnabled(bool on);
 void enableProposing();
 
+// Being told about each message as it arrives (GET /events) is a fourth one.
+bool isEventsEnabled();
+void setEventsEnabled(bool on);
+void enableEvents();
+
+constexpr int kMaxEventStreams = 8;
 constexpr int kDefaultChats = 40;
 constexpr int kMaxChats = 100;
 constexpr int kDefaultMessages = 30;
@@ -114,6 +123,8 @@ bool parseProposal(const QByteArray &body, ProposeCommand *out, QString *error);
 // Connection: close. Defaults to JSON.
 QByteArray buildResponse(int status, const QByteArray &body,
                          const QByteArray &contentType = "application/json");
+// One server-sent event: "event: message", its id and the object as data.
+QByteArray eventFrame(const QJsonObject &message);
 // A one-field JSON object, e.g. jsonField("error","bad token") -> {"error":"…"}.
 QByteArray jsonField(const QString &key, const QString &value);
 
@@ -141,6 +152,13 @@ public:
   void setProposeHandler(const LocalApi::ProposeHandler &handler) {
     m_proposeHandler = handler;
   }
+  // Asked before a GET /events is accepted, for the app lock.
+  void setEventsAllowed(const std::function<bool()> &allowed) {
+    m_eventsAllowed = allowed;
+  }
+  // Hand a message to every open GET /events.
+  void publishMessage(const QJsonObject &message);
+  void closeEventStreams();
 
 signals:
   // A well-formed, authorised send request. The receiver performs the actual
@@ -158,6 +176,9 @@ private:
   QTcpServer *m_server = nullptr;
   LocalApi::ReadHandler m_readHandler;
   LocalApi::ProposeHandler m_proposeHandler;
+  std::function<bool()> m_eventsAllowed;
+  QList<QPointer<QTcpSocket>> m_streams; // the open GET /events
+  void writeToStreams(const QByteArray &bytes);
 };
 
 #endif // LOCALAPI_H

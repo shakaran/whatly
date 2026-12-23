@@ -55,7 +55,11 @@ void MainWindow::initLock() {
         if (d)
           d->setVisible(visible);
     };
-    connect(m_lockWidget, &Lock::locked, this, [=] { chatDialogs(false); });
+    connect(m_lockWidget, &Lock::locked, this, [=] {
+      chatDialogs(false);
+      if (m_localApi)
+        m_localApi->closeEventStreams();
+    });
     connect(m_lockWidget, &Lock::unLocked, this, [=] { chatDialogs(true); });
     connect(m_lockWidget, &Lock::passwordNotSet, m_settingsWidget, [=]() {
       SettingsManager::instance().settings().setValue("lockscreen", false);

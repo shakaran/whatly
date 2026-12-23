@@ -568,7 +568,11 @@ private:
   QAction *m_remind3hAction = nullptr;
   QAction *m_remindTomorrowAction = nullptr;
   void scheduleChatReminder(const QDateTime &when);
-  void scheduleReminderFor(const QString &chat, const QDateTime &when);
+  void scheduleReminderFor(const QString &account, const QString &chat,
+                           const QDateTime &when);
+  // Start or stop telling the local API about new messages, on every account.
+  void applyMessageEvents();
+  void applyMessageEvents(int account);
 
   // Warn once at startup when the data folder's volume is nearly full (WhatsApp
   // Web's LevelDB corrupts on truncated writes), and offer to move the folder to
