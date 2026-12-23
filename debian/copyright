@@ -25,6 +25,13 @@ License: MIT
  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
  THE SOFTWARE.
 
+Files: src/monocypher/*
+Copyright: 2017-2023 Loup Vaillant
+           2017-2019 Michael Savage
+           2017-2023 Fabio Scotoni
+License: BSD-2-Clause or CC0-1.0
+ See src/monocypher/LICENCE.md.
+
 Files: debian/*
 Copyright: 2021 Keshav Bhatt
            2026 Ángel Guzmán Maeso

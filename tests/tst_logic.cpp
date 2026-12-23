@@ -52,6 +52,7 @@
 
 #include "mediastuck.h"
 #include "safemode.h"
+#include "sealedfile.h"
 #include "waselectors.h"
 #include "utils.h"
 #include "common.h"
@@ -2359,6 +2360,107 @@ private slots:
     r = ask(call).value("result").toObject(); // not running
     QCOMPARE(r.value("isError").toBool(), true);
     QVERIFY(text(r).contains("--mcp-enable"));
+  }
+};
+
+class TstSealedFile : public QObject {
+  Q_OBJECT
+  using R = SealedFile::Result;
+  static QByteArray sealed(const QByteArray &plain, const QString &pass) {
+    QBuffer in, out;
+    in.setData(plain);
+    in.open(QIODevice::ReadOnly);
+    out.open(QIODevice::WriteOnly);
+    QString e;
+    return SealedFile::seal(in, out, pass, &e) == R::Ok ? out.data() : QByteArray();
+  }
+  static R opened(const QByteArray &file, const QString &pass,
+                  QByteArray *plain = nullptr) {
+    QBuffer in, out;
+    in.setData(file);
+    in.open(QIODevice::ReadOnly);
+    out.open(QIODevice::WriteOnly);
+    QString e;
+    const R r = SealedFile::open(in, out, pass, &e);
+    if (plain)
+      *plain = out.data();
+    return r;
+  }
+  static constexpr int kMiB = 1024 * 1024;
+private slots:
+  void roundTrips_data() {
+    QTest::addColumn<int>("size");
+    for (int n : {0, 1, kMiB - 1, kMiB, kMiB + 1, 2 * kMiB})
+      QTest::newRow(qPrintable(QString::number(n))) << n;
+  }
+  void roundTrips() {
+    QFETCH(int, size);
+    QByteArray plain(size, 'a');
+    if (size)
+      plain[size / 2] = 'b';
+    const QByteArray file = sealed(plain, QStringLiteral("contraseña"));
+    QVERIFY(!file.contains("aaaaaaaa"));
+    QByteArray back;
+    QCOMPARE(opened(file, QStringLiteral("contraseña"), &back), R::Ok);
+    QVERIFY(back == plain);
+    // The same password, typed as base letter plus combining tilde.
+    QCOMPARE(opened(file, QStringLiteral("contrasen\u0303a")), R::Ok);
+    QCOMPARE(opened(file, QStringLiteral("contrasena")), R::WrongPassword);
+  }
+  void refusesWhatWasChanged() {
+    const QString pass = QStringLiteral("password");
+    const QByteArray file = sealed(QByteArray(kMiB + 10, 'a'), pass);
+    // Cut exactly between chunks: every remaining byte is genuine.
+    const int firstChunk = 14 + 45 + 21 + kMiB;
+    QCOMPARE(opened(file.left(firstChunk), pass), R::WrongPassword);
+    QCOMPARE(opened(file.chopped(1), pass), R::WrongPassword);
+    QCOMPARE(opened(file + 'x', pass), R::WrongPassword);
+    // Salt, nonce, "last" flag, size, mac, text.
+    for (int at : {20, 40, 59, 60, 70, 100, firstChunk, int(file.size()) - 1}) {
+      QByteArray bad = file;
+      bad[at] = char(bad[at] ^ 1);
+      QCOMPARE(opened(bad, pass), R::WrongPassword);
+    }
+    // A cost that would take all the memory is refused, not tried.
+    QByteArray greedy = file;
+    greedy.replace(15, 4, "\xff\xff\xff\xff");
+    QCOMPARE(opened(greedy, pass), R::WrongPassword);
+    QCOMPARE(opened("not one of ours", pass), R::NotSealed);
+  }
+  void profileWithASessionElsewhere() {
+    QSettings &s = SettingsManager::instance().settings();
+    QTemporaryDir disk, out;
+    s.setValue(QStringLiteral("storage/dataDir"), disk.path());
+    s.sync();
+    const QString session = disk.path() + QStringLiteral("/QtWebEngine/session");
+    QVERIFY(QDir().mkpath(QFileInfo(session).path()));
+    const auto write = [&](const QByteArray &d) {
+      QFile f(session);
+      return f.open(QIODevice::WriteOnly) && f.write(d) == d.size();
+    };
+    QVERIFY(write("linked"));
+    const QString archive = out.path() + QStringLiteral("/p.whatlybackup");
+    const QString pass = QStringLiteral("correct horse");
+    QString e;
+    QVERIFY2(Backup::exportProfile(archive, &e, pass), qPrintable(e));
+    QVERIFY(SealedFile::isSealed(archive));
+#ifdef Q_OS_UNIX
+    QVERIFY(!(QFile::permissions(archive) & (QFile::ReadGroup | QFile::ReadOther)));
+#endif
+    QVERIFY(write("broken"));
+    // A wrong password changes nothing.
+    QVERIFY(!Backup::importProfile(archive, &e, QStringLiteral("wrong horse")));
+    QVERIFY(!e.isEmpty());
+    const auto content = [&] {
+      QFile f(session);
+      return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray();
+    };
+    QCOMPARE(content(), QByteArray("broken"));
+    QVERIFY2(Backup::importProfile(archive, &e, pass), qPrintable(e));
+    QCOMPARE(content(), QByteArray("linked"));
+    QCOMPARE(s.value(QStringLiteral("storage/dataDir")).toString(), disk.path());
+    s.remove(QStringLiteral("storage/dataDir"));
+    s.sync();
   }
 };
 
@@ -7164,6 +7266,7 @@ int main(int argc, char *argv[]) {
   { TstAccountTabBar t;       run(&t); }
   { TstShortcuts t;           run(&t); }
   { TstBackup t;              run(&t); }
+  { TstSealedFile t;          run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }
   { TstSessionBackup t;       run(&t); }

@@ -57,7 +57,7 @@ add_executable(tst_logic
     ${S}/accounttabbar.cpp
     ${S}/mprisplayer.cpp
     ${S}/imageannotator.cpp
-    ${S}/safemode.cpp ${S}/waselectors.cpp
+    ${S}/safemode.cpp ${S}/waselectors.cpp ${S}/sealedfile.cpp ${S}/monocypher/monocypher.c
     ${S}/icons.qrc
 )
 target_include_directories(tst_logic PRIVATE ${S} ${CMAKE_BINARY_DIR})

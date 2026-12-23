@@ -3,6 +3,7 @@
 #include "ui_settingswidget.h"
 
 #include "mainwindow.h"
+#include <QDialogButtonBox>
 #include <QDateTime>
 #include <QDebug>
 #include <QFileDialog>
@@ -59,6 +60,7 @@
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
+#include "sealedfile.h"
 #include "screenlock.h"
 #include "focusmode.h"
 #include "hdmedia.h"
@@ -1216,23 +1218,80 @@ void SettingsWidget::on_clearCacheButton_clicked() {
         StorageInfo::humanReadable(StorageInfo::directorySize(cachePath())));
 }
 
+// Asks how to protect a profile archive. False if the user backs out; an empty
+// *password means they chose to leave it unprotected.
+static bool askArchivePassword(QWidget *parent, QString *password) {
+  constexpr int kMinLength = 8;
+  QDialog dialog(parent);
+  dialog.setWindowTitle(QObject::tr("Export profile"));
+  auto *layout = new QVBoxLayout(&dialog);
+  auto *intro = new QLabel(
+      QObject::tr("The archive will contain your logged-in WhatsApp session: "
+                  "whoever opens it can use your account."),
+      &dialog);
+  intro->setWordWrap(true);
+  layout->addWidget(intro);
+  auto *protect =
+      new QCheckBox(QObject::tr("Protect it with a password"), &dialog);
+  protect->setChecked(true);
+  layout->addWidget(protect);
+  auto *first = new QLineEdit(&dialog);
+  auto *second = new QLineEdit(&dialog);
+  first->setPlaceholderText(
+      QObject::tr("Password (at least %1 characters)").arg(kMinLength));
+  second->setPlaceholderText(QObject::tr("Repeat the password"));
+  for (QLineEdit *e : {first, second}) {
+    e->setEchoMode(QLineEdit::Password);
+    layout->addWidget(e);
+    QObject::connect(protect, &QCheckBox::toggled, e, &QWidget::setEnabled);
+  }
+  auto *note = new QLabel(QObject::tr("If you forget the password, the archive "
+                                      "cannot be recovered."),
+                          &dialog);
+  note->setWordWrap(true);
+  layout->addWidget(note);
+  auto *buttons = new QDialogButtonBox(
+      QDialogButtonBox::Ok | QDialogButtonBox::Cancel, &dialog);
+  layout->addWidget(buttons);
+  const auto update = [=] {
+    buttons->button(QDialogButtonBox::Ok)
+        ->setEnabled(!protect->isChecked() ||
+                     (first->text().size() >= kMinLength &&
+                      first->text() == second->text()));
+  };
+  QObject::connect(protect, &QCheckBox::toggled, &dialog, update);
+  QObject::connect(first, &QLineEdit::textChanged, &dialog, update);
+  QObject::connect(second, &QLineEdit::textChanged, &dialog, update);
+  QObject::connect(buttons, &QDialogButtonBox::accepted, &dialog,
+                   &QDialog::accept);
+  QObject::connect(buttons, &QDialogButtonBox::rejected, &dialog,
+                   &QDialog::reject);
+  update();
+  if (dialog.exec() != QDialog::Accepted)
+    return false;
+  *password = protect->isChecked() ? first->text() : QString();
+  return true;
+}
+
 void SettingsWidget::on_exportProfileButton_clicked() {
-  if (QMessageBox::warning(
-          this, tr("Export profile"),
-          tr("The archive will contain your logged-in WhatsApp session. Keep "
-             "it private. Continue?"),
-          QMessageBox::Yes | QMessageBox::No) != QMessageBox::Yes)
+  QString password;
+  if (!askArchivePassword(this, &password))
     return;
+  const QString extension = password.isEmpty()
+                                ? QStringLiteral(".tar.gz")
+                                : QStringLiteral(".whatlybackup");
   QString path = QFileDialog::getSaveFileName(
-      this, tr("Export profile"),
-      QStringLiteral("whatly-profile.tar.gz"),
-      tr("Archives (*.tar.gz)"));
+      this, tr("Export profile"), QStringLiteral("whatly-profile") + extension,
+      tr("Archives (%1)").arg(QLatin1Char('*') + extension));
   if (path.isEmpty())
     return;
-  if (!path.endsWith(QLatin1String(".tar.gz")))
-    path += QStringLiteral(".tar.gz");
+  if (!path.endsWith(extension))
+    path += extension;
   QString error;
-  if (Backup::exportProfile(path, &error))
+  QApplication::setOverrideCursor(Qt::WaitCursor);
+  const bool ok = Backup::exportProfile(path, &error, password);
+  QApplication::restoreOverrideCursor();
+  if (ok)
     QMessageBox::information(this, tr("Export profile"),
                              tr("Profile exported."));
   else
@@ -1241,7 +1300,8 @@ void SettingsWidget::on_exportProfileButton_clicked() {
 
 void SettingsWidget::on_importProfileButton_clicked() {
   const QString path = QFileDialog::getOpenFileName(
-      this, tr("Import profile"), QString(), tr("Archives (*.tar.gz)"));
+      this, tr("Import profile"), QString(),
+      tr("Archives (%1)").arg(QStringLiteral("*.whatlybackup *.tar.gz")));
   if (path.isEmpty())
     return;
   if (QMessageBox::warning(
@@ -1250,8 +1310,20 @@ void SettingsWidget::on_importProfileButton_clicked() {
              "then Whatly must be restarted. Continue?"),
           QMessageBox::Yes | QMessageBox::No) != QMessageBox::Yes)
     return;
+  QString password;
+  if (SealedFile::isSealed(path)) {
+    bool ok = false;
+    password = QInputDialog::getText(this, tr("Import profile"),
+                                     tr("Password of the archive:"),
+                                     QLineEdit::Password, QString(), &ok);
+    if (!ok)
+      return;
+  }
   QString error;
-  if (Backup::importProfile(path, &error))
+  QApplication::setOverrideCursor(Qt::WaitCursor);
+  const bool ok = Backup::importProfile(path, &error, password);
+  QApplication::restoreOverrideCursor();
+  if (ok)
     QMessageBox::information(
         this, tr("Import profile"),
         tr("Profile imported. Please restart Whatly."));

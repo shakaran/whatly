@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(whatly LANGUAGES CXX)
+project(whatly LANGUAGES C CXX) # C for the bundled Monocypher
 
 # Set the C++ standard
 set(CMAKE_CXX_STANDARD 17)
@@ -273,7 +273,9 @@ set(SOURCES
     src/mcpserver.cpp
     src/chatreader.cpp
     src/safemode.cpp
+    src/sealedfile.cpp
     src/waselectors.cpp
+    src/monocypher/monocypher.c
     src/cloudwebhook.cpp
     src/scheduledmessages.cpp
     src/scheduledmessagesdialog.cpp
@@ -367,6 +369,7 @@ set(HEADERS
     src/mcpserver.h
     src/chatreader.h
     src/safemode.h
+    src/sealedfile.h
     src/waselectors.h
     src/cloudwebhook.h
     src/scheduledmessages.h
