@@ -68,6 +68,10 @@ parts:
       - cmake/latest/stable
     build-packages:
       - libxkbcommon-dev
+      # CMakeLists.txt links X11 and xcb directly. Declared here rather than
+      # relying on the KDE SDK snap to carry their development files.
+      - libx11-dev
+      - libxcb1-dev
       - libdrm-dev
       # Provides qwebengine_convert_dict, which the build uses to turn the
       # hunspell dictionaries into the .bdic format Qt WebEngine needs. Without
