@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Dijanjostika</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Għadha ma ġiet irrekordjata l-ebda dijanjostika tal-iscrolling. Ixgħel il-ġbir, isskrollja chat għal ftit sekondi, imbagħad ikkopja.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Id-dijanjostika tal-iscrolling ġiet ikkupjata fil-clipboard (u miżjuda mal-log). Waħħalha fir-rapport tal-bug tiegħek.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Qed tistenna risposta…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Għadu ma tkejjel xejn. Ixgħel il-ġbir, skrollja chat jew ikteb għal ftit sekondi, imbagħad ikkopja.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Iċ-ċifri ġew ikkupjati fil-clipboard (u miżjuda mal-log). Waħħalhom fir-rapport tal-bug tiegħek.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Password ħażina, jew il-fajl huwa bil-ħsara.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Kważi %1 persuna diġà jużaw Whatly kuljum, u l-għadd qed ikompli jikber. Tniżżel aktar minn %2 darba.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Agħti stilla lil Whatly fuq GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Jekk Whatly jogħġbok, tgħinna ħafna billi tgħid lil ħbiebek dwaru jew tagħtih stilla fuq GitHub. Grazzi!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Avvanzat</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Iġbor dijanjostika tal-iscrolling</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Jirrekordja kemm iċ-chat jiskrollja bla xkiel, biex tehmeż ma&apos; rapport ta&apos; bug. Mitfi b&apos;mod predefinit; ma jagħmel xejn sakemm tixgħlu, u ma jżid xejn ma&apos; sessjoni normali.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Ikkopja d-dijanjostika</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Ikkopja ċ-ċifri miġbura tal-iscrolling fil-clipboard (u fil-log) sabiex ikunu jistgħu jitwaħħlu f&apos;rapport ta&apos; bug.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Esporta l-profil</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>L-arkivju se jkun fih is-sessjoni tiegħek ta&apos; WhatsApp illoggjata. Żommu privat. Tkompli?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arkivji (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Iċ-ċwievet tal-aċċess tiegħek u l-password tal-proxy jinżammu fil-keyring tas-sistema.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Iġbor id-dijanjostika tal-prestazzjoni</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Ikkopja ċ-ċifri miġbura fil-clipboard (u fil-log) biex ikunu jistgħu jitwaħħlu f&apos;rapport ta&apos; bug.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Ikejjel kemm iċ-chats jiskrolljaw bla xkiel u kemm idum jidher dak li tittajpja, biex tehmeż ma&apos; rapport ta&apos; bug. Jiġu rreġistrati biss il-ħinijiet, qatt dak li tikteb. Mitfi b&apos;mod predefinit.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Tippermetti lil %1 jiftaħ il-ħoloq kollha ta&apos; %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Il-video ma setax jitniżżel. (Ikklikkja biex tagħlaq.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Vidjows</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Agħlaq</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Iftaħ bil-plejer tas-sistema</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Qed jiftaħ…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Dan il-video ma jistax jindaqq hawn.</translation>
     </message>
 </context>
 </TS>

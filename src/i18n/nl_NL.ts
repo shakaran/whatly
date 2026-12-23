@@ -933,16 +933,6 @@ Wilt u de beveiligingscontrole negeren en doorgaan?   </translation>
         <translation>Diagnostiek</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Nog geen scroll-diagnostiek geregistreerd. Schakel verzamelen in, scroll een paar seconden door een gesprek en kopieer daarna.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Scroll-diagnostiek gekopieerd naar het klembord (en toegevoegd aan het logboek). Plak het in je bugrapport.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ Je kunt elk account naar een eigen venster slepen: klik met de rechtermuisknop o
     <message>
         <source>Waiting for a reply…</source>
         <translation>Wachten op antwoord…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Er is nog niets gemeten. Schakel het verzamelen in, scrol door een gesprek of typ een paar seconden en kopieer daarna.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>De cijfers zijn gekopieerd naar het klembord (en toegevoegd aan het logboek). Plak ze in je bugrapport.</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Stel eerst het wachtwoord in bij de instellingen.</translation>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Verkeerd wachtwoord, of het bestand is beschadigd.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Bijna %1 mensen gebruiken Whatly al elke dag, en dat aantal blijft groeien. De app is meer dan %2 keer gedownload.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Geef Whatly een ster op GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Vind je Whatly fijn? Dan help je enorm door je vrienden erover te vertellen of een ster te geven op GitHub. Bedankt!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Stel eerst het wachtwoord in bij de instellingen.</translation>
         <translation>Geavanceerd</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Scroll-diagnostiek verzamelen</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Registreert hoe soepel het gesprek scrolt, om bij een bugrapport te voegen. Standaard uit; het doet niets totdat je het inschakelt en voegt niets toe aan een normale sessie.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Diagnostiek kopiëren</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopieert de verzamelde scrollgegevens naar het klembord (en het logboek) zodat ze in een bugrapport geplakt kunnen worden.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Stel eerst het wachtwoord in bij de instellingen.</translation>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Profiel exporteren</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Het archief bevat je aangemelde WhatsApp-sessie. Houd het privé. Doorgaan?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Archieven (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Je toegangssleutels en het proxywachtwoord worden bewaard in de sleutelbos van het systeem.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Prestatiediagnostiek verzamelen</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopieer de verzamelde cijfers naar het klembord (en het logboek), zodat je ze in een bugrapport kunt plakken.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Meet hoe soepel gesprekken scrollen en hoe lang het duurt voordat je toetsaanslagen verschijnen, om bij een bugrapport te voegen. Alleen tijden worden vastgelegd, nooit wat je typt. Standaard uit.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 toestaan alle %2-koppelingen te openen?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>De video kon niet worden gedownload. (Klik om te sluiten.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Wilt u de pagina herladen?</translation>
     <message>
         <source>Videos</source>
         <translation>Video&apos;s</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Sluiten</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Openen met de systeemspeler</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Openen…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Deze video kan hier niet worden afgespeeld.</translation>
     </message>
 </context>
 </TS>

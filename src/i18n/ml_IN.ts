@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>ഡയഗ്നോസ്റ്റിക്സ്</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>ഇതുവരെ സ്ക്രോൾ ഡയഗ്നോസ്റ്റിക്സ് രേഖപ്പെടുത്തിയിട്ടില്ല. ശേഖരണം ഓണാക്കി, കുറച്ച് സെക്കൻഡ് ഒരു ചാറ്റ് സ്ക്രോൾ ചെയ്ത ശേഷം പകർത്തുക.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>സ്ക്രോൾ ഡയഗ്നോസ്റ്റിക്സ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി (ലോഗിൽ ചേർത്തിട്ടുമുണ്ട്). നിങ്ങളുടെ ബഗ് റിപ്പോർട്ടിൽ ഇവ ഒട്ടിക്കുക.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>മറുപടിക്കായി കാത്തിരിക്കുന്നു…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>ഇതുവരെ ഒന്നും അളന്നിട്ടില്ല. ശേഖരണം ഓണാക്കുക, കുറച്ച് സെക്കൻഡ് ഒരു ചാറ്റ് സ്ക്രോൾ ചെയ്യുകയോ ടൈപ്പ് ചെയ്യുകയോ ചെയ്യുക, തുടർന്ന് പകർത്തുക.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>കണക്കുകൾ ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി (ലോഗിൽ ചേർത്തിട്ടുമുണ്ട്). നിങ്ങളുടെ ബഗ് റിപ്പോർട്ടിൽ ഇവ ഒട്ടിക്കുക.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>പാസ്‌വേഡ് തെറ്റാണ്, അല്ലെങ്കിൽ ഫയലിന് കേടുപാടുണ്ട്.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>%1-നടുത്ത് ആളുകൾ ഇപ്പോൾത്തന്നെ ദിവസവും Whatly ഉപയോഗിക്കുന്നു, ആ എണ്ണം കൂടിക്കൊണ്ടേയിരിക്കുന്നു. ഇതുവരെ %2-ലധികം തവണ ഇത് ഡൗൺലോഡ് ചെയ്തിട്ടുണ്ട്.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub-ൽ Whatly-ക്ക് ഒരു സ്റ്റാർ നൽകുക</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>നിങ്ങൾക്ക് ഇത് ഇഷ്ടപ്പെട്ടെങ്കിൽ, സുഹൃത്തുക്കളോട് ഇതിനെക്കുറിച്ച് പറയുന്നതും GitHub-ൽ ഒരു സ്റ്റാർ നൽകുന്നതും വലിയ സഹായമാണ്. നന്ദി!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>വിപുലമായത്</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>സ്ക്രോൾ ഡയഗ്നോസ്റ്റിക്സ് ശേഖരിക്കുക</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>ഒരു ബഗ് റിപ്പോർട്ടിൽ അറ്റാച്ച് ചെയ്യുന്നതിനായി ചാറ്റ് എത്ര സുഗമമായി സ്ക്രോൾ ചെയ്യുന്നു എന്ന് രേഖപ്പെടുത്തുന്നു. സ്വതവേ ഓഫ് ആണ്; നിങ്ങൾ ഓണാക്കുന്നത് വരെ ഇതൊന്നും ചെയ്യുന്നില്ല, കൂടാതെ സാധാരണ സെഷനിൽ ഒന്നും കൂട്ടിച്ചേർക്കുകയുമില്ല.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>ഡയഗ്നോസ്റ്റിക്സ് പകർത്തുക</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>ശേഖരിച്ച സ്ക്രോൾ കണക്കുകൾ ഒരു ബഗ് റിപ്പോർട്ടിൽ ഒട്ടിക്കാൻ കഴിയുന്നതിനായി ക്ലിപ്പ്ബോർഡിലേക്ക് (ലോഗിലേക്കും) പകർത്തുക.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>പ്രൊഫൈൽ എക്സ്‌പോർട്ട് ചെയ്യുക</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>ആർക്കൈവിൽ നിങ്ങളുടെ ലോഗിൻ ചെയ്ത WhatsApp സെഷൻ അടങ്ങിയിരിക്കും. ഇത് സ്വകാര്യമായി സൂക്ഷിക്കുക. തുടരണോ?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>ആർക്കൈവുകൾ (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>നിങ്ങളുടെ ആക്‌സസ് കീകളും പ്രോക്സി പാസ്‌വേഡും സിസ്റ്റം കീറിംഗിൽ സൂക്ഷിക്കുന്നു.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>പ്രകടന ഡയഗ്നോസ്റ്റിക്സ് ശേഖരിക്കുക</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>ശേഖരിച്ച കണക്കുകൾ ഒരു ബഗ് റിപ്പോർട്ടിൽ ഒട്ടിക്കാൻ കഴിയുംവിധം ക്ലിപ്പ്ബോർഡിലേക്ക് (ലോഗിലേക്കും) പകർത്തുക.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>ഒരു ബഗ് റിപ്പോർട്ടിൽ അറ്റാച്ച് ചെയ്യുന്നതിനായി, ചാറ്റുകൾ എത്ര സുഗമമായി സ്ക്രോൾ ചെയ്യുന്നു എന്നും ടൈപ്പ് ചെയ്യുന്നത് ദൃശ്യമാകാൻ എത്ര സമയമെടുക്കുന്നു എന്നും അളക്കുന്നു. സമയം മാത്രമേ രേഖപ്പെടുത്തൂ, നിങ്ങൾ ടൈപ്പ് ചെയ്യുന്നത് ഒരിക്കലും രേഖപ്പെടുത്തില്ല. സ്വതവേ ഓഫ് ആണ്.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>എല്ലാ %2 ലിങ്കുകളും തുറക്കാൻ %1-നെ അനുവദിക്കണോ?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>വീഡിയോ ഡൗൺലോഡ് ചെയ്യാനായില്ല. (തള്ളിക്കളയാൻ ക്ലിക്ക് ചെയ്യുക.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>വീഡിയോകൾ</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>സിസ്റ്റം പ്ലെയറിൽ തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>തുറക്കുന്നു…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>ഈ വീഡിയോ ഇവിടെ പ്ലേ ചെയ്യാനാകില്ല.</translation>
     </message>
 </context>
 </TS>

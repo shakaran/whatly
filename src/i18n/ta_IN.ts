@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>கண்டறிதல்</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>உருட்டல் கண்டறிதல் எதுவும் இன்னும் பதிவு செய்யப்படவில்லை. சேகரிப்பை இயக்கி, ஒரு உரையாடலைச் சில நொடிகள் உருட்டி, பின்னர் நகலெடுக்கவும்.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>உருட்டல் கண்டறிதல் தரவு கிளிப்போர்டில் நகலெடுக்கப்பட்டது (மற்றும் பதிவில் சேர்க்கப்பட்டது). அதை உங்கள் பிழைப் புகாரில் ஒட்டவும்.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>பதிலுக்காகக் காத்திருப்பவை…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>இன்னும் எதுவும் அளவிடப்படவில்லை. சேகரிப்பை இயக்கி, சில நொடிகள் ஒரு உரையாடலை உருட்டவும் அல்லது தட்டச்சு செய்யவும், பின்னர் நகலெடுக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>அளவீடுகள் கிளிப்போர்டில் நகலெடுக்கப்பட்டன (மற்றும் பதிவில் சேர்க்கப்பட்டன). அவற்றை உங்கள் பிழைப் புகாரில் ஒட்டவும்.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>கடவுச்சொல் தவறானது அல்லது கோப்பு சேதமடைந்துள்ளது.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>ஏற்கனவே கிட்டத்தட்ட %1 பேர் தினமும் Whatly-ஐப் பயன்படுத்துகிறார்கள், இந்த எண்ணிக்கை தொடர்ந்து வளர்ந்து வருகிறது. இது %2 முறைக்கு மேல் பதிவிறக்கப்பட்டுள்ளது.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub-இல் Whatly-க்கு நட்சத்திரம் இடுங்கள்</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>உங்களுக்குப் பிடித்திருந்தால், உங்கள் நண்பர்களிடம் இதைப் பற்றிச் சொல்வதோ GitHub-இல் நட்சத்திரம் இடுவதோ எங்களுக்குப் பெரிதும் உதவும். நன்றி!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>மேம்பட்டது</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>உருட்டல் கண்டறிதல் தரவைச் சேகரி</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>பிழைப் புகாரில் இணைக்க, உரையாடல் எவ்வளவு மென்மையாக உருள்கிறது என்பதைப் பதிவு செய்யும். இயல்பாக முடக்கப்பட்டுள்ளது; நீங்கள் இயக்கும் வரை இது எதுவும் செய்யாது, சாதாரண அமர்விலும் எதையும் சேர்க்காது.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>கண்டறிதல் தரவை நகலெடு</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>சேகரிக்கப்பட்ட உருட்டல் மதிப்புகளைக் கிளிப்போர்டுக்கு (மற்றும் பதிவுக்கு) நகலெடுக்கும்; இதனால் அவற்றைப் பிழைப் புகாரில் ஒட்டலாம்.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>சுயவிவரத்தை ஏற்றுமதி செய்</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>காப்பகத்தில் உங்கள் உள்நுழைந்த WhatsApp அமர்வு இருக்கும். இதைத் தனிப்பட்டதாக வைத்திருக்கவும். தொடரவா?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>காப்பகங்கள் (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>உங்கள் அணுகல் சாவிகளும் பதிலி (proxy) கடவுச்சொல்லும் கணினியின் சாவிக்கொத்தில் வைக்கப்படுகின்றன.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>செயல்திறன் கண்டறிதல் தரவைச் சேகரி</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>சேகரித்த அளவீடுகளைப் பிழைப் புகாரில் ஒட்டுவதற்கு ஏதுவாகக் கிளிப்போர்டுக்கு (மற்றும் பதிவுக்கு) நகலெடுக்கவும்.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>உரையாடல்கள் எவ்வளவு சீராக உருள்கின்றன, தட்டச்சு செய்யும் எழுத்துகள் தோன்ற எவ்வளவு நேரம் ஆகிறது என்பதை அளவிட்டுப் பிழைப் புகாருடன் இணைக்க உதவும். நேரங்கள் மட்டுமே பதிவு செய்யப்படும், நீங்கள் தட்டச்சு செய்வது ஒருபோதும் பதிவு செய்யப்படாது. இயல்பாக முடக்கப்பட்டுள்ளது.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>அனைத்து %2 இணைப்புகளையும் திறக்க %1-க்கு அனுமதி வழங்கவா?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>வீடியோவைப் பதிவிறக்க முடியவில்லை. (மறைக்கக் கிளிக் செய்யவும்.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>வீடியோக்கள்</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>கணினியின் பிளேயரில் திற</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>திறக்கிறது…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>இந்த வீடியோவை இங்கே இயக்க முடியாது.</translation>
     </message>
 </context>
 </TS>

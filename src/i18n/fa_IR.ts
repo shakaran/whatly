@@ -647,16 +647,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>داده‌های تشخیصی</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>هنوز هیچ داده تشخیصی پیمایشی ثبت نشده است. جمع‌آوری را روشن کنید، چند ثانیه در یک گفت‌وگو پیمایش کنید، سپس کپی کنید.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>داده‌های تشخیصی پیمایش در بریده‌دان کپی شد (و به گزارش افزوده شد). آن‌ها را در گزارش خطای خود جای‌گذاری کنید.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1680,6 +1670,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>در انتظار پاسخ…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>هنوز چیزی اندازه‌گیری نشده است. جمع‌آوری را روشن کنید، چند ثانیه در یک گفت‌وگو پیمایش یا تایپ کنید، سپس کپی کنید.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>ارقام در بریده‌دان کپی شد (و به گزارش افزوده شد). آن‌ها را در گزارش خطای خود جای‌گذاری کنید.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2462,6 +2460,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>رمز عبور اشتباه است یا فایل آسیب دیده است.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>همین حالا نزدیک به %1 نفر هر روز از Whatly استفاده می‌کنند و این تعداد همچنان رو به افزایش است. این برنامه بیش از %2 بار دانلود شده است.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>به Whatly در GitHub ستاره بدهید</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>اگر آن را دوست دارید، معرفی‌اش به دوستانتان یا دادن یک ستاره در GitHub کمک بزرگی به ماست. سپاسگزاریم!</translation>
     </message>
 </context>
 <context>
@@ -4124,24 +4134,9 @@ Please setup the password in the Settings first.</source>
         <translation>پیشرفته</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>جمع‌آوری داده‌های تشخیصی پیمایش</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>میزان روان بودن پیمایش گفت‌وگو را ثبت می‌کند تا به گزارش خطا پیوست شود. به‌طور پیش‌فرض خاموش است؛ تا زمانی که آن را روشن نکنید کاری انجام نمی‌دهد و چیزی به یک نشست عادی نمی‌افزاید.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>کپی داده‌های تشخیصی</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>ارقام پیمایش جمع‌آوری‌شده را در بریده‌دان (و گزارش) کپی کنید تا بتوان آن‌ها را در گزارش خطا جای‌گذاری کرد.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4175,17 +4170,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>خروجی گرفتن از پروفایل</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>این بایگانی شامل نشست واردشده WhatsApp شما خواهد بود. آن را خصوصی نگه دارید. ادامه می‌دهید؟</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>بایگانی‌ها (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>کلیدهای دسترسی شما و رمز عبور پروکسی در دسته‌کلید سیستم نگهداری می‌شوند.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>جمع‌آوری داده‌های تشخیصی عملکرد</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>ارقام جمع‌آوری‌شده را در بریده‌دان (و گزارش) کپی کنید تا بتوان آن‌ها را در گزارش خطا جای‌گذاری کرد.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>میزان روان بودن پیمایش گفت‌وگوها و مدت زمان نمایان شدن کلیدهای فشرده‌شده را اندازه می‌گیرد تا به گزارش خطا پیوست شود. فقط زمان‌ها ثبت می‌شوند و آنچه تایپ می‌کنید هرگز ثبت نمی‌شود. به‌طور پیش‌فرض خاموش است.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>به %1 اجازه داده شود همه پیوندهای %2 را باز کند؟</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>ویدیو دانلود نشد. (برای بستن کلیک کنید.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>ویدیوها</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>بستن</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>باز کردن با پخش‌کننده سیستم</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>در حال باز کردن…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>این ویدیو در اینجا قابل پخش نیست.</translation>
     </message>
 </context>
 </TS>

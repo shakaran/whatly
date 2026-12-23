@@ -647,16 +647,6 @@ Bạn có muốn bỏ qua kiểm tra bảo mật và tiếp tục không?   </tr
         <translation>Chẩn đoán</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Chưa ghi lại chẩn đoán cuộn nào. Hãy bật thu thập, cuộn một cuộc trò chuyện trong vài giây, rồi sao chép.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Đã sao chép chẩn đoán cuộn vào bảng nhớ tạm (và đã thêm vào nhật ký). Hãy dán chúng vào báo cáo lỗi của bạn.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1680,6 +1670,14 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>Waiting for a reply…</source>
         <translation>Đang chờ trả lời…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Chưa đo được gì. Hãy bật thu thập, cuộn một cuộc trò chuyện hoặc gõ phím trong vài giây, rồi sao chép.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Đã sao chép các số liệu vào bảng nhớ tạm (và đã thêm vào nhật ký). Hãy dán chúng vào báo cáo lỗi của bạn.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2462,6 +2460,18 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Sai mật khẩu hoặc tệp bị hỏng.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Đã có gần %1 người dùng Whatly mỗi ngày, và con số này vẫn đang tăng lên. Ứng dụng đã được tải xuống hơn %2 lần.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Gắn sao cho Whatly trên GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Nếu bạn thích ứng dụng, việc giới thiệu cho bạn bè hoặc gắn sao trên GitHub sẽ giúp ích rất nhiều. Cảm ơn bạn!</translation>
     </message>
 </context>
 <context>
@@ -4124,24 +4134,9 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
         <translation>Nâng cao</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Thu thập chẩn đoán cuộn</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Ghi lại mức độ mượt mà khi cuộn cuộc trò chuyện để đính kèm vào báo cáo lỗi. Mặc định tắt; nó không làm gì cho đến khi bạn bật lên và không ảnh hưởng gì đến phiên sử dụng bình thường.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Sao chép chẩn đoán</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Sao chép các số liệu cuộn đã thu thập vào bảng nhớ tạm (và nhật ký) để có thể dán vào báo cáo lỗi.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4175,17 +4170,6 @@ Vui lòng thiết lập mật khẩu trong Cài đặt trước.</translation>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Xuất hồ sơ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Tệp nén sẽ chứa phiên WhatsApp đã đăng nhập của bạn. Hãy giữ bí mật. Tiếp tục?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Tệp nén (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Các khóa truy cập và mật khẩu proxy của bạn được lưu trong kho khóa của hệ thống.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Thu thập chẩn đoán hiệu năng</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Sao chép các số liệu đã thu thập vào bảng nhớ tạm (và nhật ký) để có thể dán vào báo cáo lỗi.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Đo độ mượt khi cuộn các cuộc trò chuyện và thời gian để ký tự bạn gõ hiện ra, để đính kèm vào báo cáo lỗi. Chỉ ghi lại thời gian, không bao giờ ghi lại nội dung bạn gõ. Mặc định tắt.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Cho phép %1 mở tất cả liên kết %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Không thể tải video xuống. (Nhấp để đóng.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Bạn có muốn tải lại trang không?</translation>
     <message>
         <source>Videos</source>
         <translation>Video</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Mở bằng trình phát của hệ thống</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Đang mở…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Không thể phát video này tại đây.</translation>
     </message>
 </context>
 </TS>

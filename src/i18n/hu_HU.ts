@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnosztika</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Még nincs rögzített görgetési diagnosztika. Kapcsolja be a gyűjtést, görgessen egy csevegésben néhány másodpercig, majd másolja ki.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>A görgetési diagnosztika a vágólapra másolva (és hozzáadva a naplóhoz). Illessze be a hibajelentésbe.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Válaszra vár…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Még nem történt mérés. Kapcsolja be a gyűjtést, görgessen egy csevegésben vagy gépeljen néhány másodpercig, majd másolja ki.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Az adatok a vágólapra másolva (és hozzáadva a naplóhoz). Illessze be őket a hibajelentésbe.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Hibás a jelszó, vagy a fájl sérült.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Már közel %1 ember használja nap mint nap a Whatlyt, és a számuk folyamatosan nő. Eddig több mint %2 alkalommal töltötték le.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Csillagozza a Whatlyt a GitHubon</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Ha tetszik Önnek, sokat segít, ha mesél róla a barátainak, vagy csillagot ad neki a GitHubon. Köszönjük!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Haladó</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Görgetési diagnosztika gyűjtése</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Rögzíti, mennyire simán görget a csevegés, hogy hibajelentéshez lehessen csatolni. Alapértelmezés szerint ki van kapcsolva; nem csinál semmit, amíg be nem kapcsolja, és semmit nem ad hozzá a normál munkamenethez.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Diagnosztika másolása</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Az összegyűjtött görgetési adatok vágólapra (és naplóba) másolása, hogy be lehessen illeszteni egy hibajelentésbe.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Profil exportálása</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Az archívum tartalmazni fogja a bejelentkezett WhatsApp-munkamenetét. Tartsa bizalmasan. Folytatja?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Archívumok (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>A hozzáférési kulcsai és a proxy jelszava a rendszer kulcstartójában tárolódnak.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Teljesítménydiagnosztika gyűjtése</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Az összegyűjtött adatok másolása a vágólapra (és a naplóba), hogy be lehessen illeszteni őket egy hibajelentésbe.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Méri, mennyire simán görgethetők a csevegések, és mennyi idő alatt jelennek meg a leütött billentyűk, hogy hibajelentéshez lehessen csatolni. Csak időket rögzít, azt soha, hogy mit ír. Alapértelmezés szerint ki van kapcsolva.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Engedélyezi a(z) %1 számára, hogy megnyissa az összes %2 hivatkozást?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>A videót nem sikerült letölteni. (Kattintson az elvetéshez.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Videók</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Megnyitás a rendszer lejátszójával</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Megnyitás…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Ez a videó itt nem játszható le.</translation>
     </message>
 </context>
 </TS>

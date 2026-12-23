@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnóisic</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Níl aon diagnóisic scrollaithe taifeadta fós. Cas air an bailiú, scrollaigh comhrá ar feadh cúpla soicind, agus ansin cóipeáil.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Cóipeáladh an diagnóisic scrollaithe go dtí an ghearrthaisce (agus cuireadh leis an loga í). Greamaigh isteach i do thuairisc fhabht í.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Ag fanacht le freagra…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Níor tomhaiseadh aon rud fós. Cas air an bailiú, scrollaigh comhrá nó clóscríobh ar feadh cúpla soicind, agus ansin cóipeáil.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Cóipeáladh na figiúirí go dtí an ghearrthaisce (agus cuireadh leis an loga iad). Greamaigh isteach i do thuairisc fhabht iad.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Pasfhocal mícheart, nó tá an comhad damáistithe.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Tá beagnach %1 duine ag úsáid Whatly gach lá cheana féin, agus tá an líon ag fás i gcónaí. Íoslódáladh níos mó ná %2 uair é.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Tabhair réalta do Whatly ar GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Má thaitníonn sé leat, is mór an chabhair é a lua le do chairde nó réalta a thabhairt dó ar GitHub. Go raibh maith agat!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Ardleibhéal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Bailigh diagnóisic scrollaithe</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Taifeadann sé cé chomh réidh is a scrollaíonn an comhrá, le ceangal le tuairisc fhabht. As de réir réamhshocraithe; ní dhéanann sé aon rud go dtí go gcuireann tú air é, agus ní chuireann sé aon rud le gnáthsheisiún.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Cóipeáil diagnóisic</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Cóipeáil na figiúirí scrollaithe bailithe go dtí an ghearrthaisce (agus an loga) ionas gur féidir iad a ghreamú isteach i dtuairisc fhabht.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Easpórtáil próifíl</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Beidh do sheisiún WhatsApp logáilte isteach sa chartlann. Coinnigh príobháideach í. Lean ar aghaidh?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Cartlanna (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Coinnítear d&apos;eochracha rochtana agus pasfhocal an tseachfhreastalaí i bhfáinne eochracha an chórais.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Bailigh diagnóisic feidhmíochta</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Cóipeáil na figiúirí a bailíodh go dtí an ghearrthaisce (agus an loga) ionas gur féidir iad a ghreamú isteach i dtuairisc fhabht.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Tomhaiseann sé cé chomh réidh is a scrollaíonn comhráite agus cá fhad a thógann sé ar eochracha a thaispeáint, le ceangal le tuairisc fhabht. Ní thaifeadtar ach amanna, agus ní thaifeadtar a gclóscríobhann tú riamh. As de réir réamhshocraithe.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Cead a thabhairt do %1 gach nasc %2 a oscailt?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Níorbh fhéidir an físeán a íoslódáil. (Cliceáil chun é seo a dhíbirt.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Físeáin</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Oscail le seinnteoir an chórais</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Ag oscailt…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Ní féidir an físeán seo a sheinm anseo.</translation>
     </message>
 </context>
 </TS>

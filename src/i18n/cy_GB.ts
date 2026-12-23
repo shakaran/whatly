@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnosteg</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Dim diagnosteg sgrolio wedi'i chofnodi eto. Trowch gasglu ymlaen, sgroliwch sgwrs am ychydig eiliadau, yna copïwch.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Diagnosteg sgrolio wedi'i chopïo i'r clipfwrdd (ac wedi'i hychwanegu at y cofnod). Gludwch hi i'ch adroddiad nam.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Aros am ateb…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Does dim wedi&apos;i fesur eto. Trowch gasglu ymlaen, sgroliwch sgwrs neu teipiwch am ychydig eiliadau, yna copïwch.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Copïwyd y ffigurau i&apos;r clipfwrdd (a&apos;u hychwanegu at y cofnod). Gludwch nhw i&apos;ch adroddiad nam.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Cyfrinair anghywir, neu mae&apos;r ffeil wedi&apos;i difrodi.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Mae bron i %1 o bobl eisoes yn defnyddio Whatly bob dydd, ac mae&apos;r nifer yn dal i dyfu. Mae wedi&apos;i lawrlwytho dros %2 o weithiau.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Rhowch seren i Whatly ar GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Os ydych chi&apos;n ei hoffi, mae dweud wrth eich ffrindiau amdano neu roi seren iddo ar GitHub yn help mawr. Diolch!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Uwch</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Casglu diagnosteg sgrolio</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Yn cofnodi pa mor llyfn y mae'r sgwrs yn sgrolio, i'w atodi i adroddiad nam. I ffwrdd yn ddiofyn; nid yw'n gwneud dim nes i chi ei droi ymlaen, ac nid yw'n ychwanegu dim at sesiwn arferol.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Copïo diagnosteg</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Copïo'r ffigurau sgrolio a gasglwyd i'r clipfwrdd (a'r cofnod) fel y gellir eu gludo i adroddiad nam.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Allforio proffil</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Bydd yr archif yn cynnwys eich sesiwn WhatsApp wedi'i mewngofnodi. Cadwch hi'n breifat. Parhau?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Archifau (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Cedwir eich allweddi mynediad a chyfrinair y dirprwy yng nghylch allweddi&apos;r system.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Casglu diagnosteg perfformiad</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Copïo&apos;r ffigurau a gasglwyd i&apos;r clipfwrdd (a&apos;r cofnod) fel y gellir eu gludo i adroddiad nam.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Yn mesur pa mor llyfn y mae sgyrsiau&apos;n sgrolio a faint o amser y mae bysellau&apos;n ei gymryd i ymddangos, i&apos;w atodi i adroddiad nam. Dim ond amseroedd a gofnodir, byth yr hyn rydych chi&apos;n ei deipio. I ffwrdd yn ddiofyn.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>Caniatáu i %1 agor pob dolen %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Nid oedd modd lawrlwytho&apos;r fideo. (Cliciwch i waredu.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Fideos</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Agor gyda chwaraewr y system</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Yn agor…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Nid oes modd chwarae&apos;r fideo hwn yma.</translation>
     </message>
 </context>
 </TS>

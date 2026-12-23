@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Ախտորոշում</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Ոլորման ախտորոշիչ տվյալներ դեռ չեն գրանցվել։ Միացրեք հավաքագրումը, մի քանի վայրկյան ոլորեք զրույցը, ապա պատճենեք։</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Ոլորման ախտորոշիչ տվյալները պատճենվել են սեղմատախտակին (և ավելացվել մատյանում)։ Տեղադրեք դրանք ձեր սխալի հաշվետվության մեջ։</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Պատասխանի սպասող…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Դեռ ոչինչ չի չափվել։ Միացրեք հավաքագրումը, մի քանի վայրկյան ոլորեք զրույցը կամ տեքստ մուտքագրեք, ապա պատճենեք։</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Տվյալները պատճենվել են սեղմատախտակին (և ավելացվել մատյանում)։ Տեղադրեք դրանք ձեր սխալի հաշվետվության մեջ։</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Գաղտնաբառը սխալ է, կամ ֆայլը վնասված է։</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Արդեն գրեթե %1 մարդ ամեն օր օգտվում է Whatly-ից, և նրանց թիվը շարունակում է աճել։ Այն ներբեռնվել է ավելի քան %2 անգամ։</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Աստղ տալ Whatly-ին GitHub-ում</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Եթե այն ձեզ դուր է գալիս, շատ կօգնեք, եթե պատմեք դրա մասին ձեր ընկերներին կամ աստղ տաք GitHub-ում։ Շնորհակալությո՛ւն։</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Առաջադեմ</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Հավաքել ոլորման ախտորոշիչ տվյալներ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Գրանցում է, թե որքան սահուն է ոլորվում զրույցը՝ սխալի հաշվետվությանը կցելու համար։ Լռելյայն անջատված է․ ոչինչ չի անում, քանի դեռ չեք միացրել, և ոչինչ չի ավելացնում սովորական նստաշրջանին։</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Պատճենել ախտորոշիչ տվյալները</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Պատճենել հավաքված ոլորման ցուցանիշները սեղմատախտակին (և մատյանում), որպեսզի հնարավոր լինի դրանք տեղադրել սխալի հաշվետվության մեջ։</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Արտահանել պրոֆիլը</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Արխիվը պարունակելու է ձեր մուտք գործած WhatsApp նստաշրջանը։ Պահեք այն գաղտնի։ Շարունակե՞լ։</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Արխիվներ (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Ձեր մուտքի բանալիները և պրոքսիի գաղտնաբառը պահվում են համակարգի բանալիների պահոցում։</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Հավաքել արտադրողականության ախտորոշիչ տվյալներ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Պատճենել հավաքված տվյալները սեղմատախտակին (և մատյանում), որպեսզի հնարավոր լինի դրանք տեղադրել սխալի հաշվետվության մեջ։</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Չափում է, թե որքան սահուն են ոլորվում զրույցները և որքան ժամանակ է պահանջվում, որ սեղմված ստեղները երևան էկրանին՝ սխալի հաշվետվությանը կցելու համար։ Գրանցվում են միայն ժամանակները, երբեք՝ ձեր մուտքագրածը։ Լռելյայն անջատված է։</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Թույլ տա՞լ %1-ին բացել բոլոր %2 հղումները։</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Չհաջողվեց ներբեռնել տեսանյութը։ (Սեղմեք՝ փակելու համար։)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Տեսանյութեր</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Փակել</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Բացել համակարգի նվագարկիչով</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Բացվում է…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Այս տեսանյութը հնարավոր չէ նվագարկել այստեղ։</translation>
     </message>
 </context>
 </TS>

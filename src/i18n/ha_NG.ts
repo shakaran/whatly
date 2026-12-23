@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Binciken matsala</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Ba a riga an naɗi bayanin binciken gungura shafi ba tukuna. Kunna tarawa, gungura wata hira na ɗan dakiku, sannan ka kwafe.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>An kwafe bayanin binciken gungura shafi zuwa allon kwafi (kuma an ƙara shi zuwa rajista). Manna su cikin rahoton kuskurenka.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Ana jiran amsa…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Ba a auna komai ba tukuna. Kunna tarawa, gungura wata hira ko yi rubutu na ɗan dakiku, sannan ka kwafe.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>An kwafe alkaluman zuwa allon kwafi (kuma an ƙara su zuwa rajista). Manna su cikin rahoton kuskurenka.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Kalmar sirri ba daidai ba ce, ko kuma fayil ɗin ya lalace.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Kusan mutane %1 ne ke amfani da Whatly kowace rana yanzu, kuma adadin yana ci gaba da ƙaruwa. An sauke shi fiye da sau %2.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Ba wa Whatly tauraro a GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Idan yana burge ka, gaya wa abokanka game da shi ko ba shi tauraro a GitHub yana taimakawa sosai. Mun gode!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Na Gaba</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Tara bayanan binciken gungura shafi</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Yana naɗar yadda hirar take gungura da santsi, don haɗawa da rahoton kuskure. A kashe yake ta asali; ba ya yin komai har sai ka kunna shi, kuma ba ya ƙara komai ga zaman yau da kullum.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Kwafe bayanan binciken matsala</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kwafe adadin gungura shafin da aka tara zuwa allon kwafi (da rajista) don a iya manna su a cikin rahoton kuskure.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Fitar da bayanan asusu</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Rumbun zai ƙunshi zaman WhatsApp da ka shiga. Kiyaye shi a asirce. A ci gaba?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Rumbunan ajiya (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Ana ajiye maɓallan shiga naka da kalmar sirri ta proxy a ma&apos;ajiyar maɓallai ta tsarin.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Tattara bayanan binciken aiki</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kwafe alkaluman da aka tattara zuwa allon kwafi (da rajista) don a iya manna su cikin rahoton kuskure.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Yana auna yadda hirarraki suke gungura da santsi da kuma tsawon lokacin da haruffa ke ɗauka kafin su bayyana, don haɗawa da rahoton kuskure. Lokuta kawai ake naɗa, ba a taɓa naɗar abin da kake rubutawa ba. A kashe yake ta asali.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>A ba %1 izinin buɗe dukkan hanyoyin haɗin %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Ba a iya sauke bidiyon ba. (Danna don watsarwa.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Bidiyoyi</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Buɗe da manhajar bidiyo ta na&apos;ura</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Ana buɗewa…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Ba za a iya kunna wannan bidiyon a nan ba.</translation>
     </message>
 </context>
 </TS>

@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Àyẹ̀wò ìṣòro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Kò sí àyẹ̀wò yíyíjú tí a kọ sílẹ̀ síbẹ̀. Tan ìkójọpọ̀, yí ìfọ̀rọ̀wérọ̀ kan fún ìṣẹ́jú-àáyá díẹ̀, lẹ́yìn náà daakọ rẹ̀.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>A ti daakọ àyẹ̀wò yíyíjú sí àtẹ ìkópamọ́ (a sì ti fi kún àkọsílẹ̀). Lẹ̀ wọ́n sínú ìròyìn àṣìṣe rẹ.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Ó ń dúró de ìdáhùn…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>A kò tíì wọn ohunkóhun. Tan ìkójọpọ̀, yí ìfọ̀rọ̀wérọ̀ kan tàbí kí o tẹ̀wé fún ìṣẹ́jú-àáyá díẹ̀, lẹ́yìn náà daakọ rẹ̀.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>A ti daakọ àwọn ìwọ̀n náà sí àtẹ ìkópamọ́ (a sì ti fi wọ́n kún àkọsílẹ̀). Lẹ̀ wọ́n sínú ìròyìn àṣìṣe rẹ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Ọ̀rọ̀ aṣínà kò tọ́, tàbí fáìlì náà ti bàjẹ́.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Ó ti fẹ́rẹ̀ẹ́ tó ènìyàn %1 tí ń lo Whatly lójoojúmọ́, iye náà sì ń pọ̀ sí i. A ti gbà á sílẹ̀ ju ìgbà %2 lọ.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Fún Whatly ní ìràwọ̀ lórí GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Tí o bá fẹ́ràn rẹ̀, sísọ fún àwọn ọ̀rẹ́ rẹ nípa rẹ̀ tàbí fífún un ní ìràwọ̀ lórí GitHub ń ràn wá lọ́wọ́ gan-an. A dúpẹ́!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Ìtẹ̀síwájú</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Kó àyẹ̀wò ìṣòro yíyíjú jọ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Ó ń gba bí ìfọ̀rọ̀wérọ̀ ṣe ń yíjú lọ dídán sílẹ̀, láti so mọ́ ìròyìn àṣìṣe. Ó wà ní pípa ní àìyípadà; kò ṣe ohunkóhun títí o fi tan án, kò sì fi ohunkóhun kún ìgbà déédéé.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Daakọ àyẹ̀wò ìṣòro</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Daakọ àwọn ìṣirò yíyíjú tí a kó jọ sí àtẹ ìkópamọ́ (àti àkọsílẹ̀) kí a lè lẹ̀ wọ́n sínú ìròyìn àṣìṣe.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Kó ìwé-àkọọ́lẹ̀ jáde</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Àkáìfù náà yóò ní ìgbà WhatsApp tí o ti wọlé nínú. Pa á mọ́ ní ìkọ̀kọ̀. Tẹ̀síwájú?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Àwọn àkáìfù (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>A ń tọ́jú àwọn kọ́kọ́rọ́ ìwọlé rẹ àti ọ̀rọ̀ aṣínà proxy sínú ibi ìpamọ́ kọ́kọ́rọ́ ti ètò kọ̀ǹpútà.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Kó àyẹ̀wò iṣẹ́ ṣíṣe jọ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Daakọ àwọn ìwọ̀n tí a kó jọ sí àtẹ ìkópamọ́ (àti àkọsílẹ̀) kí a lè lẹ̀ wọ́n sínú ìròyìn àṣìṣe.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Ó ń wọn bí àwọn ìfọ̀rọ̀wérọ̀ ṣe ń yí geerege àti bí ó ṣe ń pẹ́ tó kí àwọn lẹ́tà tí o tẹ̀ tó hàn, láti so mọ́ ìròyìn àṣìṣe. Àkókò nìkan ni a ń kọ sílẹ̀, a kì í kọ ohun tí o ń tẹ̀ sílẹ̀ láé. Ó wà ní pípa ní àìyípadà.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>Gbà %1 láyè láti ṣí gbogbo ìjápọ̀ %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>A kò lè gba fídíò náà sílẹ̀. (Tẹ̀ ẹ́ láti kúrò.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Àwọn fídíò</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Pa dé</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Ṣí i pẹ̀lú ẹ̀rọ ìṣeré ti ètò ìṣiṣẹ́</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Ń ṣí i…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Fídíò yìí kò ṣeé wò níbí.</translation>
     </message>
 </context>
 </TS>

@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnostiek</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Geen rol-diagnostiek is nog aangeteken nie. Skakel versameling aan, rol &apos;n paar sekondes deur &apos;n klets, en kopieer dan.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Rol-diagnostiek na die knipbord gekopieer (en by die logboek gevoeg). Plak dit in jou foutverslag.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Wag vir &apos;n antwoord…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Niks is nog gemeet nie. Skakel versameling aan, rol deur &apos;n klets of tik vir &apos;n paar sekondes, en kopieer dan.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Die syfers is na die knipbord gekopieer (en by die logboek gevoeg). Plak dit in jou foutverslag.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Verkeerde wagwoord, of die lêer is beskadig.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Byna %1 mense gebruik Whatly reeds elke dag, en die getal groei steeds. Dit is al meer as %2 keer afgelaai.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Gee Whatly &apos;n ster op GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>As jy daarvan hou, help dit baie as jy jou vriende daarvan vertel of dit &apos;n ster op GitHub gee. Baie dankie!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Gevorderd</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Versamel rol-diagnostiek</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Teken aan hoe glad die klets rol, om by &apos;n foutverslag aan te heg. Standaard af; dit doen niks totdat jy dit aanskakel nie, en voeg niks by &apos;n normale sessie nie.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Kopieer diagnostiek</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopieer die versamelde rolsyfers na die knipbord (en die logboek) sodat dit in &apos;n foutverslag geplak kan word.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Voer profiel uit</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Die argief sal jou aangemelde WhatsApp-sessie bevat. Hou dit privaat. Gaan voort?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Argiewe (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Jou toegangsleutels en die instaanbedienerwagwoord word in die stelselsleutelring gehou.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Versamel werkverrigtingdiagnostiek</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopieer die versamelde syfers na die knipbord (en die logboek) sodat dit in &apos;n foutverslag geplak kan word.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Meet hoe glad kletse rol en hoe lank dit neem voordat toetsaanslae verskyn, om by &apos;n foutverslag aan te heg. Slegs tye word aangeteken, nooit wat jy tik nie. Standaard af.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Laat %1 toe om alle %2-skakels oop te maak?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Die video kon nie afgelaai word nie. (Klik om toe te maak.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Video&apos;s</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Maak oop met die stelselspeler</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Maak tans oop…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Hierdie video kan nie hier gespeel word nie.</translation>
     </message>
 </context>
 </TS>

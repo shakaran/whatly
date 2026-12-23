@@ -933,16 +933,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>진단</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>아직 기록된 스크롤 진단이 없습니다. 수집을 켜고 채팅을 몇 초 동안 스크롤한 다음 복사하세요.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>스크롤 진단을 클립보드에 복사했습니다(로그에도 추가됨). 버그 보고서에 붙여넣으세요.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ You can pull any account out into its own window: right-click its tab and choose
     <message>
         <source>Waiting for a reply…</source>
         <translation>답장 대기 중…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>아직 측정된 내용이 없습니다. 수집을 켜고 몇 초 동안 채팅을 스크롤하거나 글자를 입력한 다음 복사하세요.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>수치를 클립보드에 복사했습니다(로그에도 추가됨). 버그 보고서에 붙여넣으세요.</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>비밀번호가 잘못되었거나 파일이 손상되었습니다.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>벌써 %1명 가까운 분들이 매일 Whatly를 사용하고 있으며, 그 수는 계속 늘고 있습니다. 다운로드 횟수는 %2회를 넘었습니다.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub에서 Whatly에 별 주기</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>마음에 드신다면 친구들에게 알려 주시거나 GitHub에서 별을 눌러 주세요. 큰 도움이 됩니다. 감사합니다!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Please setup the password in the Settings first.</source>
         <translation>고급</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>스크롤 진단 수집</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>채팅 스크롤이 얼마나 부드러운지 기록하여 버그 보고서에 첨부합니다. 기본값은 꺼짐입니다. 켜기 전까지는 아무 작업도 하지 않으며 일반 사용에 아무런 영향을 주지 않습니다.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>진단 복사</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>수집된 스크롤 수치를 클립보드(및 로그)에 복사하여 버그 보고서에 붙여넣을 수 있도록 합니다.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>프로필 내보내기</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>압축 파일에는 로그인된 WhatsApp 세션이 포함됩니다. 외부에 공개하지 마세요. 계속하시겠습니까?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>압축 파일 (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>액세스 키와 프록시 비밀번호는 시스템 키링에 저장됩니다.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>성능 진단 수집</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>수집한 수치를 클립보드(및 로그)에 복사하여 버그 보고서에 붙여넣을 수 있게 합니다.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>채팅 스크롤이 얼마나 부드러운지, 입력한 글자가 표시되기까지 얼마나 걸리는지 측정하여 버그 보고서에 첨부할 수 있게 합니다. 시간만 기록하며 입력한 내용은 절대 기록하지 않습니다. 기본값은 꺼짐입니다.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 이(가) 모든 %2 링크를 열도록 허용하시겠습니까?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>동영상을 다운로드하지 못했습니다. (클릭하여 닫기)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>동영상</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>시스템 플레이어로 열기</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>여는 중…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>이 동영상은 여기에서 재생할 수 없습니다.</translation>
     </message>
 </context>
 </TS>

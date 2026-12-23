@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Nchọpụta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Ederebeghị nchọpụta mpịakọta ọ bụla. Gbanye nchịkọta, pịakọta mkparịta ụka maka sekọnd ole na ole, wee depụta.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>E depụtagoro nchọpụta mpịakọta na klịpụbọọdụ (ma tinye ya na ndekọ). Tapawa ha n'ime akụkọ nsogbu gị.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Na-eche nzaghachi…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Atụbeghị ihe ọ bụla. Gbanye nchịkọta, pịakọta mkparịta ụka ma ọ bụ dee ihe ruo sekọnd ole na ole, wee depụta.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>E depụtagoro ọnụọgụ ndị ahụ na klịpụbọọdụ (ma tinye ha na ndekọ). Tapawa ha n&apos;ime akụkọ nsogbu gị.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Okwuntụghe ezighi ezi, ma ọ bụ faịlụ ahụ mebiri emebi.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Ihe fọrọ nke nta ka ọ bụrụ mmadụ %1 na-eji Whatly kwa ụbọchị ugbu a, ọnụ ọgụgụ ahụ na-abawanyekwa. E budatala ya ihe karịrị ugboro %2.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Nye Whatly kpakpando na GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Ọ bụrụ na ọ masịrị gị, ịgwa ndị enyi gị gbasara ya ma ọ bụ inye ya kpakpando na GitHub na-enyere anyị aka nke ukwuu. Daalụ!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Nke dị elu</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Chịkọta nchọpụta mpịakọta</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Na-edekọ otú mkparịta ụka si apịakọta nke ọma, iji tinye na akụkọ nsogbu. Gbanyụrụ na ndabere; ọ naghị eme ihe ọ bụla ruo mgbe ị gbanyere ya, ma ọ naghị agbakwụnye ihe ọ bụla na nnọkọ nkịtị.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Detuo nchọpụta</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Detuo ọnụọgụ mpịakọta achịkọtara na klịpụbọọdụ (na ndekọ) ka e wee nwee ike ịtapawa ha n'ime akụkọ nsogbu.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Bupụ profaịlụ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Ebe nchekwa ahụ ga-enwe nnọkọ WhatsApp abanyere gị. Debe ya na nzuzo. Gaa n'ihu?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Ebe nchekwa (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>A na-edebe igodo nnweta gị na okwuntụghe proksi n&apos;ebe nchekwa igodo nke sistemụ.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Kpokọta nchọpụta arụmọrụ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Depụta ọnụọgụ ndị a kpokọtara na klịpụbọọdụ (na ndekọ) ka e wee nwee ike ịtapawa ha n&apos;akụkọ nsogbu.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Na-atụ otú mkparịta ụka si apịakọta nke ọma na ogologo oge mkpụrụedemede na-ewe tupu ha apụta, iji tinye na akụkọ nsogbu. Naanị oge ka a na-edekọ, ọ dịghị mgbe a na-edekọ ihe ị na-ede. Gbanyụrụ na ndabere.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>Kwe ka %1 meghee njikọ %2 niile?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Enweghị ike ibudata vidiyo ahụ. (Pịa iji chụọ.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Vidiyo</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Jiri ihe ọkpụkpọ sistemụ meghee</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Na-emeghe…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Enweghị ike ịkpọ vidiyo a ebe a.</translation>
     </message>
 </context>
 </TS>

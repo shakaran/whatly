@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Дыягностыка</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Звесткі пра пракрутку яшчэ не запісаны. Уключыце збор, пракруціце чат некалькі секунд, затым скапіюйце.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Звесткі пра пракрутку скапіяваны ў буфер абмену (і дададзены ў журнал). Устаўце іх у справаздачу пра памылку.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Чаканне адказу…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Пакуль нічога не вымерана. Уключыце збор, некалькі секунд пракручвайце чат або набірайце тэкст, затым скапіюйце.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Паказчыкі скапіяваны ў буфер абмену (і дададзены ў журнал). Устаўце іх у справаздачу пра памылку.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Няправільны пароль, або файл пашкоджаны.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Ужо амаль %1 чалавек карыстаюцца Whatly кожны дзень, і іх становіцца ўсё больш. Праграму спампавалі больш за %2 разоў.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Паставіць Whatly зорку на GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Калі праграма вам падабаецца, раскажыце пра яе сябрам або пастаўце ёй зорку на GitHub: гэта вельмі дапамагае. Дзякуй!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Дадаткова</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Збіраць дыягностыку пракруткі</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Запісвае плаўнасць пракруткі чата для далучэння да справаздачы пра памылку. Прадвызначана выключана; нічога не робіць, пакуль не ўключана, і не ўплывае на звычайную сесію.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Скапіяваць дыягностыку</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Скапіяваць сабраныя паказчыкі пракруткі ў буфер абмену (і ў журнал), каб уставіць іх у справаздачу пра памылку.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Экспартаваць профіль</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Архіў будзе змяшчаць вашу актыўную сесію WhatsApp. Захоўвайце яго ў сакрэце. Працягнуць?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Архівы (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Вашы ключы доступу і пароль проксі захоўваюцца ў сістэмным сховішчы ключоў.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Збіраць дыягностыку прадукцыйнасці</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Скапіяваць сабраныя паказчыкі ў буфер абмену (і ў журнал), каб уставіць іх у справаздачу пра памылку.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Вымярае, наколькі плаўна пракручваюцца чаты і як хутка з&apos;яўляюцца набраныя сімвалы, для далучэння да справаздачы пра памылку. Запісваецца толькі час, і ніколі тое, што вы набіраеце. Прадвызначана выключана.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>Дазволіць %1 адкрываць усе спасылкі %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Не ўдалося спампаваць відэа. (Націсніце, каб схаваць.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Відэа</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Закрыць</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Адкрыць у сістэмным прайгравальніку</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Адкрыццё…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Гэта відэа немагчыма прайграць тут.</translation>
     </message>
 </context>
 </TS>

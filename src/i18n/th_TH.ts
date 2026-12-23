@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>การวินิจฉัย</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>ยังไม่มีการบันทึกข้อมูลการวินิจฉัยการเลื่อน เปิดการเก็บข้อมูล เลื่อนแชทสักครู่ แล้วจึงคัดลอก</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>คัดลอกข้อมูลการวินิจฉัยการเลื่อนไปยังคลิปบอร์ดแล้ว (และเพิ่มลงในบันทึก) โปรดวางลงในรายงานข้อผิดพลาดของคุณ</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>รอการตอบกลับ…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>ยังไม่มีการวัดค่าใดๆ เปิดการเก็บข้อมูล เลื่อนแชทหรือพิมพ์สักครู่ แล้วจึงคัดลอก</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>คัดลอกค่าที่วัดได้ไปยังคลิปบอร์ดแล้ว (และเพิ่มลงในบันทึก) โปรดวางลงในรายงานข้อผิดพลาดของคุณ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>รหัสผ่านไม่ถูกต้อง หรือไฟล์เสียหาย</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>ตอนนี้มีคนใช้ Whatly ทุกวันเกือบ %1 คนแล้ว และยังเพิ่มขึ้นเรื่อยๆ โดยมียอดดาวน์โหลดมากกว่า %2 ครั้ง</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>ติดดาวให้ Whatly บน GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>หากคุณชอบ การบอกต่อเพื่อนๆ หรือติดดาวให้บน GitHub ช่วยเราได้มากเลย ขอบคุณนะ!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>ขั้นสูง</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>เก็บข้อมูลการวินิจฉัยการเลื่อน</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>บันทึกความลื่นไหลในการเลื่อนแชทเพื่อแนบไปกับรายงานข้อผิดพลาด ค่าเริ่มต้นคือปิด จะไม่ทำงานจนกว่าคุณจะเปิด และไม่เพิ่มภาระให้เซสชันปกติ</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>คัดลอกข้อมูลการวินิจฉัย</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>คัดลอกค่าการเลื่อนที่เก็บได้ไปยังคลิปบอร์ด (และบันทึก) เพื่อให้วางลงในรายงานข้อผิดพลาดได้</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>ส่งออกโปรไฟล์</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>ไฟล์บีบอัดจะมีเซสชัน WhatsApp ที่เข้าสู่ระบบของคุณอยู่ โปรดเก็บรักษาเป็นความลับ ดำเนินการต่อหรือไม่?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>ไฟล์บีบอัด (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>คีย์การเข้าถึงและรหัสผ่านพร็อกซีของคุณถูกเก็บไว้ในพวงกุญแจของระบบ</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>เก็บข้อมูลการวินิจฉัยประสิทธิภาพ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>คัดลอกค่าที่วัดได้ไปยังคลิปบอร์ด (และบันทึก) เพื่อนำไปวางในรายงานข้อผิดพลาด</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>วัดว่าแชทเลื่อนได้ลื่นเพียงใดและตัวอักษรที่พิมพ์ใช้เวลานานเท่าใดจึงจะแสดง เพื่อแนบไปกับรายงานข้อผิดพลาด บันทึกเฉพาะเวลาเท่านั้น ไม่บันทึกสิ่งที่คุณพิมพ์ ค่าเริ่มต้นคือปิด</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>อนุญาตให้ %1 เปิดลิงก์ %2 ทั้งหมดหรือไม่?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>ดาวน์โหลดวิดีโอไม่ได้ (คลิกเพื่อปิด)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>วิดีโอ</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>ปิด</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>เปิดด้วยโปรแกรมเล่นของระบบ</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>กำลังเปิด…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>ไม่สามารถเล่นวิดีโอนี้ที่นี่ได้</translation>
     </message>
 </context>
 </TS>

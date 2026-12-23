@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnostika</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Hali varaqlash diagnostikasi yozib olinmagan. Yig‘ishni yoqing, chatni bir necha soniya varaqlang, so‘ng nusxalang.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Varaqlash diagnostikasi almashish buferiga nusxalandi (va jurnalga qo‘shildi). Uni xatolik hisobotiga joylashtiring.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Javob kutilmoqda…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Hali hech narsa o‘lchanmagan. Yig‘ishni yoqing, bir necha soniya chatni varaqlang yoki matn yozing, so‘ng nusxalang.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>O‘lchovlar almashish buferiga nusxalandi (va jurnalga qo‘shildi). Ularni xatolik hisobotiga joylashtiring.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Parol noto‘g‘ri yoki fayl shikastlangan.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Hozirning o‘zida deyarli %1 kishi har kuni Whatly’dan foydalanmoqda va ularning soni ortib bormoqda. U %2 martadan ko‘proq yuklab olingan.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub’da Whatly’ga yulduzcha qo‘ying</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Agar sizga yoqsa, u haqda do‘stlaringizga aytishingiz yoki GitHub’da yulduzcha qo‘yishingiz bizga katta yordam beradi. Rahmat!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Kengaytirilgan</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Varaqlash diagnostikasini yig‘ish</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Xatolik hisobotiga biriktirish uchun chat qanchalik ravon varaqlanishini yozib oladi. Sukut bo‘yicha o‘chirilgan; siz yoqmaguningizcha hech narsa qilmaydi va oddiy seansga hech narsa qo‘shmaydi.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Diagnostikani nusxalash</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Xatolik hisobotiga joylashtirish uchun yig‘ilgan varaqlash ko‘rsatkichlarini almashish buferiga (va jurnalga) nusxalash.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Profilni eksport qilish</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Arxivda kirilgan WhatsApp seansingiz bo‘ladi. Uni sir saqlang. Davom etilsinmi?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arxivlar (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Kirish kalitlaringiz va proksi paroli tizim kalitlar omborida saqlanadi.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Unumdorlik diagnostikasini yig‘ish</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Yig‘ilgan o‘lchovlarni xatolik hisobotiga joylashtirish uchun almashish buferiga (va jurnalga) nusxalang.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Xatolik hisobotiga ilova qilish uchun chatlar qanchalik ravon varaqlanishini va bosilgan harflar qancha vaqtda ko‘rinishini o‘lchaydi. Faqat vaqtlar yozib olinadi, siz yozgan matn esa hech qachon yozib olinmaydi. Sukut bo‘yicha o‘chirilgan.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 ga barcha %2 havolalarni ochishga ruxsat berilsinmi?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Videoni yuklab olib bo‘lmadi. (Yopish uchun bosing.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Videolar</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Yopish</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Tizim pleyerida ochish</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Ochilmoqda…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Bu videoni bu yerda ijro etib bo‘lmaydi.</translation>
     </message>
 </context>
 </TS>

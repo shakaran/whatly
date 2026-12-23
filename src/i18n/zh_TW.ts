@@ -647,16 +647,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>診斷</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>尚未記錄捲動診斷。請開啟收集，捲動聊天幾秒鐘，然後複製。</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>捲動診斷已複製到剪貼簿（並已加入紀錄檔）。請將其貼到你的錯誤報告中。</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1680,6 +1670,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>等待回覆…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>尚未測量任何數據。請開啟收集，捲動聊天或輸入文字幾秒鐘，然後複製。</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>數據已複製到剪貼簿（並已加入紀錄檔）。請將其貼到你的錯誤報告中。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2462,6 +2460,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>密碼錯誤，或檔案已損毀。</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>每天已有將近 %1 人在使用 Whatly，而且人數還在持續增加。它的下載次數已超過 %2 次。</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>在 GitHub 上為 Whatly 加星</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>如果你喜歡它，把它介紹給朋友，或在 GitHub 上為它加顆星，都是很大的幫助。謝謝你！</translation>
     </message>
 </context>
 <context>
@@ -4124,24 +4134,9 @@ Please setup the password in the Settings first.</source>
         <translation>進階</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>收集捲動診斷</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>記錄聊天捲動的流暢程度，以便附加到錯誤報告中。預設關閉；開啟前不會執行任何動作，也不會給正常使用增加任何負擔。</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>複製診斷</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>將收集到的捲動數據複製到剪貼簿（以及紀錄檔），以便貼到錯誤報告中。</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4175,17 +4170,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>匯出設定檔</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>此封存檔將包含您已登入的 WhatsApp 工作階段，請妥善保管。要繼續嗎？</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>封存檔 (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>你的存取金鑰和代理伺服器密碼保存在系統金鑰圈中。</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>收集效能診斷</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>將收集到的數據複製到剪貼簿（和紀錄檔），以便貼到錯誤報告中。</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>測量聊天捲動的流暢程度，以及按鍵內容顯示所需的時間，以便附在錯誤報告中。只會記錄時間，絕不記錄你輸入的內容。預設關閉。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>要允許 %1 開啟所有 %2 連結嗎？</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>無法下載這部影片。（點擊關閉。）</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>影片</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>關閉</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>用系統播放器開啟</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>正在開啟…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>這部影片無法在這裡播放。</translation>
     </message>
 </context>
 </TS>

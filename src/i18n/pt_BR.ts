@@ -933,16 +933,6 @@ Deseja ignorar a verificação de segurança e continuar?   </translation>
         <translation>Diagnósticos</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Nenhum diagnóstico de rolagem registrado ainda. Ative a coleta, role um chat por alguns segundos e depois copie.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Diagnósticos de rolagem copiados para a área de transferência (e adicionados ao registro). Cole-os no seu relatório de bug.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ Você pode puxar qualquer conta para sua própria janela: clique com o botão di
     <message>
         <source>Waiting for a reply…</source>
         <translation>Aguardando resposta…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Nada foi medido ainda. Ative a coleta, role um chat ou digite por alguns segundos e depois copie.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Os números foram copiados para a área de transferência (e adicionados ao registro). Cole-os no seu relatório de bug.</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Defina primeiro a senha nas configurações.</translation>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Senha incorreta ou arquivo danificado.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Quase %1 pessoas já usam o Whatly todos os dias, e esse número não para de crescer. Ele já foi baixado mais de %2 vezes.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Dê uma estrela ao Whatly no GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Se você gosta do Whatly, contar para os amigos ou dar uma estrela no GitHub ajuda muito. Obrigado!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Defina primeiro a senha nas configurações.</translation>
         <translation>Avançado</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Coletar diagnósticos de rolagem</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Registra a fluidez da rolagem do chat, para anexar a um relatório de bug. Desativado por padrão; não faz nada até você ativar e não adiciona nada a uma sessão normal.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Copiar diagnósticos</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Copia os dados de rolagem coletados para a área de transferência (e para o registro) para que possam ser colados em um relatório de bug.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Defina primeiro a senha nas configurações.</translation>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Exportar perfil</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>O arquivo conterá sua sessão do WhatsApp conectada. Mantenha-o privado. Continuar?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arquivos compactados (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Suas chaves de acesso e a senha do proxy ficam guardadas no chaveiro do sistema.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Coletar diagnósticos de desempenho</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Copia os números coletados para a área de transferência (e para o registro), para que possam ser colados em um relatório de bug.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Mede a fluidez da rolagem dos chats e quanto tempo o que você digita leva para aparecer, para anexar a um relatório de bug. Só os tempos são registrados, nunca o que você digita. Desativado por padrão.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Permitir que %1 abra todos os links %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Não foi possível baixar o vídeo. (Clique para dispensar.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Deseja recarregar a página?</translation>
     <message>
         <source>Videos</source>
         <translation>Vídeos</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Abrir com o player do sistema</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Abrindo…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Este vídeo não pode ser reproduzido aqui.</translation>
     </message>
 </context>
 </TS>

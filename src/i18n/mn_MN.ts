@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Оношилгоо</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Гүйлгэлтийн оношилгоо хараахан бүртгэгдээгүй байна. Бүртгэлийг асаагаад чатыг хэдэн секунд гүйлгэсний дараа хуулна уу.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Гүйлгэлтийн оношилгоо санах ойд хуулагдлаа (мөн логт нэмэгдлээ). Алдааны тайландаа буулгана уу.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Хариу хүлээж байна…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Одоогоор юу ч хэмжээгүй байна. Цуглуулгыг асааж, хэдэн секунд чат гүйлгэх эсвэл бичээд, дараа нь хуулна уу.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Үзүүлэлтүүд санах ойд хуулагдлаа (мөн логт нэмэгдлээ). Алдааны тайландаа буулгана уу.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Нууц үг буруу эсвэл файл гэмтсэн байна.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Бараг %1 хүн Whatly-г өдөр бүр ашиглаж байгаа бөгөөд энэ тоо өссөөр байна. Нийт %2 гаруй удаа татагджээ.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub дээр Whatly-д од өгөх</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Хэрэв танд таалагдаж байвал найзууддаа хуваалцах эсвэл GitHub дээр од өгөх нь бидэнд их тус болно. Баярлалаа!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Нарийвчилсан</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Гүйлгэлтийн оношилгоо цуглуулах</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Алдааны тайланд хавсаргах зорилгоор чатын гүйлгэлт хэр жигд байгааг бүртгэнэ. Анхдагчаар унтраалттай; асаах хүртэл юу ч хийхгүй бөгөөд энгийн сессэд ямар ч нөлөө үзүүлэхгүй.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Оношилгоог хуулах</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Цуглуулсан гүйлгэлтийн тоон үзүүлэлтүүдийг алдааны тайланд буулгахын тулд санах ойд (мөн логт) хуулна.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Профайл экспортлох</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Архивт таны нэвтэрсэн WhatsApp сесс хадгалагдана. Үүнийг нууцална уу. Үргэлжлүүлэх үү?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Архив (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Таны хандалтын түлхүүрүүд болон прокси нууц үгийг системийн түлхүүрийн санд хадгалж байна.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Гүйцэтгэлийн оношилгоо цуглуулах</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Цуглуулсан үзүүлэлтүүдийг алдааны тайланд буулгах боломжтой болгож санах ойд (мөн логт) хуулна.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Алдааны тайланд хавсаргах зорилгоор чатын гүйлгэлт хэр жигд, бичсэн тэмдэгт хэр хурдан харагдаж байгааг хэмжинэ. Зөвхөн хугацааг бүртгэх ба таны бичсэн зүйлийг хэзээ ч бүртгэхгүй. Анхдагчаар унтраалттай.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1-д бүх %2 холбоосыг нээхийг зөвшөөрөх үү?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Видеог татаж чадсангүй. (Дарж хаана уу.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Видео</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Хаах</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Системийн тоглуулагчаар нээх</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Нээж байна…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Энэ видеог энд тоглуулах боломжгүй.</translation>
     </message>
 </context>
 </TS>

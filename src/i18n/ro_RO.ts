@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnosticare</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Nu s-au înregistrat încă date de diagnosticare a derulării. Activați colectarea, derulați o conversație câteva secunde, apoi copiați.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Datele de diagnosticare a derulării au fost copiate în clipboard (și adăugate în jurnal). Lipiți-le în raportul de eroare.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>În așteptarea unui răspuns…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Încă nu s-a măsurat nimic. Activați colectarea, derulați o conversație sau scrieți câteva secunde, apoi copiați.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Valorile au fost copiate în clipboard (și adăugate în jurnal). Lipiți-le în raportul de eroare.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Parolă greșită sau fișier deteriorat.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Aproape %1 de oameni folosesc deja Whatly în fiecare zi, iar numărul lor continuă să crească. Aplicația a fost descărcată de peste %2 de ori.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Acordați o stea proiectului Whatly pe GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Dacă vă place Whatly, ne ajută mult să le povestiți prietenilor despre el sau să îi acordați o stea pe GitHub. Vă mulțumim!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Avansat</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Colectează date de diagnosticare a derulării</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Înregistrează cât de fin derulează conversația, pentru a atașa la un raport de eroare. Dezactivat implicit; nu face nimic până nu îl activați și nu adaugă nimic unei sesiuni normale.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Copiază datele de diagnosticare</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Copiază în clipboard (și în jurnal) cifrele de derulare colectate, ca să poată fi lipite într-un raport de eroare.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Exportă profilul</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Arhiva va conține sesiunea dumneavoastră WhatsApp autentificată. Păstrați-o privată. Continuați?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arhive (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Cheile dvs. de acces și parola proxy sunt păstrate în inelul de chei al sistemului.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Colectează date de diagnosticare a performanței</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Copiază valorile colectate în clipboard (și în jurnal), pentru a putea fi lipite într-un raport de eroare.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Măsoară cât de fin derulează conversațiile și cât durează până apare textul tastat, pentru a atașa la un raport de eroare. Se înregistrează doar timpii, niciodată ce scrieți. Dezactivat implicit.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Permiteți %1 să deschidă toate linkurile %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Videoclipul nu a putut fi descărcat. (Faceți clic pentru a închide.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Videoclipuri</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Închide</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Deschide cu playerul sistemului</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Se deschide…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Acest videoclip nu poate fi redat aici.</translation>
     </message>
 </context>
 </TS>

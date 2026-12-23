@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnostika</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Slinkimo diagnostika dar neįrašyta. Įjunkite rinkimą, kelias sekundes paslinkite pokalbį, tada nukopijuokite.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Slinkimo diagnostika nukopijuota į iškarpinę (ir įrašyta į žurnalą). Įklijuokite ją į pranešimą apie klaidą.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Laukiama atsakymo…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Dar nieko neišmatuota. Įjunkite rinkimą, kelias sekundes slinkite pokalbį arba rašykite, tada kopijuokite.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Duomenys nukopijuoti į iškarpinę (ir įrašyti į žurnalą). Įklijuokite juos į pranešimą apie klaidą.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Neteisingas slaptažodis arba failas sugadintas.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Whatly kasdien jau naudojasi beveik %1 žmonių, ir jų vis daugėja. Programa atsisiųsta daugiau nei %2 kartų.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Skirti Whatly žvaigždutę GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Jei Whatly jums patinka, labai padėsite papasakoję apie ją draugams arba skyrę žvaigždutę GitHub. Ačiū!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Išplėstiniai</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Rinkti slinkimo diagnostiką</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Fiksuoja, kaip sklandžiai slenkamas pokalbis, kad galėtumėte pridėti prie pranešimo apie klaidą. Pagal nutylėjimą išjungta; nieko nedaro, kol neįjungsite, ir neapkrauna įprasto seanso.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Kopijuoti diagnostiką</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Nukopijuoti surinktus slinkimo duomenis į iškarpinę (ir į žurnalą), kad būtų galima įklijuoti į pranešimą apie klaidą.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Eksportuoti profilį</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Archyve bus jūsų prisijungtas WhatsApp seansas. Laikykite jį privačiai. Tęsti?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Archyvai (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Jūsų prieigos raktai ir tarpinio serverio slaptažodis laikomi sistemos raktinėje.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Rinkti našumo diagnostiką</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Nukopijuoti surinktus duomenis į iškarpinę (ir žurnalą), kad juos būtų galima įklijuoti į pranešimą apie klaidą.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Matuoja, kaip sklandžiai slenkami pokalbiai ir per kiek laiko pasirodo įvedami simboliai, kad galėtumėte pridėti prie pranešimo apie klaidą. Įrašoma tik trukmė ir niekada tai, ką rašote. Pagal nutylėjimą išjungta.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Leisti %1 atverti visas %2 nuorodas?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Nepavyko atsisiųsti vaizdo įrašo. (Spustelėkite, kad uždarytumėte.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Vaizdo įrašai</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Atverti sistemos leistuve</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Atveriama…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Šio vaizdo įrašo čia paleisti negalima.</translation>
     </message>
 </context>
 </TS>

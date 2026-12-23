@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnòstic</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Encara no s&apos;ha registrat cap diagnòstic de desplaçament. Activeu la recollida, desplaceu-vos per un xat uns segons i després copieu.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>S&apos;ha copiat el diagnòstic de desplaçament al porta-retalls (i afegit al registre). Enganxeu-lo al vostre informe d&apos;error.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Esperant resposta…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Encara no s&apos;ha mesurat res. Activeu la recollida, desplaceu-vos per un xat o escriviu durant uns segons i després copieu.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>S&apos;han copiat les dades al porta-retalls (i s&apos;han afegit al registre). Enganxeu-les al vostre informe d&apos;error.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>La contrasenya és incorrecta o el fitxer està malmès.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Gairebé %1 persones ja fan servir Whatly cada dia, i el nombre no para de créixer. S&apos;ha baixat més de %2 vegades.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Doneu una estrella a Whatly a GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Si us agrada, ens ajudeu molt si en parleu als amics o li doneu una estrella a GitHub. Moltes gràcies!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Avançat</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Recull el diagnòstic de desplaçament</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Registra la fluïdesa del desplaçament del xat, per adjuntar-ho a un informe d&apos;error. Desactivat per defecte; no fa res fins que l&apos;activeu i no afegeix res a una sessió normal.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Copia el diagnòstic</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Copia les dades de desplaçament recollides al porta-retalls (i al registre) perquè es puguin enganxar en un informe d&apos;error.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Exporta el perfil</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>L&apos;arxiu contindrà la vostra sessió iniciada del WhatsApp. Mantingueu-lo privat. Voleu continuar?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arxius (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Les claus d&apos;accés i la contrasenya del servidor intermediari es desen al clauer del sistema.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Recull el diagnòstic de rendiment</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Copia les dades recollides al porta-retalls (i al registre) perquè es puguin enganxar en un informe d&apos;error.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Mesura la fluïdesa del desplaçament dels xats i el temps que triguen a aparèixer les tecles, per adjuntar-ho a un informe d&apos;error. Només es registren temps, mai el que escriviu. Desactivat per defecte.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Voleu permetre que %1 obri tots els enllaços %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>No s&apos;ha pogut baixar el vídeo. (Feu clic per descartar.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Vídeos</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Obre amb el reproductor del sistema</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>S&apos;està obrint…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Aquest vídeo no es pot reproduir aquí.</translation>
     </message>
 </context>
 </TS>

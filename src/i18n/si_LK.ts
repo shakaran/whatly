@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>රෝග විනිශ්චය</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>තවමත් අනුචලන රෝග විනිශ්චය දත්ත සටහන් වී නැත. එකතු කිරීම සක්‍රිය කර, තත්පර කිහිපයක් කතාබහක් අනුචලනය කර, ඉන්පසු පිටපත් කරන්න.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>අනුචලන රෝග විනිශ්චය දත්ත පසුරු පුවරුවට පිටපත් කර (ලොගයට ද එක් කර) ඇත. ඒවා ඔබේ දෝෂ වාර්තාවට අලවන්න.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>පිළිතුරක් බලාපොරොත්තුවෙන්…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>තවමත් කිසිවක් මැන නැත. එකතු කිරීම ක්‍රියාත්මක කර, තත්පර කිහිපයක් කතාබහක් අනුචලනය කරන්න හෝ ටයිප් කරන්න, ඉන්පසු පිටපත් කරන්න.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>සංඛ්‍යා දත්ත පසුරු පුවරුවට පිටපත් කර (ලොගයට ද එක් කර) ඇත. ඒවා ඔබේ දෝෂ වාර්තාවට අලවන්න.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>මුරපදය වැරදියි, නැතහොත් ගොනුවට හානි වී ඇත.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>දැනටමත් %1කට ආසන්න පිරිසක් දිනපතා Whatly භාවිත කරන අතර, එම සංඛ්‍යාව දිගටම වැඩි වෙමින් පවතී. එය %2 වතාවකට වඩා බාගත කර ඇත.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub හි Whatly වෙත තරුවක් දෙන්න</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>ඔබ මෙයට කැමති නම්, ඒ ගැන ඔබේ මිතුරන්ට පැවසීම හෝ GitHub හි තරුවක් දීම අපට ලොකු උදව්වකි. ස්තුතියි!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>උසස්</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>අනුචලන රෝග විනිශ්චය එකතු කරන්න</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>දෝෂ වාර්තාවකට ඇමිණීම සඳහා කතාබහ කොතරම් සුමටව අනුචලනය වේද යන්න සටහන් කරයි. පෙරනිමියෙන් අක්‍රියයි; ඔබ එය ක්‍රියාත්මක කරන තුරු කිසිවක් නොකරන අතර සාමාන්‍ය සැසියකට කිසිවක් එකතු නොකරයි.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>රෝග විනිශ්චය පිටපත් කරන්න</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>එකතු කළ අනුචලන දත්ත දෝෂ වාර්තාවකට ඇලවීමට හැකි වන පරිදි පසුරු පුවරුවට (සහ ලොගයට) පිටපත් කරන්න.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>පැතිකඩ නිර්යාත කරන්න</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>සංරක්ෂිතයේ ඔබේ පිවිසි WhatsApp සැසිය අඩංගු වනු ඇත. එය පුද්ගලිකව තබා ගන්න. ඉදිරියට යන්නද?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>සංරක්ෂිත (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>ඔබගේ ප්‍රවේශ යතුරු සහ ප්‍රොක්සි මුරපදය පද්ධති යතුරු වළල්ලේ තබා ඇත.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>කාර්යසාධන රෝග විනිශ්චය දත්ත එකතු කරන්න</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>එකතු කළ සංඛ්‍යා දත්ත දෝෂ වාර්තාවකට ඇලවිය හැකි වන සේ පසුරු පුවරුවට (සහ ලොගයට) පිටපත් කරන්න.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>දෝෂ වාර්තාවකට ඇමිණීම සඳහා කතාබහ කොතරම් සුමටව අනුචලනය වේද යන්න සහ ටයිප් කරන අකුරු දිස්වීමට කොපමණ කාලයක් ගතවේද යන්න මනියි. සටහන් වන්නේ කාලයන් පමණි, ඔබ ටයිප් කරන දේ කිසිවිටෙක සටහන් නොවේ. පෙරනිමියෙන් අක්‍රියයි.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>සියලුම %2 සබැඳි විවෘත කිරීමට %1 හට ඉඩ දෙන්නද?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>වීඩියෝව බාගත කළ නොහැකි විය. (ඉවත් කිරීමට ක්ලික් කරන්න.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>වීඩියෝ</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>වසන්න</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>පද්ධති වාදකයෙන් විවෘත කරන්න</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>විවෘත කරමින්…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>මෙම වීඩියෝව මෙහි වාදනය කළ නොහැක.</translation>
     </message>
 </context>
 </TS>

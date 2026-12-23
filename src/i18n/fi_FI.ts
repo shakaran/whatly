@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Vianmääritys</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Vierityksen vianmääritystietoja ei ole vielä tallennettu. Ota kerääminen käyttöön, vieritä keskustelua muutama sekunti ja kopioi tiedot.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Vierityksen vianmääritystiedot kopioitiin leikepöydälle (ja lisättiin lokiin). Liitä ne vikailmoitukseen.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Odottaa vastausta…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Mitään ei ole vielä mitattu. Ota kerääminen käyttöön, vieritä keskustelua tai kirjoita muutaman sekunnin ajan ja kopioi sitten.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Luvut kopioitiin leikepöydälle (ja lisättiin lokiin). Liitä ne vikailmoitukseesi.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Väärä salasana, tai tiedosto on vioittunut.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Jo lähes %1 ihmistä käyttää Whatlya joka päivä, ja määrä kasvaa koko ajan. Sovellus on ladattu yli %2 kertaa.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Anna Whatlylle tähti GitHubissa</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Jos pidät Whatlysta, siitä kertominen ystäville tai tähden antaminen GitHubissa auttaa paljon. Kiitos!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Lisäasetukset</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Kerää vierityksen vianmääritystiedot</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Tallentaa kuinka sulavasti keskustelu vierii vikailmoitukseen liittämistä varten. Oletuksena pois päältä; ei tee mitään ennen kuin otat sen käyttöön eikä kuormita normaalia istuntoa.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Kopioi vianmääritystiedot</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopioi kerätyt vieritysluvut leikepöydälle (ja lokiin), jotta ne voidaan liittää vikailmoitukseen.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Vie profiili</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Arkisto sisältää kirjautuneen WhatsApp-istuntosi. Pidä se yksityisenä. Jatketaanko?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arkistot (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Käyttöavaimesi ja välityspalvelimen salasana säilytetään järjestelmän avainnipussa.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Kerää suorituskyvyn vianmääritystiedot</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopioi kerätyt luvut leikepöydälle (ja lokiin), jotta ne voidaan liittää vikailmoitukseen.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Mittaa, kuinka sulavasti keskustelut vierivät ja kuinka nopeasti näppäinpainallukset näkyvät, vikailmoitukseen liittämistä varten. Vain ajat tallennetaan, ei koskaan sitä, mitä kirjoitat. Oletuksena pois päältä.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Sallitaanko sovelluksen %1 avata kaikki %2-linkit?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Videota ei voitu ladata. (Sulje napsauttamalla.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Videot</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Avaa järjestelmän soittimella</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Avataan…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Tätä videota ei voi toistaa täällä.</translation>
     </message>
 </context>
 </TS>

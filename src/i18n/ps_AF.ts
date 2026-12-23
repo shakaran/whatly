@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>تشخیص</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>تر اوسه د سکرول تشخیص نه دی ثبت شوی. راټولونه فعاله کړئ، یو چټ د څو ثانیو لپاره سکرول کړئ، بیا یې کاپي کړئ.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>د سکرول تشخیص کلیپ‌بورډ ته کاپي شو (او لاګ ته ورزیات شو). د ستونزې په راپور کې یې ولګوئ.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>د ځواب په تمه…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>تر اوسه هیڅ نه دي اندازه شوي. راټولول فعال کړئ، د څو ثانیو لپاره چټ سکرول کړئ یا ولیکئ، بیا یې کاپي کړئ.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>ارقام کلیپ‌بورډ ته کاپي شول (او لاګ ته ورزیات شول). د ستونزې په راپور کې یې ولګوئ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>پټنوم ناسم دی، یا فایل خراب شوی دی.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>نږدې %1 کسان لا دمخه هره ورځ Whatly کاروي، او دا شمېر مخ په زیاتېدو دی. تر اوسه له %2 ځله ډېر ډاونلوډ شوی دی.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>په GitHub کې Whatly ته ستوری ورکړئ</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>که مو خوښ وي، ملګرو ته یې په اړه ویل یا په GitHub کې ستوری ورکول ډېره مرسته کوي. مننه!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>پرمختللی</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>د سکرول تشخیص راټولول</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>ثبتوي چې چټ څومره په نرمۍ سکرول کېږي، ترڅو د ستونزې له راپور سره ونښلول شي. په اصلي توګه بند دی؛ ترڅو یې فعال نه کړئ هیڅ نه کوي، او عادي ناستې ته هیڅ نه ورزیاتوي.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>تشخیص کاپي کول</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>راټولې شوې د سکرول شمېرې کلیپ‌بورډ (او لاګ) ته کاپي کړئ ترڅو د ستونزې په راپور کې ولګول شي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>پروفایل صادرول</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>ارشیف به ستاسو ننوتلې د WhatsApp ناسته ولري. پټ یې وساتئ. دوام ورکړئ؟</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>ارشیفونه (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>ستاسو د لاسرسي کیلۍ او د پراکسي پټنوم د سیستم د کیلیو په زېرمه کې ساتل کېږي.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>د فعالیت تشخیص راټول کړئ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>راټول شوي ارقام کلیپ‌بورډ (او لاګ) ته کاپي کړئ، ترڅو د ستونزې په راپور کې ولګول شي.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>اندازه کوي چې چټونه څومره په نرمۍ سکرول کېږي او لیکل شوي توري په څومره وخت کې ښکاري، ترڅو د ستونزې له راپور سره ونښلول شي. یوازې وختونه ثبتېږي، هېڅکله هغه څه نه چې تاسو یې لیکئ. په اصلي توګه بند دی.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 ته د ټولو %2 لینکونو د پرانیستلو اجازه ورکوئ؟</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>ویډیو ډاونلوډ نه شوه. (د لرې کولو لپاره کلیک وکړئ.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>ویډیوګانې</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>تړل</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>د سیسټم په غږوونکي کې پرانیزئ</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>پرانیستل کېږي…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>دا ویډیو دلته نه شي غږول کېدای.</translation>
     </message>
 </context>
 </TS>

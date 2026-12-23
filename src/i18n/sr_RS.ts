@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Дијагностика</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949" />
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Још увек нема забележене дијагностике скроловања. Укључите прикупљање, скролујте ћаскање неколико секунди, па копирајте.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958" />
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Дијагностика скроловања је копирана у привремену меморију (и додата у дневник). Налепите је у пријаву грешке.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055" />
         <location filename="../mainwindow.cpp" line="1061" />
         <location filename="../mainwindow_webengine.cpp" line="1052" />
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Чека се одговор…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Још ништа није измерено. Укључите прикупљање, скролујте ћаскање или куцајте неколико секунди, па копирајте.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Мерења су копирана у привремену меморију (и додата у дневник). Налепите их у пријаву грешке.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Погрешна лозинка или је датотека оштећена.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Скоро %1 људи већ свакодневно користи Whatly, а тај број и даље расте. Преузет је више од %2 пута.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Дајте програму Whatly звездицу на GitHub-у</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Ако вам се допада, много нам помаже када за њега кажете пријатељима или му дате звездицу на GitHub-у. Хвала вам!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Напредно</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859" />
-        <source>Collect scroll diagnostics</source>
-        <translation>Прикупљај дијагностику скроловања</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861" />
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Бележи колико глатко се ћаскање скролује, ради прилагања у пријаву грешке. Подразумевано искључено; не ради ништа док га не укључите и не додаје ништа нормалној сесији.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871" />
         <source>Copy diagnostics</source>
         <translation>Копирај дијагностику</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873" />
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Копирај прикупљене податке скроловања у привремену меморију (и дневник) да би могли да се налепе у пријаву грешке.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974" />
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239" />
         <source>Export profile</source>
         <translation>Извези профил</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222" />
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Архива ће садржати вашу пријављену WhatsApp сесију. Чувајте је приватно. Наставити?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229" />
-        <location filename="../settingswidget.cpp" line="1244" />
-        <source>Archives (*.tar.gz)</source>
-        <translation>Архиве (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237" />
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Ваши приступни кључеви и лозинка за прокси чувају се у системском привеску кључева.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Прикупљај дијагностику перформанси</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Копирајте прикупљена мерења у привремену меморију (и у дневник) да бисте могли да их налепите у пријаву грешке.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Мери колико се глатко скролују ћаскања и колико је потребно да се откуцани знакови прикажу, да бисте то приложили уз пријаву грешке. Бележе се само времена, никада оно што куцате. Подразумевано искључено.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444" />
         <source>Allow %1 to open all %2 links?</source>
         <translation>Дозволити апликацији %1 да отвара све %2 везе?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Видео снимак није могао да се преузме. (Кликните да одбаците.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Видео снимци</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Отвори у системском плејеру</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Отварање…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Овај видео снимак не може да се пусти овде.</translation>
     </message>
 </context>
 </TS>

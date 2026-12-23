@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>ರೋಗನಿರ್ಣಯ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>ಇನ್ನೂ ಯಾವುದೇ ಸ್ಕ್ರಾಲ್ ರೋಗನಿರ್ಣಯಗಳು ದಾಖಲಾಗಿಲ್ಲ. ಸಂಗ್ರಹಣೆಯನ್ನು ಆನ್ ಮಾಡಿ, ಕೆಲವು ಸೆಕೆಂಡುಗಳ ಕಾಲ ಚಾಟ್ ಅನ್ನು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ, ನಂತರ ನಕಲಿಸಿ.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>ಸ್ಕ್ರಾಲ್ ರೋಗನಿರ್ಣಯಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ (ಮತ್ತು ಲಾಗ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ). ಅವುಗಳನ್ನು ನಿಮ್ಮ ದೋಷ ವರದಿಯಲ್ಲಿ ಅಂಟಿಸಿ.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>ಪ್ರತ್ಯುತ್ತರಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>ಇನ್ನೂ ಏನನ್ನೂ ಅಳೆಯಲಾಗಿಲ್ಲ. ಸಂಗ್ರಹಣೆಯನ್ನು ಆನ್ ಮಾಡಿ, ಕೆಲವು ಸೆಕೆಂಡುಗಳ ಕಾಲ ಚಾಟ್ ಅನ್ನು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ, ನಂತರ ನಕಲಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>ಅಂಕಿಅಂಶಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ (ಮತ್ತು ಲಾಗ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ). ಅವುಗಳನ್ನು ನಿಮ್ಮ ದೋಷ ವರದಿಯಲ್ಲಿ ಅಂಟಿಸಿ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ ಅಥವಾ ಫೈಲ್ ಹಾನಿಗೊಂಡಿದೆ.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>ಈಗಾಗಲೇ ಸುಮಾರು %1 ಜನರು ಪ್ರತಿದಿನ Whatly ಬಳಸುತ್ತಿದ್ದಾರೆ, ಮತ್ತು ಈ ಸಂಖ್ಯೆ ಬೆಳೆಯುತ್ತಲೇ ಇದೆ. ಇದನ್ನು %2 ಕ್ಕೂ ಹೆಚ್ಚು ಬಾರಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub ನಲ್ಲಿ Whatly ಗೆ ಸ್ಟಾರ್ ನೀಡಿ</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>ನಿಮಗೆ ಇದು ಇಷ್ಟವಾದರೆ, ನಿಮ್ಮ ಸ್ನೇಹಿತರಿಗೆ ಇದರ ಬಗ್ಗೆ ಹೇಳುವುದು ಅಥವಾ GitHub ನಲ್ಲಿ ಇದಕ್ಕೆ ಸ್ಟಾರ್ ನೀಡುವುದು ತುಂಬಾ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಧನ್ಯವಾದಗಳು!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>ಸುಧಾರಿತ</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>ಸ್ಕ್ರಾಲ್ ರೋಗನಿರ್ಣಯಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>ದೋಷ ವರದಿಗೆ ಲಗತ್ತಿಸಲು, ಚಾಟ್ ಎಷ್ಟು ನಯವಾಗಿ ಸ್ಕ್ರಾಲ್ ಆಗುತ್ತದೆ ಎಂಬುದನ್ನು ದಾಖಲಿಸುತ್ತದೆ. ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆಫ್ ಆಗಿದೆ; ನೀವು ಅದನ್ನು ಆನ್ ಮಾಡುವವರೆಗೆ ಅದು ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ, ಮತ್ತು ಸಾಮಾನ್ಯ ಸೆಷನ್‌ಗೆ ಏನನ್ನೂ ಸೇರಿಸುವುದಿಲ್ಲ.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>ರೋಗನಿರ್ಣಯಗಳನ್ನು ನಕಲಿಸಿ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>ಸಂಗ್ರಹಿಸಿದ ಸ್ಕ್ರಾಲ್ ಅಂಕಿಅಂಶಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ (ಮತ್ತು ಲಾಗ್‌ಗೆ) ನಕಲಿಸಿ ಇದರಿಂದ ಅವುಗಳನ್ನು ದೋಷ ವರದಿಯಲ್ಲಿ ಅಂಟಿಸಬಹುದು.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>ಪ್ರೊಫೈಲ್ ರಫ್ತು ಮಾಡಿ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>ಆರ್ಕೈವ್ ನಿಮ್ಮ ಲಾಗ್-ಇನ್ ಆದ WhatsApp ಸೆಷನ್ ಅನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ. ಅದನ್ನು ಖಾಸಗಿಯಾಗಿ ಇರಿಸಿ. ಮುಂದುವರಿಸುವುದೇ?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>ಆರ್ಕೈವ್‌ಗಳು (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>ನಿಮ್ಮ ಪ್ರವೇಶ ಕೀಗಳು ಮತ್ತು ಪ್ರಾಕ್ಸಿ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಸಿಸ್ಟಮ್ ಕೀರಿಂಗ್‌ನಲ್ಲಿ ಇರಿಸಲಾಗುತ್ತದೆ.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>ಕಾರ್ಯಕ್ಷಮತೆಯ ರೋಗನಿರ್ಣಯಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>ಸಂಗ್ರಹಿಸಿದ ಅಂಕಿಅಂಶಗಳನ್ನು ದೋಷ ವರದಿಯಲ್ಲಿ ಅಂಟಿಸಲು ಸಾಧ್ಯವಾಗುವಂತೆ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ (ಮತ್ತು ಲಾಗ್‌ಗೆ) ನಕಲಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>ದೋಷ ವರದಿಗೆ ಲಗತ್ತಿಸಲು, ಚಾಟ್‌ಗಳು ಎಷ್ಟು ನಯವಾಗಿ ಸ್ಕ್ರಾಲ್ ಆಗುತ್ತವೆ ಮತ್ತು ಟೈಪ್ ಮಾಡಿದ ಅಕ್ಷರಗಳು ಕಾಣಿಸಲು ಎಷ್ಟು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಅಳೆಯುತ್ತದೆ. ಸಮಯವನ್ನು ಮಾತ್ರ ದಾಖಲಿಸಲಾಗುತ್ತದೆ, ನೀವು ಟೈಪ್ ಮಾಡುವುದನ್ನು ಎಂದಿಗೂ ದಾಖಲಿಸುವುದಿಲ್ಲ. ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆಫ್ ಆಗಿದೆ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>ಎಲ್ಲಾ %2 ಲಿಂಕ್‌ಗಳನ್ನು ತೆರೆಯಲು %1 ಗೆ ಅನುಮತಿಸುವುದೇ?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>ವೀಡಿಯೋವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. (ವಜಾಗೊಳಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>ವೀಡಿಯೊಗಳು</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>ಮುಚ್ಚಿ</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>ಸಿಸ್ಟಂ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>ತೆರೆಯಲಾಗುತ್ತಿದೆ…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>ಈ ವೀಡಿಯೋವನ್ನು ಇಲ್ಲಿ ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</translation>
     </message>
 </context>
 </TS>

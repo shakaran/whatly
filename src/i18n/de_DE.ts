@@ -933,16 +933,6 @@ Möchten Sie die Sicherheitsprüfung übergehen und fortfahren?   </translation>
         <translation>Diagnose</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Noch keine Scroll-Diagnose aufgezeichnet. Erfassung einschalten, ein paar Sekunden in einem Chat scrollen und dann kopieren.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Scroll-Diagnose in die Zwischenablage kopiert (und ins Protokoll aufgenommen). Füge sie in deinen Fehlerbericht ein.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ Sie können jedes Konto in ein eigenes Fenster ziehen: Klicken Sie mit der recht
     <message>
         <source>Waiting for a reply…</source>
         <translation>Warten auf Antwort…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Es wurde noch nichts gemessen. Erfassung einschalten, ein paar Sekunden in einem Chat scrollen oder tippen und dann kopieren.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Die Werte wurden in die Zwischenablage kopiert (und ins Protokoll aufgenommen). Füge sie in deinen Fehlerbericht ein.</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Bitte legen Sie zuerst das Passwort in den Einstellungen fest.</translation>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Falsches Passwort oder die Datei ist beschädigt.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Fast %1 Menschen nutzen Whatly schon jeden Tag, und es werden immer mehr. Die App wurde bereits mehr als %2 Mal heruntergeladen.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Whatly einen Stern auf GitHub geben</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Wenn dir Whatly gefällt, hilfst du uns sehr, wenn du deinen Freunden davon erzählst oder einen Stern auf GitHub vergibst. Vielen Dank!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Bitte legen Sie zuerst das Passwort in den Einstellungen fest.</translation>
         <translation>Erweitert</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Scroll-Diagnose erfassen</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Zeichnet auf, wie flüssig der Chat scrollt, um es an einen Fehlerbericht anzuhängen. Standardmäßig aus; es tut nichts, bis du es einschaltest, und fügt einer normalen Sitzung nichts hinzu.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Diagnose kopieren</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopiert die erfassten Scroll-Werte in die Zwischenablage (und ins Protokoll), damit sie in einen Fehlerbericht eingefügt werden können.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Bitte legen Sie zuerst das Passwort in den Einstellungen fest.</translation>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Profil exportieren</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Das Archiv enthält deine angemeldete WhatsApp-Sitzung. Halte es privat. Fortfahren?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Archive (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Deine Zugriffsschlüssel und das Proxy-Passwort werden im Systemschlüsselbund gespeichert.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Leistungsdiagnose erfassen</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopiert die erfassten Werte in die Zwischenablage (und ins Protokoll), damit sie in einen Fehlerbericht eingefügt werden können.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Misst, wie flüssig Chats scrollen und wie lange es dauert, bis Tastenanschläge erscheinen, um es an einen Fehlerbericht anzuhängen. Es werden nur Zeiten aufgezeichnet, niemals, was du tippst. Standardmäßig aus.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 erlauben, alle %2-Links zu öffnen?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Das Video konnte nicht heruntergeladen werden. (Zum Ausblenden klicken.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Möchten Sie die Seite neu laden?</translation>
     <message>
         <source>Videos</source>
         <translation>Videos</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Schließen</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Mit dem System-Player öffnen</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Wird geöffnet…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Dieses Video kann hier nicht abgespielt werden.</translation>
     </message>
 </context>
 </TS>

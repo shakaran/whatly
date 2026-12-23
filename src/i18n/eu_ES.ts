@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Diagnostikoak</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Oraindik ez da korritze-diagnostikorik erregistratu. Aktibatu bilketa, korritu txat bat segundo batzuez eta ondoren kopiatu.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Korritze-diagnostikoak arbelean kopiatu dira (eta erregistroan gehitu dira). Itsatsi itzazu akats-txostenean.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Erantzunaren zain…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Oraindik ez da ezer neurtu. Aktibatu bilketa, korritu txat bat edo idatzi segundo batzuez eta ondoren kopiatu.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Zifrak arbelean kopiatu dira (eta erregistroan gehitu dira). Itsatsi itzazu zure akats-txostenean.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Pasahitza okerra da, edo fitxategia hondatuta dago.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Ia %1 lagunek erabiltzen dute dagoeneko Whatly egunero, eta gero eta gehiago gara. %2 aldiz baino gehiagotan deskargatu da.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Eman izar bat Whatly-ri GitHub-en</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Gustuko baduzu, asko laguntzen digu zure lagunei horren berri emateak edo GitHub-en izar bat emateak. Eskerrik asko!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Aurreratua</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Bildu korritze-diagnostikoak</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Txata zein leun korritzen den erregistratzen du, akats-txosten bati eransteko. Desaktibatuta lehenespenez; ez du ezer egiten aktibatu arte, eta ez dio ezer gehitzen ohiko saio bati.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Kopiatu diagnostikoak</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopiatu bildutako korritze-zifrak arbelean (eta erregistroan) akats-txostenean itsatsi ahal izateko.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Esportatu profila</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Artxiboak saioa hasitako zure WhatsApp saioa edukiko du. Gorde pribatuan. Jarraitu?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Artxiboak (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Zure sarbide-gakoak eta proxyaren pasahitza sistemako giltzatakoan gordetzen dira.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Bildu errendimendu-diagnostikoak</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopiatu bildutako zifrak arbelean (eta erregistroan) akats-txostenean itsatsi ahal izateko.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Txatak zein leun korritzen diren eta sakatutako teklak agertzeko zenbat denbora behar duten neurtzen du, akats-txosten bati eransteko. Denborak soilik erregistratzen dira, inoiz ez idazten duzuna. Desaktibatuta lehenespenez.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Baimendu %1(e)ri %2 esteka guztiak irekitzea?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Ezin izan da bideoa deskargatu. (Egin klik baztertzeko.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Bideoak</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Itxi</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Ireki sistemaren erreproduzigailuarekin</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Irekitzen…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Bideo hau ezin da hemen erreproduzitu.</translation>
     </message>
 </context>
 </TS>

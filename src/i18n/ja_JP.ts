@@ -933,16 +933,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>診断</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>スクロール診断はまだ記録されていません。収集をオンにして、チャットを数秒間スクロールしてからコピーしてください。</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>スクロール診断をクリップボードにコピーしました（ログにも追加されました）。バグ報告に貼り付けてください。</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ You can pull any account out into its own window: right-click its tab and choose
     <message>
         <source>Waiting for a reply…</source>
         <translation>返信待ち…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>まだ何も測定されていません。収集をオンにして、数秒間チャットをスクロールするか文字を入力してからコピーしてください。</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>測定値をクリップボードにコピーしました（ログにも追加されました）。バグ報告に貼り付けてください。</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>パスワードが間違っているか、ファイルが破損しています。</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>すでに %1 人近くの方が毎日 Whatly を使っていて、その数は今も増え続けています。ダウンロード数は %2 回を超えました。</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub で Whatly にスターを付ける</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>気に入っていただけたら、お友だちに紹介したり、GitHub でスターを付けたりしていただけると大きな励みになります。ありがとうございます！</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Please setup the password in the Settings first.</source>
         <translation>詳細設定</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>スクロール診断を収集</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>チャットのスクロールの滑らかさを記録し、バグ報告に添付できるようにします。既定ではオフです。オンにするまで何も動作せず、通常の使用には一切影響しません。</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>診断をコピー</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>収集したスクロールの数値をクリップボード（およびログ）にコピーし、バグ報告に貼り付けられるようにします。</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>プロファイルをエクスポート</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>アーカイブにはログイン済みの WhatsApp セッションが含まれます。他人に渡さないでください。続行しますか？</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>アーカイブ (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>アクセスキーとプロキシのパスワードはシステムのキーリングに保存されます。</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>パフォーマンス診断を収集する</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>収集した測定値をクリップボード（とログ）にコピーして、バグ報告に貼り付けられるようにします。</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>チャットのスクロールの滑らかさと、入力した文字が表示されるまでの時間を測定し、バグ報告に添付できるようにします。記録されるのは時間だけで、入力内容が記録されることは決してありません。既定ではオフです。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>%1 がすべての %2 リンクを開くことを許可しますか？</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>動画をダウンロードできませんでした。（クリックで閉じる）</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>動画</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>システムのプレーヤーで開く</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>開いています…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>この動画はここでは再生できません。</translation>
     </message>
 </context>
 </TS>

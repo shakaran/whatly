@@ -933,16 +933,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>डायग्नोस्टिक्स</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>अभी तक कोई स्क्रॉल डायग्नोस्टिक्स रिकॉर्ड नहीं हुआ। संग्रह चालू करें, किसी चैट को कुछ सेकंड स्क्रॉल करें, फिर कॉपी करें।</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>स्क्रॉल डायग्नोस्टिक्स क्लिपबोर्ड में कॉपी हो गया (और लॉग में जोड़ दिया गया)। इन्हें अपनी बग रिपोर्ट में पेस्ट करें।</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ You can pull any account out into its own window: right-click its tab and choose
     <message>
         <source>Waiting for a reply…</source>
         <translation>जवाब की प्रतीक्षा में…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>अभी तक कुछ भी मापा नहीं गया है। संग्रह चालू करें, कुछ सेकंड तक कोई चैट स्क्रॉल करें या टाइप करें, फिर कॉपी करें।</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>आँकड़े क्लिपबोर्ड में कॉपी हो गए (और लॉग में जोड़ दिए गए)। इन्हें अपनी बग रिपोर्ट में पेस्ट करें।</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>पासवर्ड गलत है या फ़ाइल क्षतिग्रस्त है।</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>लगभग %1 लोग पहले से ही हर दिन Whatly का उपयोग करते हैं, और यह संख्या लगातार बढ़ रही है। इसे %2 से ज़्यादा बार डाउनलोड किया जा चुका है।</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>GitHub पर Whatly को स्टार दें</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>अगर आपको यह पसंद है, तो अपने दोस्तों को इसके बारे में बताने या GitHub पर इसे स्टार देने से बहुत मदद मिलती है। धन्यवाद!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Please setup the password in the Settings first.</source>
         <translation>उन्नत</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>स्क्रॉल डायग्नोस्टिक्स एकत्र करें</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>रिकॉर्ड करता है कि चैट कितनी सहजता से स्क्रॉल होती है, ताकि बग रिपोर्ट के साथ संलग्न किया जा सके। डिफ़ॉल्ट रूप से बंद; जब तक आप इसे चालू नहीं करते यह कुछ नहीं करता, और सामान्य सत्र में कुछ नहीं जोड़ता।</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>डायग्नोस्टिक्स कॉपी करें</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>एकत्र किए गए स्क्रॉल आंकड़ों को क्लिपबोर्ड (और लॉग) में कॉपी करें ताकि उन्हें बग रिपोर्ट में पेस्ट किया जा सके।</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>प्रोफ़ाइल निर्यात करें</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>आर्काइव में आपका लॉग-इन WhatsApp सत्र होगा। इसे निजी रखें। जारी रखें?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>आर्काइव (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>आपकी एक्सेस कुंजियाँ और प्रॉक्सी पासवर्ड सिस्टम कीरिंग में रखे जाते हैं।</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>प्रदर्शन डायग्नोस्टिक्स एकत्र करें</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>एकत्र किए गए आँकड़े क्लिपबोर्ड (और लॉग) में कॉपी करें, ताकि उन्हें बग रिपोर्ट में पेस्ट किया जा सके।</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>मापता है कि चैट कितनी सहजता से स्क्रॉल होती हैं और टाइप किए गए अक्षर दिखने में कितना समय लेते हैं, ताकि इसे बग रिपोर्ट के साथ संलग्न किया जा सके। केवल समय रिकॉर्ड होता है, आप क्या टाइप करते हैं यह कभी नहीं। डिफ़ॉल्ट रूप से बंद।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>क्या %1 को सभी %2 लिंक खोलने की अनुमति दें?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>वीडियो डाउनलोड नहीं हो सका। (बंद करने के लिए क्लिक करें।)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>वीडियो</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>बंद करें</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>सिस्टम प्लेयर से खोलें</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>खोला जा रहा है…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>यह वीडियो यहाँ नहीं चलाया जा सकता।</translation>
     </message>
 </context>
 </TS>

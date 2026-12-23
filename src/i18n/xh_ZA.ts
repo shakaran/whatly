@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Uxilongo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Akukho xilongo lokuskrola olurekhodiweyo okwangoku. Vula ukuqokelela, skrola incoko imizuzwana embalwa, uze ukope.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Uxilongo lokuskrola lukhutshelwe kwibhodi eqhotyoshwayo (lwaza lwongezwa kwilog). Lunamathisele kwingxelo yakho yempazamo.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Kulindwe impendulo…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Akukho nto ilinganisiweyo okwangoku. Vula ukuqokelela, skrola incoko okanye uchwetheze imizuzwana embalwa, uze ukope.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Imilinganiselo ikhutshelwe kwibhodi eqhotyoshwayo (yaza yongezwa kwilog). Yincamathisele kwingxelo yakho yempazamo.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Igama lokugqitha alichanekanga, okanye ifayile yonakele.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Phantse abantu abangama-%1 sele beyisebenzisa i-Whatly yonke imihla, kwaye inani liyaqhubeka likhula. Ikhutshelwe ngaphezu kwamaxesha angama-%2.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Nika i-Whatly inkwenkwezi ku-GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Ukuba uyayithanda, ukuxelela abahlobo bakho ngayo okanye ukuyinika inkwenkwezi ku-GitHub kunceda kakhulu. Enkosi!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Okuphucukileyo</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Qokelela uxilongo lokuskrola</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Irekhoda indlela egudileyo yokuskrola kwencoko, ukuze inamathiselwe kwingxelo yempazamo. Ivaliwe ngokungagqibekanga; ayenzi nto de uyivule, kwaye ayongezi nto kwiseshoni eqhelekileyo.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Kopa uxilongo</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Kopa amanani okuskrola aqokelelweyo kwibhodi eqhotyoshwayo (nakwilog) ukuze anamathiselwe kwingxelo yempazamo.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Thumela iprofayili ngaphandle</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Indawo yogcino iza kuqulethe iseshoni yakho ye-WhatsApp engenileyo. Yigcine iyimfihlo. Qhubeka?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Oovimba (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Izitshixo zakho zokufikelela kunye negama lokugqitha le-proxy zigcinwa kwindawo yokugcina izitshixo yenkqubo.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Qokelela uxilongo lokusebenza</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Kopa imilinganiselo eqokelelweyo kwibhodi eqhotyoshwayo (nakwilog) ukuze ikwazi ukuncanyathiselwa kwingxelo yempazamo.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Ilinganisa indlela iincoko eziskrola ngokugudileyo ngayo nexesha elithathwa ngoonobumba obachwethezayo ukuze babonakale, ukuze uyiqhoboshele kwingxelo yempazamo. Kurekhodwa amaxesha kuphela, akurekhodwa nanini na oko ukuchwethezayo. Ivaliwe ngokungagqibekanga.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Vumela i-%1 ivule onke amakhonkco e-%2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Ividiyo ayikwazanga ukukhutshelwa. (Cofa ukuze ugxothe.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Iividiyo</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Vula ngesidlali senkqubo</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Iyavula…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Le vidiyo ayinakudlalwa apha.</translation>
     </message>
 </context>
 </TS>

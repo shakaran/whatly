@@ -933,16 +933,6 @@ Apakah Anda ingin melewati pemeriksaan keamanan dan melanjutkan?   </translation
         <translation>Diagnostik</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Belum ada diagnostik gulir yang terekam. Aktifkan pengumpulan, gulir obrolan selama beberapa detik, lalu salin.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Diagnostik gulir disalin ke papan klip (dan ditambahkan ke log). Tempel ke laporan bug Anda.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1679,6 +1669,14 @@ Anda dapat menarik akun mana pun ke jendelanya sendiri: klik kanan tabnya dan pi
     <message>
         <source>Waiting for a reply…</source>
         <translation>Menunggu balasan…</translation>
+    </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Belum ada yang diukur. Aktifkan pengumpulan, gulir obrolan atau mengetiklah selama beberapa detik, lalu salin.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Data telah disalin ke papan klip (dan ditambahkan ke log). Tempelkan ke laporan bug Anda.</translation>
     </message>
 </context>
 <context>
@@ -2462,6 +2460,18 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Kata sandi salah, atau berkas rusak.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Hampir %1 orang sudah menggunakan Whatly setiap hari, dan jumlahnya terus bertambah. Whatly telah diunduh lebih dari %2 kali.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Beri Whatly bintang di GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Jika Anda menyukainya, menceritakannya kepada teman-teman atau memberinya bintang di GitHub akan sangat membantu. Terima kasih!</translation>
     </message>
 </context>
 <context>
@@ -4356,24 +4366,9 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
         <translation>Lanjutan</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Kumpulkan diagnostik gulir</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Merekam seberapa mulus obrolan bergulir, untuk dilampirkan ke laporan bug. Nonaktif secara bawaan; tidak melakukan apa pun sampai Anda mengaktifkannya, dan tidak menambah beban pada sesi normal.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Salin diagnostik</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Salin angka gulir yang terkumpul ke papan klip (dan log) agar bisa ditempel ke laporan bug.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4407,17 +4402,6 @@ Silakan atur kata sandi di pengaturan terlebih dahulu.</translation>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Ekspor profil</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Arsip akan berisi sesi WhatsApp login Anda. Jaga kerahasiaannya. Lanjutkan?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Arsip (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4611,6 +4595,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Kunci akses dan kata sandi proksi Anda disimpan di keyring sistem.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Kumpulkan diagnostik kinerja</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Salin data yang terkumpul ke papan klip (dan log) agar dapat ditempelkan ke laporan bug.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Mengukur seberapa mulus obrolan bergulir dan berapa lama ketikan muncul di layar, untuk dilampirkan ke laporan bug. Hanya waktu yang direkam, tidak pernah apa yang Anda ketik. Nonaktif secara bawaan.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4797,6 +4793,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Izinkan %1 membuka semua tautan %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Video tidak dapat diunduh. (Klik untuk menutup.)</translation>
     </message>
 </context>
 <context>
@@ -5112,6 +5112,25 @@ Apakah Anda ingin memuat ulang halaman?</translation>
     <message>
         <source>Videos</source>
         <translation>Video</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Buka dengan pemutar sistem</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Membuka…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Video ini tidak dapat diputar di sini.</translation>
     </message>
 </context>
 </TS>

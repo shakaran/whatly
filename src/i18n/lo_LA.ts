@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>ການວິນິດໄສ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>ຍັງບໍ່ມີການບັນທຶກການວິນິດໄສການເລື່ອນເທື່ອ. ເປີດການເກັບຂໍ້ມູນ, ເລື່ອນແຊັດຈັກສອງສາມວິນາທີ, ແລ້ວຈຶ່ງສຳເນົາ.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>ສຳເນົາການວິນິດໄສການເລື່ອນໃສ່ຄລິບບອດ (ແລະ ເພີ່ມໃສ່ບັນທຶກ) ແລ້ວ. ກະລຸນາວາງມັນລົງໃນລາຍງານບັກຂອງທ່ານ.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>ລໍຖ້າການຕອບກັບ…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>ຍັງບໍ່ມີການວັດແທກຫຍັງເທື່ອ. ເປີດການເກັບກຳ, ເລື່ອນແຊັດ ຫຼື ພິມສອງສາມວິນາທີ, ແລ້ວຈຶ່ງສຳເນົາ.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>ສຳເນົາຕົວເລກໃສ່ຄລິບບອດ (ແລະ ເພີ່ມໃສ່ບັນທຶກ) ແລ້ວ. ກະລຸນາວາງມັນລົງໃນລາຍງານບັກຂອງທ່ານ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ ຫຼື ໄຟລ໌ເສຍຫາຍ.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>ມີຄົນເກືອບ %1 ຄົນໃຊ້ Whatly ທຸກໆມື້ແລ້ວ ແລະ ຈຳນວນນີ້ຍັງເພີ່ມຂຶ້ນເລື້ອຍໆ. ແອັບນີ້ຖືກດາວໂຫຼດໄປແລ້ວຫຼາຍກວ່າ %2 ຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>ໃຫ້ດາວ Whatly ໃນ GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>ຖ້າທ່ານມັກແອັບນີ້, ການບອກຕໍ່ໝູ່ເພື່ອນ ຫຼື ໃຫ້ດາວໃນ GitHub ຈະຊ່ວຍພວກເຮົາໄດ້ຫຼາຍ. ຂອບໃຈຫຼາຍໆ!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>ຂັ້ນສູງ</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>ເກັບກຳການວິນິດໄສການເລື່ອນ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>ບັນທຶກວ່າແຊັດເລື່ອນໄດ້ລື່ນໄຫຼສ່ຳໃດ, ເພື່ອແນບໃສ່ລາຍງານບັກ. ປິດເປັນຄ່າເລີ່ມຕົ້ນ; ມັນບໍ່ເຮັດຫຍັງຈົນກວ່າທ່ານຈະເປີດມັນ, ແລະ ບໍ່ເພີ່ມພາລະໃຫ້ເຊສຊັນປົກກະຕິ.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>ສຳເນົາການວິນິດໄສ</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>ສຳເນົາຕົວເລກການເລື່ອນທີ່ເກັບກຳໄວ້ໃສ່ຄລິບບອດ (ແລະ ບັນທຶກ) ເພື່ອໃຫ້ສາມາດວາງລົງໃນລາຍງານບັກໄດ້.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>ສົ່ງອອກໂປຣໄຟລ໌</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>ໄຟລ໌ບີບອັດຈະບັນຈຸເຊສຊັນ WhatsApp ທີ່ເຂົ້າສູ່ລະບົບໄວ້ຂອງທ່ານ. ກະລຸນາເກັບຮັກສາເປັນຄວາມລັບ. ດຳເນີນການຕໍ່ບໍ?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>ໄຟລ໌ບີບອັດ (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>ກະແຈເຂົ້າເຖິງ ແລະ ລະຫັດຜ່ານພຣັອກຊີຂອງທ່ານຖືກເກັບໄວ້ໃນພວງກະແຈຂອງລະບົບ.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>ເກັບກຳຂໍ້ມູນການວິນິດໄສປະສິດທິພາບ</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>ສຳເນົາຕົວເລກທີ່ເກັບກຳໄວ້ໃສ່ຄລິບບອດ (ແລະ ບັນທຶກ) ເພື່ອໃຫ້ສາມາດວາງລົງໃນລາຍງານບັກໄດ້.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>ວັດແທກວ່າແຊັດເລື່ອນໄດ້ລື່ນໄຫຼສ່ຳໃດ ແລະ ຕົວອັກສອນທີ່ພິມໃຊ້ເວລາດົນປານໃດຈຶ່ງສະແດງ, ເພື່ອແນບໃສ່ລາຍງານບັກ. ບັນທຶກສະເພາະເວລາເທົ່ານັ້ນ, ບໍ່ບັນທຶກສິ່ງທີ່ທ່ານພິມເດັດຂາດ. ປິດເປັນຄ່າເລີ່ມຕົ້ນ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>ອະນຸຍາດໃຫ້ %1 ເປີດລິ້ງ %2 ທັງໝົດບໍ?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>ບໍ່ສາມາດດາວໂຫຼດວິດີໂອໄດ້. (ຄລິກເພື່ອປິດ.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>ວິດີໂອ</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>ເປີດດ້ວຍເຄື່ອງຫຼິ້ນຂອງລະບົບ</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>ກຳລັງເປີດ…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>ບໍ່ສາມາດຫຼິ້ນວິດີໂອນີ້ຢູ່ບ່ອນນີ້ໄດ້.</translation>
     </message>
 </context>
 </TS>

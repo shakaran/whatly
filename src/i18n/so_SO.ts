@@ -645,16 +645,6 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Baaritaanka</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="949"/>
-        <source>No scroll diagnostics recorded yet. Turn on collection, scroll a chat for a few seconds, then copy.</source>
-        <translation>Weli lama duubin baaritaanka rogitaanka. Shid ururinta, rog sheeko dhowr ilbiriqsi, ka dibna koobiyee.</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="958"/>
-        <source>Scroll diagnostics copied to the clipboard (and added to the log). Paste them into your bug report.</source>
-        <translation>Baaritaanka rogitaanka waxaa lagu koobiyeeyay sabuuradda koobiga (waxaana lagu daray diiwaanka). Ku dheji warbixintaada ciladda.</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="1055"/>
         <location filename="../mainwindow.cpp" line="1061"/>
         <location filename="../mainwindow_webengine.cpp" line="1052"/>
@@ -1666,6 +1656,14 @@ Open Settings now?</source>
         <source>Waiting for a reply…</source>
         <translation>Jawaab la sugayo…</translation>
     </message>
+    <message>
+        <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
+        <translation>Weli waxba lama cabbirin. Shid ururinta, rog sheeko ama wax qor dhowr ilbiriqsi, ka dibna koobiyee.</translation>
+    </message>
+    <message>
+        <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
+        <translation>Cabbirrada waxaa lagu koobiyeeyay sabuuradda koobiga (waxaana lagu daray diiwaanka). Ku dheji warbixintaada ciladda.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -2447,6 +2445,18 @@ Please setup the password in the Settings first.</source>
     <message>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Erayga sirta waa khalad, ama faylka ayaa waxyeelloobay.</translation>
+    </message>
+    <message>
+        <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
+        <translation>Ku dhowaad %1 qof ayaa hadda maalin kasta isticmaala Whatly, tiraduna way sii kordhaysaa. Waxaa la soo dejiyay in ka badan %2 jeer.</translation>
+    </message>
+    <message>
+        <source>Give Whatly a star on GitHub</source>
+        <translation>Whatly xiddig ka sii GitHub</translation>
+    </message>
+    <message>
+        <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
+        <translation>Haddii aad ka heshay, inaad saaxiibbadaa uga sheekayso ama aad xiddig ka siiso GitHub wax badan bay noo taraysaa. Mahadsanid!</translation>
     </message>
 </context>
 <context>
@@ -4109,24 +4119,9 @@ Please setup the password in the Settings first.</source>
         <translation>Horumarsan</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="859"/>
-        <source>Collect scroll diagnostics</source>
-        <translation>Ururi baaritaanka rogitaanka</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="861"/>
-        <source>Records how smoothly the chat scrolls, to attach to a bug report. Off by default; it does nothing until you turn it on, and adds nothing to a normal session.</source>
-        <translation>Wuxuu diiwaangeliyaa sida siman ee sheekadu u rogmato, si loogu lifaaqo warbixinta ciladda. Waa dansan yahay markii hore; waxba ma sameeyo ilaa aad shiddo, waxbana kuma daro fadhiga caadiga ah.</translation>
-    </message>
-    <message>
         <location filename="../settingswidget.cpp" line="871"/>
         <source>Copy diagnostics</source>
         <translation>Koobiyee baaritaanka</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="873"/>
-        <source>Copy the collected scroll figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
-        <translation>Ku koobiyee tirooyinka rogitaanka ee la ururiyay sabuuradda koobiga (iyo diiwaanka) si loogu dhejiyo warbixinta ciladda.</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="974"/>
@@ -4160,17 +4155,6 @@ Please setup the password in the Settings first.</source>
         <location filename="../settingswidget.cpp" line="1239"/>
         <source>Export profile</source>
         <translation>Dhoofi astaanta</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1222"/>
-        <source>The archive will contain your logged-in WhatsApp session. Keep it private. Continue?</source>
-        <translation>Kaydku wuxuu ka koobnaan doonaa fadhigaaga WhatsApp ee la galay. U hayso si qarsoodi ah. Ma sii wadaa?</translation>
-    </message>
-    <message>
-        <location filename="../settingswidget.cpp" line="1229"/>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <source>Archives (*.tar.gz)</source>
-        <translation>Kaydadka (*.tar.gz)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1237"/>
@@ -4593,6 +4577,18 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Furayaashaada gelitaanka iyo erayga sirta ee wakiilka (proxy) waxaa lagu hayaa kaydka furayaasha ee nidaamka.</translation>
     </message>
+    <message>
+        <source>Collect performance diagnostics</source>
+        <translation>Ururi xogta baaritaanka waxqabadka</translation>
+    </message>
+    <message>
+        <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
+        <translation>Ku koobiyee cabbirrada la ururiyay sabuuradda koobiga (iyo diiwaanka) si loogu dhejiyo warbixinta ciladda.</translation>
+    </message>
+    <message>
+        <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
+        <translation>Waxay cabbirtaa sida habsamida leh ee sheekooyinku u rogmadaan iyo inta ay ku qaadato in furayaasha la garaaco ay soo muuqdaan, si loogu lifaaqo warbixinta ciladda. Waqtiyada oo keliya ayaa la duubaa, marnaba lama duubo waxa aad qorto. Markii hore waa dansan yahay.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -4779,6 +4775,10 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <location filename="../webenginepage.cpp" line="444"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Ma u oggolaataa %1 inuu furo dhammaan xiriiriyayaasha %2?</translation>
+    </message>
+    <message>
+        <source>The video could not be downloaded. (Click to dismiss.)</source>
+        <translation>Fiidiyowga lama soo dejin karin. (Guji si aad u qariso.)</translation>
     </message>
 </context>
 <context>
@@ -5091,6 +5091,25 @@ Do you want to reload the page ?</source>
     <message>
         <source>Videos</source>
         <translation>Fiidiyowyo</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Open with the system player</source>
+        <translation>Ku fur daareyaha nidaamka</translation>
+    </message>
+    <message>
+        <source>Opening…</source>
+        <translation>Waa la furayaa…</translation>
+    </message>
+    <message>
+        <source>This video cannot be played here.</source>
+        <translation>Fiidiyowgan halkan laguma daari karo.</translation>
     </message>
 </context>
 </TS>
