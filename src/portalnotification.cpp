@@ -6,6 +6,7 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
+#include <QDBusMetaType>
 #include <QVariantMap>
 
 namespace {
@@ -44,7 +45,8 @@ bool PortalNotification::isAvailable() {
 }
 
 bool PortalNotification::send(const QString &id, const QString &title,
-                              const QString &body) {
+                              const QString &body,
+                              const QList<QPair<QString, QString>> &buttons) {
 #if defined(Q_OS_LINUX)
   if (!isAvailable())
     return false;
@@ -57,6 +59,15 @@ bool PortalNotification::send(const QString &id, const QString &title,
   n.insert(QStringLiteral("default-action"), QStringLiteral("open"));
   n.insert(QStringLiteral("priority"), QStringLiteral("normal"));
 
+  if (!buttons.isEmpty()) {
+    qDBusRegisterMetaType<QList<QVariantMap>>(); // the portal wants aa{sv}
+    QList<QVariantMap> list;
+    for (const auto &[action, label] : buttons)
+      list << QVariantMap{{QStringLiteral("label"), label},
+                          {QStringLiteral("action"), action}};
+    n.insert(QStringLiteral("buttons"), QVariant::fromValue(list));
+  }
+
   QDBusMessage msg = QDBusMessage::createMethodCall(
       QLatin1String(kService), QLatin1String(kPath), QLatin1String(kIface),
       QStringLiteral("AddNotification"));
@@ -68,6 +79,7 @@ bool PortalNotification::send(const QString &id, const QString &title,
   Q_UNUSED(id);
   Q_UNUSED(title);
   Q_UNUSED(body);
+  Q_UNUSED(buttons);
   return false;
 #endif
 }
@@ -91,4 +103,6 @@ void PortalNotification::onActionInvoked(const QString &id,
   // The default action arrives as "default"; our explicit button is "open".
   if (action == QLatin1String("open") || action == QLatin1String("default"))
     emit activated(id);
+  else
+    emit buttonPressed(id, action);
 }

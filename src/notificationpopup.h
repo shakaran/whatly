@@ -26,6 +26,8 @@ class NotificationPopup : public QWidget {
   QLabel m_icon, m_title;
   ScrollText m_message;
   QWidget *m_baseLineWidget = nullptr;
+  QWidget *m_buttons = nullptr; // only shown for messages
+  QHBoxLayout *m_buttonsLayout = nullptr;
   std::unique_ptr<QWebEngineNotification> notification;
 
 public:
@@ -57,12 +59,33 @@ public:
 
     bodyLayout->addWidget(&m_message);
 
+    m_buttons = new QWidget(this);
+    m_buttonsLayout = new QHBoxLayout(m_buttons);
+    m_buttonsLayout->setContentsMargins(0, 0, 9, 0);
+    m_buttons->hide();
+    bodyLayout->addWidget(m_buttons);
+
     m_baseLineWidget = new QWidget(this);
     m_baseLineWidget->setFixedHeight(6);
     m_baseLineWidget->setStyleSheet("background-color: rgb(6, 207, 156);");
     baseLayout->addWidget(m_baseLineWidget);
 
     this->adjustSize();
+  }
+
+  // (action, label) pairs, reported through buttonPressed.
+  void setButtons(const QList<QPair<QString, QString>> &buttons) {
+    qDeleteAll(m_buttons->findChildren<QPushButton *>());
+    for (const auto &[action, label] : buttons) {
+      auto *b = new QPushButton(label, m_buttons);
+      b->setObjectName(action);
+      connect(b, &QPushButton::clicked, this, [this, action = action]() {
+        emit buttonPressed(action);
+        onClosed();
+      });
+      m_buttonsLayout->addWidget(b);
+    }
+    m_buttons->setVisible(!buttons.isEmpty());
   }
 
   void setAccentColor(const QColor &color) {
@@ -175,6 +198,7 @@ protected:
   }
 signals:
   void notification_clicked();
+  void buttonPressed(const QString &action);
 };
 
 #endif // NOTIFICATIONPOPUP_H

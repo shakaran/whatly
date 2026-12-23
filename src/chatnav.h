@@ -64,6 +64,12 @@ QString readMessagesScript(int limit);
 // any characters are safe.
 QString openChatByNameScript(const QString &name);
 
+// JS that marks a chat as read through WhatsApp Web's own action, without opening
+// it and without waiting for the window to get focus. The chat is looked up by
+// `id` when that is a WhatsApp id, otherwise by exact title. Returns "ok",
+// "not-found" (also when two chats share the title) or "failed".
+QString markReadScript(const QString &name, const QString &id);
+
 // JS that puts the keyboard into WhatsApp Web's own chat-list search box and
 // selects whatever is in it, so typing replaces it — what Ctrl+F does in a
 // browser. WhatsApp Web itself binds no key for this: in a browser Ctrl+F is the

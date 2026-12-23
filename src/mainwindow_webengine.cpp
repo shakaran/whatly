@@ -69,10 +69,17 @@ bool MainWindow::usePortalNotifications() {
     m_portalNotifier = new PortalNotification(this);
     connect(m_portalNotifier, &PortalNotification::activated, this,
             [this](const QString &id) {
-              if (auto proxy = m_portalProxies.take(id)) {
+              if (auto proxy = m_portalProxies.take(id).first) {
                 proxy->invoke(&QWebEngineNotification::click);
                 this->notificationClicked();
               }
+            });
+    connect(m_portalNotifier, &PortalNotification::buttonPressed, this,
+            [this](const QString &id, const QString &action) {
+              const auto [proxy, accountId] = m_portalProxies.take(id);
+              if (proxy)
+                notificationButton(action, accountId, proxy->notif->title(),
+                                   proxy->notif->tag());
             });
   }
   return PortalNotification::isAvailable();
@@ -831,6 +838,13 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
   m_webengine_notifier_popup = new NotificationPopup(m_webEngine);
   connect(m_webengine_notifier_popup, &NotificationPopup::notification_clicked,
           this, [this]() { notificationClicked(); });
+  connect(m_webengine_notifier_popup, &NotificationPopup::buttonPressed, this,
+          [this](const QString &action) {
+            const auto *popup = m_webengine_notifier_popup;
+            notificationButton(action, popup->property("account").toString(),
+                               popup->property("chat").toString(),
+                               popup->property("chatId").toString());
+          });
 
   profile->setNotificationPresenter(
       [this, accountId](std::unique_ptr<QWebEngineNotification> notification) {
@@ -880,8 +894,9 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
             const QString id =
                 QStringLiteral("whatly-%1").arg(++m_portalNotifSeq);
             if (m_portalNotifier->send(id, displayTitle,
-                                       proxy->notif->message())) {
-              m_portalProxies.insert(id, proxy);
+                                       proxy->notif->message(),
+                                       notificationButtons())) {
+              m_portalProxies.insert(id, {proxy, accountId});
               proxy->invoke(&QWebEngineNotification::show);
               return;
             }
@@ -902,9 +917,9 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
             const quint32 id = m_notificationReply->notify(
                 QStringLiteral("Whatly"), displayTitle, proxy->notif->message(),
                 Identicons::clipRRect(pix).toImage(), timeout, tr("Reply"),
-                tr("Reply to %1…").arg(chat));
+                tr("Reply to %1…").arg(chat), notificationButtons());
             if (id) {
-              m_replyNotifs.insert(id, qMakePair(proxy, chat));
+              m_replyNotifs.insert(id, {proxy, chat, accountId});
               proxy->invoke(&QWebEngineNotification::show);
               return;
             }
@@ -913,9 +928,14 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
           auto ntf = notify(displayTitle, proxy->notif->message(), timeout);
           ntf->setHint("image-data", notificationImageHint(
                                         Identicons::clipRRect(pix) /* for eyecandy */));
+          for (const auto &[action, label] : notificationButtons())
+            ntf->addAction(action, label);
           connect(ntf.get(), &Notification::Event::actionInvoked, this,
-              [this, proxy](const QString & action) {
-                if (action != "open") return;
+              [this, proxy, accountId](const QString & action) {
+                if (action != "open")
+                  return notificationButton(action, accountId,
+                                            proxy->notif->title(),
+                                            proxy->notif->tag());
                 proxy->invoke(&QWebEngineNotification::click);
                 this->notificationClicked();
               });
@@ -984,6 +1004,11 @@ void MainWindow::setNotificationPresenter(QWebEngineProfile *profile,
         }
         m_webengine_notifier_popup->setAccentColor(
             AccountIdentity::color(accountId));
+        m_webengine_notifier_popup->setProperty("account", accountId);
+        m_webengine_notifier_popup->setProperty("chat", notification->title());
+        m_webengine_notifier_popup->setProperty("chatId",
+                                                notification->tag());
+        m_webengine_notifier_popup->setButtons(notificationButtons());
         m_webengine_notifier_popup->present(screen, notification);
       });
 }
@@ -1780,7 +1805,7 @@ bool MainWindow::ensureInlineReply() {
               auto it = m_replyNotifs.find(id);
               if (it == m_replyNotifs.end())
                 return;
-              const QString chat = it->second;
+              const QString chat = it->chat;
               m_replyNotifs.erase(it);
               const QString body = text.trimmed();
               if (body.isEmpty())
@@ -1807,11 +1832,15 @@ bool MainWindow::ensureInlineReply() {
               auto it = m_replyNotifs.find(id);
               if (it == m_replyNotifs.end())
                 return;
+              if (action == QLatin1String("inline-reply"))
+                return; // the text arrives in replied()
+              WebEngineNotifProxyPtr proxy = it->proxy;
+              const QString chat = it->chat, accountId = it->accountId;
+              m_replyNotifs.erase(it);
               if (action != QLatin1String("default") &&
                   action != QLatin1String("open"))
-                return;
-              WebEngineNotifProxyPtr proxy = it->first;
-              m_replyNotifs.erase(it);
+                return notificationButton(action, accountId, chat,
+                                          proxy->notif->tag());
               if (proxy)
                 proxy->invoke(&QWebEngineNotification::click);
               notificationClicked();
@@ -1822,7 +1851,7 @@ bool MainWindow::ensureInlineReply() {
               auto it = m_replyNotifs.find(id);
               if (it == m_replyNotifs.end())
                 return;
-              WebEngineNotifProxyPtr proxy = it->first;
+              WebEngineNotifProxyPtr proxy = it->proxy;
               m_replyNotifs.erase(it);
               if (proxy)
                 proxy->invoke(&QWebEngineNotification::close);

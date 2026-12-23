@@ -99,7 +99,8 @@ NotificationReply::NotificationReply(QObject *parent) : QObject(parent) {
 quint32 NotificationReply::notify(const QString &appName, const QString &title,
                                   const QString &body, const QImage &icon,
                                   int timeoutMs, const QString &replyLabel,
-                                  const QString &replyPlaceholder) {
+                                  const QString &replyPlaceholder,
+                                  const QList<QPair<QString, QString>> &buttons) {
 #ifdef Q_OS_LINUX
   if (!m_available)
     return 0;
@@ -112,6 +113,8 @@ quint32 NotificationReply::notify(const QString &appName, const QString &title,
   QStringList actions;
   actions << QStringLiteral("inline-reply") << replyLabel
           << QStringLiteral("default") << QStringLiteral("Open");
+  for (const auto &[action, label] : buttons)
+    actions << action << label;
 
   QVariantMap hints;
   // The app id / icon name, so KDE shows the Whatly logo and groups the
@@ -134,6 +137,7 @@ quint32 NotificationReply::notify(const QString &appName, const QString &title,
 #else
   Q_UNUSED(appName) Q_UNUSED(title) Q_UNUSED(body) Q_UNUSED(icon)
   Q_UNUSED(timeoutMs) Q_UNUSED(replyLabel) Q_UNUSED(replyPlaceholder)
+  Q_UNUSED(buttons)
   return 0;
 #endif
 }

@@ -52,6 +52,7 @@
 #include "mainwindow.h"
 #include "messageproposal.h"
 #include "mediatest.h"
+#include "notificationpopup.h"
 #include "safemode.h"
 #include "scheduledmessages.h"
 #include "waselectors.h"
@@ -1079,6 +1080,51 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     const QString third = run(QString(), true, 9000);
     QVERIFY2(third.startsWith("[[\"s1|false|Send was pressed"), qPrintable(third));
     QVERIFY2(third.endsWith("],1,null]"), qPrintable(third));
+  }
+
+  void markAsReadPicksTheRightChat() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml("<script>var seen=[];var chats=["
+                 "{formattedTitle:'Ana',id:{_serialized:'1@c.us'},markedUnread:true},"
+                 "{formattedTitle:'Twin',id:{_serialized:'2@g.us'}},"
+                 "{formattedTitle:'Twin',id:{_serialized:'3@g.us'}}];"
+                 "function require(m){return m==='WAWebChatCollection'"
+                 "?{ChatCollection:{getModelsArray:function(){return chats}}}"
+                 ":{sendSeen:function(o){seen.push(o.chat.id._serialized+"
+                 "o.chat.markedUnread+o.afterAvailable)}}}</script>");
+    QVERIFY(loaded.wait(15000));
+    const auto run = [&](const QString &js) {
+      const auto out = std::make_shared<QString>();
+      page.runJavaScript(js, [out](const QVariant &v) { *out = v.toString(); });
+      [&] { QTRY_VERIFY_WITH_TIMEOUT(!out->isEmpty(), 15000); }();
+      return *out;
+    };
+    QCOMPARE(run(ChatNav::markReadScript("Ana", "tag")), QStringLiteral("ok"));
+    QCOMPARE(run(ChatNav::markReadScript("Twin", "3@g.us")), QStringLiteral("ok"));
+    // Two chats with that name and no id: better none than the wrong one.
+    QCOMPARE(run(ChatNav::markReadScript("Twin", "")), QStringLiteral("not-found"));
+    QCOMPARE(run(ChatNav::markReadScript("Nobody", "")), QStringLiteral("not-found"));
+    QCOMPARE(run("seen.join()"), QStringLiteral("1@c.usfalsefalse,3@g.usfalsefalse"));
+    QCOMPARE(run("require=null;" + ChatNav::markReadScript("Ana", "")),
+             QStringLiteral("failed"));
+  }
+
+  void popupButtonsDoNotOpenTheChat() {
+    NotificationPopup popup(nullptr);
+    QSignalSpy pressed(&popup, &NotificationPopup::buttonPressed);
+    QSignalSpy clicked(&popup, &NotificationPopup::notification_clicked);
+    popup.setButtons({{"read", "Mark as read"}, {"remind", "Remind me"}});
+    popup.setButtons({{"read", "Mark as read"}, {"remind", "Remind me"}});
+    popup.present(QGuiApplication::primaryScreen(), "Ana", "hi", QPixmap(8, 8));
+    auto *read = popup.findChildren<QPushButton *>("read").value(0);
+    QCOMPARE(popup.findChildren<QPushButton *>("read").size(), 1);
+    QVERIFY(read->isVisibleTo(&popup));
+    QTest::mouseClick(read, Qt::LeftButton);
+    QCOMPARE(pressed.count(), 1);
+    QCOMPARE(pressed.first().first().toString(), QStringLiteral("read"));
+    QCOMPARE(clicked.count(), 0);
   }
 
   // Chromium's own fake camera and microphone (see the flag in CMakeLists.txt).

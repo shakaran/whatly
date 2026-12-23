@@ -146,6 +146,30 @@ QString readMessagesScript(int limit) {
 )JS").arg(qMax(1, limit)));
 }
 
+QString markReadScript(const QString &name, const QString &id) {
+  return QStringLiteral(R"JS(
+(function(){
+  var NAME = %1, ID = %2;
+  try {
+    var all = window.require('WAWebChatCollection').ChatCollection.getModelsArray();
+    var found = all.filter(function (c) {
+      return ID.indexOf('@') > 0 && c.id && String(c.id._serialized || c.id) === ID;
+    });
+    if (!found.length)
+      found = all.filter(function (c) { return c.formattedTitle === NAME; });
+    if (found.length !== 1) return 'not-found';
+    // Its own "mark as read" waits until the window has focus, which is just what
+    // a notification button is there to avoid.
+    found[0].markedUnread = false;
+    var sent = window.require('WAWebUpdateUnreadChatAction')
+      .sendSeen({ chat: found[0], afterAvailable: false });
+    if (sent && sent.catch) sent.catch(function () {});
+    return 'ok';
+  } catch (e) { return 'failed'; }
+})();
+)JS").arg(jsonString(name), jsonString(id));
+}
+
 QString openChatByNameScript(const QString &name) {
   return QStringLiteral(R"JS(
 (function(){

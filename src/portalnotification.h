@@ -24,7 +24,9 @@ public:
 
   // Post a notification. `id` is a caller-chosen stable key (posting again with
   // the same id replaces the previous one). Returns true if it was dispatched.
-  bool send(const QString &id, const QString &title, const QString &body);
+  // `buttons` are (action, label) pairs, reported back through buttonPressed.
+  bool send(const QString &id, const QString &title, const QString &body,
+            const QList<QPair<QString, QString>> &buttons = {});
 
   // Withdraw a previously posted notification.
   void remove(const QString &id);
@@ -33,6 +35,7 @@ signals:
   // Emitted when the user activates the notification (its default action or the
   // "open" button).
   void activated(const QString &id);
+  void buttonPressed(const QString &id, const QString &action);
 
 private slots:
   void onActionInvoked(const QString &id, const QString &action);

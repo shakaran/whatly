@@ -33,7 +33,8 @@ public:
   // Returns the server-assigned id, or 0 on failure (caller should fall back).
   quint32 notify(const QString &appName, const QString &title,
                  const QString &body, const QImage &icon, int timeoutMs,
-                 const QString &replyLabel, const QString &replyPlaceholder);
+                 const QString &replyLabel, const QString &replyPlaceholder,
+                 const QList<QPair<QString, QString>> &buttons = {});
 
   // Ask the server to withdraw a notification we posted.
   void close(quint32 id);

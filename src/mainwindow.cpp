@@ -1205,6 +1205,46 @@ void MainWindow::notificationClicked() {
     m_webEngine->page()->runJavaScript(QuickReply::focusComposerScript());
 }
 
+QList<QPair<QString, QString>> MainWindow::notificationButtons() {
+  return {{QStringLiteral("read"), tr("Mark as read")},
+          {QStringLiteral("remind"), tr("Remind me in 1 hour")}};
+}
+
+void MainWindow::notificationButton(const QString &action,
+                                    const QString &accountId,
+                                    const QString &chat, const QString &chatId) {
+  if (action == QLatin1String("remind")) {
+    if (!m_scheduledMessages)
+      return;
+    const QDateTime when = QDateTime::currentDateTime().addSecs(60 * 60);
+    m_scheduledMessages->add(QString(), chat, tr("Time to reply to this chat."),
+                             when, ScheduledMessages::Recurrence::None,
+                             /*reminder=*/true);
+    showNotification(chat, tr("Reply reminder set for %1.")
+                               .arg(QLocale().toString(when, QLocale::ShortFormat)));
+    return;
+  }
+  if (action != QLatin1String("read"))
+    return;
+  // It tells the other person, so it is not for whoever finds a locked app.
+  if (m_lockWidget && m_lockWidget->getIsLocked()) {
+    showNotification(QString(), tr("Whatly is locked. Unlock it first."));
+    return;
+  }
+  const auto failed = [this, chat] {
+    showNotification(chat, tr("The chat could not be marked as read."));
+  };
+  const int i = accountIndexForId(accountId);
+  WebView *view = i >= 0 ? m_accounts[i].view : nullptr;
+  if (!view || !view->page())
+    return failed();
+  view->page()->runJavaScript(ChatNav::markReadScript(chat, chatId),
+                              [failed](const QVariant &v) {
+                                if (v.toString() != QLatin1String("ok"))
+                                  failed();
+                              });
+}
+
 // ── Lifecycle events ──────────────────────────────────────────────────────────
 
 void MainWindow::closeEvent(QCloseEvent *event) {
