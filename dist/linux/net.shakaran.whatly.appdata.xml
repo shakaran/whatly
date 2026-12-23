@@ -34,6 +34,7 @@
       <li>Privacy blur that hides the chat list and open conversation until you hover</li>
       <li>Choose the font family WhatsApp Web renders in, plus an adjustable interface font size</li>
       <li>Spell checker with 31 languages, several checked at once</li>
+      <li>Optional read-only MCP server that lets an AI client read your chats, off by default</li>
       <li>App lock with PIN protection and a configurable auto-lock timeout</li>
       <li>Light and Dark themes, optionally following the system preference live</li>
     </ul>

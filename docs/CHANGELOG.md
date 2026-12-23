@@ -1,5 +1,6 @@
 ## Unreleased
 
+- **MCP server, so AI clients can read your chats.** `whatly --mcp` offers two tools, `list_chats` and `read_messages`. It is read-only, off by default, and refused while the app is locked. Turn it on in Settings or with `whatly --mcp-enable`, after reading the limits, risks and disclaimer in [`docs/MCP.md`](https://github.com/shakaran/whatly/blob/main/docs/MCP.md).
 - **Per-account theme override (#146).** Right-clicking an account tab now includes a `Theme` submenu (`Default (follow app)`, `Light`, `Dark`) that persists per account and updates both the page and window theme when switching accounts.
 - **Fixed screen sharing in calls (#148).** Qt WebEngine keeps screen capture disabled unless the application enables it, so the request was refused right after choosing a screen or window, with no message. On Wayland, Qt versions without the fix for QTBUG-151340 still open two extra system pickers.
 - **Documented the Fedora codec fix (#150).** On Fedora, the native RPM needs `libavcodec-freeworld` from RPM Fusion to play, download and send MP4 videos. See `docs/MEDIA_CODECS.md`.

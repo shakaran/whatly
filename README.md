@@ -232,6 +232,10 @@ On top of upstream WhatSie, this fork adds:
   built in). The request is made by the app, so the endpoint and key never reach
   WhatsApp Web; with a local runner the text never leaves your machine. Actions
   live in the command palette and Shortcuts.
+- **MCP server for AI clients** (off by default, read-only): `whatly --mcp` lets
+  a client such as Claude Code list your chats and read messages. What it reads
+  goes to that client's AI provider. Read the limits, the risks and the
+  disclaimer in [`docs/MCP.md`](docs/MCP.md) first.
 - **Inline translation** — translate the message box or a selection through a
   **LibreTranslate**-compatible service, into the app's language or a target you
   set. Same privacy shape: the request comes from the app, not WhatsApp Web.
