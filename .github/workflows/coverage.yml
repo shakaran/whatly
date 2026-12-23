@@ -33,9 +33,11 @@ jobs:
           cache: true
 
       - name: Install build tools + gcovr
-        run: sudo apt-get update && sudo apt-get install -y ninja-build libx11-dev libxcb1-dev gcovr \
-          xvfb dbus-x11 libnss3 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libxkbfile1 \
-          libasound2t64 libxcb-cursor0 libxkbcommon-x11-0
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build libx11-dev libxcb1-dev gcovr \
+            xvfb dbus-x11 libnss3 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libxkbfile1 \
+            libasound2t64 libxcb-cursor0 libxkbcommon-x11-0
 
       - name: Configure (tests + coverage)
         run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DWHATLY_TESTS=ON -DWHATLY_COVERAGE=ON -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
