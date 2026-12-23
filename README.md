@@ -262,6 +262,9 @@ On top of upstream WhatSie, this fork adds:
 - **Waiting for a reply**: the chats where you wrote last and nobody has answered
   for some days. Open them, or get a reminder the next morning.
 - **Downloads in folders**: one per chat, or by type of file (*Settings*).
+- **Videos in the system's player**: when this build cannot play a video, *Open with
+  the system player* downloads it and opens it there. The copy is deleted when
+  Whatly closes.
 - **Keys in the system keyring**: access keys and the proxy password are kept in the
   system keyring (Secret Service, Windows Credential Manager or macOS Keychain). If
   there is none, they stay in the settings file. `WHATLY_NO_KEYRING=1` turns it off.
@@ -670,6 +673,8 @@ sudo cmake --install build
 | Problem | Solution |
 |---------|----------|
 | Something looks wrong or is slow, and you do not know why | Quit Whatly and start it with `whatly --safe-mode`: no GPU, custom CSS, addons, themes or spell checking, and your settings stay as they are. If the problem goes away, one of those is the cause. |
+| Typing is slow or scrolling is jerky | Turn on *Settings → Performance → Collect performance diagnostics*, use the chat for a minute and press *Copy diagnostics* or *Report a Bug*. It records times, never what you type. |
+| A received video does not play | Press *Open with the system player*. See [`docs/MEDIA_CODECS.md`](docs/MEDIA_CODECS.md). |
 | CMake not found | `sudo apt install cmake` |
 | `Qt 6.10 or newer is required` (distro ships Qt 6.4) | Install a newer Qt with the [Qt online installer](https://www.qt.io/download-qt-installer) and configure with `-DCMAKE_PREFIX_PATH=/path/to/Qt/6.10.0/gcc_64`. |
 | `libnotify-qt submodule requires CMake 4.0` | Install `notify-qt6` from your distribution (the submodule is then not built), or upgrade CMake. |
@@ -711,14 +716,19 @@ that blocks on user interaction and so can't run headless (marked with a
 coverage-instrumented binary headless — the CLI, app bootstrap, the main window,
 the Qt WebEngine setup (it loads the QR/link page) and the dialogs reachable over
 the single-instance IPC — under a throwaway `HOME`, without logging in. An
-in-process `tst_settings` also builds the whole app to construct `SettingsWidget`
-and drive every control (run it locally for coverage — it is not part of the CI
-run, whose headless environment aborts it). Combined with the unit tests this
+in-process `tst_settings` also builds the whole app to drive every control of
+`SettingsWidget` and the main window, offline and without a session. In CI it has
+a job of its own that tells and does not block. Combined with the unit tests this
 brings whole-app line coverage to ~65% (`src/main.cpp` 0% → ~79%,
 `settingswidget.cpp` → ~82%). It
 cannot go much higher: the rest is Qt WebEngine internals and the chat/messaging
 features, which are gated behind a real WhatsApp session that a headless CI
 cannot provide.
+
+**Performance.** `tools/perf_check.py --old OLD --new NEW` compares start-up time,
+memory and idle CPU of two builds on the QR page (Linux, under `xvfb-run` and
+`dbus-run-session`). After each release CI runs it against the previous one and
+warns if something is clearly worse.
 
 ## Build from Source (Windows)
 

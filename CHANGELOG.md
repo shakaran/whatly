@@ -14,6 +14,10 @@
 - **Downloads sorted into folders.** One folder per chat, or by type of file. Off by default, in *Settings*.
 - **Access keys go to the system keyring.** The Cloud API, webhook, local API, AI and translation keys and the proxy password were plain text in the settings file. They move to the keyring the first time they are used. Without a keyring they stay in the file, and *Settings → Privacy & Lock* says which one applies. The profile backup still includes them. `WHATLY_NO_KEYRING=1` turns the keyring off.
 - **The download speed is right.** Its timer was never started, and the progress divided by zero until the first bytes arrived.
+- **A video that cannot be played opens in your system's player.** Builds without the H.264 codec, such as Windows and the AppImage, only showed an error. Whatly now offers *Open with the system player*. The copy is deleted when Whatly closes.
+- **The diagnostics measure typing too.** *Settings → Performance → Collect performance diagnostics* times how long each key takes to show, besides the scrolling. The figures go with *Copy diagnostics* and *Report a Bug*. Only times are recorded, never what you type.
+- **Each release is compared with the previous one.** A check reports start-up time, memory and idle CPU, and warns if they are clearly worse.
+- **About and the welcome screen say how many people use Whatly.** With a link to give it a star on GitHub.
 - **Reminders open old chats too.** A chat far down the list did not open, because WhatsApp Web only draws the rows on screen.
 - **`whatly --safe-mode`.** Starts without GPU, custom CSS, addons, themes, spell checking or a custom user agent, and changes no setting, to find out whether one of them causes a problem. The privacy blur, focus mode and undo send stay on.
 - **Whatly notices when WhatsApp Web changes.** It checks that the parts of the page it relies on are still there, logs any that are not, and adds the result to *Report a Bug*. No text from your chats is included. The scripts now share a single definition of those parts.

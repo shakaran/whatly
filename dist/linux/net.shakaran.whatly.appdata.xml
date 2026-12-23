@@ -37,6 +37,7 @@
       <li>Optional MCP server that lets an AI client read your chats and propose messages you accept one by one, off by default</li>
       <li>Export several chats at once, and see which chats are waiting for a reply</li>
       <li>Downloads sorted by chat or type, and access keys kept in the system keyring</li>
+      <li>Videos this build cannot play open in the system's player</li>
       <li>Notification buttons to mark a chat as read or be reminded in an hour</li>
       <li>Camera, microphone and screen sharing test, and links opened without trackers</li>
       <li>App lock with PIN protection and a configurable auto-lock timeout</li>
