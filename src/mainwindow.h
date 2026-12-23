@@ -53,6 +53,7 @@ class AiClient;
 
 class MainWindow : public QMainWindow {
   Q_OBJECT
+  friend class TstSettings;
 public:
   explicit MainWindow(QWidget *parent = nullptr);
   ~MainWindow();

@@ -115,5 +115,7 @@ elseif(APPLE)
     target_link_libraries(tst_settings PRIVATE "-framework Security" "-framework CoreFoundation")
 endif()
 add_test(NAME settings COMMAND tst_settings)
+# No network and no session bus: the window test must not reach WhatsApp, nor put
+# notifications or a media player on the desktop of whoever runs it.
 set_tests_properties(settings PROPERTIES ENVIRONMENT
-    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream;WHATLY_SETTINGS_APP=whatly-test;WHATLY_NO_KEYRING=1")
+    "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream --host-resolver-rules=\"MAP * ~NOTFOUND\";DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent;WHATLY_SETTINGS_APP=whatly-test;WHATLY_NO_KEYRING=1")

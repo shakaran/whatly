@@ -10,6 +10,7 @@
 #include <QApplication>
 #include <QAbstractItemView>
 #include <QCheckBox>
+#include <QDesktopServices>
 #include <QComboBox>
 #include <QCryptographicHash>
 #include <QDialog>
@@ -63,6 +64,8 @@
 #include "mediafetch.h"
 #include "typingprobe.h"
 #include "webenginepage.h"
+#include "webview.h"
+#include "detachedaccountwindow.h"
 #include "notificationpopup.h"
 #include "safemode.h"
 #include "scheduledmessages.h"
@@ -72,12 +75,18 @@
 #include "performance.h"
 #include "quickcompose.h"
 #include "settingsmanager.h"
+#include "setupwizard.h"
 #include "settingswidget.h"
 #include "webengineprofilemanager.h"
 
 class TstSettings : public QObject {
   Q_OBJECT
   QTimer m_modalCloser;
+
+public slots:
+  // Instead of opening anything outside the app.
+  void swallow(const QUrl &) {}
+
 private slots:
   void initTestCase() {
     // Performance:: and NetworkProxy:: keep a machine-wide store that ignores
@@ -1473,6 +1482,90 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QVERIFY(!box->isChecked());
     QVERIFY(!LocalApi::isReadEnabled());
     QVERIFY(!LocalApi::isEnabled());
+  }
+
+  // The whole window, offline: that it can be built, driven and taken down. Not
+  // what each thing does, only that nothing is left unwired or crashes.
+  void theMainWindowCanBeDriven() {
+    SetupWizard::markCompleted();
+    SettingsManager::instance().settings().setValue("checkForUpdates", false);
+    for (const char *scheme : {"http", "https", "file", "mailto", "whatsapp"})
+      QDesktopServices::setUrlHandler(scheme, this, "swallow");
+    // xdg-open is also started by name.
+    QTemporaryDir bin;
+    QFile stub(bin.filePath("xdg-open"));
+    QVERIFY(stub.open(QIODevice::WriteOnly));
+    stub.write("#!/bin/sh\nexit 0\n");
+    stub.close();
+    stub.setPermissions(QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+    const QByteArray path = qgetenv("PATH");
+    qputenv("PATH", bin.path().toUtf8() + ':' + path);
+    {
+      MainWindow w;
+      w.show();
+      QTRY_VERIFY(w.isVisible());
+      QCOMPARE(w.accountCount(), 1);
+
+      // Every action except the ones that end or replace this process.
+      const QList<QAction *> skip{w.m_quitAction, w.m_checkUpdatesAction};
+      int tried = 0;
+      const auto actions = w.actions();
+      for (QAction *a : actions) {
+        if (skip.contains(a))
+          continue;
+        a->trigger();
+        QCoreApplication::processEvents();
+        ++tried;
+      }
+      QVERIFY2(tried > 30, qPrintable(QString::number(tried)));
+      w.restoreAllWindows();
+      if (w.isFullScreen())
+        w.showNormal();
+
+      w.showSettings();
+      w.showAbout();
+      w.showScheduledMessages();
+      w.toggleTheme();
+      w.togglePrivacyBlur();
+      w.toggleChatListStrip();
+      w.setDndManual(true);
+      w.setDndManual(false);
+      w.dndSnoozeFor(1);
+      w.setDndManual(false);
+      w.handleWebViewTitleChanged("(3) WhatsApp");
+      w.handleLoadFinished(false);
+      w.handleLoadFinished(true);
+      w.loadSchemaUrl("whatsapp://send?phone=34600&text=hi");
+      w.showNotification("title", "text");
+      w.zoomIn();
+      w.zoomReset();
+      w.toggleBossHide();
+      w.toggleBossHide();
+      QTest::qWait(300);
+
+      // Accounts: a second one, side by side, in a window of its own, and gone.
+      w.addAccount("second", "Second", true);
+      w.refreshAccountTabs();
+      QCOMPARE(w.accountCount(), 2);
+      w.setActiveAccount(1);
+      QVERIFY(w.m_webEngine == w.m_accounts[1].view);
+      w.setViewMode(MainWindow::ViewMode::Grid);
+      QTest::qWait(100);
+      w.setViewMode(MainWindow::ViewMode::Tabs);
+      w.detachAccount(1);
+      QTRY_VERIFY(w.m_accounts[w.accountIndexForId("second")].window);
+      QCOMPARE(w.allWindows().size(), 2);
+      w.closeDetachedWindow(w.m_accounts[w.accountIndexForId("second")].window);
+      QTRY_COMPARE(w.allWindows().size(), 1);
+      w.removeAccount(w.accountIndexForId("second"));
+      QCOMPARE(w.accountCount(), 1);
+      w.saveWindowLayout();
+      QTest::qWait(300);
+    }
+    QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
+    qputenv("PATH", path);
+    for (const char *scheme : {"http", "https", "file", "mailto", "whatsapp"})
+      QDesktopServices::unsetUrlHandler(scheme);
   }
 };
 
