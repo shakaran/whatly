@@ -2290,10 +2290,10 @@ private slots:
 class TstMcp : public QObject {
   Q_OBJECT
   static QJsonObject ask(const QByteArray &line, const Mcp::HttpResult &answer = {},
-                         QString *path = nullptr) {
-    const QByteArray out = Mcp::handleMessage(line, [&](const QString &p) {
-      if (path)
-        *path = p;
+                         Mcp::HttpCall *seen = nullptr) {
+    const QByteArray out = Mcp::handleMessage(line, [&](const Mcp::HttpCall &c) {
+      if (seen)
+        *seen = c;
       return answer;
     });
     return QJsonDocument::fromJson(out).object();
@@ -2323,27 +2323,53 @@ private slots:
     QCOMPARE(code(R"({"id":1,"method":"tools/call","params":{"name":"send"}})"),
              -32602);
   }
-  void offersNoToolThatSends() {
+  void offersNoToolThatSendsByItself() {
     QStringList names;
     for (const QJsonValue &t : Mcp::tools())
       names << t.toObject().value("name").toString();
-    QCOMPARE(names, (QStringList{"list_chats", "read_messages"}));
+    QCOMPARE(names, (QStringList{"list_chats", "read_messages", "propose_message"}));
   }
   void argumentsBecomeAPath() {
     QString e;
-    QCOMPARE(Mcp::pathForTool("list_chats", {{"unread_only", true}}, &e),
+    QCOMPARE(Mcp::callForTool("list_chats", {{"unread_only", true}}, &e).path,
              QStringLiteral("/chats?limit=40&unread=1"));
     // Encoded, so a name cannot add parameters or break the request line.
-    const QString p = Mcp::pathForTool(
-        "read_messages", {{"chat", "Ñu +1&limit=9\r\nX: y"}, {"limit", 3}}, &e);
+    const QString p = Mcp::callForTool(
+        "read_messages", {{"chat", "Ñu +1&limit=9\r\nX: y"}, {"limit", 3}}, &e).path;
     QVERIFY(!p.contains(' ') && !p.contains('\n') && !p.contains('\r'));
     LocalApi::ReadCommand cmd;
     QVERIFY(LocalApi::parseReadPath(p, &cmd, &e));
     QCOMPARE(cmd.chat, QStringLiteral("Ñu +1&limit=9\r\nX: y"));
     QCOMPARE(cmd.limit, 3);
-    QVERIFY(Mcp::pathForTool("read_messages", {{"chat", " "}}, &e).isEmpty());
-    QVERIFY(Mcp::pathForTool("read_messages", {{"limit", 201}}, &e).isEmpty());
-    QVERIFY(Mcp::pathForTool("list_chats", {{"limit", "5"}}, &e).isEmpty());
+    QVERIFY(Mcp::callForTool("read_messages", {{"chat", " "}}, &e).path.isEmpty());
+    QVERIFY(Mcp::callForTool("read_messages", {{"limit", 201}}, &e).path.isEmpty());
+    QVERIFY(Mcp::callForTool("list_chats", {{"limit", "5"}}, &e).path.isEmpty());
+  }
+  void aProposalIsPosted() {
+    Mcp::HttpCall seen;
+    const QJsonObject params{
+        {"name", "propose_message"},
+        {"arguments", QJsonObject{{"chat", "Ana"}, {"text", "hi\n\"you\""}}}};
+    const QByteArray line =
+        QJsonDocument(QJsonObject{{"id", 1}, {"method", "tools/call"},
+                                  {"params", params}}).toJson(QJsonDocument::Compact);
+    const QJsonObject r =
+        ask(line, {403, "{\"error\":\"The user refused.\"}"}, &seen)
+            .value("result").toObject();
+    QCOMPARE(seen.path, QStringLiteral("/proposals"));
+    LocalApi::ProposeCommand cmd;
+    QString e;
+    QVERIFY(LocalApi::parseProposal(seen.body, &cmd, &e));
+    QCOMPARE(cmd.chat, QStringLiteral("Ana"));
+    QCOMPARE(cmd.text, QStringLiteral("hi\n\"you\""));
+    QVERIFY(r.value("isError").toBool());
+    // Refused before Whatly is even asked.
+    for (const QJsonObject &bad :
+         {QJsonObject{{"chat", "Ana"}}, QJsonObject{{"text", "hi"}},
+          QJsonObject{{"chat", "Ana"}, {"text", " \n"}},
+          QJsonObject{{"chat", "Ana"}, {"text", QString(4097, 'x')}},
+          QJsonObject{{"chat", 5}, {"text", "hi"}}})
+      QVERIFY(Mcp::callForTool("propose_message", bad, &e).path.isEmpty());
   }
   void resultsAndFailures() {
     const QByteArray call =
@@ -2658,6 +2684,39 @@ private slots:
                 .startsWith("HTTP/1.1 400 "));
     QVERIFY(roundTrip(port, httpReq("POST", "/chats", "secret"))
                 .startsWith("HTTP/1.1 405 "));
+    LocalApi::setReadEnabled(false);
+  }
+
+  void proposingNeedsItsOwnPermission() {
+    LocalApiServer server;
+    int calls = 0;
+    server.setProposeHandler([&](const LocalApi::ProposeCommand &,
+                                 const LocalApi::ReadReply &reply) {
+      ++calls;
+      reply(200, "{}");
+    });
+    QSignalSpy sent(&server, &LocalApiServer::sendRequested);
+    QVERIFY(server.start());
+    const int port = server.listeningPort();
+    const QByteArray body = "{\"chat\":\"Ana\",\"text\":\"hi\"}";
+
+    LocalApi::setProposeEnabled(false);
+    LocalApi::setReadEnabled(true); // being allowed to read is not enough
+    QVERIFY(roundTrip(port, httpReq("POST", "/proposals", "secret", body))
+                .startsWith("HTTP/1.1 403 "));
+    LocalApi::enableProposing();
+    QVERIFY(roundTrip(port, httpReq("POST", "/proposals", QByteArray(), body))
+                .startsWith("HTTP/1.1 401 "));
+    QVERIFY(roundTrip(port, httpReq("GET", "/proposals", "secret"))
+                .startsWith("HTTP/1.1 405 "));
+    QVERIFY(roundTrip(port, httpReq("POST", "/proposals", "secret", "{}"))
+                .startsWith("HTTP/1.1 400 "));
+    QCOMPARE(calls, 0);
+    QVERIFY(roundTrip(port, httpReq("POST", "/proposals", "secret", body))
+                .startsWith("HTTP/1.1 200 "));
+    QCOMPARE(calls, 1);
+    QCOMPARE(sent.count(), 0); // never through the endpoint that just sends
+    LocalApi::setProposeEnabled(false);
     LocalApi::setReadEnabled(false);
   }
 

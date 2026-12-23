@@ -272,6 +272,7 @@ set(SOURCES
     src/localapi.cpp
     src/mcpserver.cpp
     src/chatreader.cpp
+    src/messageproposal.cpp
     src/safemode.cpp
     src/sealedfile.cpp
     src/waselectors.cpp
@@ -368,6 +369,7 @@ set(HEADERS
     src/localapi.h
     src/mcpserver.h
     src/chatreader.h
+    src/messageproposal.h
     src/safemode.h
     src/sealedfile.h
     src/waselectors.h

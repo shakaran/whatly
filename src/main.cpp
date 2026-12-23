@@ -966,6 +966,10 @@ int main(int argc, char *argv[]) {
       QStringList() << "mcp-disable",
       QObject::tr("Stop AI clients from reading chats, then exit"));
   // Cloud API webhook (incoming messages) configuration.
+  QCommandLineOption mcpProposeOption(
+      QStringList() << QStringLiteral("mcp-allow-proposing"),
+      QObject::tr("Allow AI clients to propose messages, each one shown to you "
+                  "before it is sent, then exit"));
   QCommandLineOption safeModeOption(
       QStringList() << QStringLiteral("safe-mode"),
       QObject::tr("Start without GPU, custom CSS, addons, themes or spell "
@@ -1025,6 +1029,7 @@ int main(int argc, char *argv[]) {
   parser.addOption(mcpOption); // handled above; here for --help
   parser.addOption(mcpEnableOption);
   parser.addOption(mcpDisableOption);
+  parser.addOption(mcpProposeOption);
   parser.addOption(safeModeOption);
   parser.addOption(selfTestOption);
   parser.addOption(webhookOnOption);
@@ -1161,12 +1166,26 @@ int main(int argc, char *argv[]) {
     QTextStream(stdout) << "Local API config updated.\n";
     return 0;
   }
+  if (parser.isSet(mcpProposeOption) && !parser.isSet(mcpDisableOption)) {
+    LocalApi::enableProposing();
+    SettingsManager::instance().settings().sync();
+    QTextStream(stdout)
+        << "AI clients can now propose messages from this profile. Whatly shows "
+           "you each one\nand sends it only if you accept.\nUse it at your own "
+           "risk. Limits, risks and disclaimer:\n"
+           "https://github.com/shakaran/whatly/blob/main/docs/MCP.md\n"
+        << "Restart Whatly if it is running.\n";
+    if (!parser.isSet(mcpEnableOption))
+      return 0;
+  }
   if (parser.isSet(mcpEnableOption) || parser.isSet(mcpDisableOption)) {
     const bool on = !parser.isSet(mcpDisableOption); // off wins if both are given
     if (on)
       LocalApi::enableReading();
-    else
+    else {
       LocalApi::setReadEnabled(false);
+      LocalApi::setProposeEnabled(false);
+    }
     SettingsManager::instance().settings().sync();
     QTextStream(stdout)
         << (on ? "AI clients can now read this profile's chats.\n"
@@ -1175,7 +1194,8 @@ int main(int argc, char *argv[]) {
                  "can send read receipts.\nUse it at your own risk. Limits, "
                  "risks and disclaimer:\n"
                  "https://github.com/shakaran/whatly/blob/main/docs/MCP.md\n"
-               : "AI clients can no longer read this profile's chats.\n")
+               : "AI clients can no longer read this profile's chats or "
+                 "propose messages.\n")
         << "Restart Whatly if it is running.\n";
     return 0;
   }
@@ -1185,7 +1205,9 @@ int main(int argc, char *argv[]) {
         << (LocalApi::isConfigured() ? "configured" : "not configured") << " ("
         << (LocalApi::isEnabled() ? "enabled" : "disabled") << ", token "
         << (LocalApi::token().isEmpty() ? "unset" : "set") << ", reading chats "
-        << (LocalApi::isReadEnabled() ? "allowed" : "not allowed") << ", "
+        << (LocalApi::isReadEnabled() ? "allowed" : "not allowed")
+        << ", proposing messages "
+        << (LocalApi::isProposeEnabled() ? "allowed" : "not allowed") << ", "
         << LocalApi::bindAddress() << ":" << LocalApi::port() << ")\n";
     return 0;
   }

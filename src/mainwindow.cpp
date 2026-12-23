@@ -2,9 +2,12 @@
 // zoom, and navigation helpers.
 // WebEngine, tray, and lock logic live in mainwindow_webengine/tray/lock.cpp.
 #include "mainwindow.h"
+#include "messageproposal.h"
 #include "appprofile.h"
 
 #include <algorithm>
+#include <utility>
+
 #include <QInputDialog>
 #include <QRegularExpression>
 #include <QScreen>
@@ -171,6 +174,10 @@ MainWindow::MainWindow(QWidget *parent)
       return reply(423, LocalApi::jsonField(QStringLiteral("error"),
                                             QStringLiteral("Whatly is locked.")));
     m_chatReader->read(m_webEngine ? m_webEngine->page() : nullptr, cmd, reply);
+  });
+  m_localApi->setProposeHandler([this](const LocalApi::ProposeCommand &cmd,
+                                       const LocalApi::ReadReply &reply) {
+    proposeMessage(cmd, reply);
   });
   startLocalApi();
 
@@ -1336,8 +1343,73 @@ void MainWindow::commandSend(const Messaging::SendCommand &cmd) {
                    tr("Could not understand the recipient: %1").arg(cmd.to));
 }
 
+void MainWindow::proposeMessage(const LocalApi::ProposeCommand &cmd,
+                                const LocalApi::ReadReply &reply) {
+  const auto refuse = [&reply](int status, const QString &why) {
+    reply(status, LocalApi::jsonField(QStringLiteral("error"), why));
+  };
+  if (m_lockWidget && m_lockWidget->getIsLocked())
+    return refuse(423, QStringLiteral("Whatly is locked."));
+  if (m_proposalReply)
+    return refuse(409, QStringLiteral("Another message is waiting for the user."));
+  QPointer<QWebEnginePage> page = m_webEngine ? m_webEngine->page() : nullptr;
+  if (!page)
+    return refuse(503, QStringLiteral("No WhatsApp window is open."));
+  m_proposalReply = reply;
+
+  auto *dialog = new MessageProposalDialog(accountTitle(m_activeAccount),
+                                           cmd.chat, cmd.text, this);
+  dialog->setAttribute(Qt::WA_DeleteOnClose);
+  connect(dialog, &QDialog::finished, this, [this, dialog, page, cmd](int r) {
+    const QString key = QStringLiteral("error");
+    if (r != QDialog::Accepted)
+      return dialog->timedOut()
+                 ? finishProposal(408, key,
+                                  QStringLiteral("The user did not answer. "
+                                                 "Nothing was sent."))
+                 : finishProposal(403, key,
+                                  QStringLiteral("The user refused. Nothing was "
+                                                 "sent."));
+    // Accepted for the account it was shown with, on an unlocked app.
+    if ((m_lockWidget && m_lockWidget->getIsLocked()) || !page || !m_webEngine ||
+        m_webEngine->page() != page)
+      return finishProposal(409, key,
+                            QStringLiteral("Whatly was locked or changed account "
+                                           "meanwhile. Nothing was sent."));
+    static int counter = 0;
+    m_proposalId = QStringLiteral("proposal-%1").arg(++counter);
+    // A little over the page's own 45 s, so its answer arrives first.
+    QTimer::singleShot(50000, this, [this, id = m_proposalId] {
+      if (m_proposalId == id)
+        finishProposal(504, QStringLiteral("error"),
+                       QStringLiteral("Accepted, but Whatly could not confirm "
+                                      "that it was sent. Ask the user to check "
+                                      "the chat; do not send it again."));
+    });
+    sendByNameViaWeb({Messaging::RecipientKind::ContactName, cmd.chat}, cmd.text,
+                     QString(), m_proposalId);
+  });
+  dialog->show();
+  QApplication::alert(dialog);
+}
+
+void MainWindow::finishProposal(int status, const QString &key,
+                                const QString &text) {
+  const bool accepted = !m_proposalId.isEmpty();
+  m_proposalId.clear();
+  // Cleared first: a reply may bring the next request in.
+  const LocalApi::ReadReply reply = std::exchange(m_proposalReply, nullptr);
+  if (accepted && status != 200)
+    showNotification(QApplication::applicationDisplayName(),
+                     tr("The message you accepted could not be sent. Check the "
+                        "chat."));
+  if (reply)
+    reply(status, LocalApi::jsonField(key, text));
+}
+
 void MainWindow::sendByNameViaWeb(const Messaging::Recipient &recipient,
-                                  const QString &text, const QString &filePath) {
+                                  const QString &text, const QString &filePath,
+                                  const QString &proposalId) {
   using namespace Messaging;
   if (!m_webEngine || !m_webEngine->page()) {
     showNotification(QApplication::applicationDisplayName(),
@@ -1354,6 +1426,10 @@ void MainWindow::sendByNameViaWeb(const Messaging::Recipient &recipient,
                     : QStringLiteral("name");
   job["query"] = recipient.value;
   job["text"] = text; // the message, or the caption when a file is attached
+  if (!proposalId.isEmpty()) {
+    job["id"] = proposalId;
+    job["exact"] = true; // never merged with a draft already in the box
+  }
 
   // Optional attachment: read it here and ride it into the page as base64 (the
   // same size cap and transport as sendAttachmentViaWeb). When present, `text`

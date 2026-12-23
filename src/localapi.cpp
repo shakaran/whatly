@@ -46,7 +46,7 @@ bool isReadEnabled() {
 void setReadEnabled(bool on) {
   settings().setValue(QStringLiteral("localapi/read"), on);
 }
-void enableReading() {
+static void enableWithToken() {
   if (token().isEmpty()) {
     quint32 words[8];
     QRandomGenerator::system()->fillRange(words);
@@ -54,7 +54,20 @@ void enableReading() {
         QByteArray(reinterpret_cast<const char *>(words), sizeof words).toHex()));
   }
   setEnabled(true);
+}
+void enableReading() {
+  enableWithToken();
   setReadEnabled(true);
+}
+bool isProposeEnabled() {
+  return settings().value(QStringLiteral("localapi/propose"), false).toBool();
+}
+void setProposeEnabled(bool on) {
+  settings().setValue(QStringLiteral("localapi/propose"), on);
+}
+void enableProposing() {
+  enableWithToken();
+  setProposeEnabled(true);
 }
 
 QString bindAddress() { return QStringLiteral("127.0.0.1"); }
@@ -149,6 +162,28 @@ bool parseSendBody(const QByteArray &body, Messaging::SendCommand *out,
   return true;
 }
 
+bool parseProposal(const QByteArray &body, ProposeCommand *out, QString *error) {
+  const auto fail = [error](const QString &m) {
+    if (error)
+      *error = m;
+    return false;
+  };
+  const QJsonDocument doc = QJsonDocument::fromJson(body);
+  if (!doc.isObject())
+    return fail(QStringLiteral("body is not a JSON object"));
+  const QJsonObject o = doc.object();
+  ProposeCommand cmd{o.value(QStringLiteral("chat")).toString().simplified(),
+                     o.value(QStringLiteral("text")).toString().trimmed()};
+  if (cmd.chat.isEmpty())
+    return fail(QStringLiteral("chat must be a non-empty name"));
+  if (cmd.text.isEmpty() || cmd.text.size() > kMaxProposalChars)
+    return fail(QStringLiteral("text must have from 1 to %1 characters")
+                    .arg(kMaxProposalChars));
+  if (out)
+    *out = cmd;
+  return true;
+}
+
 bool isReadPath(const QString &path) {
   const QString p = path.section(QLatin1Char('?'), 0, 0);
   return p == QLatin1String("/chats") || p == QLatin1String("/messages");
@@ -192,9 +227,9 @@ QByteArray buildResponse(int status, const QByteArray &body,
       {200, "OK"},         {202, "Accepted"},
       {400, "Bad Request"}, {401, "Unauthorized"},
       {403, "Forbidden"},  {404, "Not Found"},
-      {405, "Method Not Allowed"}, {409, "Conflict"},
+      {405, "Method Not Allowed"}, {408, "Request Timeout"}, {409, "Conflict"},
       {423, "Locked"},     {500, "Internal Server Error"},
-      {503, "Service Unavailable"}, {504, "Gateway Timeout"}};
+      {502, "Bad Gateway"}, {503, "Service Unavailable"}, {504, "Gateway Timeout"}};
   QByteArray out;
   out += "HTTP/1.1 " + QByteArray::number(status) + ' ' +
          reason.value(status, "Status") + "\r\n";
@@ -340,6 +375,16 @@ void LocalApiServer::serviceRequest(QTcpSocket *sock,
   if (!authorized(req, token()))
     return reply(401, jsonField(QStringLiteral("error"),
                                 QStringLiteral("missing or invalid bearer token")));
+  // For answers that have to wait for the page or the user: the client may be
+  // gone by then.
+  const ReadReply later = [guard = QPointer<QTcpSocket>(sock)](
+                              int status, const QByteArray &json) {
+    if (!guard)
+      return;
+    guard->write(buildResponse(status, json));
+    guard->flush();
+    guard->disconnectFromHost();
+  };
   if (isReadPath(req.path)) {
     if (!isReadEnabled() || !m_readHandler)
       return reply(403, jsonField(QStringLiteral("error"),
@@ -353,15 +398,23 @@ void LocalApiServer::serviceRequest(QTcpSocket *sock,
     QString error;
     if (!parseReadPath(req.path, &cmd, &error))
       return reply(400, jsonField(QStringLiteral("error"), error));
-    // Answered later, once the page has: the client may be gone by then.
-    m_readHandler(cmd, [guard = QPointer<QTcpSocket>(sock)](
-                           int status, const QByteArray &json) {
-      if (!guard)
-        return;
-      guard->write(buildResponse(status, json));
-      guard->flush();
-      guard->disconnectFromHost();
-    });
+    m_readHandler(cmd, later);
+    return;
+  }
+  if (req.path == QStringLiteral("/proposals")) {
+    if (!isProposeEnabled() || !m_proposeHandler)
+      return reply(403, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("Proposing messages is not "
+                                                 "allowed. The user can allow "
+                                                 "it in Whatly's settings.")));
+    if (req.method != QStringLiteral("POST"))
+      return reply(405, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("use POST")));
+    ProposeCommand cmd;
+    QString error;
+    if (!parseProposal(req.body, &cmd, &error))
+      return reply(400, jsonField(QStringLiteral("error"), error));
+    m_proposeHandler(cmd, later);
     return;
   }
   if (req.path != QStringLiteral("/send"))

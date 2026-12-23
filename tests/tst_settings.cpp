@@ -4,6 +4,8 @@
 // a real click would, but without pressing the action buttons that open file
 // choosers or the permission/automatic-theme dialogs. A safety net rejects any
 // dialog that still appears so nothing can block the run.
+#include <memory>
+
 #include <QtTest>
 #include <QApplication>
 #include <QAbstractItemView>
@@ -37,14 +39,18 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QPlainTextEdit>
 #include <QWebEngineScriptCollection>
 #include <QWebEnginePage>
+#include <QWebEngineView>
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
 
 #include "chatnav.h"
 #include "chatreader.h"
 #include "customtitlebar.h"
+#include "mainwindow.h"
+#include "messageproposal.h"
 #include "safemode.h"
 #include "waselectors.h"
 #include "dictionaries.h"
@@ -963,6 +969,79 @@ document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
     // A channel has no message box at all, and that is fine.
     QCOMPARE(check("document.querySelector('footer').innerHTML=''"),
              QStringList{"chat title"});
+  }
+
+  // What the user accepted is what goes out: the right chat, that text alone.
+  void anAcceptedMessageIsSentAloneOrNotAtAll() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QWebEngineView view; // elements have no size without one
+    view.setPage(&page);
+    view.resize(800, 600);
+    view.show();
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    // A served address: sessionStorage does not exist on a blank one.
+    const char *html = R"HTML(<div id="side"><input aria-label="Search">
+<div id="pane-side"><div role="row"><span title="Ana Two">Ana Two</span></div>
+<div role="row"><span title="Ana">Ana</span></div></div></div><div id="main"></div>
+<script>
+window.sent=[]; window.results=[]; window.draft='';
+window.__whatlyBridge={scheduledMessageResult:function(i,ok,e){results.push(i+'|'+ok+'|'+e);}};
+function show(n){document.querySelector('#main').innerHTML=
+  '<header><span data-testid="conversation-info-header-chat-title">'+n+'</span></header><footer><div role="textbox" contenteditable="true" data-tab="10">'+
+  draft+'</div><button><span data-icon="wds-ic-send-filled">s</span></button></footer>';
+ document.querySelector('footer button').addEventListener('click',function(){
+  var b=document.querySelector('footer [role=textbox]'); sent.push(n+':'+b.textContent); b.textContent='';});}
+// Another chat stays open for a while after the click.
+document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('click',function(){
+ setTimeout(function(){show(r.querySelector('span').title);},2500);});});
+</script>)HTML";
+    page.setHtml(QString::fromUtf8(html), QUrl("https://example.org/"));
+    QVERIFY(loaded.wait(15000));
+    page.runJavaScript(MainWindow::nameSenderScriptSource());
+    const auto send = [&](const QString &draft, const QString &id) {
+      page.runJavaScript(QStringLiteral(
+          "draft='%1';sent=[];results=[];show('Ana Two');"
+          "sessionStorage.setItem('whatlyNameJob',JSON.stringify({kind:'name',"
+          "query:'Ana',text:'hello',id:'%2',exact:true,deadline:Date.now()+12000}))")
+                             .arg(draft, id));
+      // Shared: a poll can answer after the wait is over.
+      const auto out = std::make_shared<QString>();
+      [&] {
+        QTRY_VERIFY_WITH_TIMEOUT(
+            (page.runJavaScript(
+                 QStringLiteral("results.length?JSON.stringify([sent,results]):''"),
+                 [out](const QVariant &v) { *out = v.toString(); }),
+             !out->isEmpty()),
+            20000);
+      }();
+      return *out;
+    };
+    QCOMPARE(send(QString(), "p1"),
+             QStringLiteral(R"([["Ana:hello"],["p1|true|"]])"));
+    QCOMPARE(send("half written", "p2"),
+             QStringLiteral(R"([[],["p2|false|draft"]])"));
+  }
+
+  void aProposalIsHardToAcceptByAccident() {
+    MessageProposalDialog d(QStringLiteral("Work"), QStringLiteral("<b>Ana</b>"),
+                            QStringLiteral("<i>hi</i>"));
+    d.setObjectName(QStringLiteral("proposal"));
+    QSignalSpy finished(&d, &QDialog::finished);
+    d.show();
+    auto *send = d.findChild<QPushButton *>(QStringLiteral("proposalSend"));
+    QVERIFY(!send->isEnabled() && !send->isDefault() && !send->autoDefault());
+    QCOMPARE(d.findChild<QLabel *>(QStringLiteral("proposalChat"))->textFormat(),
+             Qt::PlainText);
+    QCOMPARE(d.findChild<QPlainTextEdit *>(QStringLiteral("proposalText"))
+                 ->toPlainText(),
+             QStringLiteral("<i>hi</i>"));
+    QTRY_VERIFY_WITH_TIMEOUT(send->isEnabled() || finished.count(), 4000);
+    if (!finished.count())
+      QTest::keyClick(&d, Qt::Key_Return);
+    QCOMPARE(finished.count(), 1);
+    QCOMPARE(d.result(), int(QDialog::Rejected));
+    QVERIFY(!d.timedOut());
   }
 
   void safeModeInstallsNoCustomisation() {

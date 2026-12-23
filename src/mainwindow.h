@@ -19,9 +19,9 @@ class MprisPlayer;
 class ScheduledMessages;
 class DetachedAccountWindow;
 class AccountTabBar;
-class LocalApiServer;
 class ChatReader;
 
+#include "localapi.h"
 #include "waselectors.h"
 #include "messaging.h"
 
@@ -598,10 +598,17 @@ private:
   // Used by commandSend for a non-phone-number recipient. Best-effort.
   void sendByNameViaWeb(const Messaging::Recipient &recipient,
                         const QString &text,
-                        const QString &filePath = QString());
+                        const QString &filePath = QString(),
+                        const QString &proposalId = QString());
+  // Show a message an AI client wrote and send it only if the user accepts.
+  void proposeMessage(const LocalApi::ProposeCommand &cmd,
+                      const LocalApi::ReadReply &reply);
+  void finishProposal(int status, const QString &key, const QString &text);
   // The page-side script that opens a chat by name/id and sends (injected on
   // load).
-  static QString nameSenderScriptSource();
+public:
+  static QString nameSenderScriptSource(); // public for the tests
+private:
   // Start (or stop) the opt-in local HTTP API according to the current
   // settings. Safe to call again after the settings change.
   void startLocalApi();
@@ -720,6 +727,9 @@ private:
   ScheduledMessages *m_scheduledMessages = nullptr;
   LocalApiServer *m_localApi = nullptr;
   ChatReader *m_chatReader = nullptr;
+  // The one proposal being shown or sent; the reply is set while there is one.
+  LocalApi::ReadReply m_proposalReply;
+  QString m_proposalId; // set once accepted, until the page reports back
   WaSelectors::PageCheck m_pageCheck;
   SettingsWidget *m_settingsWidget = nullptr;
   Lock *m_lockWidget = nullptr;

@@ -2165,6 +2165,9 @@ void SettingsWidget::loadLocalApiSettings() {
   ui->mcpReadCheckBox->blockSignals(true);
   ui->mcpReadCheckBox->setChecked(LocalApi::isReadEnabled());
   ui->mcpReadCheckBox->blockSignals(false);
+  ui->mcpProposeCheckBox->blockSignals(true);
+  ui->mcpProposeCheckBox->setChecked(LocalApi::isProposeEnabled());
+  ui->mcpProposeCheckBox->blockSignals(false);
 
   ui->webhookEnabledCheckBox->blockSignals(true);
   ui->webhookEnabledCheckBox->setChecked(CloudWebhook::isEnabled());
@@ -2175,6 +2178,31 @@ void SettingsWidget::loadLocalApiSettings() {
 
 void SettingsWidget::on_localApiEnabledCheckBox_toggled(bool checked) {
   LocalApi::setEnabled(checked);
+  emit localApiSettingsChanged();
+}
+
+void SettingsWidget::on_mcpProposeCheckBox_toggled(bool checked) {
+  if (checked) {
+    const auto answer = QMessageBox::warning(
+        this, tr("Let AI clients propose messages?"),
+        tr("AI clients connected to Whatly (MCP) will be able to ask you to send "
+           "a message. Whatly shows you the chat and the text, and sends it only "
+           "if you accept.\n\n"
+           "• The message goes out as yours: read it before you accept.\n"
+           "• Text in your chats can manipulate the AI into proposing something "
+           "you did not ask for.\n"
+           "• Automating WhatsApp Web is not supported by WhatsApp and could get "
+           "your account restricted.\n\n"
+           "You use this feature at your own risk. Read the limits, the risks "
+           "and the disclaimer first:\n"
+           "https://github.com/shakaran/whatly/blob/main/docs/MCP.md"),
+        QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
+    if (answer == QMessageBox::Yes)
+      LocalApi::enableProposing();
+  } else {
+    LocalApi::setProposeEnabled(false);
+  }
+  loadLocalApiSettings();
   emit localApiSettingsChanged();
 }
 

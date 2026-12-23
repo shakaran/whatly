@@ -2647,20 +2647,27 @@ background:transparent;
            </widget>
           </item>
           <item row="5" column="0" colspan="2">
+           <widget class="QCheckBox" name="mcpProposeCheckBox">
+            <property name="text">
+             <string>Let AI clients propose messages; you accept each one (MCP)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0" colspan="2">
            <widget class="QCheckBox" name="webhookEnabledCheckBox">
             <property name="text">
              <string>Receive Cloud API webhooks (incoming messages)</string>
             </property>
            </widget>
           </item>
-          <item row="6" column="0">
+          <item row="7" column="0">
            <widget class="QLabel" name="webhookVerifyTokenLabel">
             <property name="text">
              <string>Webhook verify token</string>
             </property>
            </widget>
           </item>
-          <item row="6" column="1">
+          <item row="7" column="1">
            <widget class="QLineEdit" name="webhookVerifyTokenEdit">
             <property name="echoMode">
              <enum>QLineEdit::Password</enum>
@@ -2670,14 +2677,14 @@ background:transparent;
             </property>
            </widget>
           </item>
-          <item row="7" column="0">
+          <item row="8" column="0">
            <widget class="QLabel" name="webhookAppSecretLabel">
             <property name="text">
              <string>Meta app secret</string>
             </property>
            </widget>
           </item>
-          <item row="7" column="1">
+          <item row="8" column="1">
            <widget class="QLineEdit" name="webhookAppSecretEdit">
             <property name="echoMode">
              <enum>QLineEdit::Password</enum>

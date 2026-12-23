@@ -39,11 +39,19 @@ void setReadEnabled(bool on);
 // Allow reading, plus what it needs to work: the API on, and a random token if
 // none is set yet.
 void enableReading();
+// Proposing messages is a third permission, also off by default. It never sends
+// by itself: the user is shown each message and has to accept it. (POST /send,
+// for the user's own scripts, does send without asking.)
+bool isProposeEnabled();
+void setProposeEnabled(bool on);
+void enableProposing();
 
 constexpr int kDefaultChats = 40;
 constexpr int kMaxChats = 100;
 constexpr int kDefaultMessages = 30;
 constexpr int kMaxMessages = 200;
+
+constexpr int kMaxProposalChars = 4096;
 
 constexpr int kDefaultPort = 8590;
 // The server only ever listens here: a local API must not be exposed to the
@@ -93,6 +101,15 @@ bool isReadPath(const QString &path);
 // Returns false and fills *error on an invalid limit or an empty chat name.
 bool parseReadPath(const QString &path, ReadCommand *out, QString *error);
 
+// POST /proposals: {"chat": exact name, "text": what to send}.
+struct ProposeCommand {
+  QString chat;
+  QString text;
+};
+using ProposeHandler =
+    std::function<void(const ProposeCommand &, const ReadReply &)>;
+bool parseProposal(const QByteArray &body, ProposeCommand *out, QString *error);
+
 // Build an HTTP/1.1 response with the given body, content type and
 // Connection: close. Defaults to JSON.
 QByteArray buildResponse(int status, const QByteArray &body,
@@ -120,6 +137,10 @@ public:
   void setReadHandler(const LocalApi::ReadHandler &handler) {
     m_readHandler = handler;
   }
+  // Who shows a proposed message to the user; only called when that is allowed.
+  void setProposeHandler(const LocalApi::ProposeHandler &handler) {
+    m_proposeHandler = handler;
+  }
 
 signals:
   // A well-formed, authorised send request. The receiver performs the actual
@@ -136,6 +157,7 @@ private:
 
   QTcpServer *m_server = nullptr;
   LocalApi::ReadHandler m_readHandler;
+  LocalApi::ProposeHandler m_proposeHandler;
 };
 
 #endif // LOCALAPI_H

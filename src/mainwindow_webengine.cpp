@@ -191,6 +191,18 @@ void MainWindow::installPageBridge(QWebEnginePage *page) {
             &MainWindow::zoomReset);
     connect(m_pageBridge, &PageBridge::scheduledMessageFinished, this,
             [this](const QString &id, bool ok, const QString &error) {
+              if (!m_proposalId.isEmpty() && id == m_proposalId) {
+                if (ok)
+                  return finishProposal(200, QStringLiteral("status"),
+                                        QStringLiteral("sent"));
+                return finishProposal(
+                    502, QStringLiteral("error"),
+                    error == QLatin1String("draft")
+                        ? QStringLiteral("Accepted, but not sent: that chat has "
+                                         "an unsent draft.")
+                        : QStringLiteral("Accepted, but not sent: no chat with "
+                                         "exactly that name was found."));
+              }
               if (m_scheduledMessages)
                 m_scheduledMessages->reportResult(id, ok, error);
             });
@@ -482,10 +494,10 @@ QString MainWindow::nameSenderScriptSource() {
   window.__whatlyNameReady = true;
   var KEY = 'whatlyNameJob';
 
-  function report(ok, err) {
+  function report(id, ok, err) {
     try {
       if (window.__whatlyBridge && window.__whatlyBridge.scheduledMessageResult)
-        window.__whatlyBridge.scheduledMessageResult('name', !!ok, String(err || ''));
+        window.__whatlyBridge.scheduledMessageResult(String(id || 'name'), !!ok, String(err || ''));
     } catch (e) { /* bridge not ready; C++ falls back to an optimistic notice */ }
   }
   var wa = __WA__;
@@ -583,7 +595,7 @@ QString MainWindow::nameSenderScriptSource() {
       try { sessionStorage.removeItem(KEY); } catch (e) {}
       // Release the guard so a later --send (same page, no reload) is picked up.
       window.__whatlyNameActive = false;
-      report(ok, err);
+      report(job.id, ok, err);
     };
 
     var timer = setInterval(function () {
@@ -666,6 +678,11 @@ QString MainWindow::nameSenderScriptSource() {
 
         // B1: plain text. Type it then send.
         if (job.text && !typed) {
+          // The user approved this exact text: never send it glued to a draft.
+          if (job.exact && (comp.textContent || '').trim()) {
+            finish(false, 'draft');
+            return;
+          }
           comp.focus();
           try { document.execCommand('insertText', false, job.text); } catch (e) {}
           typed = true;
