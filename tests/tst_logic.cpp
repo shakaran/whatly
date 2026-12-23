@@ -86,6 +86,7 @@
 #include "mprisplayer.h"
 #include "updatechecker.h"
 #include "windowsupdate.h"
+#include "transcriber.h"
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
@@ -7524,6 +7525,78 @@ private slots:
 // ─────────────────────────────────────────────────────────────────────────────
 // Updating the Windows .msi: which file is accepted, what is run, and that a
 // file which is not the published one never gets that far.
+class TstSpeech : public QObject {
+  Q_OBJECT
+private slots:
+  void initTestCase() { QStandardPaths::setTestModeEnabled(true); }
+  void cleanupTestCase() {
+    QDir(QFileInfo(Speech::modelPath("x")).path()).removeRecursively();
+    QStandardPaths::setTestModeEnabled(false);
+  }
+
+  void everyModelIsPinned() {
+    static const QRegularExpression hash("^[0-9a-f]{64}$");
+    const auto models = Speech::models();
+    QCOMPARE(models.size(), 3);
+    for (const Speech::Model &m : models) {
+      QVERIFY(hash.match(QString::fromLatin1(m.file.sha256)).hasMatch());
+      QCOMPARE(m.file.url.scheme(), QStringLiteral("https"));
+      QVERIFY(!m.file.url.path().contains("/main/"));
+      QVERIFY(m.file.size > 1000000);
+    }
+  }
+
+  void itNeedsAModel() {
+    Speech::setEnabled(true);
+    QVERIFY(!Speech::isEnabled());
+    QCOMPARE(Speech::currentModel(), QString());
+    const auto place = [](const Speech::Model &m, qint64 size) {
+      QFile f(Speech::modelPath(m.id));
+      return QDir().mkpath(QFileInfo(f).path()) && f.open(QIODevice::WriteOnly) &&
+             f.resize(size);
+    };
+    const auto models = Speech::models();
+    QVERIFY(place(models[0], 10)); // cut short
+    QVERIFY(!Speech::isInstalled(models[0].id));
+    QVERIFY(place(models[0], models[0].file.size));
+    QVERIFY(place(models[1], models[1].file.size));
+    QCOMPARE(Speech::currentModel(), models[0].id);
+    Speech::setCurrentModel(models[1].id);
+    QCOMPARE(Speech::currentModel(), models[1].id);
+    QCOMPARE(Speech::isEnabled(), Speech::supported());
+    Speech::removeModel(models[1].id); // the other one takes over
+    QCOMPARE(Speech::currentModel(), models[0].id);
+    std::atomic<bool> stop{false};
+    // The right size and nothing inside.
+    QVERIFY(!Speech::transcribe(Speech::modelPath(models[0].id), QByteArray(64000, 0),
+                                stop).ok);
+    Speech::removeModel(models[0].id);
+    QVERIFY(!Speech::isEnabled());
+    Speech::setEnabled(false);
+  }
+
+  // Needs a model and a recording, given by the workflow (tests.yml).
+  void itUnderstandsSpeech() {
+    const QString model = qEnvironmentVariable("WHATLY_SPEECH_MODEL");
+    QFile wav(qEnvironmentVariable("WHATLY_SPEECH_WAV"));
+    if (model.isEmpty() || !wav.open(QIODevice::ReadOnly))
+      QSKIP("WHATLY_SPEECH_MODEL and WHATLY_SPEECH_WAV are not set");
+    const QByteArray pcm = wav.readAll().mid(44);
+    std::atomic<bool> stop{false};
+    int percent = 0;
+    const auto r = Speech::transcribe(model, pcm, stop, [&](int p) { percent = p; });
+    QVERIFY(r.ok);
+    QVERIFY2(r.text.contains("what you can do for your country"), qPrintable(r.text));
+    QCOMPARE(percent, 100);
+    const auto silence = Speech::transcribe(model, QByteArray(32000 * 3, 0), stop);
+    QVERIFY(silence.ok);
+    QCOMPARE(silence.text, QString());
+    QVERIFY(Speech::transcribe(model, QByteArray(2000, 0), stop).ok); // very short
+    stop = true;
+    QVERIFY(!Speech::transcribe(model, pcm, stop).ok);
+  }
+};
+
 class TstWindowsUpdate : public QObject {
   Q_OBJECT
   static QByteArray release(const QString &url, const QString &digest,
@@ -7787,6 +7860,7 @@ int main(int argc, char *argv[]) {
   { TstCloudApiNet t;         run(&t); }
   { TstUpdateCheckNet t;      run(&t); }
   { TstWindowsUpdate t;       run(&t); }
+  { TstSpeech t;              run(&t); }
   { TstWidgets t;             run(&t); }
   { TstFileOps t;             run(&t); }
   { TstScheduledDue t;        run(&t); }

@@ -78,6 +78,9 @@
 #include "debuglog.h"
 #include "diagnostics.h"
 #include "mediafetch.h"
+#include "speechsettings.h"
+#include "transcriber.h"
+#include "voicenotes.h"
 #include "typingprobe.h"
 #include "webenginepage.h"
 #include "webview.h"
@@ -1303,6 +1306,126 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QTRY_COMPARE(ask(&page, there), QStringLiteral("false"));
     QVERIFY(!DebugLog::recent().contains("34600"));
     MediaFetch::removeSavedVideos();
+    QStandardPaths::setTestModeEnabled(false);
+  }
+
+  // A file of the right size, which is not a model.
+  static bool placeModel() {
+    const Speech::Model m = Speech::models().first();
+    QFile f(Speech::modelPath(m.id));
+    return QDir().mkpath(QFileInfo(f).path()) && f.open(QIODevice::WriteOnly) &&
+           f.resize(m.file.size);
+  }
+
+  void voiceNotesHaveAButton() {
+    if (!Speech::supported())
+      QSKIP("not in this build or not on this processor");
+    QStandardPaths::setTestModeEnabled(true);
+    const QString given = qEnvironmentVariable("WHATLY_SPEECH_MODEL");
+    QByteArray wav = contents(qEnvironmentVariable("WHATLY_SPEECH_WAV"));
+    const bool real = !given.isEmpty() && !wav.isEmpty();
+    if (real) {
+      const QString path = Speech::modelPath(Speech::models().first().id);
+      QVERIFY(QDir().mkpath(QFileInfo(path).path()));
+      QFile::remove(path);
+      QVERIFY(QFile::copy(given, path));
+    } else {
+      QVERIFY(placeModel());
+      // One second in stereo at 48 kHz, half way up on one side only.
+      wav = QByteArray::fromHex("5249464624ee020057415645666d7420100000000100020080"
+                                "bb000000ee02000400100064617461" "00ee0200");
+      for (int i = 0; i < 48000; ++i)
+        wav += QByteArray::fromHex("00400000");
+    }
+    Speech::setEnabled(true);
+    QWebEngineProfile profile;
+    WebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(
+        fakeStore() +
+            "<div id=main><div data-id=b1>x</div><div data-id=V1>note</div>"
+            "<div data-id=LATE>note</div><div data-id=V3>note</div></div><script>"
+            "var ptt=function(id,s){var m=M(id,5,false,'ptt',{directPath:'/p',"
+            "mediaKey:'k',size:3,duration:s});m.id={id:id,fromMe:false};return m};"
+            "bob.push(ptt('V1',1),ptt('V3',7200));</script>",
+        QUrl("https://web.whatsapp.com/"));
+    QVERIFY(loaded.wait(15000));
+    // By hand: setHtml() has a limit of 2 MB.
+    ask(&page, "var W=Uint8Array.from(atob('" + QString::fromLatin1(wav.toBase64()) +
+                   "'),function(c){return c.charCodeAt(0)});"
+                   "mods.WAWebDownloadManager.downloadManager.downloadAndMaybeDecrypt="
+                   "function(){return Promise.resolve(W.buffer.slice(0))};''");
+    const QString ids = QStringLiteral(
+        "[].map.call(document.querySelectorAll('.whatly-voice button'),"
+        "function(b){return b.closest('[data-id]').getAttribute('data-id')}).join()");
+    QTRY_COMPARE_WITH_TIMEOUT(ask(&page, ids), QStringLiteral("V1,V3"), 15000);
+    // One whose message was not loaded at first.
+    ask(&page, "bob.push(ptt('LATE',1));document.getElementById('main')."
+               "append(document.createElement('p'));''");
+    QTRY_COMPARE_WITH_TIMEOUT(ask(&page, ids), QStringLiteral("V1,LATE,V3"), 15000);
+
+    // What reaches the recogniser: 16 kHz, one channel, both sides mixed.
+    if (!real) {
+      ask(&page, VoiceNotes::audioScript("V1") + "''");
+      QString audio;
+      for (int i = 0; i < 100 && audio.isEmpty(); ++i) { // it is given only once
+        QTest::qWait(100);
+        audio = ask(&page, VoiceNotes::takeAudioScript());
+      }
+      const QByteArray pcm = QByteArray::fromBase64(audio.toLatin1());
+      QVERIFY2(qAbs(pcm.size() - 32000) < 100, qPrintable(audio.left(40)));
+      const int middle = qFromLittleEndian<qint16>(pcm.constData() + 16000);
+      QVERIFY2(qAbs(middle - 8192) < 100, qPrintable(QString::number(middle)));
+    }
+
+    const auto said = [&](const char *id) {
+      return ask(&page, QStringLiteral("document.querySelector('[data-id=%1] "
+                                       ".whatly-voice').textContent").arg(id));
+    };
+    ask(&page, "document.querySelectorAll('.whatly-voice button')[2].click();"
+               "document.querySelector('.whatly-voice button').click();''");
+    QTRY_VERIFY_WITH_TIMEOUT(said("V3").contains("30"), 15000);
+    if (real)
+      QTRY_VERIFY_WITH_TIMEOUT(said("V1").contains("your country"), 60000);
+    else
+      QTRY_VERIFY_WITH_TIMEOUT(said("V1").contains("could not be"), 15000);
+    QVERIFY(!DebugLog::recent().contains("WHATLY_TRANSCRIBE"));
+
+    // Marks in the text are not markup.
+    ask(&page, VoiceNotes::showScript("LATE", "text", "<b>\"'</b>") + "''");
+    QCOMPARE(said("LATE"), QStringLiteral("<b>\"'</b>"));
+
+    Speech::setEnabled(false);
+    page.applyVoiceNotes();
+    QTRY_COMPARE(ask(&page, "String(document.querySelectorAll('.whatly-voice').length)"),
+                 QStringLiteral("0"));
+    Speech::removeModel(Speech::models().first().id);
+    QStandardPaths::setTestModeEnabled(false);
+  }
+
+  void theSpeechModelIsChosenInSettings() {
+    if (!Speech::supported())
+      QSKIP("not in this build or not on this processor");
+    QStandardPaths::setTestModeEnabled(true);
+    {
+      SpeechSettings s;
+      QVERIFY(!s.findChild<QCheckBox *>("speechEnabled")->isEnabled());
+      QVERIFY(s.findChild<QPushButton *>("speechDownload")->isVisibleTo(&s));
+      QVERIFY(!s.findChild<QPushButton *>("speechRemove")->isVisibleTo(&s));
+    }
+    QVERIFY(placeModel());
+    SpeechSettings s;
+    QSignalSpy changed(&s, &SpeechSettings::changed);
+    auto *enabled = s.findChild<QCheckBox *>("speechEnabled");
+    auto *remove = s.findChild<QPushButton *>("speechRemove");
+    QVERIFY(enabled->isEnabled() && !enabled->isChecked());
+    enabled->click();
+    QVERIFY(Speech::isEnabled());
+    QVERIFY(remove->isVisibleTo(&s));
+    remove->click();
+    QCOMPARE(changed.count(), 2);
+    QVERIFY(!Speech::isEnabled() && !enabled->isChecked() && !enabled->isEnabled());
+    Speech::setEnabled(false);
     QStandardPaths::setTestModeEnabled(false);
   }
 

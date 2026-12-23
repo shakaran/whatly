@@ -63,6 +63,7 @@ signals:
   // Emitted when the local API / webhook settings change, so the window can
   // (re)start or stop the server.
   void localApiSettingsChanged();
+  void transcriptionChanged();
   // "Restart now": the settings that only take effect at launch are worth
   // nothing until the app comes back, so offer to do it here.
   void restartRequested();

@@ -33,6 +33,9 @@ public:
   static void chooseDesktopMedia(const QWebEngineDesktopMediaRequest &request,
                                  QWidget *parent);
 
+  // The buttons under the voice notes follow the settings again.
+  void applyVoiceNotes();
+
 signals:
   // A video this engine cannot play was saved for the system's player.
   void videoReady(const QString &path);
@@ -82,6 +85,7 @@ private slots:
   void injectNewChatJavaScript();
 
 private:
+  class VoiceNotes *m_voiceNotes;
   // The WhatsApp-Web-loader-failure hint (issue #43) is emitted at most once per
   // page; the failure itself prints a long cascade of console errors.
   bool m_reportedWaLoadFailure = false;

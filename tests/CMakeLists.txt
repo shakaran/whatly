@@ -48,7 +48,7 @@ add_executable(tst_logic
     ${S}/sunclock.cpp ${S}/identicons.cpp ${S}/theme.cpp ${S}/settingssearch.cpp ${S}/dictionaries.cpp ${S}/dictionarybootstrap.cpp ${S}/dictionarymanager.cpp ${S}/dictionaryrows.cpp
     ${S}/scheduledmessages.cpp ${S}/messaging.cpp ${S}/messagetemplates.cpp ${S}/autoreply.cpp ${S}/cloudapi.cpp ${S}/localapi.cpp ${S}/mcpserver.cpp ${S}/cloudwebhook.cpp
     ${S}/webfont.cpp ${S}/chattheme.cpp ${S}/mutedstatus.cpp ${S}/privacyblur.cpp ${S}/chatliststrip.cpp
-    ${S}/chatwallpaper.cpp ${S}/customcss.cpp ${S}/customjs.cpp ${S}/commandpalette.cpp ${S}/updatechecker.cpp ${S}/windowsupdate.cpp ${S}/checkeddownload.cpp ${S}/scripts.qrc ${S}/storageinfo.cpp ${S}/shortcuts.cpp ${S}/backup.cpp ${S}/sessionbackup.cpp ${S}/screenlock.cpp ${S}/passlock.cpp ${S}/quickreply.cpp ${S}/focusmode.cpp ${S}/hdmedia.cpp ${S}/undosend.cpp ${S}/translator.cpp ${S}/chatexport.cpp ${S}/aiassistant.cpp ${S}/ollama.cpp ${S}/cannedresponses.cpp ${S}/webtweaks.cpp
+    ${S}/chatwallpaper.cpp ${S}/customcss.cpp ${S}/customjs.cpp ${S}/commandpalette.cpp ${S}/updatechecker.cpp ${S}/windowsupdate.cpp ${S}/checkeddownload.cpp ${S}/transcriber.cpp ${S}/scripts.qrc ${S}/storageinfo.cpp ${S}/shortcuts.cpp ${S}/backup.cpp ${S}/sessionbackup.cpp ${S}/screenlock.cpp ${S}/passlock.cpp ${S}/quickreply.cpp ${S}/focusmode.cpp ${S}/hdmedia.cpp ${S}/undosend.cpp ${S}/translator.cpp ${S}/chatexport.cpp ${S}/aiassistant.cpp ${S}/ollama.cpp ${S}/cannedresponses.cpp ${S}/webtweaks.cpp
     ${S}/linkeddevicename.cpp ${S}/mediastuck.cpp ${S}/performance.cpp ${S}/trayicon.cpp ${S}/dropattach.cpp ${S}/chatnav.cpp ${S}/dropresolve.cpp ${S}/dropreader.cpp ${S}/notificationrules.cpp
     ${S}/networkproxy.cpp ${S}/autostart.cpp ${S}/portalnotification.cpp
     ${S}/notificationreply.cpp
@@ -119,3 +119,8 @@ add_test(NAME settings COMMAND tst_settings)
 # notifications or a media player on the desktop of whoever runs it.
 set_tests_properties(settings PROPERTIES ENVIRONMENT
     "QT_QPA_PLATFORM=offscreen;QTWEBENGINE_CHROMIUM_FLAGS=--no-sandbox --disable-gpu --use-fake-device-for-media-stream --host-resolver-rules=\"MAP * ~NOTFOUND\";DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent;WHATLY_SETTINGS_APP=whatly-test;WHATLY_NO_KEYRING=1")
+
+if(TARGET whatly-speech)
+    target_link_libraries(tst_logic PRIVATE whatly-speech)
+    target_link_libraries(tst_settings PRIVATE whatly-speech)
+endif()

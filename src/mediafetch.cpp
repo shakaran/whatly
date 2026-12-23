@@ -47,7 +47,7 @@ function whatlyFetch(m) {
 }
 
 // The message a row of the conversation stands for.
-static QString findFunction() {
+QString findFunction() {
   return QStringLiteral(R"JS(
 function whatlyMessage(id) {
   try {

@@ -2,6 +2,7 @@
 #include <QPointer>
 #include <QDateTime>
 #include "webenginepage.h"
+#include "voicenotes.h"
 #include <QDialog>
 #include <QDialogButtonBox>
 #include <QListWidget>
@@ -24,7 +25,7 @@
 #include <memory>
 
 WebEnginePage::WebEnginePage(QWebEngineProfile *profile, QObject *parent)
-    : QWebEnginePage(profile, parent) {
+    : QWebEnginePage(profile, parent), m_voiceNotes(new VoiceNotes(this)) {
 
   auto userAgent = profile->httpUserAgent();
   qDebug() << "WebEnginePage::Profile::UserAgent" << userAgent;
@@ -293,8 +294,11 @@ void WebEnginePage::handleLoadFinished(bool ok) {
     injectNewChatJavaScript();
     runJavaScript(MediaStuck::watcherScript());
     runJavaScript(MediaFetch::offerScript());
+    m_voiceNotes->apply();
   }
 }
+
+void WebEnginePage::applyVoiceNotes() { m_voiceNotes->apply(); }
 
 void WebEnginePage::openVideoOutside(const QString &messageId) {
   if (m_fetchingVideo)
@@ -524,6 +528,10 @@ void WebEnginePage::javaScriptConsoleMessage(
     return;
 
   // Before the log, which ends up in bug reports: the id has a phone number in it.
+  if (message.startsWith(VoiceNotes::kRequest)) {
+    m_voiceNotes->transcribe(message.mid(VoiceNotes::kRequest.size()));
+    return;
+  }
   if (message.startsWith(MediaFetch::kOpenVideo)) {
     openVideoOutside(message.mid(MediaFetch::kOpenVideo.size()));
     return;

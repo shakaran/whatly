@@ -1,5 +1,6 @@
 #include "accessibility.h"
 #include "settingswidget.h"
+#include "speechsettings.h"
 #include "diagnostics.h"
 #include "ui_settingswidget.h"
 
@@ -717,6 +718,11 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
                ui->verticalLayoutPerformance);
     moveWidget(body(aiTranslation), ui->translationGroupBox,
                ui->verticalLayoutPerformance);
+
+    auto *speech = new SpeechSettings(this);
+    connect(speech, &SpeechSettings::changed, this,
+            &SettingsWidget::transcriptionChanged);
+    body(aiTranslation)->addWidget(speech);
 
     // ── Advanced ────────────────────────────────────────────
     auto *advanced = newSection(tr("Advanced"));

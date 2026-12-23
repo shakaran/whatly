@@ -13,6 +13,8 @@ inline constexpr QLatin1String kOpenVideo{"WHATLY_OPEN_VIDEO "};
 
 // JS: function whatlyFetch(message) -> Promise of the file in base64.
 QString jsFunction();
+// JS: function whatlyMessage(id) -> the message, or null.
+QString findFunction();
 
 // Shows the button when a video the user clicked cannot be played.
 QString offerScript();

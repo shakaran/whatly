@@ -538,6 +538,11 @@ void MainWindow::initSettingWidget() {
                 pageOf(account)->runJavaScript(HdMedia::scriptSource());
           });
 
+  connect(m_settingsWidget, &SettingsWidget::transcriptionChanged, this, [this] {
+    for (const Account &account : std::as_const(m_accounts))
+      if (auto *page = qobject_cast<WebEnginePage *>(pageOf(account)))
+        page->applyVoiceNotes();
+  });
   connect(m_settingsWidget, &SettingsWidget::undoSendChanged, m_settingsWidget,
           [=]() {
             UndoSend::install(WebEngineProfileManager::instance().profile());

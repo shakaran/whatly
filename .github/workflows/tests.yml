@@ -38,6 +38,15 @@ jobs:
       - name: Build the tests
         run: cmake --build build --target tst_ui_assets tst_logic
 
+      # Real speech, with the same model that people download.
+      - name: Fetch a speech model and a recording
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/speech.bin" https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base-q5_1.bin
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/speech.wav" https://github.com/ggml-org/whisper.cpp/raw/v1.9.6/samples/jfk.wav
+          echo "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898  $RUNNER_TEMP/speech.bin" | sha256sum -c
+          echo "WHATLY_SPEECH_MODEL=$RUNNER_TEMP/speech.bin" >> "$GITHUB_ENV"
+          echo "WHATLY_SPEECH_WAV=$RUNNER_TEMP/speech.wav" >> "$GITHUB_ENV"
+
       # tst_settings has its own job below.
       - name: Run the tests (headless)
         env:

@@ -248,6 +248,9 @@ set(SOURCES
     src/updatechecker.cpp
     src/windowsupdate.cpp
     src/checkeddownload.cpp
+    src/transcriber.cpp
+    src/voicenotes.cpp
+    src/speechsettings.cpp
     src/storageinfo.cpp
     src/shortcuts.cpp
     src/backup.cpp
@@ -363,6 +366,9 @@ set(HEADERS
     src/updatechecker.h
     src/windowsupdate.h
     src/checkeddownload.h
+    src/transcriber.h
+    src/voicenotes.h
+    src/speechsettings.h
     src/storageinfo.h
     src/shortcuts.h
     src/backup.h
@@ -589,6 +595,23 @@ target_include_directories(whatly PRIVATE
 )
 
 # Link libraries
+# Speech recognition for the voice notes (src/whisper), on the two processor
+# families it is bundled for.
+if(CMAKE_SIZEOF_VOID_P EQUAL 8 AND
+   CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|AMD64|amd64)$")
+    set(WHATLY_WHISPER_ARCH x86)
+elseif(CMAKE_SYSTEM_PROCESSOR MATCHES "^(aarch64|arm64)$")
+    set(WHATLY_WHISPER_ARCH arm)
+endif()
+option(WHATLY_TRANSCRIBE "Build the transcription of voice notes" ON)
+if(WHATLY_TRANSCRIBE AND WHATLY_WHISPER_ARCH)
+    add_subdirectory(src/whisper)
+    add_library(whatly-speech INTERFACE)
+    target_link_libraries(whatly-speech INTERFACE whatly-whisper)
+    target_compile_definitions(whatly-speech INTERFACE WHATLY_TRANSCRIBE)
+    target_link_libraries(whatly PRIVATE whatly-speech)
+endif()
+
 target_link_libraries(whatly PRIVATE
     Qt${QT_VERSION_MAJOR}::Core
     Qt${QT_VERSION_MAJOR}::Gui
