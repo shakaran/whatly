@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>An kwafe alkaluman zuwa allon kwafi (kuma an ƙara su zuwa rajista). Manna su cikin rahoton kuskurenka.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 yana nan. Danna don sabuntawa.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>A sabunta zuwa Whatly %1 yanzu?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly zai sauke mai shigarwa, ya tabbatar cewa shi ne fayil ɗin da aka wallafa, ya rufe, sannan ya sake buɗewa idan ya gama. Windows zai nemi izini.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Duba abin da ke sabo</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Fayil ɗin da aka sauke ba shi ne wanda aka wallafa ba, don haka ba a shigar da shi ba.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Waɗanda ba a karanta ba a duk asusu…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Waɗanda ba a karanta ba a duk asusu</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ba a karanta ba</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Yana auna yadda hirarraki suke gungura da santsi da kuma tsawon lokacin da haruffa ke ɗauka kafin su bayyana, don haɗawa da rahoton kuskure. Lokuta kawai ake naɗa, ba a taɓa naɗar abin da kake rubutawa ba. A kashe yake ta asali.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Sanar da wasu shirye-shirye game da sababbin saƙonni (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>A sanar da wasu shirye-shirye game da sababbin saƙonni?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Duk wani shiri a wannan kwamfuta da ke da lambar sirrin Bearer zai karɓi kowane saƙo da zarar ya iso, daga kowace hira da kowane asusu, har da abin da wasu mutane suka rubuto maka.
+
+Ba a aika komai yayin da Whatly yake a kulle, kuma ba a buɗe wata hira ko a yi mata alamar an karanta. Ka ba da lambar sirrin ga shirye-shiryen da ka amince da su kawai.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Salon sanarwa</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ba za a iya kunna wannan bidiyon a nan ba.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Waɗanda ba a karanta ba a duk asusu</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Nema da suna…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Asusu</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Duk asusu</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Hira</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Ba a karanta ba</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Saƙo na ƙarshe</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buɗe hira</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Yi alama an karanta</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Tuna mini gobe</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (an rufe sauti)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Hirarrakin da ba a karanta ba: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Babu abin da ba a karanta ba.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Asusun da ba a loda ba suna nuna abin da suka bayar na ƙarshe: %1</translation>
     </message>
 </context>
 </TS>

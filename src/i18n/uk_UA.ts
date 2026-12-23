@@ -1678,6 +1678,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Вимірювання скопійовано до буфера обміну (і додано до журналу). Вставте їх у свій звіт про помилку.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Доступна версія Whatly %1. Натисніть, щоб оновити.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Оновити до Whatly %1 зараз?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly завантажує інсталятор, перевіряє, що це саме опублікований файл, закривається й знову відкривається після завершення. Windows попросить дозволу.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Переглянути нововведення</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Завантажений файл не збігається з опублікованим, тому його не встановлено.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Непрочитане в усіх облікових записах…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Непрочитане в усіх облікових записах</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, непрочитаних: %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Вимірює, наскільки плавно прокручуються чати та за який час з&apos;являються набрані символи, щоб додати це до звіту про помилку. Записується лише час і ніколи те, що ви вводите. Вимкнено за замовчуванням.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Повідомляти інші програми про нові повідомлення (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Повідомляти інші програми про нові повідомлення?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Будь-яка програма на цьому комп’ютері, що має токен Bearer, отримуватиме кожне повідомлення, щойно воно надійде, з усіх чатів і облікових записів, зокрема й те, що вам написали інші люди.
+
+Поки Whatly заблоковано, нічого не надсилається, а жоден чат не відкривається й не позначається як прочитаний. Надавайте токен лише програмам, яким довіряєте.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Стиль сповіщень</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Це відео не можна відтворити тут.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Непрочитане в усіх облікових записах</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Пошук за назвою…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Обліковий запис</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Усі облікові записи</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Непрочитані</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Останнє повідомлення</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Відкрити чат</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Позначити як прочитане</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Нагадати завтра</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (без звуку)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Непрочитані чати: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Немає непрочитаного.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Незавантажені облікові записи показують останні передані дані: %1</translation>
     </message>
 </context>
 </TS>

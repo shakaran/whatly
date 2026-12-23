@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Үзүүлэлтүүд санах ойд хуулагдлаа (мөн логт нэмэгдлээ). Алдааны тайландаа буулгана уу.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 гарлаа. Шинэчлэхийн тулд дарна уу.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Whatly %1 болгож одоо шинэчлэх үү?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly суулгагчийг татаж аваад, нийтлэгдсэн файл мөн эсэхийг шалгаж, хаагдаад, дууссаны дараа дахин нээгдэнэ. Windows зөвшөөрөл хүснэ.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Шинэ зүйлсийг харах</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Татаж авсан файл нь нийтлэгдсэн файл биш тул суулгасангүй.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Бүх бүртгэлийн уншаагүй…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Бүх бүртгэлийн уншаагүй</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 уншаагүй</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Алдааны тайланд хавсаргах зорилгоор чатын гүйлгэлт хэр жигд, бичсэн тэмдэгт хэр хурдан харагдаж байгааг хэмжинэ. Зөвхөн хугацааг бүртгэх ба таны бичсэн зүйлийг хэзээ ч бүртгэхгүй. Анхдагчаар унтраалттай.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Шинэ зурвасын тухай бусад програмд мэдэгдэх (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Шинэ зурвасын тухай бусад програмд мэдэгдэх үү?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Энэ компьютер дээрх Bearer токентой аливаа програм бүх чат, бүртгэлээс ирсэн зурвас бүрийг ирэх үед нь хүлээн авна. Үүнд бусад хүмүүсийн танд бичсэн зүйл ч багтана.
+
+Whatly түгжигдсэн үед юу ч илгээхгүй бөгөөд ямар ч чатыг нээхгүй, уншсан гэж тэмдэглэхгүй. Токеныг зөвхөн итгэдэг програмдаа өгнө үү.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Мэдэгдлийн загвар</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Энэ видеог энд тоглуулах боломжгүй.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Бүх бүртгэлийн уншаагүй</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Нэрээр хайх…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Бүртгэл</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Бүх бүртгэл</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Уншаагүй</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Сүүлийн зурвас</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Чат нээх</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Уншсан гэж тэмдэглэх</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Маргааш сануулах</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Хаах</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (дууг нь хаасан)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Уншаагүй чат: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Уншаагүй зурвас алга.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Ачаалаагүй бүртгэлүүд хамгийн сүүлд мэдээлсэн байдлаа харуулна: %1</translation>
     </message>
 </context>
 </TS>

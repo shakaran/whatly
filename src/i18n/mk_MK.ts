@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Податоците се копирани во таблата со исечоци (и додадени во записникот). Залепете ги во вашиот извештај за грешка.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Достапен е Whatly %1. Кликнете за ажурирање.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Да се ажурира на Whatly %1 сега?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly го презема инсталерот, проверува дали е објавената датотека, се затвора и повторно се отвора кога ќе заврши. Windows ќе побара дозвола.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Видете што е ново</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Преземената датотека не е онаа што беше објавена, па затоа не беше инсталирана.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Непрочитани во сите сметки…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Непрочитани во сите сметки</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 непрочитани</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Мери колку мазно се лизгаат разговорите и за колку време се појавува напишаното, за приложување кон извештај за грешка. Се запишуваат само времиња, никогаш она што го пишувате. Стандардно исклучено.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Известувај други програми за нови пораки (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Да се известуваат други програми за нови пораки?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Секоја програма на овој компјутер што го има Bearer токенот ќе ја прима секоја порака штом ќе пристигне, од сите разговори и сметки, вклучувајќи го и она што ви го напишале други луѓе.
+
+Ништо не се испраќа додека Whatly е заклучен, и ниту еден разговор не се отвора ниту се означува како прочитан. Давајте го токенот само на програми на кои им верувате.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Стил на известување</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ова видео не може да се пушти тука.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Непрочитани во сите сметки</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Пребарај по име…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Сметка</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Сите сметки</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Разговор</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Непрочитани</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Последна порака</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Отвори разговор</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Означи како прочитано</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Потсети ме утре</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (стишан)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Непрочитани разговори: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Нема непрочитани.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Сметките што не се вчитани го прикажуваат последно пријавеното: %1</translation>
     </message>
 </context>
 </TS>

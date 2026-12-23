@@ -1663,6 +1663,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Údaje byly zkopírovány do schránky (a přidány do protokolu). Vložte je do hlášení chyby.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Je k dispozici Whatly %1. Kliknutím aktualizujete.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Aktualizovat nyní na Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly stáhne instalační program, ověří, že jde o zveřejněný soubor, zavře se a po dokončení se znovu otevře. Windows požádá o povolení.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Zobrazit novinky</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Stažený soubor není ten, který byl zveřejněn, proto nebyl nainstalován.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Nepřečtené ve všech účtech…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nepřečtené ve všech účtech</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, nepřečtené: %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4588,6 +4620,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Měří, jak plynule se chaty posouvají a za jak dlouho se zobrazí stisknuté klávesy, pro přiložení k hlášení chyby. Zaznamenávají se pouze časy, nikdy to, co píšete. Ve výchozím nastavení vypnuto.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Informovat ostatní programy o nových zprávách (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Informovat ostatní programy o nových zprávách?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Každý program v tomto počítači, který má bearer token, obdrží každou zprávu hned po doručení, ze všech chatů a účtů, včetně toho, co vám napsali ostatní.
+
+Když je Whatly uzamčen, nic se neodesílá a žádný chat se neotevírá ani neoznačuje jako přečtený. Token dávejte jen programům, kterým důvěřujete.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Styl oznámení</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5109,6 +5161,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Toto video zde nelze přehrát.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nepřečtené ve všech účtech</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Hledat podle jména…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Účet</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Všechny účty</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Nepřečtené</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Poslední zpráva</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otevřít chat</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Označit jako přečtené</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Připomenout zítra</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zavřít</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ztlumeno)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Nepřečtené chaty: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nic nepřečteného.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Nenačtené účty zobrazují naposledy nahlášený stav: %1</translation>
     </message>
 </context>
 </TS>

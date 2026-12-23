@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Les données ont été copiées dans le presse-papiers (et ajoutées au journal). Collez-les dans votre rapport de bogue.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 est disponible. Cliquez pour mettre à jour.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Mettre à jour vers Whatly %1 maintenant?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly télécharge le programme d’installation, vérifie qu’il s’agit du fichier publié, se ferme, puis s’ouvre de nouveau une fois l’opération terminée. Windows demandera l’autorisation.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Voir les nouveautés</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Le fichier téléchargé n’est pas celui qui a été publié; il n’a donc pas été installé.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Non lus dans tous les comptes…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Non lus dans tous les comptes</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 non lus</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mesure la fluidité du défilement des discussions et le temps que mettent les touches à s’afficher, pour joindre ces données à un rapport de bogue. Seuls les temps sont enregistrés, jamais ce que vous tapez. Désactivé par défaut.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Informer d’autres programmes des nouveaux messages (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Informer d’autres programmes des nouveaux messages?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Tout programme de cet ordinateur qui possède le jeton Bearer recevra chaque message dès son arrivée, de toutes les discussions et de tous les comptes, y compris ce que d’autres personnes vous ont écrit.
+
+Rien n’est envoyé pendant que Whatly est verrouillé, et aucune discussion n’est ouverte ni marquée comme lue. Ne donnez le jeton qu’aux programmes auxquels vous faites confiance.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Style de notification</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Cette vidéo ne peut pas être lue ici.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Non lus dans tous les comptes</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Rechercher par nom…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Compte</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Tous les comptes</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Discussion</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Non lus</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Dernier message</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ouvrir la discussion</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marquer comme lu</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Me le rappeler demain</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermer</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (en sourdine)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Discussions non lues : %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Aucun message non lu.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Les comptes non chargés affichent ce qu’ils ont signalé en dernier : %1</translation>
     </message>
 </context>
 </TS>

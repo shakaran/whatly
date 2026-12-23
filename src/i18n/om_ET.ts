@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Lakkoofsonni gara gabatee waraabbiitti waraabamaniiru (akkasumas galmeetti dabalamaniiru). Gabaasa dogoggoraa keetti maxxansi.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 argameera. Haaromsuuf cuqaasi.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Amma gara Whatly %1tti haaromsuu?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly faayilii ijaarsaa buusa, faayilii maxxanfame ta&apos;uu isaa mirkaneessa, ni cufama, yeroo xumurus deebi&apos;ee banama. Windows hayyama ni gaafata.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Maaltu haaraa akka ta&apos;e ilaali</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Faayiliin buufame isa maxxanfame miti, kanaaf hin ijaaramne.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Herregaawwan hunda keessatti kan hin dubbifamne…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Herregaawwan hunda keessatti kan hin dubbifamne</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 hin dubbifamne</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Gabaasa dogoggoraatti qabsiisuuf, haasaan hammam lallaafee akka sookolamuu fi wanti barreessitu mul&apos;achuuf hammam akka fudhatu safara. Yeroo qofatu galmaa&apos;a, wanti ati barreessitu gonkumaa hin galmaa&apos;u. Durtiidhaan cufaadha.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Waa&apos;ee ergaawwan haaraa sagantaawwan biraatti himi (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Waa&apos;ee ergaawwan haaraa sagantaawwan biraatti himuu?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Sagantaan kompiitara kana irra jiru kan tookanii Bearer qabu kamiyyuu, haasaa fi herrega hunda irraa ergaa tokkoon tokkoon isaa akkuma dhufeen ni argata, waan namoonni biroo siif barreessan dabalatee.
+
+Yeroo Whatly qulfame wanti ergamu hin jiru, haasaan kamiyyuus hin banamu yookaan akka dubbifameetti hin mallatteeffamu. Tookanii kana sagantaawwan amantu qofaaf kenni.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Akkaataa beeksisaa</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Viidiyoon kun asitti taphatamuu hin danda&apos;u.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Herregaawwan hunda keessatti kan hin dubbifamne</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Maqaan barbaadi…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Herrega</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Herregaawwan hunda</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Haasaa</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Hin dubbifamne</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Ergaa dhumaa</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Haasaa bani</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Akka dubbifameetti mallatteessi</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Boru na yaadachiisi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cufi</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (sagaleen cufame)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Haasaawwan hin dubbifamne: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Wanti hin dubbifamne hin jiru.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Herregaawwan hin fe&apos;amne waan yeroo dhumaaf gabaasan agarsiisu: %1</translation>
     </message>
 </context>
 </TS>

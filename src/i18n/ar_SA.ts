@@ -1678,6 +1678,38 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>تم نسخ الأرقام إلى الحافظة (وأُضيفت إلى السجل). الصقها في تقرير الخطأ الخاص بك.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>يتوفر Whatly %1. انقر للتحديث.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>هل تريد التحديث إلى Whatly %1 الآن؟</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>ينزّل Whatly برنامج التثبيت، ويتحقق من أنه الملف المنشور، ثم يُغلق ويُفتح مجددًا عند الانتهاء. سيطلب Windows الإذن.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>عرض الجديد</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>الملف الذي تم تنزيله ليس الملف المنشور، لذلك لم يتم تثبيته.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>غير المقروءة في جميع الحسابات…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>غير المقروءة في جميع الحسابات</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1، %2 غير مقروءة</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>يقيس مدى سلاسة تمرير المحادثات والوقت الذي تستغرقه الأحرف للظهور عند الكتابة، لإرفاق ذلك بتقرير خطأ. تُسجَّل الأزمنة فقط، ولا يُسجَّل ما تكتبه أبدًا. معطّل افتراضيًا.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>إبلاغ البرامج الأخرى بالرسائل الجديدة (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>هل تريد إبلاغ البرامج الأخرى بالرسائل الجديدة؟</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>سيتلقى أي برنامج على هذا الحاسوب لديه رمز Bearer كل رسالة فور وصولها، من كل المحادثات والحسابات، بما في ذلك ما كتبه لك الآخرون.
+
+لا يُرسل أي شيء أثناء قفل Whatly، ولا تُفتح أي محادثة ولا تُحدَّد كمقروءة. لا تعطِ الرمز إلا للبرامج التي تثق بها.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>نمط الإشعارات</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>لا يمكن تشغيل هذا الفيديو هنا.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>غير المقروءة في جميع الحسابات</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>البحث بالاسم…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>الحساب</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>جميع الحسابات</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>المحادثة</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>غير مقروءة</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>آخر رسالة</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>فتح المحادثة</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>تحديد كمقروء</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ذكّرني غدًا</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>إغلاق</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (مكتومة)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>المحادثات غير المقروءة: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>لا شيء غير مقروء.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>الحسابات غير المحمّلة تعرض آخر ما أبلغت عنه: %1</translation>
     </message>
 </context>
 </TS>

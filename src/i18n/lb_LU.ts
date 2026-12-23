@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>D&apos;Wäerter goufen an d&apos;Zwëschenoflag kopéiert (an an de Log bäigefüügt). Setzt se an Äre Feelerrapport an.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ass verfügbar. Klickt fir ze aktualiséieren.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Elo op Whatly %1 aktualiséieren?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly lued den Installateur erof, préift, ob et de verëffentlechte Fichier ass, mécht sech zou a geet nees op, wann et fäerdeg ass. Windows freet no der Erlaabnis.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Kuckt, wat nei ass</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Den erofgeluedene Fichier ass net deen, dee verëffentlecht gouf, dofir gouf en net installéiert.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ongelies an alle Konten…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ongelies an alle Konten</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ongelies</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Moosst, wéi flësseg d&apos;Chatte scrollen a wéi laang et dauert, bis d&apos;Tasten ugewise ginn, fir et un e Feelerrapport unzehänken. Et ginn nëmmen Zäiten opgezeechent, ni dat, wat Dir tippt. Standardméisseg aus.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Anere Programmer iwwer nei Noriichte Bescheed ginn (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Anere Programmer iwwer nei Noriichte Bescheed ginn?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>All Programm op dësem Computer, deen de Bearer-Token huet, kritt all Noriicht, soubal se ukënnt, aus all Chat an all Konto, och dat, wat aner Leit Iech geschriwwen hunn.
+
+Näischt gëtt geschéckt, soulaang Whatly gespaart ass, a kee Chat gëtt opgemaach oder als gelies markéiert. Gitt den Token nëmme Programmer, deenen Dir vertraut.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Notifikatiounsstil</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Dëse Video kann hei net ofgespillt ginn.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ongelies an alle Konten</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Nom Numm sichen…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>All Konten</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Ongelies</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Lescht Noriicht</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chat opmaachen</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Als gelies markéieren</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Mech muer drun erënneren</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zoumaachen</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (stummgeschalt)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Ongelies Chats: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Näischt ongelies.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Net geluede Konte weisen dat, wat se fir d&apos;lescht gemellt hunn: %1</translation>
     </message>
 </context>
 </TS>

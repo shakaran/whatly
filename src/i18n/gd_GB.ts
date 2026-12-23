@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Chaidh lethbhreac dhe na h-àireamhan a chur air an stòr-bhòrd (agus dhan loga). Cuir ann nad aithisg buga iad.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Tha Whatly %1 ri fhaighinn. Briog airson ùrachadh.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>A bheil thu airson ùrachadh gu Whatly %1 an-dràsta?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Luchdaidh Whatly a-nuas an stàlaichear, nì e cinnteach gur e am faidhle a chaidh fhoillseachadh a th&apos; ann, dùinidh e, agus fosglaidh e a-rithist nuair a bhios e deiseil. Iarraidh Windows cead.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Faic na tha ùr</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Chan e am faidhle a chaidh a luchdadh a-nuas am fear a chaidh fhoillseachadh, agus mar sin cha deach a stàladh.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Gun leughadh anns a h-uile cunntas…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Gun leughadh anns a h-uile cunntas</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 gun leughadh</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Tomhaisidh seo dè cho rèidh &apos;s a sgrolaicheas cabadaichean agus dè cho fada &apos;s a bheir e mus nochd na h-iuchraichean, airson a cheangal ri aithisg buga. Cha chlàraichear ach amannan, is cha chlàraichear na sgrìobhas tu uair sam bith. Dheth a ghnàth.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Innis do phrògraman eile mu theachdaireachdan ùra (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Innis do phrògraman eile mu theachdaireachdan ùra?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Gheibh prògram sam bith air a&apos; choimpiutair seo aig a bheil am bearer token gach teachdaireachd nuair a thig i, on a h-uile cabadaich is cunntas, a&apos; gabhail a-steach na sgrìobh daoine eile thugad.
+
+Cha tèid dad a chur fhad &apos;s a tha Whatly glaiste, agus cha tèid cabadaich sam bith fhosgladh no a chomharrachadh mar air a leughadh. Na toir an token ach do phrògraman anns a bheil earbsa agad.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stoidhle nam brathan</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Cha ghabh a&apos; bhidio seo a chluich an-seo.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Gun leughadh anns a h-uile cunntas</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Lorg a-rèir ainm…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Cunntas</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>A h-uile cunntas</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Cabadaich</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Gun leughadh</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>An teachdaireachd mu dheireadh</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fosgail a&apos; chabadaich</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Cuir comharra gun deach a leughadh</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Cuir nam chuimhne a-màireach</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (mùchte)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Cabadaichean gun leughadh: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Gun dad gun leughadh.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Tha cunntasan nach deach a luchdadh a&apos; sealltainn na dh&apos;aithris iad mu dheireadh: %1</translation>
     </message>
 </context>
 </TS>

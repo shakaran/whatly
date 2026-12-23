@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>คัดลอกค่าที่วัดได้ไปยังคลิปบอร์ดแล้ว (และเพิ่มลงในบันทึก) โปรดวางลงในรายงานข้อผิดพลาดของคุณ</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 พร้อมใช้งานแล้ว คลิกเพื่ออัปเดต</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>อัปเดตเป็น Whatly %1 ตอนนี้หรือไม่?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly จะดาวน์โหลดตัวติดตั้ง ตรวจสอบว่าเป็นไฟล์ที่เผยแพร่จริง ปิดตัวลง แล้วเปิดขึ้นใหม่เมื่อเสร็จสิ้น Windows จะขออนุญาต</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>ดูว่ามีอะไรใหม่</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ไฟล์ที่ดาวน์โหลดไม่ใช่ไฟล์ที่เผยแพร่ไว้ จึงไม่ได้ติดตั้ง</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>ยังไม่อ่านในทุกบัญชี…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ยังไม่อ่านในทุกบัญชี</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, ยังไม่อ่าน %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>วัดว่าแชทเลื่อนได้ลื่นเพียงใดและตัวอักษรที่พิมพ์ใช้เวลานานเท่าใดจึงจะแสดง เพื่อแนบไปกับรายงานข้อผิดพลาด บันทึกเฉพาะเวลาเท่านั้น ไม่บันทึกสิ่งที่คุณพิมพ์ ค่าเริ่มต้นคือปิด</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>แจ้งโปรแกรมอื่นเมื่อมีข้อความใหม่ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>แจ้งโปรแกรมอื่นเมื่อมีข้อความใหม่หรือไม่?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>โปรแกรมใดก็ตามบนคอมพิวเตอร์เครื่องนี้ที่มี Bearer token จะได้รับทุกข้อความทันทีที่มาถึง จากทุกแชทและทุกบัญชี รวมถึงสิ่งที่ผู้อื่นเขียนถึงคุณ
+
+จะไม่มีการส่งข้อมูลใดๆ ขณะที่ Whatly ถูกล็อก และจะไม่มีแชทใดถูกเปิดหรือทำเครื่องหมายว่าอ่านแล้ว โปรดให้ token เฉพาะกับโปรแกรมที่คุณเชื่อถือ</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>รูปแบบการแจ้งเตือน</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ไม่สามารถเล่นวิดีโอนี้ที่นี่ได้</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ยังไม่อ่านในทุกบัญชี</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>ค้นหาตามชื่อ…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>บัญชี</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ทุกบัญชี</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>แชท</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>ยังไม่อ่าน</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>ข้อความล่าสุด</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>เปิดแชท</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ทำเครื่องหมายว่าอ่านแล้ว</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>เตือนฉันพรุ่งนี้</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ปิด</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ปิดเสียง)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>แชทที่ยังไม่อ่าน: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>ไม่มีข้อความที่ยังไม่อ่าน</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>บัญชีที่ยังไม่ได้โหลดจะแสดงข้อมูลที่รายงานล่าสุด: %1</translation>
     </message>
 </context>
 </TS>

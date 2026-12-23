@@ -1678,6 +1678,38 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>수치를 클립보드에 복사했습니다(로그에도 추가됨). 버그 보고서에 붙여넣으세요.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1을(를) 사용할 수 있습니다. 클릭하여 업데이트하세요.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>지금 Whatly %1(으)로 업데이트할까요?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly가 설치 프로그램을 다운로드하고, 게시된 파일이 맞는지 확인한 다음 종료되며, 완료되면 다시 열립니다. Windows에서 권한을 요청합니다.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>새로운 기능 보기</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>다운로드한 파일이 게시된 파일과 달라 설치하지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>모든 계정의 읽지 않음…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>모든 계정의 읽지 않음</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, 읽지 않음 %2개</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>채팅 스크롤이 얼마나 부드러운지, 입력한 글자가 표시되기까지 얼마나 걸리는지 측정하여 버그 보고서에 첨부할 수 있게 합니다. 시간만 기록하며 입력한 내용은 절대 기록하지 않습니다. 기본값은 꺼짐입니다.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>다른 프로그램에 새 메시지 알리기 (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>다른 프로그램에 새 메시지를 알릴까요?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>이 컴퓨터에서 Bearer 토큰을 가진 모든 프로그램은 다른 사람이 보낸 내용을 포함하여 모든 채팅과 계정의 메시지를 도착하는 즉시 받게 됩니다.
+
+Whatly가 잠겨 있는 동안에는 아무것도 전송되지 않으며, 채팅이 열리거나 읽음으로 표시되지 않습니다. 신뢰하는 프로그램에만 토큰을 제공하세요.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>알림 스타일</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>이 동영상은 여기에서 재생할 수 없습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>모든 계정의 읽지 않음</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>이름으로 검색…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>계정</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>모든 계정</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>채팅</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>읽지 않음</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>마지막 메시지</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>채팅 열기</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>읽음으로 표시</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>내일 다시 알림</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (음소거됨)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>읽지 않은 채팅: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>읽지 않은 항목이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>로드되지 않은 계정은 마지막으로 보고된 내용을 표시합니다: %1</translation>
     </message>
 </context>
 </TS>

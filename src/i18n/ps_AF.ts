@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>ارقام کلیپ‌بورډ ته کاپي شول (او لاګ ته ورزیات شول). د ستونزې په راپور کې یې ولګوئ.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 شتون لري. د تازه کولو لپاره کلیک وکړئ.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>همدا اوس Whatly %1 ته تازه شي؟</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly نصبوونکی ښکته کوي، ګوري چې همغه خپور شوی فایل دی، بندېږي، او چې پای ته ورسېږي بیا پرانیستل کېږي. Windows به اجازه وغواړي.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>وګورئ چې څه نوي دي</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ښکته شوی فایل هغه نه دی چې خپور شوی و، نو نصب نه شو.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>په ټولو حسابونو کې نالوستي…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>په ټولو حسابونو کې نالوستي</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1، %2 نالوستي</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>اندازه کوي چې چټونه څومره په نرمۍ سکرول کېږي او لیکل شوي توري په څومره وخت کې ښکاري، ترڅو د ستونزې له راپور سره ونښلول شي. یوازې وختونه ثبتېږي، هېڅکله هغه څه نه چې تاسو یې لیکئ. په اصلي توګه بند دی.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>نورو پروګرامونو ته د نویو پیغامونو خبر ورکول (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>نورو پروګرامونو ته د نویو پیغامونو خبر ورکړل شي؟</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>په دې کمپیوټر کې هر پروګرام چې د بیرر نښه ولري، د هر چټ او حساب هر پیغام به د رارسېدو سره سم ترلاسه کړي، د هغو څه په ګډون چې نورو خلکو تاسو ته لیکلي دي.
+
+تر څو چې Whatly قلف وي هیڅ نه لېږل کېږي، او هیڅ چټ نه پرانیستل کېږي او نه د لوستل شوي په توګه په نښه کېږي. نښه یوازې هغو پروګرامونو ته ورکړئ چې باور پرې لرئ.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>د خبرتیا بڼه</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>دا ویډیو دلته نه شي غږول کېدای.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>په ټولو حسابونو کې نالوستي</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>د نوم له مخې لټون…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>حساب</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ټول حسابونه</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>چټ</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>نالوستي</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>وروستی پیغام</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>چټ پرانیستل</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>د لوستل شوي په توګه په نښه کول</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>سبا راته یادونه وکړه</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تړل</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (بې‌غږه)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>نالوستي چټونه: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>هیڅ نالوستی نشته.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>نابار شوي حسابونه هغه څه ښيي چې وروستی ځل یې راپور کړي وو: %1</translation>
     </message>
 </context>
 </TS>

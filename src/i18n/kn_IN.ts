@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>ಅಂಕಿಅಂಶಗಳನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ (ಮತ್ತು ಲಾಗ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ). ಅವುಗಳನ್ನು ನಿಮ್ಮ ದೋಷ ವರದಿಯಲ್ಲಿ ಅಂಟಿಸಿ.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ಲಭ್ಯವಿದೆ. ನವೀಕರಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>ಈಗ Whatly %1 ಗೆ ನವೀಕರಿಸಬೇಕೇ?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ಇನ್‌ಸ್ಟಾಲರ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ, ಅದು ಪ್ರಕಟಿಸಲಾದ ಫೈಲ್ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತದೆ, ಮುಚ್ಚುತ್ತದೆ ಮತ್ತು ಮುಗಿದ ನಂತರ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ. Windows ಅನುಮತಿ ಕೇಳುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>ಹೊಸದೇನಿದೆ ನೋಡಿ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಫೈಲ್ ಪ್ರಕಟಿಸಲಾದ ಫೈಲ್ ಅಲ್ಲ, ಆದ್ದರಿಂದ ಅದನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>ಎಲ್ಲಾ ಖಾತೆಗಳಲ್ಲಿ ಓದದಿರುವವು…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ಎಲ್ಲಾ ಖಾತೆಗಳಲ್ಲಿ ಓದದಿರುವವು</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ಓದದಿರುವವು</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ದೋಷ ವರದಿಗೆ ಲಗತ್ತಿಸಲು, ಚಾಟ್‌ಗಳು ಎಷ್ಟು ನಯವಾಗಿ ಸ್ಕ್ರಾಲ್ ಆಗುತ್ತವೆ ಮತ್ತು ಟೈಪ್ ಮಾಡಿದ ಅಕ್ಷರಗಳು ಕಾಣಿಸಲು ಎಷ್ಟು ಸಮಯ ಬೇಕಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಅಳೆಯುತ್ತದೆ. ಸಮಯವನ್ನು ಮಾತ್ರ ದಾಖಲಿಸಲಾಗುತ್ತದೆ, ನೀವು ಟೈಪ್ ಮಾಡುವುದನ್ನು ಎಂದಿಗೂ ದಾಖಲಿಸುವುದಿಲ್ಲ. ಡೀಫಾಲ್ಟ್ ಆಗಿ ಆಫ್ ಆಗಿದೆ.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>ಹೊಸ ಸಂದೇಶಗಳ ಬಗ್ಗೆ ಇತರ ಪ್ರೋಗ್ರಾಂಗಳಿಗೆ ತಿಳಿಸಿ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>ಹೊಸ ಸಂದೇಶಗಳ ಬಗ್ಗೆ ಇತರ ಪ್ರೋಗ್ರಾಂಗಳಿಗೆ ತಿಳಿಸಬೇಕೇ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಬೇರರ್ ಟೋಕನ್ ಹೊಂದಿರುವ ಯಾವುದೇ ಪ್ರೋಗ್ರಾಂ ಪ್ರತಿ ಸಂದೇಶವನ್ನು ಅದು ಬಂದ ತಕ್ಷಣ ಎಲ್ಲಾ ಚಾಟ್‌ಗಳು ಮತ್ತು ಖಾತೆಗಳಿಂದ ಸ್ವೀಕರಿಸುತ್ತದೆ, ಇತರರು ನಿಮಗೆ ಬರೆದಿದ್ದೂ ಸೇರಿದಂತೆ.
+
+Whatly ಲಾಕ್ ಆಗಿರುವಾಗ ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ, ಮತ್ತು ಯಾವುದೇ ಚಾಟ್ ಅನ್ನು ತೆರೆಯಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಓದಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗುವುದಿಲ್ಲ. ನೀವು ನಂಬುವ ಪ್ರೋಗ್ರಾಂಗಳಿಗೆ ಮಾತ್ರ ಟೋಕನ್ ನೀಡಿ.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>ಅಧಿಸೂಚನೆ ಶೈಲಿ</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ಈ ವೀಡಿಯೋವನ್ನು ಇಲ್ಲಿ ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ಎಲ್ಲಾ ಖಾತೆಗಳಲ್ಲಿ ಓದದಿರುವವು</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>ಹೆಸರಿನಿಂದ ಹುಡುಕಿ…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>ಖಾತೆ</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ಎಲ್ಲಾ ಖಾತೆಗಳು</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ಚಾಟ್</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>ಓದದಿರುವವು</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>ಕೊನೆಯ ಸಂದೇಶ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ಚಾಟ್ ತೆರೆಯಿರಿ</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ಓದಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ನಾಳೆ ನನಗೆ ನೆನಪಿಸಿ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ಮುಚ್ಚಿ</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ಮ್ಯೂಟ್ ಮಾಡಲಾಗಿದೆ)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>ಓದದ ಚಾಟ್‌ಗಳು: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>ಓದದಿರುವುದು ಏನೂ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ಲೋಡ್ ಆಗದ ಖಾತೆಗಳು ಕೊನೆಯದಾಗಿ ವರದಿ ಮಾಡಿದ್ದನ್ನು ತೋರಿಸುತ್ತವೆ: %1</translation>
     </message>
 </context>
 </TS>

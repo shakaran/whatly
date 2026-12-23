@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>அளவீடுகள் கிளிப்போர்டில் நகலெடுக்கப்பட்டன (மற்றும் பதிவில் சேர்க்கப்பட்டன). அவற்றை உங்கள் பிழைப் புகாரில் ஒட்டவும்.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 கிடைக்கிறது. புதுப்பிக்கக் கிளிக் செய்யவும்.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>இப்போது Whatly %1 பதிப்பிற்குப் புதுப்பிக்கவா?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly நிறுவியைப் பதிவிறக்கி, அது வெளியிடப்பட்ட கோப்புதானா எனச் சரிபார்த்து, மூடிக்கொண்டு, முடிந்ததும் மீண்டும் திறக்கும். Windows அனுமதி கேட்கும்.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>புதியவற்றைக் காண்க</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>பதிவிறக்கப்பட்ட கோப்பு வெளியிடப்பட்ட கோப்பு அல்ல, எனவே அது நிறுவப்படவில்லை.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>எல்லாக் கணக்குகளிலும் படிக்காதவை…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>எல்லாக் கணக்குகளிலும் படிக்காதவை</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 படிக்காதவை</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>உரையாடல்கள் எவ்வளவு சீராக உருள்கின்றன, தட்டச்சு செய்யும் எழுத்துகள் தோன்ற எவ்வளவு நேரம் ஆகிறது என்பதை அளவிட்டுப் பிழைப் புகாருடன் இணைக்க உதவும். நேரங்கள் மட்டுமே பதிவு செய்யப்படும், நீங்கள் தட்டச்சு செய்வது ஒருபோதும் பதிவு செய்யப்படாது. இயல்பாக முடக்கப்பட்டுள்ளது.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>புதிய செய்திகளைப் பற்றி மற்ற நிரல்களுக்குத் தெரிவி (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>புதிய செய்திகளைப் பற்றி மற்ற நிரல்களுக்குத் தெரிவிக்கவா?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>இந்தக் கணினியில் bearer டோக்கனை வைத்திருக்கும் எந்த நிரலும், எல்லா உரையாடல்கள் மற்றும் கணக்குகளிலிருந்தும் ஒவ்வொரு செய்தியையும் அது வந்தவுடன் பெறும்; மற்றவர்கள் உங்களுக்கு எழுதியவையும் இதில் அடங்கும்.
+
+Whatly பூட்டப்பட்டிருக்கும்போது எதுவும் அனுப்பப்படாது, எந்த உரையாடலும் திறக்கப்படாது அல்லது படித்ததாகக் குறிக்கப்படாது. நீங்கள் நம்பும் நிரல்களுக்கு மட்டுமே டோக்கனைக் கொடுக்கவும்.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>அறிவிப்பு பாணி</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>இந்த வீடியோவை இங்கே இயக்க முடியாது.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>எல்லாக் கணக்குகளிலும் படிக்காதவை</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>பெயரால் தேடு…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>கணக்கு</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>எல்லாக் கணக்குகளும்</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>உரையாடல்</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>படிக்காதவை</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>கடைசி செய்தி</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>உரையாடலைத் திற</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>படித்ததாகக் குறி</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>நாளை நினைவூட்டு</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ஒலியடக்கப்பட்டது)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>படிக்காத உரையாடல்கள்: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>படிக்காதவை எதுவும் இல்லை.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ஏற்றப்படாத கணக்குகள் கடைசியாகத் தெரிவித்ததைக் காட்டுகின்றன: %1</translation>
     </message>
 </context>
 </TS>

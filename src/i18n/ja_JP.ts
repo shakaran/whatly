@@ -1678,6 +1678,38 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>測定値をクリップボードにコピーしました（ログにも追加されました）。バグ報告に貼り付けてください。</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 が利用可能です。クリックして更新します。</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>今すぐ Whatly %1 に更新しますか？</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly はインストーラーをダウンロードし、公開されたファイルであることを確認してから終了し、完了後に再び開きます。Windows が許可を求めます。</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>新機能を見る</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ダウンロードしたファイルは公開されたものと異なるため、インストールされませんでした。</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>すべてのアカウントの未読…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>すべてのアカウントの未読</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1、未読 %2 件</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>チャットのスクロールの滑らかさと、入力した文字が表示されるまでの時間を測定し、バグ報告に添付できるようにします。記録されるのは時間だけで、入力内容が記録されることは決してありません。既定ではオフです。</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>新着メッセージを他のプログラムに知らせる (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>新着メッセージを他のプログラムに知らせますか？</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>このコンピューター上で Bearer トークンを持つプログラムはすべて、他の人があなたに書いた内容も含め、すべてのチャットとアカウントのメッセージを届くたびに受け取ります。
+
+Whatly がロックされている間は何も送信されず、チャットが開かれたり既読になったりすることもありません。トークンは信頼できるプログラムにのみ渡してください。</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>通知のスタイル</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>この動画はここでは再生できません。</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>すべてのアカウントの未読</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>名前で検索…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>アカウント</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>すべてのアカウント</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>チャット</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>未読</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>最後のメッセージ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>チャットを開く</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>既読にする</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>明日通知</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ミュート中)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>未読のチャット: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>未読はありません。</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>読み込まれていないアカウントは最後に報告された内容を表示しています: %1</translation>
     </message>
 </context>
 </TS>

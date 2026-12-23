@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Angka telah disalin ke papan keratan (dan ditambah ke log). Tampalkannya ke dalam laporan pepijat anda.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 telah tersedia. Klik untuk mengemas kini.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Kemas kini kepada Whatly %1 sekarang?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly memuat turun pemasang, menyemak bahawa ia ialah fail yang diterbitkan, ditutup, dan dibuka semula apabila selesai. Windows akan meminta kebenaran.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Lihat perkara baharu</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Fail yang dimuat turun bukan fail yang diterbitkan, jadi ia tidak dipasang.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Belum dibaca dalam semua akaun…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Belum dibaca dalam semua akaun</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 belum dibaca</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mengukur kelancaran tatal sembang dan tempoh yang diambil untuk taipan dipaparkan, untuk dilampirkan pada laporan pepijat. Hanya masa direkodkan, bukan apa yang anda taip. Dimatikan secara lalai.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Beritahu program lain tentang mesej baharu (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Beritahu program lain tentang mesej baharu?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Mana-mana program pada komputer ini yang mempunyai token pembawa akan menerima setiap mesej sebaik sahaja ia tiba, daripada setiap sembang dan akaun, termasuk apa yang ditulis oleh orang lain kepada anda.
+
+Tiada apa-apa dihantar semasa Whatly dikunci, dan tiada sembang dibuka atau ditandakan sebagai dibaca. Berikan token hanya kepada program yang anda percayai.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Gaya pemberitahuan</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Video ini tidak dapat dimainkan di sini.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Belum dibaca dalam semua akaun</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Cari mengikut nama…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Akaun</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Semua akaun</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sembang</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Belum dibaca</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Mesej terakhir</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buka sembang</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Tandakan sebagai dibaca</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Ingatkan saya esok</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (dibisukan)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Sembang belum dibaca: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Tiada yang belum dibaca.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Akaun yang tidak dimuatkan menunjukkan laporan terakhirnya: %1</translation>
     </message>
 </context>
 </TS>

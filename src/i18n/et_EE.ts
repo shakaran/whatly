@@ -1663,6 +1663,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Andmed kopeeriti lõikelauale (ja lisati logisse). Kleebi need oma veateatesse.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 on saadaval. Uuendamiseks klõpsa.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Kas uuendada kohe versioonile Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly laadib alla paigaldaja, kontrollib, et see on avaldatud fail, sulgub ja avaneb uuesti, kui paigaldus on valmis. Windows küsib luba.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Vaata, mis on uut</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Allalaaditud fail ei ole see, mis avaldati, seega seda ei paigaldatud.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Lugemata kõigil kontodel…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Lugemata kõigil kontodel</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 lugemata</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4588,6 +4620,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mõõdab, kui sujuvalt vestlused kerivad ja kui kaua läheb klahvivajutuste ilmumiseni, et lisada see veateatele. Salvestatakse ainult ajad, mitte kunagi see, mida kirjutad. Vaikimisi väljas.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Teavita teisi programme uutest sõnumitest (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Kas teavitada teisi programme uutest sõnumitest?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Iga programm selles arvutis, millel on Bearer-tõend, saab iga sõnumi kohe selle saabumisel, kõigist vestlustest ja kontodelt, sealhulgas selle, mida teised on sulle kirjutanud.
+
+Kui Whatly on lukus, ei saadeta midagi, ning ühtegi vestlust ei avata ega märgita loetuks. Anna tõend ainult programmidele, mida usaldad.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Teavituse stiil</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5109,6 +5161,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Seda videot ei saa siin esitada.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Lugemata kõigil kontodel</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Otsi nime järgi…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Kõik kontod</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Vestlus</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Lugemata</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Viimane sõnum</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ava vestlus</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Märgi loetuks</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Tuleta homme meelde</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulge</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (vaigistatud)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Lugemata vestlused: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Lugemata sõnumeid pole.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Laadimata kontod näitavad seda, mida nad viimati teatasid: %1</translation>
     </message>
 </context>
 </TS>

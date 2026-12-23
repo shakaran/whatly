@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>ကိန်းဂဏန်းများကို ကလစ်ဘုတ်သို့ ကူးယူပြီး မှတ်တမ်းထဲသို့ ထည့်သွင်းပြီးပါပြီ။ သင်၏ ချို့ယွင်းချက်သတင်းပို့ချက်ထဲတွင် ကူးထည့်ပါ။</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ရရှိနိုင်ပါပြီ။ အပ်ဒိတ်လုပ်ရန် နှိပ်ပါ။</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Whatly %1 သို့ ယခု အပ်ဒိတ်လုပ်မလား?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly သည် ထည့်သွင်းရေးဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပြီး ထုတ်ဝေထားသောဖိုင် ဟုတ်မဟုတ် စစ်ဆေးကာ ပိတ်သွားမည်ဖြစ်ပြီး ပြီးဆုံးသောအခါ ပြန်ဖွင့်ပါမည်။ Windows က ခွင့်ပြုချက် တောင်းပါမည်။</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>အသစ်များကို ကြည့်ရန်</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ဒေါင်းလုဒ်လုပ်ထားသောဖိုင်သည် ထုတ်ဝေထားသောဖိုင် မဟုတ်သောကြောင့် ထည့်သွင်းခြင်း မပြုခဲ့ပါ။</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>အကောင့်အားလုံးရှိ မဖတ်ရသေးသည်များ…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>အကောင့်အားလုံးရှိ မဖတ်ရသေးသည်များ</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1၊ မဖတ်ရသေးသော %2 ခု</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ချို့ယွင်းချက်သတင်းပို့ချက်တွင် ပူးတွဲတင်ပြရန် ချတ် scroll ဆွဲမှု မည်မျှချောမွေ့သည်နှင့် ရိုက်လိုက်သောစာ ပေါ်လာရန် မည်မျှကြာသည်ကို တိုင်းတာသည်။ အချိန်များကိုသာ မှတ်တမ်းတင်ပြီး သင်ရိုက်သည့်စာကို ဘယ်တော့မှ မှတ်တမ်းမတင်ပါ။ မူလအားဖြင့် ပိတ်ထားသည်။</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>မက်ဆေ့ချ်အသစ်များအကြောင်း အခြားပရိုဂရမ်များကို အသိပေးရန် (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>မက်ဆေ့ချ်အသစ်များအကြောင်း အခြားပရိုဂရမ်များကို အသိပေးမလား?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ဤကွန်ပျူတာပေါ်ရှိ bearer token ရှိသော မည်သည့်ပရိုဂရမ်မဆို ချတ်နှင့် အကောင့်အားလုံးမှ မက်ဆေ့ချ်တိုင်းကို ရောက်လာသည်နှင့် လက်ခံရရှိမည်ဖြစ်ပြီး အခြားသူများက သင့်ထံ ရေးပို့သည်များလည်း ပါဝင်ပါသည်။
+
+Whatly ကို လော့ခ်ချထားစဉ် မည်သည့်အရာကိုမျှ မပို့ပါ၊ မည်သည့်ချတ်ကိုမျှ ဖွင့်ခြင်း သို့မဟုတ် ဖတ်ပြီးအဖြစ် မှတ်သားခြင်း မပြုပါ။ သင်ယုံကြည်သော ပရိုဂရမ်များကိုသာ token ပေးပါ။</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>အသိပေးချက် ပုံစံ</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ဤဗီဒီယိုကို ဤနေရာတွင် ဖွင့်၍မရပါ။</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>အကောင့်အားလုံးရှိ မဖတ်ရသေးသည်များ</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>အမည်ဖြင့် ရှာရန်…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>အကောင့်</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>အကောင့်အားလုံး</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ချတ်</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>မဖတ်ရသေး</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>နောက်ဆုံးမက်ဆေ့ချ်</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ချတ်ဖွင့်ရန်</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ဖတ်ပြီးအဖြစ် မှတ်သားရန်</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>မနက်ဖြန် သတိပေးပါ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ပိတ်ရန်</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (အသံပိတ်ထားသည်)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>မဖတ်ရသေးသော ချတ်များ- %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>မဖတ်ရသေးသည် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ဖွင့်မထားသော အကောင့်များသည် နောက်ဆုံးတင်ပြခဲ့သည်ကို ပြသည်- %1</translation>
     </message>
 </context>
 </TS>

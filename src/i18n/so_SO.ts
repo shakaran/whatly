@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Cabbirrada waxaa lagu koobiyeeyay sabuuradda koobiga (waxaana lagu daray diiwaanka). Ku dheji warbixintaada ciladda.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 waa la heli karaa. Guji si aad u cusboonaysiiso.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Hadda ma loo cusboonaysiiyaa Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly wuxuu soo dejiyaa rakibaha, wuxuu hubiyaa inuu yahay faylka la daabacay, wuu xirmaa, wuuna mar kale furmaa marka uu dhammeeyo. Windows ayaa oggolaansho ku weydiin doona.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Eeg waxa cusub</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Faylka la soo dejiyay ma aha kii la daabacay, sidaas darteed lama rakibin.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Aan la akhrin dhammaan koontooyinka…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Aan la akhrin dhammaan koontooyinka</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 aan la akhrin</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Waxay cabbirtaa sida habsamida leh ee sheekooyinku u rogmadaan iyo inta ay ku qaadato in furayaasha la garaaco ay soo muuqdaan, si loogu lifaaqo warbixinta ciladda. Waqtiyada oo keliya ayaa la duubaa, marnaba lama duubo waxa aad qorto. Markii hore waa dansan yahay.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>U sheeg barnaamijyada kale farriimaha cusub (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Ma loo sheegaa barnaamijyada kale farriimaha cusub?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Barnaamij kasta oo kombiyuutarkan ku jira oo haysta calaamadda bearer wuxuu heli doonaa farriin kasta marka ay soo gaarto, sheeko kasta iyo koonto kasta, oo ay ku jiraan waxa dadka kale kuu soo qoreen.
+
+Waxba lama diro inta Whatly quful yahay, sheekana lama furo lamana calaamadeeyo in la akhriyay. Calaamadda sii oo keliya barnaamijyada aad ku kalsoon tahay.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Qaabka ogeysiiska</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Fiidiyowgan halkan laguma daari karo.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Aan la akhrin dhammaan koontooyinka</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Ku raadi magac…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Koonto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Dhammaan koontooyinka</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sheeko</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Aan la akhrin</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Farriintii ugu dambaysay</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fur sheekada</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>U calaamadee in la akhriyay</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>I xusuusi berri</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (la aamusiyay)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Sheekooyinka aan la akhrin: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Ma jiro wax aan la akhrin.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Koontooyinka aan la soo rarin waxay muujinayaan wixii ay ugu dambayn soo sheegeen: %1</translation>
     </message>
 </context>
 </TS>

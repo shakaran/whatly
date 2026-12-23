@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Ченакҳо ба буфери мубодила нусхабардорӣ шуданд (ва ба журнал илова гардиданд). Онҳоро ба гузориши хато часпонед.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 дастрас аст. Барои навсозӣ клик кунед.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Ҳоло ба Whatly %1 навсозӣ кунем?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly насбкунандаро боргирӣ мекунад, месанҷад, ки он ҳамон файли нашршуда аст, пӯшида мешавад ва пас аз анҷом аз нав кушода мешавад. Windows иҷозат мепурсад.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Дидани навгониҳо</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Файли боргирифташуда ҳамон файли нашршуда нест, бинобар ин насб карда нашуд.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Нохондаҳо дар ҳамаи ҳисобҳо…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Нохондаҳо дар ҳамаи ҳисобҳо</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 нохонда</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Чен мекунад, ки чатҳо то чӣ андоза равон варақ зада мешаванд ва ҳарфҳои чопшуда баъди чӣ қадар вақт пайдо мешаванд, то ба гузориши хато замима карда шавад. Танҳо вақт сабт мешавад, на он чизе ки шумо менависед. Бо пешфарз хомӯш аст.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Огоҳ кардани барномаҳои дигар аз паёмҳои нав (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Барномаҳои дигарро аз паёмҳои нав огоҳ кунем?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Ҳар барномае дар ин компютер, ки токени Bearer дорад, ҳар паёмро ҳангоми расиданаш аз ҳамаи чатҳо ва ҳисобҳо мегирад, аз ҷумла он чиро, ки дигарон ба шумо навиштаанд.
+
+Вақте ки Whatly қулф аст, ҳеҷ чиз фиристода намешавад ва ягон чат кушода ё ҳамчун хондашуда қайд намешавад. Токенро танҳо ба барномаҳое диҳед, ки ба онҳо бовар доред.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Услуби огоҳинома</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ин видеоро дар ин ҷо пахш кардан мумкин нест.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Нохондаҳо дар ҳамаи ҳисобҳо</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Ҷустуҷӯ аз рӯи ном…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Ҳисоб</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Ҳамаи ҳисобҳо</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Нохонда</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Паёми охирин</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Кушодани чат</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Ҳамчун хондашуда қайд кардан</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Фардо ба ман хотиррасон кунед</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Пӯшидан</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (бесадо)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Чатҳои нохонда: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Ҳеҷ чизи нохонда нест.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Ҳисобҳое, ки бор нашудаанд, маълумоти охирини худро нишон медиҳанд: %1</translation>
     </message>
 </context>
 </TS>

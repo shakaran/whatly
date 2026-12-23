@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Podaci su kopirani u međuspremnik (i dodani u zapisnik). Zalijepite ih u svoju prijavu greške.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Dostupan je Whatly %1. Kliknite za ažuriranje.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Ažurirati na Whatly %1 sada?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly preuzima instalacijski program, provjerava je li to objavljena datoteka, zatvara se i ponovno se otvara kad završi. Windows će zatražiti dopuštenje.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Pogledaj što je novo</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Preuzeta datoteka nije ona koja je objavljena, pa nije instalirana.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Nepročitano na svim računima…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nepročitano na svim računima</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 nepročitanih</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mjeri koliko se glatko razgovori pomiču i koliko je vremena potrebno da se pritisnute tipke prikažu, za prilaganje prijavi greške. Bilježe se samo vremena, nikada ono što tipkate. Zadano isključeno.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Obavijesti druge programe o novim porukama (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Obavijestiti druge programe o novim porukama?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Svaki program na ovom računalu koji ima bearer token primat će svaku poruku čim stigne, iz svih razgovora i računa, uključujući ono što su vam drugi napisali.
+
+Ništa se ne šalje dok je Whatly zaključan i nijedan se razgovor ne otvara niti označava kao pročitan. Token dajte samo programima kojima vjerujete.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stil obavijesti</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ovaj se videozapis ne može reproducirati ovdje.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nepročitano na svim računima</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Traži po nazivu…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Račun</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Svi računi</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Razgovor</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Nepročitano</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Zadnja poruka</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otvori razgovor</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Označi kao pročitano</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Podsjeti me sutra</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zatvori</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (utišano)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Nepročitani razgovori: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nema nepročitanih.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Računi koji nisu učitani prikazuju zadnje što su javili: %1</translation>
     </message>
 </context>
 </TS>

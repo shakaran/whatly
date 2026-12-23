@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>አሃዞቹ ወደ ቅንጥብ ሰሌዳ ተቀድተዋል (እና ወደ መዝገቡ ተጨምረዋል)። ወደ ስህተት ሪፖርትዎ ይለጥፏቸው።</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ይገኛል። ለማዘመን ጠቅ ያድርጉ።</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>አሁን ወደ Whatly %1 ይዘምን?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ጫኚውን ያወርዳል፣ የታተመው ፋይል መሆኑን ያረጋግጣል፣ ይዘጋል፣ ሲጨርስም እንደገና ይከፈታል። Windows ፈቃድ ይጠይቃል።</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>ምን አዲስ ነገር እንዳለ ይመልከቱ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>የወረደው ፋይል የታተመው ፋይል ስላልሆነ አልተጫነም።</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>በሁሉም መለያዎች ውስጥ ያልተነበቡ…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>በሁሉም መለያዎች ውስጥ ያልተነበቡ</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1፣ %2 ያልተነበበ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ከስህተት ሪፖርት ጋር ለማያያዝ ውይይቶች ምን ያህል በለስላሳ ሁኔታ እንደሚሸብልሉ እና የተጫኑ ቁልፎች ለመታየት ምን ያህል ጊዜ እንደሚወስዱ ይለካል። የሚመዘገቡት ጊዜዎች ብቻ ናቸው፣ የሚተይቡት ነገር በፍጹም አይመዘገብም። በነባሪ ጠፍቷል።</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>ስለ አዲስ መልእክቶች ለሌሎች ፕሮግራሞች አሳውቅ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>ስለ አዲስ መልእክቶች ለሌሎች ፕሮግራሞች ይነገር?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>በዚህ ኮምፒውተር ላይ የbearer ማስመሰያው ያለው ማንኛውም ፕሮግራም እያንዳንዱን መልእክት እንደደረሰ ይቀበላል፤ ይህም ከሁሉም ውይይቶችና መለያዎች ሲሆን ሌሎች ሰዎች ለእርስዎ የጻፉትንም ይጨምራል።
+
+Whatly ተቆልፎ ሳለ ምንም አይላክም፣ ምንም ውይይትም አይከፈትም ወይም እንደተነበበ ምልክት አይደረግበትም። ማስመሰያውን ለሚያምኗቸው ፕሮግራሞች ብቻ ይስጡ።</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>የማሳወቂያ ቅጥ</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ይህ ቪዲዮ እዚህ ሊጫወት አይችልም።</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>በሁሉም መለያዎች ውስጥ ያልተነበቡ</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>በስም ፈልግ…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>መለያ</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ሁሉም መለያዎች</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ውይይት</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>ያልተነበቡ</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>የመጨረሻ መልእክት</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ውይይት ክፈት</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>እንደተነበበ ምልክት አድርግ</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ነገ አስታውሰኝ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ዝጋ</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ድምጹ የተዘጋ)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>ያልተነበቡ ውይይቶች፦ %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>ያልተነበበ የለም።</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ያልተጫኑ መለያዎች መጨረሻ ላይ ያሳወቁትን ያሳያሉ፦ %1</translation>
     </message>
 </context>
 </TS>

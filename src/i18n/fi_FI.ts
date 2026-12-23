@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Luvut kopioitiin leikepöydälle (ja lisättiin lokiin). Liitä ne vikailmoitukseesi.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 on saatavilla. Päivitä napsauttamalla.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Päivitetäänkö versioon Whatly %1 nyt?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly lataa asennusohjelman, tarkistaa, että se on julkaistu tiedosto, sulkeutuu ja avautuu uudelleen, kun asennus on valmis. Windows pyytää lupaa.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Katso uudet ominaisuudet</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Ladattu tiedosto ei ole se, joka julkaistiin, joten sitä ei asennettu.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Lukemattomat kaikilla tileillä…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Lukemattomat kaikilla tileillä</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 lukematonta</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mittaa, kuinka sulavasti keskustelut vierivät ja kuinka nopeasti näppäinpainallukset näkyvät, vikailmoitukseen liittämistä varten. Vain ajat tallennetaan, ei koskaan sitä, mitä kirjoitat. Oletuksena pois päältä.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Ilmoita muille ohjelmille uusista viesteistä (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Ilmoitetaanko muille ohjelmille uusista viesteistä?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Mikä tahansa tämän tietokoneen ohjelma, jolla on Bearer-tunnus, saa jokaisen viestin sen saapuessa, kaikista keskusteluista ja kaikilta tileiltä, myös sen, mitä muut ovat kirjoittaneet sinulle.
+
+Mitään ei lähetetä, kun Whatly on lukittu, eikä mitään keskustelua avata tai merkitä luetuksi. Anna tunnus vain ohjelmille, joihin luotat.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Ilmoitustyyli</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Tätä videota ei voi toistaa täällä.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Lukemattomat kaikilla tileillä</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Hae nimellä…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Tili</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Kaikki tilit</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Lukemattomat</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Viimeisin viesti</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merkitse luetuksi</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Muistuta huomenna</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (mykistetty)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Lukemattomat keskustelut: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Ei lukemattomia.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Lataamattomat tilit näyttävät viimeksi ilmoittamansa tiedot: %1</translation>
     </message>
 </context>
 </TS>

@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>കണക്കുകൾ ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി (ലോഗിൽ ചേർത്തിട്ടുമുണ്ട്). നിങ്ങളുടെ ബഗ് റിപ്പോർട്ടിൽ ഇവ ഒട്ടിക്കുക.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ലഭ്യമാണ്. അപ്ഡേറ്റ് ചെയ്യാൻ ക്ലിക്ക് ചെയ്യുക.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>ഇപ്പോൾ Whatly %1-ലേക്ക് അപ്ഡേറ്റ് ചെയ്യണോ?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ഇൻസ്റ്റാളർ ഡൗൺലോഡ് ചെയ്യുകയും അത് പ്രസിദ്ധീകരിച്ച ഫയൽ തന്നെയാണെന്ന് പരിശോധിക്കുകയും അടയുകയും പൂർത്തിയാകുമ്പോൾ വീണ്ടും തുറക്കുകയും ചെയ്യും. Windows അനുമതി ചോദിക്കും.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>പുതിയതെന്തെന്ന് കാണുക</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ഡൗൺലോഡ് ചെയ്ത ഫയൽ പ്രസിദ്ധീകരിച്ച ഫയലല്ല, അതിനാൽ അത് ഇൻസ്റ്റാൾ ചെയ്തില്ല.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>എല്ലാ അക്കൗണ്ടുകളിലെയും വായിക്കാത്തവ…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>എല്ലാ അക്കൗണ്ടുകളിലെയും വായിക്കാത്തവ</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 വായിക്കാത്തവ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ഒരു ബഗ് റിപ്പോർട്ടിൽ അറ്റാച്ച് ചെയ്യുന്നതിനായി, ചാറ്റുകൾ എത്ര സുഗമമായി സ്ക്രോൾ ചെയ്യുന്നു എന്നും ടൈപ്പ് ചെയ്യുന്നത് ദൃശ്യമാകാൻ എത്ര സമയമെടുക്കുന്നു എന്നും അളക്കുന്നു. സമയം മാത്രമേ രേഖപ്പെടുത്തൂ, നിങ്ങൾ ടൈപ്പ് ചെയ്യുന്നത് ഒരിക്കലും രേഖപ്പെടുത്തില്ല. സ്വതവേ ഓഫ് ആണ്.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>പുതിയ സന്ദേശങ്ങളെക്കുറിച്ച് മറ്റ് പ്രോഗ്രാമുകളെ അറിയിക്കുക (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>പുതിയ സന്ദേശങ്ങളെക്കുറിച്ച് മറ്റ് പ്രോഗ്രാമുകളെ അറിയിക്കണോ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ബെയറർ ടോക്കൺ ഉള്ള ഈ കമ്പ്യൂട്ടറിലെ ഏത് പ്രോഗ്രാമിനും എല്ലാ ചാറ്റുകളിൽ നിന്നും അക്കൗണ്ടുകളിൽ നിന്നുമുള്ള ഓരോ സന്ദേശവും വരുന്ന മുറയ്ക്ക് ലഭിക്കും, മറ്റുള്ളവർ നിങ്ങൾക്ക് എഴുതിയതും ഉൾപ്പെടെ.
+
+Whatly ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ ഒന്നും അയയ്ക്കില്ല, ഒരു ചാറ്റും തുറക്കുകയോ വായിച്ചതായി അടയാളപ്പെടുത്തുകയോ ഇല്ല. നിങ്ങൾ വിശ്വസിക്കുന്ന പ്രോഗ്രാമുകൾക്ക് മാത്രം ടോക്കൺ നൽകുക.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>അറിയിപ്പ് ശൈലി</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ഈ വീഡിയോ ഇവിടെ പ്ലേ ചെയ്യാനാകില്ല.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>എല്ലാ അക്കൗണ്ടുകളിലെയും വായിക്കാത്തവ</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>പേര് ഉപയോഗിച്ച് തിരയുക…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>അക്കൗണ്ട്</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>എല്ലാ അക്കൗണ്ടുകളും</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ചാറ്റ്</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>വായിക്കാത്തവ</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>അവസാന സന്ദേശം</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ചാറ്റ് തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>വായിച്ചതായി അടയാളപ്പെടുത്തുക</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>നാളെ ഓർമ്മിപ്പിക്കുക</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (മ്യൂട്ട് ചെയ്തു)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>വായിക്കാത്ത ചാറ്റുകൾ: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>വായിക്കാത്തതൊന്നുമില്ല.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ലോഡ് ചെയ്യാത്ത അക്കൗണ്ടുകൾ അവസാനം റിപ്പോർട്ട് ചെയ്ത വിവരം കാണിക്കുന്നു: %1</translation>
     </message>
 </context>
 </TS>

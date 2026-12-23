@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>සංඛ්‍යා දත්ත පසුරු පුවරුවට පිටපත් කර (ලොගයට ද එක් කර) ඇත. ඒවා ඔබේ දෝෂ වාර්තාවට අලවන්න.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ලබා ගත හැකිය. යාවත්කාලීන කිරීමට ක්ලික් කරන්න.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>දැන් Whatly %1 වෙත යාවත්කාලීන කරන්නද?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ස්ථාපකය බාගත කර, එය ප්‍රකාශිත ගොනුවම දැයි පරීක්ෂා කර, වැසී, අවසන් වූ පසු නැවත විවෘත වේ. Windows අවසර ඉල්ලනු ඇත.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>අලුත් දේ බලන්න</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>බාගත කළ ගොනුව ප්‍රකාශිත ගොනුව නොවේ, එබැවින් එය ස්ථාපනය කළේ නැත.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>සියලු ගිණුම්වල නොකියවූ…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>සියලු ගිණුම්වල නොකියවූ</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, නොකියවූ %2 ක්</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>දෝෂ වාර්තාවකට ඇමිණීම සඳහා කතාබහ කොතරම් සුමටව අනුචලනය වේද යන්න සහ ටයිප් කරන අකුරු දිස්වීමට කොපමණ කාලයක් ගතවේද යන්න මනියි. සටහන් වන්නේ කාලයන් පමණි, ඔබ ටයිප් කරන දේ කිසිවිටෙක සටහන් නොවේ. පෙරනිමියෙන් අක්‍රියයි.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>නව පණිවිඩ ගැන වෙනත් වැඩසටහන් වලට දන්වන්න (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>නව පණිවිඩ ගැන වෙනත් වැඩසටහන් වලට දන්වන්නද?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Bearer ටෝකනය ඇති මෙම පරිගණකයේ ඕනෑම වැඩසටහනකට සෑම කතාබහකින් සහ ගිණුමකින් එන සෑම පණිවිඩයක්ම එය ලැබෙන විටම ලැබෙනු ඇත, වෙනත් අය ඔබට ලියූ දේ ද ඇතුළුව.
+
+Whatly අගුළු දමා ඇති විට කිසිවක් යවන්නේ නැත, කිසිදු කතාබහක් විවෘත කරන්නේ හෝ කියවූ ලෙස සලකුණු කරන්නේ නැත. ටෝකනය ලබා දෙන්න ඔබ විශ්වාස කරන වැඩසටහන් වලට පමණි.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>දැනුම්දීම් විලාසය</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>මෙම වීඩියෝව මෙහි වාදනය කළ නොහැක.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>සියලු ගිණුම්වල නොකියවූ</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>නමින් සොයන්න…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>ගිණුම</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>සියලු ගිණුම්</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>කතාබහ</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>නොකියවූ</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>අවසන් පණිවිඩය</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>කතාබහ විවෘත කරන්න</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>කියවූ ලෙස සලකුණු කරන්න</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>හෙට මට මතක් කරන්න</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>වසන්න</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (නිහඬ කළ)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>නොකියවූ කතාබහ: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>නොකියවූ කිසිවක් නැත.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>පූරණය නොකළ ගිණුම් අවසන් වරට වාර්තා කළ දේ පෙන්වයි: %1</translation>
     </message>
 </context>
 </TS>

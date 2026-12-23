@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Mælingarnar voru afritaðar á klippiborðið (og bætt í atvikaskrána). Límdu þær í villutilkynninguna þína.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 er í boði. Smelltu til að uppfæra.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Uppfæra í Whatly %1 núna?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly sækir uppsetningarforritið, athugar hvort það sé skráin sem var gefin út, lokast og opnast aftur þegar því er lokið. Windows mun biðja um leyfi.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Sjá hvað er nýtt</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Niðurhalaða skráin er ekki sú sem var gefin út og var því ekki sett upp.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ólesið á öllum reikningum…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ólesið á öllum reikningum</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ólesin</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mælir hversu mjúklega spjöll skruna og hve lengi innslegnir stafir eru að birtast, til að hengja við villutilkynningu. Aðeins tímar eru skráðir, aldrei það sem þú skrifar. Óvirkt sjálfgefið.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Láta önnur forrit vita af nýjum skilaboðum (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Láta önnur forrit vita af nýjum skilaboðum?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Öll forrit á þessari tölvu sem hafa Bearer-tókann fá öll skilaboð um leið og þau berast, úr öllum spjöllum og reikningum, þar á meðal það sem aðrir skrifuðu þér.
+
+Ekkert er sent á meðan Whatly er læst og ekkert spjall er opnað eða merkt sem lesið. Láttu aðeins forrit sem þú treystir fá tókann.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stíll tilkynninga</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ekki er hægt að spila þetta myndskeið hér.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ólesið á öllum reikningum</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Leita eftir nafni…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Reikningur</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Allir reikningar</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Spjall</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Ólesið</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Síðustu skilaboð</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Opna spjall</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merkja sem lesið</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Minna mig á á morgun</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Loka</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (þaggað)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Ólesin spjöll: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Ekkert ólesið.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Reikningar sem eru ekki hlaðnir sýna það sem þeir tilkynntu síðast: %1</translation>
     </message>
 </context>
 </TS>

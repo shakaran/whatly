@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>მონაცემები დაკოპირდა გაცვლის ბუფერში (და დაემატა ჟურნალს). ჩასვით ისინი შეცდომის ანგარიშში.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>ხელმისაწვდომია Whatly %1. დააწკაპუნეთ განსაახლებლად.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>განახლდეს Whatly %1 ვერსიამდე ახლა?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ჩამოტვირთავს ინსტალატორს, შეამოწმებს, რომ ის ნამდვილად გამოქვეყნებული ფაილია, დაიხურება და დასრულების შემდეგ ხელახლა გაიხსნება. Windows ნებართვას მოგთხოვთ.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>სიახლეების ნახვა</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ჩამოტვირთული ფაილი არ არის ის, რომელიც გამოქვეყნდა, ამიტომ არ დაინსტალირდა.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>წაუკითხავი ყველა ანგარიშში…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>წაუკითხავი ყველა ანგარიშში</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 წაუკითხავი</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ზომავს, რამდენად რბილად იხვევა ჩატები და რა დრო სჭირდება აკრეფილი სიმბოლოების გამოჩენას, შეცდომის ანგარიშზე დასართავად. იწერება მხოლოდ დრო და არასოდეს ის, რასაც კრეფთ. ნაგულისხმევად გამორთულია.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>სხვა პროგრამების ინფორმირება ახალი შეტყობინებების შესახებ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>ეცნობოს სხვა პროგრამებს ახალი შეტყობინებების შესახებ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ამ კომპიუტერზე არსებული ნებისმიერი პროგრამა, რომელსაც Bearer ტოკენი აქვს, მიიღებს თითოეულ შეტყობინებას მოსვლისთანავე, ყველა ჩატიდან და ანგარიშიდან, მათ შორის იმას, რაც სხვებმა მოგწერეს.
+
+არაფერი იგზავნება, სანამ Whatly დაბლოკილია, და არცერთი ჩატი არ იხსნება და არ ინიშნება წაკითხულად. ტოკენი მიეცით მხოლოდ იმ პროგრამებს, რომლებსაც ენდობით.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>შეტყობინებების სტილი</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ამ ვიდეოს აქ დაკვრა შეუძლებელია.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>წაუკითხავი ყველა ანგარიშში</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>ძებნა სახელით…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>ანგარიში</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ყველა ანგარიში</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ჩატი</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>წაუკითხავი</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>ბოლო შეტყობინება</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ჩატის გახსნა</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>წაკითხულად მონიშვნა</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>შემახსენე ხვალ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>დახურვა</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (დადუმებული)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>წაუკითხავი ჩატები: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>წაუკითხავი არაფერია.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ჩაუტვირთავი ანგარიშები აჩვენებს ბოლოს მოწოდებულ მონაცემებს: %1</translation>
     </message>
 </context>
 </TS>

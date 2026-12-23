@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Ölçegler çalşyk buferine göçürildi (we žurnala goşuldy). Olary näsazlyk hasabatyňyza goýuň.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 elýeterli. Täzelemek üçin basyň.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Häzir Whatly %1 wersiýasyna täzelemelimi?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly gurnaýjyny göçürip alýar, onuň çap edilen faýldygyny barlaýar, ýapylýar we tamamlanandan soň täzeden açylýar. Windows rugsat sorar.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Täzelikleri gör</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Göçürilip alnan faýl çap edilen faýl däl, şonuň üçin gurnalmady.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ähli hasaplardaky okalmadyklar…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ähli hasaplardaky okalmadyklar</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 okalmadyk</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Söhbetleriň näderejede endigan aýlanýandygyny we basylan harplaryň näçe wagtda görünýändigini ölçeýär, muny näsazlyk hasabatyna goşup bolýar. Diňe wagtlar ýazga alynýar, ýazýan zatlaryňyz hiç haçan alynmaýar. Deslapky ýagdaýda öçük.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Täze hatlar barada beýleki programmalara habar ber (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Täze hatlar barada beýleki programmalara habar bermelimi?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Bu kompýuterdäki bearer tokeni bolan islendik programma her bir haty gelen badyna, ähli söhbetlerden we hasaplardan alar, şol sanda beýleki adamlaryň size ýazanlaryny hem.
+
+Whatly gulply wagty hiç zat iberilmeýär, hiç bir söhbet açylmaýar ýa-da okalan diýip bellenmeýär. Tokeni diňe ynanýan programmalaryňyza beriň.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Bildiriş stili</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Bu wideony bu ýerde oýnadyp bolmaýar.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ähli hasaplardaky okalmadyklar</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Ady boýunça gözle…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Hasap</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Ähli hasaplar</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Söhbet</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Okalmadyk</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Soňky hat</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Söhbeti aç</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Okalan diýip belle</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Ertir ýatlat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ýap</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (sesi öçürilen)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Okalmadyk söhbetler: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Okalmadyk zat ýok.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Ýüklenmedik hasaplar iň soňky habar beren maglumatlaryny görkezýär: %1</translation>
     </message>
 </context>
 </TS>

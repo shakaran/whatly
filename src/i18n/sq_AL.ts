@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Matjet u kopjuan në kujtesën e kopjimit (dhe u shtuan në regjistër). Ngjitini në raportin tuaj të gabimit.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 është i disponueshëm. Klikoni për ta përditësuar.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Të përditësohet tani në Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly shkarkon instaluesin, kontrollon që është skedari i publikuar, mbyllet dhe hapet përsëri kur të ketë përfunduar. Windows do të kërkojë leje.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Shihni çfarë ka të re</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Skedari i shkarkuar nuk është ai që u publikua, prandaj nuk u instalua.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Të palexuara në të gjitha llogaritë…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Të palexuara në të gjitha llogaritë</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 të palexuara</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mat sa rrjedhshëm lëvizin bisedat dhe sa kohë duhet që shkronjat e shtypura të shfaqen, për t&apos;ia bashkëngjitur një raporti gabimi. Regjistrohen vetëm kohët, asnjëherë ajo që shkruani. Joaktiv si parazgjedhje.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Njofto programet e tjera për mesazhet e reja (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Të njoftohen programet e tjera për mesazhet e reja?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Çdo program në këtë kompjuter që ka token-in bearer do të marrë çdo mesazh sapo të mbërrijë, nga çdo bisedë dhe llogari, përfshirë atë që ju kanë shkruar të tjerët.
+
+Asgjë nuk dërgohet ndërsa Whatly është i kyçur, dhe asnjë bisedë nuk hapet apo shënohet si e lexuar. Jepuani token-in vetëm programeve që u besoni.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stili i njoftimeve</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Kjo video nuk mund të luhet këtu.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Të palexuara në të gjitha llogaritë</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Kërko sipas emrit…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Llogaria</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Të gjitha llogaritë</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Biseda</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Të palexuara</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Mesazhi i fundit</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Hap bisedën</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Shëno si të lexuar</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Më kujto nesër</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mbyll</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (e heshtur)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Biseda të palexuara: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Asgjë e palexuar.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Llogaritë e pangarkuara tregojnë atë që raportuan për herë të fundit: %1</translation>
     </message>
 </context>
 </TS>

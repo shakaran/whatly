@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Τα στοιχεία αντιγράφηκαν στο πρόχειρο (και προστέθηκαν στο αρχείο καταγραφής). Επικολλήστε τα στην αναφορά σφάλματός σας.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Το Whatly %1 είναι διαθέσιμο. Κάντε κλικ για ενημέρωση.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Ενημέρωση στο Whatly %1 τώρα;</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Το Whatly κατεβάζει το πρόγραμμα εγκατάστασης, ελέγχει ότι είναι το δημοσιευμένο αρχείο, κλείνει και ανοίγει ξανά όταν ολοκληρωθεί. Τα Windows θα ζητήσουν άδεια.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Δείτε τι νέο υπάρχει</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Το αρχείο που λήφθηκε δεν είναι αυτό που δημοσιεύτηκε, γι&apos; αυτό δεν εγκαταστάθηκε.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Μη αναγνωσμένα σε όλους τους λογαριασμούς…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Μη αναγνωσμένα σε όλους τους λογαριασμούς</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 μη αναγνωσμένα</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Μετρά πόσο ομαλά κυλούν οι συνομιλίες και πόση ώρα χρειάζονται τα πλήκτρα για να εμφανιστούν, για επισύναψη σε αναφορά σφάλματος. Καταγράφονται μόνο χρόνοι, ποτέ αυτά που πληκτρολογείτε. Ανενεργό από προεπιλογή.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Ενημέρωση άλλων προγραμμάτων για νέα μηνύματα (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Να ενημερώνονται άλλα προγράμματα για νέα μηνύματα;</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Κάθε πρόγραμμα σε αυτόν τον υπολογιστή που έχει το διακριτικό Bearer θα λαμβάνει κάθε μήνυμα μόλις φτάνει, από όλες τις συνομιλίες και τους λογαριασμούς, συμπεριλαμβανομένων όσων σας έγραψαν άλλοι.
+
+Δεν αποστέλλεται τίποτα όσο το Whatly είναι κλειδωμένο και καμία συνομιλία δεν ανοίγεται ούτε επισημαίνεται ως αναγνωσμένη. Δώστε το διακριτικό μόνο σε προγράμματα που εμπιστεύεστε.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Στυλ ειδοποιήσεων</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Δεν είναι δυνατή η αναπαραγωγή αυτού του βίντεο εδώ.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Μη αναγνωσμένα σε όλους τους λογαριασμούς</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Αναζήτηση με όνομα…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Λογαριασμός</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Όλοι οι λογαριασμοί</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Συνομιλία</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Μη αναγνωσμένα</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Τελευταίο μήνυμα</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Άνοιγμα συνομιλίας</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Σήμανση ως αναγνωσμένο</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Υπενθύμιση αύριο</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (σε σίγαση)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Μη αναγνωσμένες συνομιλίες: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Τίποτα μη αναγνωσμένο.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Οι λογαριασμοί που δεν έχουν φορτωθεί δείχνουν ό,τι ανέφεραν τελευταία: %1</translation>
     </message>
 </context>
 </TS>

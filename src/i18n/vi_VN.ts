@@ -1678,6 +1678,38 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Đã sao chép các số liệu vào bảng nhớ tạm (và đã thêm vào nhật ký). Hãy dán chúng vào báo cáo lỗi của bạn.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 đã có sẵn. Nhấn để cập nhật.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Cập nhật lên Whatly %1 ngay?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly tải trình cài đặt xuống, kiểm tra rằng đó đúng là tệp đã phát hành, tự đóng rồi mở lại khi hoàn tất. Windows sẽ yêu cầu cấp quyền.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Xem có gì mới</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Tệp đã tải xuống không phải là tệp đã phát hành nên không được cài đặt.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Chưa đọc trong mọi tài khoản…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Chưa đọc trong mọi tài khoản</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 chưa đọc</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Đo độ mượt khi cuộn các cuộc trò chuyện và thời gian để ký tự bạn gõ hiện ra, để đính kèm vào báo cáo lỗi. Chỉ ghi lại thời gian, không bao giờ ghi lại nội dung bạn gõ. Mặc định tắt.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Báo cho chương trình khác về tin nhắn mới (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Báo cho chương trình khác về tin nhắn mới?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Mọi chương trình trên máy tính này có bearer token sẽ nhận được từng tin nhắn ngay khi đến, từ mọi cuộc trò chuyện và tài khoản, kể cả những gì người khác viết cho bạn.
+
+Không có gì được gửi khi Whatly đang khóa, và không cuộc trò chuyện nào bị mở hay đánh dấu là đã đọc. Chỉ cung cấp token cho những chương trình bạn tin cậy.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Kiểu thông báo</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Bạn có muốn tải lại trang không?</translation>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Không thể phát video này tại đây.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Chưa đọc trong mọi tài khoản</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Tìm theo tên…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Tài khoản</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Tất cả tài khoản</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Chưa đọc</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Tin nhắn cuối</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Mở cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Đánh dấu là đã đọc</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Nhắc tôi vào ngày mai</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (đã tắt tiếng)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Cuộc trò chuyện chưa đọc: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Không có gì chưa đọc.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Tài khoản chưa tải hiển thị thông tin được báo gần nhất: %1</translation>
     </message>
 </context>
 </TS>

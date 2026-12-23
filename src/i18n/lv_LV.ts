@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Rādītāji nokopēti starpliktuvē (un pievienoti žurnālam). Ielīmējiet tos kļūdas ziņojumā.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Ir pieejama versija Whatly %1. Noklikšķiniet, lai atjauninātu.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Vai atjaunināt uz Whatly %1 tūlīt?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly lejupielādē instalētāju, pārbauda, vai tas ir publicētais fails, aizveras un pēc pabeigšanas atveras no jauna. Windows lūgs atļauju.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Skatīt jaunumus</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Lejupielādētais fails nav tas, kas tika publicēts, tāpēc tas netika instalēts.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Nelasītie visos kontos…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nelasītie visos kontos</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, nelasīti: %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mēra, cik plūstoši ritinās tērzēšanas un cik ilgā laikā parādās rakstītais, lai pievienotu kļūdas ziņojumam. Tiek reģistrēts tikai laiks, nekad tas, ko rakstāt. Pēc noklusējuma izslēgts.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Paziņot citām programmām par jauniem ziņojumiem (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Vai paziņot citām programmām par jauniem ziņojumiem?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Jebkura programma šajā datorā, kurai ir nesēja pilnvara, saņems katru ziņojumu tā pienākšanas brīdī no visām tērzēšanām un kontiem, ieskaitot to, ko jums rakstījuši citi cilvēki.
+
+Kamēr Whatly ir bloķēts, nekas netiek sūtīts, un neviena tērzēšana netiek atvērta vai atzīmēta kā izlasīta. Dodiet pilnvaru tikai programmām, kurām uzticaties.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Paziņojumu stils</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Šo video šeit nevar atskaņot.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nelasītie visos kontos</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Meklēt pēc nosaukuma…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konts</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Visi konti</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Tērzēšana</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Nelasīti</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Pēdējais ziņojums</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Atvērt tērzēšanu</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Atzīmēt kā izlasītu</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Atgādināt rīt</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Aizvērt</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (apklusināta)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Nelasītas tērzēšanas: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nav nelasītu.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Neielādētie konti rāda pēdējos paziņotos datus: %1</translation>
     </message>
 </context>
 </TS>

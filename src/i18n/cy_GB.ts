@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Copïwyd y ffigurau i&apos;r clipfwrdd (a&apos;u hychwanegu at y cofnod). Gludwch nhw i&apos;ch adroddiad nam.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Mae Whatly %1 ar gael. Cliciwch i ddiweddaru.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Diweddaru i Whatly %1 nawr?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Mae Whatly yn lawrlwytho&apos;r gosodwr, yn gwirio mai dyma&apos;r ffeil a gyhoeddwyd, yn cau, ac yn agor eto ar ôl gorffen. Bydd Windows yn gofyn am ganiatâd.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Gweld beth sy&apos;n newydd</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Nid y ffeil a lawrlwythwyd yw&apos;r un a gyhoeddwyd, felly ni chafodd ei gosod.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Heb eu darllen ym mhob cyfrif…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Heb eu darllen ym mhob cyfrif</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 heb eu darllen</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Yn mesur pa mor llyfn y mae sgyrsiau&apos;n sgrolio a faint o amser y mae bysellau&apos;n ei gymryd i ymddangos, i&apos;w atodi i adroddiad nam. Dim ond amseroedd a gofnodir, byth yr hyn rydych chi&apos;n ei deipio. I ffwrdd yn ddiofyn.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Rhoi gwybod i raglenni eraill am negeseuon newydd (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Rhoi gwybod i raglenni eraill am negeseuon newydd?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Bydd unrhyw raglen ar y cyfrifiadur hwn sydd â&apos;r tocyn cludwr yn derbyn pob neges wrth iddi gyrraedd, o bob sgwrs a chyfrif, gan gynnwys yr hyn a ysgrifennodd pobl eraill atoch.
+
+Nid oes dim yn cael ei anfon tra bo Whatly wedi&apos;i gloi, ac nid oes unrhyw sgwrs yn cael ei hagor na&apos;i marcio fel wedi&apos;i darllen. Rhowch y tocyn i raglenni rydych yn ymddiried ynddynt yn unig.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Arddull hysbysiadau</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Nid oes modd chwarae&apos;r fideo hwn yma.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Heb eu darllen ym mhob cyfrif</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Chwilio yn ôl enw…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Cyfrif</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Pob cyfrif</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sgwrs</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Heb eu darllen</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Neges ddiwethaf</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Agor y sgwrs</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marcio fel wedi&apos;i ddarllen</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Atgoffwch fi yfory</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (wedi&apos;i thewi)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Sgyrsiau heb eu darllen: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Dim heb ei ddarllen.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Mae cyfrifon sydd heb eu llwytho yn dangos yr hyn a adroddwyd ganddynt ddiwethaf: %1</translation>
     </message>
 </context>
 </TS>

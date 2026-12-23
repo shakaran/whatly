@@ -1683,6 +1683,38 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>La ciferoj estas kopiitaj al la tondujo (kaj aldonitaj al la protokolo). Algluu ilin en vian cimraporton.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 estas disponebla. Klaku por ĝisdatigi.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Ĉu ĝisdatigi al Whatly %1 nun?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly elŝutas la instalilon, kontrolas, ke ĝi estas la publikigita dosiero, fermiĝas kaj remalfermiĝas post la fino. Windows petos permeson.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Vidi la novaĵojn</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>La elŝutita dosiero ne estas tiu, kiu estis publikigita, do ĝi ne estis instalita.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Nelegitaj en ĉiuj kontoj…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nelegitaj en ĉiuj kontoj</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 nelegitaj</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4615,6 +4647,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mezuras kiom glate babiloj rulumas kaj kiom da tempo bezonas klavoj por aperi, por aldoni al cimraporto. Nur tempoj estas registrataj, neniam tio, kion vi tajpas. Defaŭlte malŝaltita.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Informi aliajn programojn pri novaj mesaĝoj (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Ĉu informi aliajn programojn pri novaj mesaĝoj?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Ĉiu programo en ĉi tiu komputilo, kiu havas la Bearer-ĵetonon, ricevos ĉiun mesaĝon tuj kiam ĝi alvenas, el ĉiuj babiloj kaj kontoj, inkluzive de tio, kion aliaj homoj skribis al vi.
+
+Nenio estas sendata dum Whatly estas ŝlosita, kaj neniu babilo estas malfermata aŭ markata kiel legita. Donu la ĵetonon nur al programoj, kiujn vi fidas.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stilo de sciigoj</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5139,6 +5191,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Ĉi tiu video ne povas esti ludata ĉi tie.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nelegitaj en ĉiuj kontoj</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Serĉi laŭ nomo…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Ĉiuj kontoj</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Babilo</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Nelegitaj</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Lasta mesaĝo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Malfermi babilon</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marki kiel legitan</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Memorigi min morgaŭ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermi</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (silentigita)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Nelegitaj babiloj: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nenio nelegita.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Neŝargitaj kontoj montras tion, kion ili laste raportis: %1</translation>
     </message>
 </context>
 </TS>

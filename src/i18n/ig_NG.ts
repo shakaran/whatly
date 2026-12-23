@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>E depụtagoro ọnụọgụ ndị ahụ na klịpụbọọdụ (ma tinye ha na ndekọ). Tapawa ha n&apos;ime akụkọ nsogbu gị.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 dị ugbu a. Pịa iji melite.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Melite gaa na Whatly %1 ugbu a?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly na-ebudata ihe nwụnye, lelee na ọ bụ faịlụ ahụ e bipụtara, mechie, ma meghee ọzọ mgbe ọ gụchara. Windows ga-arịọ ikike.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Hụ ihe dị ọhụrụ</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Faịlụ e budatara abụghị nke e bipụtara, ya mere etinyeghị ya.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ndị a gụbeghị na akaụntụ niile…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ndị a gụbeghị na akaụntụ niile</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 a gụbeghị</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Na-atụ otú mkparịta ụka si apịakọta nke ọma na ogologo oge mkpụrụedemede na-ewe tupu ha apụta, iji tinye na akụkọ nsogbu. Naanị oge ka a na-edekọ, ọ dịghị mgbe a na-edekọ ihe ị na-ede. Gbanyụrụ na ndabere.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Gwa mmemme ndị ọzọ banyere ozi ọhụrụ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Gwa mmemme ndị ọzọ banyere ozi ọhụrụ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Mmemme ọ bụla dị na kọmputa a nke nwere bearer token ga-enweta ozi ọ bụla ozugbo ọ batara, site na mkparịta ụka na akaụntụ niile, gụnyere ihe ndị ọzọ degaara gị.
+
+A naghị eziga ihe ọ bụla mgbe Whatly kpọchiri akpọchi, a naghịkwa emeghe mkparịta ụka ọ bụla ma ọ bụ kaa ya akara dị ka nke a gụrụ. Nye token ahụ naanị mmemme ndị ị tụkwasịrị obi.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Ụdị ngosipụta</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Enweghị ike ịkpọ vidiyo a ebe a.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ndị a gụbeghị na akaụntụ niile</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Chọọ site n&apos;aha…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Akaụntụ</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Akaụntụ niile</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>A gụbeghị</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Ozi ikpeazụ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Meghee mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Kaa akara dị ka nke agụrụ</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Chetara m echi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (emechiri ụda)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Mkparịta ụka a gụbeghị: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Enweghị ihe a gụbeghị.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Akaụntụ ndị a na-ebubataghị na-egosi ihe ha kọrọ ikpeazụ: %1</translation>
     </message>
 </context>
 </TS>

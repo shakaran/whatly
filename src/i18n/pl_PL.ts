@@ -1678,6 +1678,38 @@ Możesz wyciągnąć dowolne konto do własnego okna: kliknij kartę prawym przy
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Dane skopiowano do schowka (i dodano do dziennika). Wklej je do swojego zgłoszenia błędu.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Dostępny jest Whatly %1. Kliknij, aby zaktualizować.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Zaktualizować teraz do Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly pobiera instalator, sprawdza, czy to opublikowany plik, zamyka się i otwiera ponownie po zakończeniu. Windows poprosi o zgodę.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Zobacz, co nowego</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Pobrany plik nie jest tym, który opublikowano, dlatego nie został zainstalowany.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Nieprzeczytane na wszystkich kontach…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nieprzeczytane na wszystkich kontach</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, nieprzeczytane: %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mierzy, jak płynnie przewijają się czaty i po jakim czasie pojawiają się wpisywane znaki, aby dołączyć to do zgłoszenia błędu. Zapisywane są tylko czasy, nigdy to, co piszesz. Domyślnie wyłączone.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Powiadamiaj inne programy o nowych wiadomościach (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Powiadamiać inne programy o nowych wiadomościach?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Każdy program na tym komputerze, który ma token Bearer, otrzyma każdą wiadomość zaraz po jej nadejściu, ze wszystkich czatów i kont, w tym to, co napisały do Ciebie inne osoby.
+
+Nic nie jest wysyłane, gdy Whatly jest zablokowany, a żaden czat nie jest otwierany ani oznaczany jako przeczytany. Przekazuj token tylko programom, którym ufasz.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Styl powiadomień</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Czy chcesz przeładować stronę?</translation>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Tego filmu nie można tutaj odtworzyć.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Nieprzeczytane na wszystkich kontach</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Szukaj według nazwy…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Wszystkie konta</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Czat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Nieprzeczytane</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Ostatnia wiadomość</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otwórz czat</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Oznacz jako przeczytane</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Przypomnij mi jutro</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zamknij</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (wyciszony)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Nieprzeczytane czaty: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nic nieprzeczytanego.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Niezaładowane konta pokazują ostatnio zgłoszony stan: %1</translation>
     </message>
 </context>
 </TS>

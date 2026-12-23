@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Die syfers is na die knipbord gekopieer (en by die logboek gevoeg). Plak dit in jou foutverslag.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 is beskikbaar. Klik om op te dateer.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Dateer nou op na Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly laai die installeerder af, kontroleer dat dit die gepubliseerde lêer is, maak toe en maak weer oop wanneer dit klaar is. Windows sal toestemming vra.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Kyk wat nuut is</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Die afgelaaide lêer is nie die een wat gepubliseer is nie, daarom is dit nie geïnstalleer nie.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ongelees in alle rekeninge…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ongelees in alle rekeninge</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ongelees</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Meet hoe glad kletse rol en hoe lank dit neem voordat toetsaanslae verskyn, om by &apos;n foutverslag aan te heg. Slegs tye word aangeteken, nooit wat jy tik nie. Standaard af.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Stel ander programme in kennis van nuwe boodskappe (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Stel ander programme in kennis van nuwe boodskappe?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Enige program op hierdie rekenaar wat die draerteken het, sal elke boodskap ontvang soos dit aankom, van elke klets en rekening, insluitend wat ander mense aan jou geskryf het.
+
+Niks word gestuur terwyl Whatly gesluit is nie, en geen klets word oopgemaak of as gelees gemerk nie. Gee die teken slegs aan programme wat jy vertrou.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Kennisgewingstyl</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Hierdie video kan nie hier gespeel word nie.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ongelees in alle rekeninge</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Soek op naam…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Rekening</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Alle rekeninge</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Ongelees</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Laaste boodskap</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Merk as gelees</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Herinner my môre</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (gedemp)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Ongeleesde kletse: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Niks ongelees nie.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Rekeninge wat nie gelaai is nie, wys wat hulle laas gerapporteer het: %1</translation>
     </message>
 </context>
 </TS>

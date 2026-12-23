@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>ສຳເນົາຕົວເລກໃສ່ຄລິບບອດ (ແລະ ເພີ່ມໃສ່ບັນທຶກ) ແລ້ວ. ກະລຸນາວາງມັນລົງໃນລາຍງານບັກຂອງທ່ານ.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>ມີ Whatly %1 ແລ້ວ. ຄລິກເພື່ອອັບເດດ.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>ອັບເດດເປັນ Whatly %1 ດຽວນີ້ບໍ?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ຈະດາວໂຫຼດຕົວຕິດຕັ້ງ, ກວດສອບວ່າເປັນໄຟລ໌ທີ່ເຜີຍແຜ່ແທ້, ປິດ, ແລະ ເປີດຄືນໃໝ່ເມື່ອສຳເລັດ. Windows ຈະຂໍການອະນຸຍາດ.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>ເບິ່ງວ່າມີຫຍັງໃໝ່</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ໄຟລ໌ທີ່ດາວໂຫຼດມາບໍ່ແມ່ນໄຟລ໌ທີ່ເຜີຍແຜ່, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>ຍັງບໍ່ໄດ້ອ່ານໃນທຸກບັນຊີ…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ຍັງບໍ່ໄດ້ອ່ານໃນທຸກບັນຊີ</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, ຍັງບໍ່ໄດ້ອ່ານ %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>ວັດແທກວ່າແຊັດເລື່ອນໄດ້ລື່ນໄຫຼສ່ຳໃດ ແລະ ຕົວອັກສອນທີ່ພິມໃຊ້ເວລາດົນປານໃດຈຶ່ງສະແດງ, ເພື່ອແນບໃສ່ລາຍງານບັກ. ບັນທຶກສະເພາະເວລາເທົ່ານັ້ນ, ບໍ່ບັນທຶກສິ່ງທີ່ທ່ານພິມເດັດຂາດ. ປິດເປັນຄ່າເລີ່ມຕົ້ນ.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>ແຈ້ງໂປຣແກຣມອື່ນກ່ຽວກັບຂໍ້ຄວາມໃໝ່ (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>ແຈ້ງໂປຣແກຣມອື່ນກ່ຽວກັບຂໍ້ຄວາມໃໝ່ບໍ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ທຸກໂປຣແກຣມໃນຄອມພິວເຕີນີ້ທີ່ມີ bearer token ຈະໄດ້ຮັບແຕ່ລະຂໍ້ຄວາມທັນທີທີ່ມາຮອດ, ຈາກທຸກແຊັດ ແລະ ທຸກບັນຊີ, ລວມທັງສິ່ງທີ່ຄົນອື່ນຂຽນຫາທ່ານ.
+
+ຈະບໍ່ມີການສົ່ງຫຍັງໃນຂະນະທີ່ Whatly ຖືກລັອກຢູ່, ແລະ ຈະບໍ່ມີແຊັດໃດຖືກເປີດ ຫຼື ໝາຍວ່າອ່ານແລ້ວ. ໃຫ້ token ນີ້ສະເພາະໂປຣແກຣມທີ່ທ່ານໄວ້ວາງໃຈເທົ່ານັ້ນ.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>ຮູບແບບການແຈ້ງເຕືອນ</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ບໍ່ສາມາດຫຼິ້ນວິດີໂອນີ້ຢູ່ບ່ອນນີ້ໄດ້.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>ຍັງບໍ່ໄດ້ອ່ານໃນທຸກບັນຊີ</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>ຄົ້ນຫາຕາມຊື່…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>ບັນຊີ</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>ທຸກບັນຊີ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ແຊັດ</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>ຍັງບໍ່ໄດ້ອ່ານ</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>ຂໍ້ຄວາມຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ເປີດແຊັດ</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>ໝາຍວ່າອ່ານແລ້ວ</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>ເຕືອນຂ້ອຍມື້ອື່ນ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ປິດສຽງ)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>ແຊັດທີ່ຍັງບໍ່ໄດ້ອ່ານ: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>ບໍ່ມີຂໍ້ຄວາມທີ່ຍັງບໍ່ໄດ້ອ່ານ.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>ບັນຊີທີ່ບໍ່ໄດ້ໂຫຼດຈະສະແດງຂໍ້ມູນທີ່ລາຍງານຫຼ້າສຸດ: %1</translation>
     </message>
 </context>
 </TS>

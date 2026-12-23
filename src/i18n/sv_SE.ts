@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Mätvärdena har kopierats till urklipp (och lagts till i loggen). Klistra in dem i din felrapport.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 är tillgängligt. Klicka för att uppdatera.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Uppdatera till Whatly %1 nu?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly laddar ned installationsprogrammet, kontrollerar att det är den publicerade filen, stängs och öppnas igen när det är klart. Windows kommer att be om tillåtelse.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Se vad som är nytt</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Den nedladdade filen är inte den som publicerades, så den installerades inte.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Olästa i alla konton…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Olästa i alla konton</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 olästa</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mäter hur mjukt chattarna rullar och hur lång tid det tar för tangenttryckningar att synas, så att det kan bifogas i en felrapport. Bara tider registreras, aldrig vad du skriver. Av som standard.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Meddela andra program om nya meddelanden (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Meddela andra program om nya meddelanden?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Alla program på den här datorn som har bearer-token får varje meddelande när det kommer, från alla chattar och konton, även det som andra har skrivit till dig.
+
+Inget skickas medan Whatly är låst, och ingen chatt öppnas eller markeras som läst. Ge bara din token till program du litar på.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Aviseringsstil</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Den här videon kan inte spelas upp här.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Olästa i alla konton</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Sök efter namn…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Konto</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Alla konton</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chatt</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Olästa</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Senaste meddelande</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Öppna chatt</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markera som läst</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Påminn mig i morgon</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Stäng</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (tystad)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Olästa chattar: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Inget oläst.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Konton som inte är inlästa visar det de senast rapporterade: %1</translation>
     </message>
 </context>
 </TS>

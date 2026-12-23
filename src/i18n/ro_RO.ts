@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Valorile au fost copiate în clipboard (și adăugate în jurnal). Lipiți-le în raportul de eroare.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 este disponibil. Faceți clic pentru a actualiza.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Actualizați acum la Whatly %1?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly descarcă programul de instalare, verifică dacă este fișierul publicat, se închide și se deschide din nou când a terminat. Windows va cere permisiunea.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Vezi noutățile</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Fișierul descărcat nu este cel publicat, așa că nu a fost instalat.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Necitite în toate conturile…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Necitite în toate conturile</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 necitite</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Măsoară cât de fin derulează conversațiile și cât durează până apare textul tastat, pentru a atașa la un raport de eroare. Se înregistrează doar timpii, niciodată ce scrieți. Dezactivat implicit.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Anunță alte programe despre mesajele noi (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Anunțați alte programe despre mesajele noi?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Orice program de pe acest computer care are jetonul Bearer va primi fiecare mesaj imediat ce sosește, din toate conversațiile și conturile, inclusiv ce v-au scris alte persoane.
+
+Nu se trimite nimic cât timp Whatly este blocat și nicio conversație nu este deschisă sau marcată ca citită. Oferiți jetonul numai programelor în care aveți încredere.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stilul notificării</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Acest videoclip nu poate fi redat aici.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Necitite în toate conturile</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Caută după nume…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Cont</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Toate conturile</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Conversație</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Necitite</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Ultimul mesaj</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Deschide conversația</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marchează ca citit</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Amintește-mi mâine</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Închide</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (cu sunet dezactivat)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Conversații necitite: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Nimic necitit.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Conturile neîncărcate arată ce au raportat ultima dată: %1</translation>
     </message>
 </context>
 </TS>

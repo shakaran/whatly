@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>O‘lchovlar almashish buferiga nusxalandi (va jurnalga qo‘shildi). Ularni xatolik hisobotiga joylashtiring.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 mavjud. Yangilash uchun bosing.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Hozir Whatly %1 versiyasiga yangilansinmi?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly o‘rnatuvchini yuklab oladi, uning e’lon qilingan fayl ekanini tekshiradi, yopiladi va tugagach qayta ochiladi. Windows ruxsat so‘raydi.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Yangiliklarni ko‘rish</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Yuklab olingan fayl e’lon qilingan fayl emas, shuning uchun u o‘rnatilmadi.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Barcha hisoblardagi o‘qilmaganlar…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Barcha hisoblardagi o‘qilmaganlar</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 ta o‘qilmagan</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Xatolik hisobotiga ilova qilish uchun chatlar qanchalik ravon varaqlanishini va bosilgan harflar qancha vaqtda ko‘rinishini o‘lchaydi. Faqat vaqtlar yozib olinadi, siz yozgan matn esa hech qachon yozib olinmaydi. Sukut bo‘yicha o‘chirilgan.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Yangi xabarlar haqida boshqa dasturlarga xabar berish (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Yangi xabarlar haqida boshqa dasturlarga xabar berilsinmi?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Ushbu kompyuterdagi Bearer tokeniga ega har qanday dastur barcha chatlar va hisoblardan har bir xabarni kelishi bilan oladi, jumladan boshqalar sizga yozganlarini ham.
+
+Whatly qulflangan paytda hech narsa yuborilmaydi, hech bir chat ochilmaydi yoki o‘qilgan deb belgilanmaydi. Tokenni faqat o‘zingiz ishonadigan dasturlarga bering.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Bildirishnoma uslubi</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Bu videoni bu yerda ijro etib bo‘lmaydi.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Barcha hisoblardagi o‘qilmaganlar</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Nomi bo‘yicha qidirish…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Hisob</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Barcha hisoblar</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>O‘qilmagan</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Oxirgi xabar</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chatni ochish</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>O‘qilgan deb belgilash</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Ertaga eslatish</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Yopish</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ovozsiz)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>O‘qilmagan chatlar: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>O‘qilmaganlar yo‘q.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Yuklanmagan hisoblar oxirgi marta bildirgan holatini ko‘rsatadi: %1</translation>
     </message>
 </context>
 </TS>

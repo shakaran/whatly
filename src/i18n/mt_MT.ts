@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Iċ-ċifri ġew ikkupjati fil-clipboard (u miżjuda mal-log). Waħħalhom fir-rapport tal-bug tiegħek.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 huwa disponibbli. Ikklikkja biex taġġorna.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Taġġorna għal Whatly %1 issa?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly iniżżel l-installatur, jiċċekkja li hu l-fajl ippubblikat, jagħlaq, u jerġa&apos; jinfetaħ meta jkun lest. Windows se jitlob permess.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Ara x&apos;hemm ġdid</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Il-fajl imniżżel mhuwiex dak li ġie ppubblikat, għalhekk ma ġiex installat.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Mhux moqrija fil-kontijiet kollha…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Mhux moqrija fil-kontijiet kollha</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 mhux moqrija</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Ikejjel kemm iċ-chats jiskrolljaw bla xkiel u kemm idum jidher dak li tittajpja, biex tehmeż ma&apos; rapport ta&apos; bug. Jiġu rreġistrati biss il-ħinijiet, qatt dak li tikteb. Mitfi b&apos;mod predefinit.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Għarraf lil programmi oħra b&apos;messaġġi ġodda (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Tgħarraf lil programmi oħra b&apos;messaġġi ġodda?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Kull programm fuq dan il-kompjuter li għandu l-bearer token jirċievi kull messaġġ hekk kif jasal, minn kull chat u kont, inkluż dak li kitbulek nies oħra.
+
+Ma jintbagħat xejn waqt li Whatly ikun imsakkar, u l-ebda chat ma tinfetaħ jew tiġi mmarkata bħala moqrija. Agħti t-token biss lil programmi li tafda.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Stil tan-notifika</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Dan il-video ma jistax jindaqq hawn.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Mhux moqrija fil-kontijiet kollha</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Fittex bl-isem…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Kont</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Il-kontijiet kollha</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Mhux moqrija</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>L-aħħar messaġġ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Iftaħ iċ-chat</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Immarka bħala moqri</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Fakkarni għada</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Agħlaq</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (siekta)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Chats mhux moqrija: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Xejn mhux moqri.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Il-kontijiet mhux mgħobbija juru l-aħħar li rrappurtaw: %1</translation>
     </message>
 </context>
 </TS>

@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>បានចម្លងតួលេខទៅក្ដារតម្បៀតខ្ទាស់ (និងបន្ថែមទៅកំណត់ហេតុ)។ សូមបិទភ្ជាប់វាទៅក្នុងរបាយការណ៍កំហុសរបស់អ្នក។</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>មាន Whatly %1 ហើយ។ ចុចដើម្បីធ្វើបច្ចុប្បន្នភាព។</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>ធ្វើបច្ចុប្បន្នភាពទៅ Whatly %1 ឥឡូវឬ?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ទាញយកកម្មវិធីដំឡើង ពិនិត្យថាវាជាឯកសារដែលបានចេញផ្សាយ បិទ ហើយបើកឡើងវិញពេលរួចរាល់។ Windows នឹងសុំការអនុញ្ញាត។</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>មើលអ្វីដែលថ្មី</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>ឯកសារដែលបានទាញយកមិនមែនជាឯកសារដែលបានចេញផ្សាយទេ ដូច្នេះវាមិនត្រូវបានដំឡើងទេ។</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>មិនទាន់អានក្នុងគណនីទាំងអស់…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>មិនទាន់អានក្នុងគណនីទាំងអស់</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, មិនទាន់អាន %2</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>វាស់ភាពរលូននៃការរមូរការជជែក និងរយៈពេលដែលអក្សរវាយបញ្ចូលត្រូវការដើម្បីបង្ហាញ សម្រាប់ភ្ជាប់ទៅរបាយការណ៍កំហុស។ មានតែរយៈពេលប៉ុណ្ណោះដែលត្រូវបានកត់ត្រា មិនមែនអ្វីដែលអ្នកវាយឡើយ។ បិទតាមលំនាំដើម។</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>ប្រាប់កម្មវិធីផ្សេងទៀតអំពីសារថ្មី (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>ប្រាប់កម្មវិធីផ្សេងទៀតអំពីសារថ្មីឬ?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>កម្មវិធីណាមួយនៅលើកុំព្យូទ័រនេះដែលមានថូខឹន Bearer នឹងទទួលបានសារនីមួយៗនៅពេលវាមកដល់ ពីគ្រប់ការជជែក និងគ្រប់គណនី រួមទាំងអ្វីដែលអ្នកដទៃបានសរសេរមកអ្នក។
+
+គ្មានអ្វីត្រូវបានផ្ញើទេ ខណៈពេលដែល Whatly ត្រូវបានចាក់សោ ហើយគ្មានការជជែកណាមួយត្រូវបានបើក ឬសម្គាល់ថាបានអានទេ។ សូមផ្តល់ថូខឹនទៅតែកម្មវិធីដែលអ្នកទុកចិត្តប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>រចនាប័ទ្មការជូនដំណឹង</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>មិនអាចចាក់វីដេអូនេះនៅទីនេះបានទេ។</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>មិនទាន់អានក្នុងគណនីទាំងអស់</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>ស្វែងរកតាមឈ្មោះ…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>គណនី</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>គណនីទាំងអស់</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ការជជែក</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>មិនទាន់អាន</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>សារចុងក្រោយ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>បើកការជជែក</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>សម្គាល់ថាបានអាន</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>រំលឹកខ្ញុំថ្ងៃស្អែក</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>បិទ</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (បានបិទសំឡេង)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>ការជជែកមិនទាន់អាន៖ %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>មិនមានសារមិនទាន់អានទេ។</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>គណនីដែលមិនបានផ្ទុកបង្ហាញអ្វីដែលវាបានរាយការណ៍ចុងក្រោយ៖ %1</translation>
     </message>
 </context>
 </TS>

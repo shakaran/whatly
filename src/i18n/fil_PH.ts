@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Nakopya na sa clipboard ang mga datos (at idinagdag sa log). I-paste ang mga ito sa iyong ulat ng bug.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Available na ang Whatly %1. I-click para mag-update.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Mag-update sa Whatly %1 ngayon?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Dina-download ng Whatly ang installer, tinitiyak na ito ang inilathalang file, nagsasara, at muling nagbubukas kapag tapos na. Hihingi ng pahintulot ang Windows.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Tingnan ang bago</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Ang na-download na file ay hindi ang inilathala, kaya hindi ito in-install.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Hindi pa nababasa sa lahat ng account…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Hindi pa nababasa sa lahat ng account</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 hindi pa nababasa</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Sinusukat kung gaano kakinis mag-scroll ang mga chat at kung gaano katagal bago lumabas ang mga pinindot na key, upang ilakip sa ulat ng bug. Mga oras lang ang itinatala, hindi kailanman ang tina-type mo. Naka-off bilang default.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Ipaalam sa ibang program ang mga bagong mensahe (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Ipaalam sa ibang program ang mga bagong mensahe?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Matatanggap ng anumang program sa computer na ito na may bearer token ang bawat mensahe pagdating nito, mula sa lahat ng chat at account, kasama ang isinulat sa iyo ng ibang tao.
+
+Walang ipinapadala habang naka-lock ang Whatly, at walang chat na binubuksan o minamarkahan bilang nabasa na. Ibigay lang ang token sa mga program na pinagkakatiwalaan mo.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Estilo ng abiso</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Hindi maaaring i-play ang video na ito rito.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Hindi pa nababasa sa lahat ng account</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Maghanap ayon sa pangalan…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Account</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Lahat ng account</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Hindi pa nababasa</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Huling mensahe</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buksan ang chat</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markahan bilang nabasa na</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Paalalahanan ako bukas</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Isara</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (naka-mute)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Mga chat na hindi pa nababasa: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Walang hindi pa nababasa.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Ipinapakita ng mga account na hindi naka-load ang huli nilang iniulat: %1</translation>
     </message>
 </context>
 </TS>

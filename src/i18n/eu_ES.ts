@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Zifrak arbelean kopiatu dira (eta erregistroan gehitu dira). Itsatsi itzazu zure akats-txostenean.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 eskuragarri dago. Egin klik eguneratzeko.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Whatly %1 bertsiora eguneratu orain?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly-k instalatzailea deskargatzen du, argitaratutako fitxategia dela egiaztatzen du, itxi egiten da eta amaitutakoan berriro irekitzen da. Windows-ek baimena eskatuko du.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Ikusi berritasunak</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Deskargatutako fitxategia ez da argitaratu zena; beraz, ez da instalatu.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Irakurri gabeak kontu guztietan…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Irakurri gabeak kontu guztietan</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 irakurri gabe</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Txatak zein leun korritzen diren eta sakatutako teklak agertzeko zenbat denbora behar duten neurtzen du, akats-txosten bati eransteko. Denborak soilik erregistratzen dira, inoiz ez idazten duzuna. Desaktibatuta lehenespenez.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Jakinarazi mezu berriak beste programa batzuei (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Mezu berriak beste programa batzuei jakinarazi?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Ordenagailu honetan Bearer tokena duen edozein programak mezu bakoitza iritsi ahala jasoko du, txat eta kontu guztietatik, beste pertsona batzuek idatzi dizutena barne.
+
+Ez da ezer bidaltzen Whatly blokeatuta dagoen bitartean, eta ez da txatik irekitzen, ezta irakurrita gisa markatzen ere. Eman tokena fidagarriak zaizkizun programei soilik.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Jakinarazpen-estiloa</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Bideo hau ezin da hemen erreproduzitu.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Irakurri gabeak kontu guztietan</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Bilatu izenaren arabera…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Kontua</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Kontu guztiak</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Txata</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Irakurri gabe</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Azken mezua</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ireki txata</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Markatu irakurrita gisa</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Gogorarazi bihar</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Itxi</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (isilarazita)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Irakurri gabeko txatak: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Ezer irakurri gabe.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Kargatu gabeko kontuek jakinarazi zuten azkena erakusten dute: %1</translation>
     </message>
 </context>
 </TS>

@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>S&apos;han copiat les dades al porta-retalls (i s&apos;han afegit al registre). Enganxeu-les al vostre informe d&apos;error.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>El Whatly %1 està disponible. Feu clic per actualitzar.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Voleu actualitzar al Whatly %1 ara?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>El Whatly baixa l&apos;instal·lador, comprova que és el fitxer publicat, es tanca i es torna a obrir quan ha acabat. El Windows demanarà permís.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Mostra les novetats</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>El fitxer baixat no és el que es va publicar, de manera que no s&apos;ha instal·lat.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Sense llegir a tots els comptes…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Sense llegir a tots els comptes</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 sense llegir</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mesura la fluïdesa del desplaçament dels xats i el temps que triguen a aparèixer les tecles, per adjuntar-ho a un informe d&apos;error. Només es registren temps, mai el que escriviu. Desactivat per defecte.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Avisa altres programes dels missatges nous (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Voleu avisar altres programes dels missatges nous?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Qualsevol programa d&apos;aquest ordinador que tingui el testimoni Bearer rebrà cada missatge quan arribi, de tots els xats i comptes, inclòs el que us han escrit altres persones.
+
+No s&apos;envia res mentre el Whatly està blocat, i no s&apos;obre cap xat ni es marca com a llegit. Doneu el testimoni només a programes de confiança.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Estil de notificació</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Aquest vídeo no es pot reproduir aquí.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Sense llegir a tots els comptes</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Cerca per nom…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Compte</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Tots els comptes</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Xat</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Sense llegir</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Últim missatge</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Obre el xat</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Marca com a llegit</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Recorda-m&apos;ho demà</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (silenciat)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Xats sense llegir: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Res sense llegir.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Els comptes no carregats mostren l&apos;última informació que van comunicar: %1</translation>
     </message>
 </context>
 </TS>

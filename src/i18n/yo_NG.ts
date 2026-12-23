@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>A ti daakọ àwọn ìwọ̀n náà sí àtẹ ìkópamọ́ (a sì ti fi wọ́n kún àkọsílẹ̀). Lẹ̀ wọ́n sínú ìròyìn àṣìṣe rẹ.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 ti wà. Tẹ̀ ẹ́ láti mú un dójú ìwọ̀n.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Ṣé kí a mú un dójú ìwọ̀n sí Whatly %1 báyìí?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly máa gba olùfisórí-ẹ̀rọ sílẹ̀, yóò yẹ̀ ẹ́ wò pé fáìlì tí a tẹ̀ jáde gan-an ni, yóò tì, yóò sì tún ṣí nígbà tí ó bá parí. Windows yóò béèrè fún ìyọ̀ǹda.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Wo ohun tuntun</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Fáìlì tí a gbà sílẹ̀ kì í ṣe èyí tí a tẹ̀ jáde, nítorí náà a kò fi í sórí ẹ̀rọ.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Tí a kò tíì kà nínú gbogbo àkọọ́lẹ̀…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Tí a kò tíì kà nínú gbogbo àkọọ́lẹ̀</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 tí a kò tíì kà</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Ó ń wọn bí àwọn ìfọ̀rọ̀wérọ̀ ṣe ń yí geerege àti bí ó ṣe ń pẹ́ tó kí àwọn lẹ́tà tí o tẹ̀ tó hàn, láti so mọ́ ìròyìn àṣìṣe. Àkókò nìkan ni a ń kọ sílẹ̀, a kì í kọ ohun tí o ń tẹ̀ sílẹ̀ láé. Ó wà ní pípa ní àìyípadà.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Sọ fún àwọn ètò mìíràn nípa àwọn ìfiranṣẹ́ tuntun (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Ṣé kí a sọ fún àwọn ètò mìíràn nípa àwọn ìfiranṣẹ́ tuntun?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Ètò èyíkéyìí lórí kọ̀ǹpútà yìí tí ó ní àmì bearer yóò gba ìfiranṣẹ́ kọ̀ọ̀kan bí ó ṣe ń dé, láti inú gbogbo ìfọ̀rọ̀wérọ̀ àti àkọọ́lẹ̀, pẹ̀lú ohun tí àwọn ẹlòmíràn kọ sí ọ.
+
+A kì í fi ohunkóhun ránṣẹ́ nígbà tí Whatly bá wà ní títì, a kì í sì í ṣí ìfọ̀rọ̀wérọ̀ kankan tàbí sàmì sí i pé a ti kà á. Fún àwọn ètò tí o fọkàn tán nìkan ní àmì náà.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Àṣà ìfitọ́nilétí</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Fídíò yìí kò ṣeé wò níbí.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Tí a kò tíì kà nínú gbogbo àkọọ́lẹ̀</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Fi orúkọ wá a…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Àkọọ́lẹ̀</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Gbogbo àkọọ́lẹ̀</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Tí a kò tíì kà</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Ìfiranṣẹ́ tó kẹ́yìn</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ṣí ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Sàmì sí i pé a ti kà á</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Rán mi létí ní ọ̀la</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pa dé</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (a ti pa ohùn rẹ̀)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Àwọn ìfọ̀rọ̀wérọ̀ tí a kò tíì kà: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Kò sí ohun tí a kò tíì kà.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Àwọn àkọọ́lẹ̀ tí a kò tíì kó jáde ń fi ohun tí wọ́n sọ kẹ́yìn hàn: %1</translation>
     </message>
 </context>
 </TS>

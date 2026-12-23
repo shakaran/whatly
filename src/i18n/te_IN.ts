@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>కొలతలు క్లిప్‌బోర్డ్‌కు కాపీ చేయబడ్డాయి (మరియు లాగ్‌కు జోడించబడ్డాయి). వాటిని మీ బగ్ నివేదికలో పేస్ట్ చేయండి.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 అందుబాటులో ఉంది. అప్‌డేట్ చేయడానికి క్లిక్ చేయండి.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>ఇప్పుడే Whatly %1కి అప్‌డేట్ చేయాలా?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly ఇన్‌స్టాలర్‌ను డౌన్‌లోడ్ చేసి, అది ప్రచురించిన ఫైలేనని తనిఖీ చేసి, మూసుకుని, పూర్తయిన తర్వాత మళ్లీ తెరుచుకుంటుంది. Windows అనుమతి అడుగుతుంది.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>కొత్తగా ఏముందో చూడండి</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>డౌన్‌లోడ్ చేసిన ఫైల్ ప్రచురించినది కాదు, కాబట్టి అది ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>అన్ని ఖాతాలలో చదవనివి…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>అన్ని ఖాతాలలో చదవనివి</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 చదవనివి</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>చాట్‌లు ఎంత సాఫీగా స్క్రోల్ అవుతున్నాయో, మీరు నొక్కిన అక్షరాలు కనిపించడానికి ఎంత సమయం పడుతుందో కొలుస్తుంది, దీనిని బగ్ నివేదికకు జోడించవచ్చు. సమయాలు మాత్రమే రికార్డ్ అవుతాయి, మీరు టైప్ చేసేది ఎప్పుడూ రికార్డ్ కాదు. డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>కొత్త సందేశాల గురించి ఇతర ప్రోగ్రామ్‌లకు తెలియజేయి (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>కొత్త సందేశాల గురించి ఇతర ప్రోగ్రామ్‌లకు తెలియజేయాలా?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>ఈ కంప్యూటర్‌లో బేరర్ టోకెన్ ఉన్న ఏ ప్రోగ్రామ్ అయినా, ప్రతి చాట్ మరియు ఖాతా నుండి ప్రతి సందేశాన్ని అది వచ్చిన వెంటనే అందుకుంటుంది, ఇతరులు మీకు రాసినవి కూడా ఇందులో ఉంటాయి.
+
+Whatly లాక్ అయి ఉన్నప్పుడు ఏదీ పంపబడదు, ఏ చాట్ తెరవబడదు లేదా చదివినట్లుగా గుర్తించబడదు. మీరు నమ్మే ప్రోగ్రామ్‌లకు మాత్రమే టోకెన్‌ను ఇవ్వండి.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>నోటిఫికేషన్ శైలి</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>ఈ వీడియోను ఇక్కడ ప్లే చేయడం సాధ్యం కాదు.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>అన్ని ఖాతాలలో చదవనివి</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>పేరుతో వెతకండి…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>ఖాతా</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>అన్ని ఖాతాలు</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>చాట్</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>చదవనివి</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>చివరి సందేశం</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>చాట్‌ను తెరువు</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>చదివినట్లుగా గుర్తించు</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>రేపు నాకు గుర్తు చేయి</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయి</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (మ్యూట్ చేయబడింది)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>చదవని చాట్‌లు: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>చదవనివి ఏవీ లేవు.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>లోడ్ కాని ఖాతాలు అవి చివరిగా తెలిపిన వాటిని చూపుతాయి: %1</translation>
     </message>
 </context>
 </TS>

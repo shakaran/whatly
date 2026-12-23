@@ -1678,6 +1678,38 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>数据已复制到剪贴板（并已添加到日志）。请将其粘贴到你的错误报告中。</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 已发布。点击即可更新。</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>现在更新到 Whatly %1 吗？</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly 会下载安装程序，核实它就是已发布的文件，然后关闭，并在完成后重新打开。Windows 会请求授权。</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>查看新功能</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>下载的文件与发布的文件不一致，因此未安装。</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>所有账号的未读消息…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>所有账号的未读消息</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1，%2 条未读</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4607,6 +4639,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>测量聊天滚动的流畅程度以及按键内容显示所需的时间，以便附在错误报告中。只记录时间，绝不记录你输入的内容。默认关闭。</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>将新消息通知其他程序 (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>要将新消息通知其他程序吗？</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>此电脑上任何持有 Bearer 令牌的程序都会在每条消息到达时收到该消息，涵盖所有聊天和账号，包括其他人写给你的内容。
+
+Whatly 锁定期间不会发送任何内容，也不会打开任何聊天或将其标为已读。请只把令牌交给你信任的程序。</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>通知样式</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5131,6 +5183,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>此视频无法在这里播放。</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>所有账号的未读消息</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>按名称搜索…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>账号</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>所有账号</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>未读</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>最后一条消息</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>打开聊天</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>标记为已读</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>明天提醒我</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1（已静音）</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>未读聊天：%1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>没有未读。</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>未加载的账号显示其上次报告的内容：%1</translation>
     </message>
 </context>
 </TS>

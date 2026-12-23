@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Imilinganiselo ikhutshelwe kwibhodi eqhotyoshwayo (yaza yongezwa kwilog). Yincamathisele kwingxelo yakho yempazamo.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>I-Whatly %1 iyafumaneka. Cofa ukuze uhlaziye.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>Hlaziyela kwi-Whatly %1 ngoku?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>I-Whatly ikhuphela isifakeli, iqinisekise ukuba yiyo ifayile epapashiweyo, ivaleke, ize ivuleke kwakhona xa igqibile. I-Windows iza kucela imvume.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>Bona okutsha</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>Ifayile ekhutshelweyo ayiyiyo leyo ipapashiweyo, ngoko ke ayifakwanga.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>Ezingafundwanga kuzo zonke ii-akhawunti…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ezingafundwanga kuzo zonke ii-akhawunti</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 azifundwanga</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Ilinganisa indlela iincoko eziskrola ngokugudileyo ngayo nexesha elithathwa ngoonobumba obachwethezayo ukuze babonakale, ukuze uyiqhoboshele kwingxelo yempazamo. Kurekhodwa amaxesha kuphela, akurekhodwa nanini na oko ukuchwethezayo. Ivaliwe ngokungagqibekanga.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>Xelela ezinye iinkqubo ngemiyalezo emitsha (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>Xelela ezinye iinkqubo ngemiyalezo emitsha?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>Nayiphi na inkqubo ekule khompyutha enethokheni ye-bearer iza kufumana umyalezo ngamnye xa ufika, ovela kuzo zonke iincoko nee-akhawunti, kuquka oko abanye abantu bakubhalele kona.
+
+Akukho nto ithunyelwayo ngelixa i-Whatly itshixiwe, kwaye akukho ncoko ivulwayo okanye iphawulwa njengefundiweyo. Nika ithokheni kuphela iinkqubo ozithembayo.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>Isitayile sesaziso</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>Le vidiyo ayinakudlalwa apha.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>Ezingafundwanga kuzo zonke ii-akhawunti</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>Khangela ngegama…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>I-akhawunti</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>Zonke ii-akhawunti</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Incoko</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Ezingafundwanga</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>Umyalezo wokugqibela</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Vula incoko</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>Phawula njengefundiweyo</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>Ndikhumbuze ngomso</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (ithulisiwe)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>Iincoko ezingafundwanga: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>Akukho nto ingafundwanga.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Ii-akhawunti ezingalayishwanga zibonisa oko zikuxele okokugqibela: %1</translation>
     </message>
 </context>
 </TS>

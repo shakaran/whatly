@@ -1664,6 +1664,38 @@ Open Settings now?</source>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>आकडेवारी क्लिपबोर्डवर कॉपी केली आहे (आणि लॉगमध्ये जोडली आहे). ती तुमच्या बग अहवालात पेस्ट करा.</translation>
     </message>
+    <message>
+        <source>Whatly %1 is available. Click to update.</source>
+        <translation>Whatly %1 उपलब्ध आहे. अपडेट करण्यासाठी क्लिक करा.</translation>
+    </message>
+    <message>
+        <source>Update to Whatly %1 now?</source>
+        <translation>आता Whatly %1 वर अपडेट करायचे का?</translation>
+    </message>
+    <message>
+        <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
+        <translation>Whatly इंस्टॉलर डाउनलोड करते, ती प्रकाशित केलेलीच फाइल आहे का ते तपासते, बंद होते आणि पूर्ण झाल्यावर पुन्हा उघडते. Windows परवानगी मागेल.</translation>
+    </message>
+    <message>
+        <source>See what&apos;s new</source>
+        <translation>नवीन काय आहे ते पहा</translation>
+    </message>
+    <message>
+        <source>The downloaded file is not the one that was published, so it was not installed.</source>
+        <translation>डाउनलोड केलेली फाइल ही प्रकाशित केलेली फाइल नाही, त्यामुळे ती इंस्टॉल केली नाही.</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts…</source>
+        <translation>सर्व खात्यांमधील न वाचलेले…</translation>
+    </message>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>सर्व खात्यांमधील न वाचलेले</translation>
+    </message>
+    <message>
+        <source>%1, %2 unread</source>
+        <translation>%1, %2 न वाचलेले</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4589,6 +4621,26 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>बग अहवालात जोडण्यासाठी चॅट किती सहज स्क्रोल होतात आणि टाइप केलेली अक्षरे दिसायला किती वेळ लागतो हे मोजते. फक्त वेळ नोंदवली जाते, तुम्ही काय टाइप करता ते कधीच नाही. डीफॉल्टनुसार बंद.</translation>
     </message>
+    <message>
+        <source>Tell other programs about new messages (GET /events)</source>
+        <translation>नवीन संदेशांबद्दल इतर प्रोग्रामना कळवा (GET /events)</translation>
+    </message>
+    <message>
+        <source>Tell other programs about new messages?</source>
+        <translation>नवीन संदेशांबद्दल इतर प्रोग्रामना कळवायचे का?</translation>
+    </message>
+    <message>
+        <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
+
+Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
+        <translation>या संगणकावरील ज्या प्रोग्रामकडे बेअरर टोकन आहे त्याला प्रत्येक चॅट आणि खात्यातील प्रत्येक संदेश येताच मिळेल, इतर लोकांनी तुम्हाला लिहिलेले संदेशही त्यात असतील.
+
+Whatly लॉक असताना काहीही पाठवले जात नाही आणि कोणतेही चॅट उघडले जात नाही किंवा वाचले म्हणून चिन्हांकित केले जात नाही. टोकन फक्त तुमचा विश्वास असलेल्या प्रोग्रामनाच द्या.</translation>
+    </message>
+    <message>
+        <source>Notification style</source>
+        <translation>सूचना शैली</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5110,6 +5162,69 @@ Do you want to reload the page ?</source>
     <message>
         <source>This video cannot be played here.</source>
         <translation>हा व्हिडिओ येथे प्ले करता येत नाही.</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <source>Unread in all accounts</source>
+        <translation>सर्व खात्यांमधील न वाचलेले</translation>
+    </message>
+    <message>
+        <source>Search by name…</source>
+        <translation>नावाने शोधा…</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>खाते</translation>
+    </message>
+    <message>
+        <source>All accounts</source>
+        <translation>सर्व खाती</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>चॅट</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>न वाचलेले</translation>
+    </message>
+    <message>
+        <source>Last message</source>
+        <translation>शेवटचा संदेश</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>चॅट उघडा</translation>
+    </message>
+    <message>
+        <source>Mark as read</source>
+        <translation>वाचले म्हणून चिन्हांकित करा</translation>
+    </message>
+    <message>
+        <source>Remind me tomorrow</source>
+        <translation>उद्या आठवण करा</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बंद करा</translation>
+    </message>
+    <message>
+        <source>%1 (muted)</source>
+        <translation>%1 (म्यूट केलेले)</translation>
+    </message>
+    <message>
+        <source>Unread chats: %1</source>
+        <translation>न वाचलेली चॅट्स: %1</translation>
+    </message>
+    <message>
+        <source>Nothing unread.</source>
+        <translation>काहीही न वाचलेले नाही.</translation>
+    </message>
+    <message>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>लोड न केलेली खाती त्यांनी शेवटची कळवलेली माहिती दाखवतात: %1</translation>
     </message>
 </context>
 </TS>
