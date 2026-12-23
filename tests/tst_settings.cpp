@@ -668,11 +668,13 @@ private slots:
   // .bdic through the same code path as the release does — hash check and all —
   // while the test itself touches no network.
   void aRowDownloadsAndDeletesItsDictionary() {
+    // Made-up codes: a real one may be installed in /usr/share/hunspell-bdic, and
+    // then it counts as bundled and has no bin.
     QTemporaryDir served;
     QVERIFY(served.isValid());
     const QByteArray body = QByteArrayLiteral("BDIC") + QByteArray(4096, 'd');
     {
-      QFile asset(served.filePath(QStringLiteral("da_DK.bdic")));
+      QFile asset(served.filePath(QStringLiteral("zz_BB.bdic")));
       QVERIFY(asset.open(QIODevice::WriteOnly));
       asset.write(body);
     }
@@ -681,7 +683,7 @@ private slots:
     {
       QFile manifest(served.filePath(QStringLiteral("manifest.json")));
       QVERIFY(manifest.open(QIODevice::WriteOnly));
-      manifest.write(QStringLiteral("{\"dictionaries\":[{\"code\":\"da_DK\","
+      manifest.write(QStringLiteral("{\"dictionaries\":[{\"code\":\"zz_BB\","
                                     "\"size\":%1,\"sha256\":\"%2\"}]}")
                          .arg(body.size())
                          .arg(sha)
@@ -696,8 +698,8 @@ private slots:
     const QString userDir = Dictionaries::userDictionaryPath();
     QVERIFY(!userDir.isEmpty());
     QVERIFY(QDir().mkpath(userDir));
-    const QString mine = QDir(userDir).filePath(QStringLiteral("en_US.bdic"));
-    const QString fetched = QDir(userDir).filePath(QStringLiteral("da_DK.bdic"));
+    const QString mine = QDir(userDir).filePath(QStringLiteral("zz_AA.bdic"));
+    const QString fetched = QDir(userDir).filePath(QStringLiteral("zz_BB.bdic"));
     QFile::remove(fetched);
     {
       QFile f(mine);
@@ -708,7 +710,7 @@ private slots:
     // Something chosen already, so the one-time "fetch the system locale's
     // dictionary" step stays out of the way of what is being tested here.
     s.setValue(QStringLiteral("spellCheckLanguages"),
-               QStringList{QStringLiteral("en_US")});
+               QStringList{QStringLiteral("zz_AA")});
 
     QTemporaryDir cache, storage;
     SettingsWidget sw(nullptr, 0, cache.path(), storage.path());
@@ -725,16 +727,16 @@ private slots:
     };
 
     // The catalogue is fetched asynchronously; its language turns up as a row.
-    QTRY_VERIFY_WITH_TIMEOUT(rowOf("da_DK") >= 0, 5000);
-    QModelIndex row = model->index(rowOf("da_DK"), 0);
+    QTRY_VERIFY_WITH_TIMEOUT(rowOf("zz_BB") >= 0, 5000);
+    QModelIndex row = model->index(rowOf("zz_BB"), 0);
     QVERIFY(!row.data(DictionaryRows::InstalledRole).toBool());
     QCOMPARE(row.data(DictionaryRows::ActionRole).toInt(),
              int(DictionaryRows::Action::Download));
     // Greyed, because there is nothing yet to check spelling against.
     QVERIFY(!(model->flags(row) & Qt::ItemIsEnabled));
-    QVERIFY(row.data(Qt::ToolTipRole).toString().contains(QLatin1String("da_DK")));
+    QVERIFY(row.data(Qt::ToolTipRole).toString().contains(QLatin1String("zz_BB")));
 
-    const QModelIndex have = model->index(rowOf("en_US"), 0);
+    const QModelIndex have = model->index(rowOf("zz_AA"), 0);
     QVERIFY(have.data(DictionaryRows::InstalledRole).toBool());
     QCOMPARE(have.data(DictionaryRows::ActionRole).toInt(),
              int(DictionaryRows::Action::Delete));
@@ -754,29 +756,29 @@ private slots:
       QApplication::sendEvent(view->viewport(), &release);
     };
 
-    pressTheButton(model->index(rowOf("da_DK"), 0));
+    pressTheButton(model->index(rowOf("zz_BB"), 0));
     QTRY_VERIFY_WITH_TIMEOUT(QFileInfo::exists(fetched), 5000);
     // It lands ticked and deletable, and it is in what Chromium is given, with no
     // restart in between.
-    row = model->index(rowOf("da_DK"), 0);
+    row = model->index(rowOf("zz_BB"), 0);
     QVERIFY(row.data(DictionaryRows::InstalledRole).toBool());
     QCOMPARE(row.data(DictionaryRows::ActionRole).toInt(),
              int(DictionaryRows::Action::Delete));
     QCOMPARE(row.data(Qt::CheckStateRole).toInt(), int(Qt::Checked));
-    QVERIFY(Dictionaries::selectedDictionaries().contains(QStringLiteral("da_DK")));
+    QVERIFY(Dictionaries::selectedDictionaries().contains(QStringLiteral("zz_BB")));
 
     // The bin takes it away again, and its row goes back to offering the download.
-    pressTheButton(model->index(rowOf("da_DK"), 0));
+    pressTheButton(model->index(rowOf("zz_BB"), 0));
     QVERIFY(!QFileInfo::exists(fetched));
-    row = model->index(rowOf("da_DK"), 0);
+    row = model->index(rowOf("zz_BB"), 0);
     QCOMPARE(row.data(DictionaryRows::ActionRole).toInt(),
              int(DictionaryRows::Action::Download));
     // The choice outlives the file: deleting a dictionary must not make the user
     // find its language in the list a second time.
     QVERIFY(s.value(QStringLiteral("spellCheckLanguages"))
                 .toStringList()
-                .contains(QStringLiteral("da_DK")));
-    QVERIFY(!Dictionaries::selectedDictionaries().contains(QStringLiteral("da_DK")));
+                .contains(QStringLiteral("zz_BB")));
+    QVERIFY(!Dictionaries::selectedDictionaries().contains(QStringLiteral("zz_BB")));
 
     combo->hidePopup();
     QFile::remove(mine);
