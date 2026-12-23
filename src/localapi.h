@@ -8,6 +8,8 @@
 #include <QObject>
 #include <QString>
 
+#include <functional>
+
 class QTcpServer;
 class QTcpSocket;
 
@@ -30,6 +32,18 @@ void setPort(int port);
 QString token();            // the bearer token; empty means "not configured"
 void setToken(const QString &token);
 bool isConfigured();        // enabled AND a non-empty token is set
+// Reading chats is a separate permission, off by default: a token handed to a
+// script that sends messages must not also open the conversations to it.
+bool isReadEnabled();
+void setReadEnabled(bool on);
+// Allow reading, plus what it needs to work: the API on, and a random token if
+// none is set yet.
+void enableReading();
+
+constexpr int kDefaultChats = 40;
+constexpr int kMaxChats = 100;
+constexpr int kDefaultMessages = 30;
+constexpr int kMaxMessages = 200;
 
 constexpr int kDefaultPort = 8590;
 // The server only ever listens here: a local API must not be exposed to the
@@ -65,6 +79,20 @@ bool authorized(const Request &req, const QString &token);
 bool parseSendBody(const QByteArray &body, Messaging::SendCommand *out,
                    QString *error);
 
+// A read request: GET /chats?limit=N[&unread=1] or GET /messages?limit=N[&chat=X].
+struct ReadCommand {
+  enum class Kind { Chats, Messages };
+  Kind kind = Kind::Chats;
+  int limit = 0;
+  bool unreadOnly = false;
+  QString chat; // exact chat name; empty = the conversation already open
+};
+using ReadReply = std::function<void(int status, const QByteArray &json)>;
+using ReadHandler = std::function<void(const ReadCommand &, const ReadReply &)>;
+bool isReadPath(const QString &path);
+// Returns false and fills *error on an invalid limit or an empty chat name.
+bool parseReadPath(const QString &path, ReadCommand *out, QString *error);
+
 // Build an HTTP/1.1 response with the given body, content type and
 // Connection: close. Defaults to JSON.
 QByteArray buildResponse(int status, const QByteArray &body,
@@ -88,6 +116,10 @@ public:
   void stop();
   bool isListening() const;
   int listeningPort() const;
+  // Who answers the read requests; only called when reading is allowed.
+  void setReadHandler(const LocalApi::ReadHandler &handler) {
+    m_readHandler = handler;
+  }
 
 signals:
   // A well-formed, authorised send request. The receiver performs the actual
@@ -103,6 +135,7 @@ private:
   void serviceRequest(QTcpSocket *sock, const LocalApi::Request &req);
 
   QTcpServer *m_server = nullptr;
+  LocalApi::ReadHandler m_readHandler;
 };
 
 #endif // LOCALAPI_H

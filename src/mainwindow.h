@@ -20,6 +20,7 @@ class ScheduledMessages;
 class DetachedAccountWindow;
 class AccountTabBar;
 class LocalApiServer;
+class ChatReader;
 
 #include "messaging.h"
 
@@ -716,6 +717,7 @@ private:
   QWebChannel *m_webChannel = nullptr;
   ScheduledMessages *m_scheduledMessages = nullptr;
   LocalApiServer *m_localApi = nullptr;
+  ChatReader *m_chatReader = nullptr;
   SettingsWidget *m_settingsWidget = nullptr;
   Lock *m_lockWidget = nullptr;
   AutoLockEventFilter *m_autoLockEventFilter = nullptr;

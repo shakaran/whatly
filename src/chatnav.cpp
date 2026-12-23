@@ -143,6 +143,29 @@ QString currentChatNameScript() {
   return QStringLiteral("(") + chatNameFunction() + QStringLiteral(")()");
 }
 
+QString readMessagesScript(int limit) {
+  return QStringLiteral(R"JS(
+(function(){
+  var main = document.querySelector('#main');
+  var title = main && main.querySelector('header span[title]');
+  var chat = title ? (title.getAttribute('title') || '') : '';
+  var out = [];
+  var rows = chat ? main.querySelectorAll('[role="row"]') : [];
+  for (var i = 0; i < rows.length; i++) {
+    var body = rows[i].querySelector('.selectable-text');
+    var text = body ? (body.innerText || '') : '';
+    if (!text) continue;
+    // "[18:04, 23/12/2026] Name: "
+    var pre = rows[i].querySelector('[data-pre-plain-text]');
+    var m = pre && /^\s*\[(.*?)\]\s*(.*?):\s*$/.exec(
+      pre.getAttribute('data-pre-plain-text') || '');
+    out.push({ from: m ? m[2] : '', time: m ? m[1] : '', text: text });
+  }
+  return JSON.stringify({ chat: chat, messages: out.slice(-%1) });
+})()
+)JS").arg(qMax(1, limit));
+}
+
 QString openChatByNameScript(const QString &name) {
   return QStringLiteral(R"JS(
 (function(){

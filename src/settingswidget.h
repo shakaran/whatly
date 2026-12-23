@@ -205,6 +205,7 @@ private slots:
   void on_cloudTokenEdit_editingFinished();
   void on_cloudApiVersionEdit_editingFinished();
   void on_localApiEnabledCheckBox_toggled(bool checked);
+  void on_mcpReadCheckBox_toggled(bool checked);
   void on_localApiPortSpinBox_valueChanged(int value);
   void on_localApiTokenEdit_editingFinished();
   void on_webhookEnabledCheckBox_toggled(bool checked);

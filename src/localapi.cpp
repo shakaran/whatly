@@ -5,9 +5,12 @@
 #include <QHostAddress>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QPointer>
+#include <QRandomGenerator>
 #include <QTcpServer>
 #include <QTcpSocket>
 #include <QTimer>
+#include <QUrlQuery>
 
 namespace {
 QSettings &settings() { return SettingsManager::instance().settings(); }
@@ -36,6 +39,23 @@ void setToken(const QString &t) {
   settings().setValue(QStringLiteral("localapi/token"), t.trimmed());
 }
 bool isConfigured() { return isEnabled() && !token().isEmpty(); }
+
+bool isReadEnabled() {
+  return settings().value(QStringLiteral("localapi/read"), false).toBool();
+}
+void setReadEnabled(bool on) {
+  settings().setValue(QStringLiteral("localapi/read"), on);
+}
+void enableReading() {
+  if (token().isEmpty()) {
+    quint32 words[8];
+    QRandomGenerator::system()->fillRange(words);
+    setToken(QString::fromLatin1(
+        QByteArray(reinterpret_cast<const char *>(words), sizeof words).toHex()));
+  }
+  setEnabled(true);
+  setReadEnabled(true);
+}
 
 QString bindAddress() { return QStringLiteral("127.0.0.1"); }
 
@@ -129,13 +149,52 @@ bool parseSendBody(const QByteArray &body, Messaging::SendCommand *out,
   return true;
 }
 
+bool isReadPath(const QString &path) {
+  const QString p = path.section(QLatin1Char('?'), 0, 0);
+  return p == QLatin1String("/chats") || p == QLatin1String("/messages");
+}
+
+bool parseReadPath(const QString &path, ReadCommand *out, QString *error) {
+  const auto fail = [error](const QString &m) {
+    if (error)
+      *error = m;
+    return false;
+  };
+  const QUrlQuery query(path.section(QLatin1Char('?'), 1));
+  ReadCommand cmd;
+  cmd.kind = path.startsWith(QLatin1String("/chats"))
+                 ? ReadCommand::Kind::Chats
+                 : ReadCommand::Kind::Messages;
+  const bool chats = cmd.kind == ReadCommand::Kind::Chats;
+  const int max = chats ? kMaxChats : kMaxMessages;
+  cmd.limit = chats ? kDefaultChats : kDefaultMessages;
+  if (query.hasQueryItem(QStringLiteral("limit"))) {
+    bool ok = false;
+    cmd.limit = query.queryItemValue(QStringLiteral("limit")).toInt(&ok);
+    if (!ok || cmd.limit < 1 || cmd.limit > max)
+      return fail(QStringLiteral("limit must be from 1 to %1").arg(max));
+  }
+  cmd.unreadOnly =
+      query.queryItemValue(QStringLiteral("unread")) == QLatin1String("1");
+  if (query.hasQueryItem(QStringLiteral("chat"))) {
+    cmd.chat = query.queryItemValue(QStringLiteral("chat"), QUrl::FullyDecoded);
+    if (cmd.chat.trimmed().isEmpty())
+      return fail(QStringLiteral("chat must not be empty"));
+  }
+  if (out)
+    *out = cmd;
+  return true;
+}
+
 QByteArray buildResponse(int status, const QByteArray &body,
                          const QByteArray &contentType) {
   static const QMap<int, QByteArray> reason{
       {200, "OK"},         {202, "Accepted"},
       {400, "Bad Request"}, {401, "Unauthorized"},
       {403, "Forbidden"},  {404, "Not Found"},
-      {405, "Method Not Allowed"}, {500, "Internal Server Error"}};
+      {405, "Method Not Allowed"}, {409, "Conflict"},
+      {423, "Locked"},     {500, "Internal Server Error"},
+      {503, "Service Unavailable"}, {504, "Gateway Timeout"}};
   QByteArray out;
   out += "HTTP/1.1 " + QByteArray::number(status) + ' ' +
          reason.value(status, "Status") + "\r\n";
@@ -208,21 +267,27 @@ void LocalApiServer::onNewConnection() {
     auto *buf = new QByteArray();
     connect(sock, &QObject::destroyed, this, [buf]() { delete buf; });
 
-    connect(sock, &QTcpSocket::readyRead, this, [this, sock, buf]() {
+    // A client that connects but never sends a full request must not pin a
+    // socket forever. Stopped once the request is in: a read takes longer.
+    auto *deadline = new QTimer(sock);
+    deadline->setSingleShot(true);
+    connect(deadline, &QTimer::timeout, sock, [sock]() {
+      if (sock->state() != QAbstractSocket::UnconnectedState)
+        sock->disconnectFromHost();
+    });
+    deadline->start(5000);
+
+    connect(sock, &QTcpSocket::readyRead, this, [this, sock, buf, deadline]() {
       buf->append(sock->readAll());
       const LocalApi::Request req = LocalApi::parseRequest(*buf);
       if (!req.headersComplete || !req.bodyComplete)
         return; // still waiting for the rest of the request
+      deadline->stop();
+      // One request per connection: anything after it is ignored, not run again.
+      disconnect(sock, &QTcpSocket::readyRead, this, nullptr);
       serviceRequest(sock, req);
     });
     connect(sock, &QTcpSocket::disconnected, sock, &QObject::deleteLater);
-
-    // A client that connects but never sends a full request must not pin a
-    // socket forever.
-    QTimer::singleShot(5000, sock, [sock]() {
-      if (sock->state() != QAbstractSocket::UnconnectedState)
-        sock->disconnectFromHost();
-    });
   }
 }
 
@@ -275,6 +340,30 @@ void LocalApiServer::serviceRequest(QTcpSocket *sock,
   if (!authorized(req, token()))
     return reply(401, jsonField(QStringLiteral("error"),
                                 QStringLiteral("missing or invalid bearer token")));
+  if (isReadPath(req.path)) {
+    if (!isReadEnabled() || !m_readHandler)
+      return reply(403, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("Reading chats is not allowed. "
+                                                 "The user can allow it in "
+                                                 "Whatly's settings.")));
+    if (req.method != QStringLiteral("GET"))
+      return reply(405, jsonField(QStringLiteral("error"),
+                                  QStringLiteral("use GET")));
+    ReadCommand cmd;
+    QString error;
+    if (!parseReadPath(req.path, &cmd, &error))
+      return reply(400, jsonField(QStringLiteral("error"), error));
+    // Answered later, once the page has: the client may be gone by then.
+    m_readHandler(cmd, [guard = QPointer<QTcpSocket>(sock)](
+                           int status, const QByteArray &json) {
+      if (!guard)
+        return;
+      guard->write(buildResponse(status, json));
+      guard->flush();
+      guard->disconnectFromHost();
+    });
+    return;
+  }
   if (req.path != QStringLiteral("/send"))
     return reply(404, jsonField(QStringLiteral("error"),
                                 QStringLiteral("unknown endpoint")));

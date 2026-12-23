@@ -51,6 +51,13 @@ QString unreadSummaryScript(bool includeMuted, bool includeArchived);
 // the chat you are looking at (idea: snooze a chat).
 QString currentChatNameScript();
 
+// JS that returns the open conversation as JSON, newest `limit` text messages in
+// reading order: {"chat":"...","messages":[{"from","time","text"}]}. `from` and
+// `time` are as WhatsApp renders them, and empty when it renders none. Only what
+// is currently drawn; media without text is left out. "chat" is "" when no
+// conversation is open.
+QString readMessagesScript(int limit);
+
 // JS that opens the chat whose row title matches `name` exactly, by dispatching
 // the pointer/mouse sequence WhatsApp Web's list rows react to (a plain click is
 // ignored). Returns "ok" / "not-found" / "no-pane". The name is JSON-escaped, so

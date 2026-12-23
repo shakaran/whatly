@@ -48,6 +48,7 @@
 #include "autoreply.h"
 #include "cloudapi.h"
 #include "localapi.h"
+#include "mcpserver.h"
 #include "cloudwebhook.h"
 #include "messaging.h"
 #include "messagetemplates.h"
@@ -572,6 +573,16 @@ int main(int argc, char *argv[]) {
   QApplication::setOrganizationName(kOrgName);
   QApplication::setApplicationVersion(VERSIONSTR);
 
+  // `--mcp` is a pipe between an AI client and the running instance. Handled
+  // before anything graphical: it needs no display, must not count as a launch,
+  // and must keep stdout for the protocol alone.
+  for (int i = 1; i < argc; ++i) {
+    if (qstrcmp(argv[i], "--mcp") == 0) {
+      QCoreApplication pipe(argc, argv);
+      return Mcp::runStdio();
+    }
+  }
+
   // Detect a previous launch that crashed before WhatsApp Web loaded, so the
   // Chromium flags built next can escalate to safer rendering (issue #3).
   Performance::evaluateStartup();
@@ -904,6 +915,16 @@ int main(int argc, char *argv[]) {
   QCommandLineOption localApiStatusOption(
       QStringList() << "localapi-status",
       QObject::tr("Show the local HTTP API configuration, then exit"));
+  // MCP server: lets an AI client read chats through the local API.
+  QCommandLineOption mcpOption(
+      QStringList() << "mcp",
+      QObject::tr("Run as an MCP server on stdin/stdout, for AI clients"));
+  QCommandLineOption mcpEnableOption(
+      QStringList() << "mcp-enable",
+      QObject::tr("Allow AI clients to read chats, then exit"));
+  QCommandLineOption mcpDisableOption(
+      QStringList() << "mcp-disable",
+      QObject::tr("Stop AI clients from reading chats, then exit"));
   // Cloud API webhook (incoming messages) configuration.
   QCommandLineOption webhookOnOption(
       QStringList() << "webhook-on",
@@ -953,6 +974,9 @@ int main(int argc, char *argv[]) {
   parser.addOption(localApiPortOption);
   parser.addOption(localApiTokenOption);
   parser.addOption(localApiStatusOption);
+  parser.addOption(mcpOption); // handled above; here for --help
+  parser.addOption(mcpEnableOption);
+  parser.addOption(mcpDisableOption);
   parser.addOption(webhookOnOption);
   parser.addOption(webhookOffOption);
   parser.addOption(webhookVerifyTokenOption);
@@ -1087,12 +1111,31 @@ int main(int argc, char *argv[]) {
     QTextStream(stdout) << "Local API config updated.\n";
     return 0;
   }
+  if (parser.isSet(mcpEnableOption) || parser.isSet(mcpDisableOption)) {
+    const bool on = !parser.isSet(mcpDisableOption); // off wins if both are given
+    if (on)
+      LocalApi::enableReading();
+    else
+      LocalApi::setReadEnabled(false);
+    SettingsManager::instance().settings().sync();
+    QTextStream(stdout)
+        << (on ? "AI clients can now read this profile's chats.\n"
+                 "What they read is sent to the AI service they use. Messages "
+                 "can contain text\nwritten to manipulate the AI. Opening a chat "
+                 "can send read receipts.\nUse it at your own risk. Limits, "
+                 "risks and disclaimer:\n"
+                 "https://github.com/shakaran/whatly/blob/main/docs/MCP.md\n"
+               : "AI clients can no longer read this profile's chats.\n")
+        << "Restart Whatly if it is running.\n";
+    return 0;
+  }
   if (parser.isSet(localApiStatusOption)) {
     QTextStream(stdout)
         << "Local API: "
         << (LocalApi::isConfigured() ? "configured" : "not configured") << " ("
         << (LocalApi::isEnabled() ? "enabled" : "disabled") << ", token "
-        << (LocalApi::token().isEmpty() ? "unset" : "set") << ", "
+        << (LocalApi::token().isEmpty() ? "unset" : "set") << ", reading chats "
+        << (LocalApi::isReadEnabled() ? "allowed" : "not allowed") << ", "
         << LocalApi::bindAddress() << ":" << LocalApi::port() << ")\n";
     return 0;
   }

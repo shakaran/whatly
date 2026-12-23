@@ -2090,6 +2090,9 @@ void SettingsWidget::loadLocalApiSettings() {
   ui->localApiPortSpinBox->setValue(LocalApi::port());
   ui->localApiPortSpinBox->blockSignals(false);
   ui->localApiTokenEdit->setText(LocalApi::token());
+  ui->mcpReadCheckBox->blockSignals(true);
+  ui->mcpReadCheckBox->setChecked(LocalApi::isReadEnabled());
+  ui->mcpReadCheckBox->blockSignals(false);
 
   ui->webhookEnabledCheckBox->blockSignals(true);
   ui->webhookEnabledCheckBox->setChecked(CloudWebhook::isEnabled());
@@ -2100,6 +2103,31 @@ void SettingsWidget::loadLocalApiSettings() {
 
 void SettingsWidget::on_localApiEnabledCheckBox_toggled(bool checked) {
   LocalApi::setEnabled(checked);
+  emit localApiSettingsChanged();
+}
+
+void SettingsWidget::on_mcpReadCheckBox_toggled(bool checked) {
+  if (checked) {
+    // Never on without the risks having been shown.
+    const auto answer = QMessageBox::warning(
+        this, tr("Let AI clients read your chats?"),
+        tr("AI clients connected to Whatly (MCP) will be able to read your chat "
+           "list and messages.\n\n"
+           "• What they read is sent to the AI service they use, including what "
+           "other people wrote to you.\n"
+           "• A message can contain text written to manipulate the AI.\n"
+           "• Reading a chat opens it, which can send read receipts.\n"
+           "• Automating WhatsApp Web is not supported by WhatsApp and could get "
+           "your account restricted.\n\n"
+           "You use this feature at your own risk. See docs/MCP.md for the "
+           "limits, the risks and the disclaimer."),
+        QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
+    if (answer == QMessageBox::Yes)
+      LocalApi::enableReading();
+  } else {
+    LocalApi::setReadEnabled(false);
+  }
+  loadLocalApiSettings(); // enabling also turns the API on and sets a token
   emit localApiSettingsChanged();
 }
 

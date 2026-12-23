@@ -34,11 +34,15 @@
 #include <QTimer>
 #include <QToolButton>
 #include <QUrl>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QWebEnginePage>
 #include <QWebEngineProfile>
 #include <QWebEngineSettings>
 
 #include "chatnav.h"
+#include "chatreader.h"
 #include "customtitlebar.h"
 #include "dictionaries.h"
 #include "dictionaryrows.h"
@@ -845,6 +849,94 @@ private slots:
     page.runJavaScript(ChatNav::currentChatNameScript(),
                        [&](const QVariant &v) { name = v.toString(); });
     QTRY_COMPARE_WITH_TIMEOUT(name, QStringLiteral("Bob 🎉"), 15000);
+  }
+
+  // The reader against a page shaped like WhatsApp Web's. Opening a chat swaps
+  // the header at once and the messages 1500 ms later, which is the case that
+  // could hand back one chat's messages under another's name.
+  void chatReaderReadsTheRightChat() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    // Not inside QStringLiteral: moc loses the whole class over a raw string there.
+    const char *html = R"HTML(
+<div id="pane-side">
+ <div role="row"><span title="Ana">Ana</span><span title="see you">see you</span><span>2</span></div>
+ <div role="row"><span title="Bob">Bob</span><span>10:00</span></div>
+</div><div id="main"></div>
+<script>
+function msgs(who){return '<div role="row"><div data-pre-plain-text="[10:01, 1/2/2026] '+who+
+ ': "><span class="selectable-text">hi from '+who+'</span></div></div>';}
+document.querySelectorAll('#pane-side [role=row]').forEach(function(r){
+ r.addEventListener('click',function(){
+  var n=r.querySelector('span').title, m=document.querySelector('#main');
+  var old=m.querySelector('.b'); old=old?old.innerHTML:'';
+  m.innerHTML='<header><span title="'+n+'"></span></header><div class="b">'+old+'</div>';
+  setTimeout(function(){m.querySelector('.b').innerHTML=msgs(n);},1500);
+ });});
+</script>)HTML";
+    page.setHtml(QString::fromUtf8(html));
+    QVERIFY(loaded.wait(15000));
+
+    ChatReader reader;
+    int status = 0;
+    QJsonObject body;
+    auto run = [&](LocalApi::ReadCommand cmd) {
+      status = 0;
+      reader.read(&page, cmd, [&](int s, const QByteArray &json) {
+        status = s;
+        body = QJsonDocument::fromJson(json).object();
+      });
+    };
+    using Kind = LocalApi::ReadCommand::Kind;
+
+    run({Kind::Chats, 10, false, {}});
+    QTRY_COMPARE_WITH_TIMEOUT(status, 200, 15000);
+    QCOMPARE(body["chats"].toArray().size(), 2);
+    run({Kind::Chats, 10, true, {}});
+    QTRY_COMPARE_WITH_TIMEOUT(status, 200, 15000);
+    QCOMPARE(body["chats"].toArray().size(), 1);
+    QCOMPARE(body["chats"][0]["unread"].toInt(), 2);
+    QCOMPARE(body["chats"][0]["preview"].toString(), QStringLiteral("see you"));
+
+    run({Kind::Messages, 10, false, {}}); // nothing open yet
+    QTRY_COMPARE_WITH_TIMEOUT(status, 404, 15000);
+
+    for (const QString &name : {QStringLiteral("Ana"), QStringLiteral("Bob")}) {
+      run({Kind::Messages, 10, false, name});
+      // A second read while one is in flight is refused, not mixed in.
+      int second = 0;
+      reader.read(&page, {Kind::Chats, 1, false, {}},
+                  [&](int s, const QByteArray &) { second = s; });
+      QCOMPARE(second, 409);
+      QTRY_COMPARE_WITH_TIMEOUT(status, 200, 15000);
+      QCOMPARE(body["chat"].toString(), name);
+      QCOMPARE(body["messages"].toArray().size(), 1);
+      QCOMPARE(body["messages"][0]["from"].toString(), name);
+      QCOMPARE(body["messages"][0]["time"].toString(),
+               QStringLiteral("10:01, 1/2/2026"));
+      QCOMPARE(body["messages"][0]["text"].toString(), "hi from " + name);
+    }
+
+    run({Kind::Messages, 10, false, QStringLiteral("Nobody")});
+    QTRY_COMPARE_WITH_TIMEOUT(status, 404, 15000);
+    run({Kind::Chats, 10, false, {}}); // and it is free again afterwards
+    QTRY_COMPARE_WITH_TIMEOUT(status, 200, 15000);
+  }
+
+  // Declining the warning must leave everything as it was (the test's modal
+  // closer answers every dialog with "no").
+  void decliningTheMcpWarningKeepsReadingOff() {
+    LocalApi::setReadEnabled(false);
+    LocalApi::setEnabled(false);
+    QTemporaryDir cache, storage;
+    SettingsWidget sw(nullptr, 0, cache.path(), storage.path());
+    auto *box = sw.findChild<QCheckBox *>(QStringLiteral("mcpReadCheckBox"));
+    QVERIFY(box);
+    box->setChecked(true);
+    QVERIFY(!box->isChecked());
+    QVERIFY(!LocalApi::isReadEnabled());
+    QVERIFY(!LocalApi::isEnabled());
   }
 };
 

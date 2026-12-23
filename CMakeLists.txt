@@ -270,6 +270,8 @@ set(SOURCES
     src/autoreply.cpp
     src/cloudapi.cpp
     src/localapi.cpp
+    src/mcpserver.cpp
+    src/chatreader.cpp
     src/cloudwebhook.cpp
     src/scheduledmessages.cpp
     src/scheduledmessagesdialog.cpp
@@ -360,6 +362,8 @@ set(HEADERS
     src/autoreply.h
     src/cloudapi.h
     src/localapi.h
+    src/mcpserver.h
+    src/chatreader.h
     src/cloudwebhook.h
     src/scheduledmessages.h
     src/scheduledmessagesdialog.h

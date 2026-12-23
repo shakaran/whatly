@@ -71,6 +71,7 @@ extern char **environ;
 #endif
 #include "chatliststrip.h"
 #include "chatnav.h"
+#include "chatreader.h"
 #include "privacyblur.h"
 #include "localapi.h"
 #include "cloudapi.h"
@@ -161,6 +162,16 @@ MainWindow::MainWindow(QWidget *parent)
           &MainWindow::commandSend);
   connect(m_localApi, &LocalApiServer::webhookMessageReceived, this,
           &MainWindow::handleCloudIncoming);
+  m_chatReader = new ChatReader(this);
+  m_localApi->setReadHandler([this](const LocalApi::ReadCommand &cmd,
+                                    const LocalApi::ReadReply &reply) {
+    // The app lock hides the chats from whoever is at the screen; it has to hide
+    // them from other programs too.
+    if (m_lockWidget && m_lockWidget->getIsLocked())
+      return reply(423, LocalApi::jsonField(QStringLiteral("error"),
+                                            QStringLiteral("Whatly is locked.")));
+    m_chatReader->read(m_webEngine ? m_webEngine->page() : nullptr, cmd, reply);
+  });
   startLocalApi();
 
   // Follow the desktop's light/dark preference, live, when the setting is on.
