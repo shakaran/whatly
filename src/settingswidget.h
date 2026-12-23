@@ -315,6 +315,7 @@ private:
   // other way, and someone who runs Whatly in Esperanto still knows some of these
   // settings by the English name they were discussed in.
   void harvestEnglishText();
+  void nameControls();
   QHash<const QWidget *, QString> m_englishText;
 
   // One section of the accordion: its header (whose text is the section title),

@@ -58,6 +58,14 @@
 #include "customtitlebar.h"
 #include "mainwindow.h"
 #include "messageproposal.h"
+#include "accessibility.h"
+#include "about.h"
+#include "automatictheme.h"
+#include "commandpalette.h"
+#include "imageannotator.h"
+#include "permissiondialog.h"
+#include "rateapp.h"
+#include "scheduledmessagesdialog.h"
 #include "awaitingreply.h"
 #include "messageevents.h"
 #include "unreadinbox.h"
@@ -1376,6 +1384,71 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QCOMPARE(open.count(), 1);
     QCOMPARE(remind.count(), 1);
     SettingsManager::instance().settings().remove("awaiting/groups");
+  }
+
+  // The controls a screen reader would announce with a value and no name.
+  static QStringList nameless(QWidget *top) {
+    Accessibility::nameControls(top);
+    QStringList out;
+    const QList<QWidget *> all = top->findChildren<QWidget *>();
+    for (QWidget *w : all) {
+      if (!Accessibility::hasName(w))
+        out << QStringLiteral("%1 %2").arg(w->metaObject()->className(),
+                                           w->objectName());
+    }
+    return out;
+  }
+
+  void everyControlHasAName() {
+    SettingsWidget settings(nullptr, 0, QString(), QString());
+    QStringList missing = nameless(&settings);
+    QCOMPARE(settings.findChild<QWidget *>("themeComboBox")->accessibleName(),
+             QStringLiteral("Display theme"));
+    QCOMPARE(settings.findChild<QWidget *>("zoomPlusMaximized")->accessibleName(),
+             QStringLiteral("Zoom factor when maximized/fullscreen: Zoom In"));
+
+    // Tab: the search box, then each section's header before what is in it.
+    QList<QWidget *> chain;
+    for (QWidget *w = settings.nextInFocusChain(); w != &settings;
+         w = w->nextInFocusChain())
+      if (w->focusPolicy() & Qt::TabFocus)
+        chain << w;
+    const auto position = [&](const char *name) {
+      return chain.indexOf(settings.findChild<QWidget *>(name));
+    };
+    QVERIFY(position("settingsSearchBox") < position("themeComboBox"));
+    int headers = 0;
+    for (int i = 0; i < chain.size(); ++i) {
+      auto *header = qobject_cast<QToolButton *>(chain[i]);
+      if (!header || !header->isCheckable() || header->arrowType() == Qt::NoArrow)
+        continue;
+      ++headers;
+      for (const QWidget *w : header->parentWidget()->findChildren<QWidget *>())
+        QVERIFY(w == header || !chain.contains(w) || chain.indexOf(w) > i);
+    }
+    QVERIFY(headers > 3);
+
+    About about;
+    AutomaticTheme theme;
+    CommandPalette palette({{"One", [] {}}});
+    DownloadManagerWidget downloads;
+    ImageAnnotatorDialog image(QImage(20, 20, QImage::Format_RGB32));
+    Lock lock;
+    MediaTestDialog media;
+    MessageProposalDialog proposal("Work", "Ana", "hi");
+    PermissionDialog permissions;
+    QuickCompose compose;
+    RateApp rate;
+    ScheduledMessages scheduled;
+    ScheduledMessagesDialog schedule(&scheduled);
+    SetupWizard wizard;
+    UnreadInboxDialog unread([] { return QList<UnreadInboxDialog::Source>(); });
+    for (QWidget *w : std::initializer_list<QWidget *>{
+             &about, &theme, &palette, &downloads, &image, &lock, &media, &proposal,
+             &permissions, &compose, &rate, &schedule, &wizard, &unread})
+      for (const QString &n : nameless(w))
+        missing << w->metaObject()->className() + QStringLiteral(" ") + n;
+    QVERIFY2(missing.isEmpty(), qPrintable(missing.join('\n')));
   }
 
   void everyAccountsUnreadInOneList() {

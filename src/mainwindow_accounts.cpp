@@ -697,6 +697,11 @@ void MainWindow::refreshAccountTabs() {
     if (m_accounts[i].unread > 0)
       label += QStringLiteral("  (%1)").arg(m_accounts[i].unread);
     m_accountBar->setTabText(t, label);
+    m_accountBar->setAccessibleTabName(
+        t, m_accounts[i].unread > 0 ? tr("%1, %2 unread")
+                                          .arg(m_accounts[i].name)
+                                          .arg(m_accounts[i].unread)
+                                    : m_accounts[i].name);
     m_accountBar->setTabIcon(
         t, AccountIdentity::colorDotIcon(AccountIdentity::color(m_accounts[i].id)));
     m_accountBar->setTabData(t, m_accounts[i].id); // stable id, drag identity

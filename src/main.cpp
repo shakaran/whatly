@@ -4,6 +4,7 @@
 #include <QFont>
 #include <QSocketNotifier>
 
+#include "accessibility.h"
 #include "safemode.h"
 #include "customtitlebar.h"
 #include "performance.h"
@@ -661,6 +662,7 @@ int main(int argc, char *argv[]) {
   }
 #endif
   instance.setWindowIcon(appWindowIcon());
+  Accessibility::install(&instance);
 
   // Now that the app/org names (and thus the data path) are set, persist
   // Chromium's own fd-2 output to a file for bug reports. Must be before Qt

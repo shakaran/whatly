@@ -1,3 +1,4 @@
+#include "accessibility.h"
 #include "settingswidget.h"
 #include "diagnostics.h"
 #include "ui_settingswidget.h"
@@ -83,6 +84,7 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
   // form's own text, which is the only moment the English behind a translation
   // can be read back (see harvestEnglishText).
   harvestEnglishText();
+  nameControls(); // while the boxes still have their titles
 
   // Which build this is, under the window's own title, where someone who wants
   // it knows to look and nobody else has to see it. This is the one place it is
@@ -901,6 +903,8 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
   // (issue #39). The index itself waits for the first keystroke: on a page this
   // size it is a walk of a few hundred widgets, and most visits never search.
   buildSearchBox();
+
+  Accessibility::orderByLayout(this);
 }
 
 bool SettingsWidget::eventFilter(QObject *obj, QEvent *event) {

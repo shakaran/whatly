@@ -292,6 +292,7 @@ set(SOURCES
     src/linkcleaner.cpp
     src/mediafetch.cpp
     src/typingprobe.cpp
+    src/accessibility.cpp
     src/awaitingreply.cpp
     src/unreadinbox.cpp
     src/messageevents.cpp
@@ -399,6 +400,7 @@ set(HEADERS
     src/linkcleaner.h
     src/mediafetch.h
     src/typingprobe.h
+    src/accessibility.h
     src/awaitingreply.h
     src/unreadinbox.h
     src/messageevents.h

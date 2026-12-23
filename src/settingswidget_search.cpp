@@ -250,3 +250,26 @@ void SettingsWidget::restoreUiState() {
     ui->scrollArea->verticalScrollBar()->setValue(offset);
   });
 }
+
+// What a screen reader says for the controls whose own label is not enough. The
+// rest take it from the label beside them, see accessibility.h.
+void SettingsWidget::nameControls() {
+  const auto joined = [](const QString &a, const QString &b) {
+    return a + QStringLiteral(": ") + b;
+  };
+  ui->notificationCombo->setAccessibleName(tr("Notification style"));
+  ui->dndStartTimeEdit->setAccessibleName(
+      joined(ui->dndCheckBox->text(), ui->dndFromLabel->text()));
+  ui->dndEndTimeEdit->setAccessibleName(
+      joined(ui->dndCheckBox->text(), ui->dndToLabel->text()));
+  ui->suspendAfterSpinBox->setAccessibleName(ui->suspendInactiveAccountsCheckBox->text());
+  ui->jsAddonsList->setAccessibleName(ui->groupBoxJsAddons->title());
+  ui->cannedList->setAccessibleName(ui->groupBoxCanned->title());
+  // The two rows of zoom buttons look the same without the text before them.
+  const auto zoom = [&](const QLabel *row, std::initializer_list<QWidget *> buttons) {
+    for (QWidget *b : buttons)
+      b->setAccessibleName(joined(row->text(), b->toolTip()));
+  };
+  zoom(ui->label_15, {ui->zoomMinus, ui->zoomPlus, ui->zoomReset});
+  zoom(ui->label_17, {ui->zoomMinusMaximized, ui->zoomPlusMaximized, ui->zoomResetMaximized});
+}
