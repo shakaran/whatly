@@ -31,7 +31,7 @@ set(TEST_DEFS VERSIONSTR="test" GIT_HASH="test" GIT_BRANCH="test"
 add_executable(tst_ui_assets
     tst_ui_assets.cpp
     ${S}/about.cpp ${S}/rateapp.cpp ${S}/utils.cpp ${S}/debuglog.cpp
-    ${S}/appprofile.cpp ${S}/safemode.cpp ${S}/waselectors.cpp ${S}/icons.qrc
+    ${S}/appprofile.cpp ${S}/safemode.cpp ${S}/typingprobe.cpp ${S}/waselectors.cpp ${S}/icons.qrc
 )
 target_include_directories(tst_ui_assets PRIVATE ${S} ${CMAKE_BINARY_DIR})
 target_compile_definitions(tst_ui_assets PRIVATE ${TEST_DEFS})
@@ -57,6 +57,7 @@ add_executable(tst_logic
     ${S}/accounttabbar.cpp
     ${S}/mprisplayer.cpp
     ${S}/imageannotator.cpp
+    ${S}/typingprobe.cpp
     ${S}/downloadfolders.cpp ${S}/secretstore.cpp
     ${S}/linkcleaner.cpp ${S}/safemode.cpp ${S}/waselectors.cpp ${S}/sealedfile.cpp ${S}/monocypher/monocypher.c
     ${S}/icons.qrc

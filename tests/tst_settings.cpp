@@ -53,12 +53,13 @@
 #include "messageproposal.h"
 #include "awaitingreply.h"
 #include <QTreeWidget>
-#include <QTemporaryDir>
 #include "bulkexport.h"
 #include "lock.h"
 #include "downloadfolders.h"
 #include "downloadmanagerwidget.h"
 #include "mediatest.h"
+#include "diagnostics.h"
+#include "typingprobe.h"
 #include "notificationpopup.h"
 #include "safemode.h"
 #include "scheduledmessages.h"
@@ -1128,6 +1129,50 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
   static QByteArray contents(const QString &path) {
     QFile f(path);
     return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray();
+  }
+
+  static QString ask(QWebEnginePage *page, const QString &js) {
+    const auto out = std::make_shared<QString>();
+    const auto done = std::make_shared<bool>(false);
+    page->runJavaScript(js, [out, done](const QVariant &v) {
+      *out = v.toString();
+      *done = true;
+    });
+    [&] { QTRY_VERIFY_WITH_TIMEOUT(*done, 15000); }();
+    return *out;
+  }
+
+  void typingIsTimedButNotRecorded() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QWebEngineView view;
+    view.setPage(&page);
+    view.resize(300, 200);
+    view.show();
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml("<div id=box contenteditable>x</div><p id=out>y</p>",
+                 QUrl("https://web.whatsapp.com/"));
+    QVERIFY(loaded.wait(15000));
+    QCOMPARE(ask(&page, Diagnostics::readbackScript()), QString());
+    page.runJavaScript(TypingProbe::script());
+    page.runJavaScript(TypingProbe::script()); // twice is once
+    const QString type = QStringLiteral(
+        "var k=function(id,o){document.getElementById(id).dispatchEvent("
+        "new KeyboardEvent('keydown',Object.assign({bubbles:true},o)))};"
+        "k('box',{key:'q'});k('box',{key:'Backspace'});k('box',{key:'Shift'});"
+        "k('box',{key:'c',ctrlKey:true});k('out',{key:'q'});''");
+    ask(&page, type);
+    QTRY_VERIFY_WITH_TIMEOUT(
+        !ask(&page, TypingProbe::readbackScript()).isEmpty(), 15000);
+    QTest::qWait(200);
+    const QString both = ask(&page, Diagnostics::readbackScript());
+    const QJsonObject o = QJsonDocument::fromJson(both.toUtf8()).object();
+    QVERIFY(o.value("scroll").isNull());
+    QCOMPARE(o.value("typing").toObject().value("keys").toInt(), 2);
+    QVERIFY2(!both.contains('q') && !both.contains("Backspace"), qPrintable(both));
+    ask(&page, TypingProbe::stopScript() + type);
+    QTest::qWait(300);
+    QVERIFY(ask(&page, TypingProbe::readbackScript()).contains("\"keys\":2"));
   }
 
   void severalChatsAreExportedAndAddedTo() {

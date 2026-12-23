@@ -53,6 +53,7 @@
 #include "mediastuck.h"
 #include "downloadfolders.h"
 #include "linkcleaner.h"
+#include "typingprobe.h"
 #include "secretstore.h"
 #include "safemode.h"
 #include "sealedfile.h"
@@ -2619,6 +2620,25 @@ private slots:
     setLayout(Layout::ByType);
     QVERIFY(layout() == Layout::ByType);
     setLayout(Layout::Single);
+  }
+};
+
+class TstTypingProbe : public QObject {
+  Q_OBJECT
+private slots:
+  void saysWhatWasMeasured() {
+    const QString json = QStringLiteral(
+        "{\"keys\":12,\"medianMs\":20,\"p95Ms\":61,\"maxMs\":340,"
+        "\"over100ms\":2,\"busyAvgMs\":3,\"busyMaxMs\":120}");
+    const QString line = TypingProbe::describe(json);
+    QVERIFY2(line.startsWith("12 keys, median 20 ms, 95% under 61 ms"),
+             qPrintable(line));
+    QVERIFY(TypingProbe::describe("").isEmpty());
+    QVERIFY(TypingProbe::describe("{\"keys\":0}").isEmpty());
+    QVERIFY(!Utils::appDebugInfoMarkdown().contains("Typing delay"));
+    TypingProbe::remember(json);
+    QVERIFY(Utils::appDebugInfoMarkdown().contains("| Typing delay | 12 keys"));
+    TypingProbe::remember(QString());
   }
 };
 
@@ -7551,6 +7571,7 @@ int main(int argc, char *argv[]) {
   { TstSealedFile t;          run(&t); }
   { TstSecretStore t;         run(&t); }
   { TstDownloadFolders t;     run(&t); }
+  { TstTypingProbe t;         run(&t); }
   { TstLinkCleaner t;         run(&t); }
   { TstPageCheck t;           run(&t); }
   { TstSafeMode t;            run(&t); }

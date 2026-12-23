@@ -1,5 +1,6 @@
 #include "utils.h"
 #include "safemode.h"
+#include "typingprobe.h"
 #include "waselectors.h"
 #include "debuglog.h"
 #include "def.h"
@@ -504,8 +505,11 @@ QString Utils::appDebugInfoMarkdown() {
              .arg(SafeMode::isOn() ? QStringLiteral("yes") : QStringLiteral("no"))
       << QStringLiteral("| WhatsApp Web page | %1 |")
              .arg(WaSelectors::lastSummary())
-      << QStringLiteral("| Memory | %1 |").arg(Utils::processMemoryInfo())
-      << QStringLiteral("");
+      << QStringLiteral("| Memory | %1 |").arg(Utils::processMemoryInfo());
+  // Only for whoever turned the diagnostics on.
+  if (!TypingProbe::remembered().isEmpty())
+    out << QStringLiteral("| Typing delay | %1 |").arg(TypingProbe::remembered());
+  out << QStringLiteral("");
 
   const QString log = DebugLog::recent();
   if (!log.isEmpty()) {

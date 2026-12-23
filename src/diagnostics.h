@@ -19,8 +19,8 @@ void setScrollProbeEnabled(bool on);
 // The bundled scroll-smoothness probe, read from the embedded resource.
 QString scrollProbeScript();
 
-// A small expression that returns the probe's stored result (the JSON it keeps
-// in Local Storage) as a string, or an empty string if there is none yet.
+// Returns {"scroll": …, "typing": …} as JSON, or an empty string if neither has
+// measured anything yet. The typing part is TypingProbe's.
 QString readbackScript();
 
 // Add the probe to the profile's script collection, or remove it, to match the

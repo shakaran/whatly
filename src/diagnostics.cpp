@@ -1,5 +1,6 @@
 #include "diagnostics.h"
 #include "settingsmanager.h"
+#include "typingprobe.h"
 
 #include <QFile>
 #include <QWebEngineProfile>
@@ -32,11 +33,16 @@ QString scrollProbeScript() {
 }
 
 QString readbackScript() {
-  // The probe stores its data under this key; hand it back verbatim, or "" when
-  // it has recorded nothing yet.
-  return QStringLiteral(
-      "(function(){try{return localStorage.getItem('__whatly_scroll_probe')"
-      "||'';}catch(e){return '';}})()");
+  return QStringLiteral(R"JS(
+(function () {
+  var scroll = null, typing = %1;
+  try { scroll = JSON.parse(localStorage.getItem('__whatly_scroll_probe')); }
+  catch (e) {}
+  if (scroll && !(scroll.bursts || []).length) scroll = null;
+  if (!scroll && !typing) return '';
+  return JSON.stringify({ scroll: scroll, typing: typing ? JSON.parse(typing) : null });
+})();
+)JS").arg(TypingProbe::readbackScript().trimmed().chopped(1));
 }
 
 void install(QWebEngineProfile *profile) {
@@ -49,7 +55,7 @@ void install(QWebEngineProfile *profile) {
 
   if (!scrollProbeEnabled())
     return;
-  const QString src = scrollProbeScript();
+  const QString src = scrollProbeScript() + QLatin1Char('\n') + TypingProbe::script();
   if (src.isEmpty())
     return;
 

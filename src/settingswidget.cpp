@@ -870,11 +870,11 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
     // button that copies what it has gathered, for pasting into a bug report.
     // Off by default and injected only while on, so it costs nothing otherwise.
     if (ui->verticalLayoutPerformance) {
-      auto *diag = new QCheckBox(tr("Collect scroll diagnostics"), this);
+      auto *diag = new QCheckBox(tr("Collect performance diagnostics"), this);
       diag->setToolTip(
-          tr("Records how smoothly the chat scrolls, to attach to a bug "
-             "report. Off by default; it does nothing until you turn it on, "
-             "and adds nothing to a normal session."));
+          tr("Measures how smoothly chats scroll and how long keys take to "
+             "show, to attach to a bug report. Only times are recorded, never "
+             "what you type. Off by default."));
       diag->setChecked(Diagnostics::scrollProbeEnabled());
       connect(diag, &QCheckBox::toggled, this, [this](bool on) {
         Diagnostics::setScrollProbeEnabled(on);
@@ -884,8 +884,8 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
 
       auto *copyDiag = new QPushButton(tr("Copy diagnostics"), this);
       copyDiag->setToolTip(
-          tr("Copy the collected scroll figures to the clipboard (and the log) "
-             "so they can be pasted into a bug report."));
+          tr("Copy the collected figures to the clipboard (and the log) so they "
+             "can be pasted into a bug report."));
       copyDiag->setSizePolicy(QSizePolicy::Maximum, QSizePolicy::Fixed);
       connect(copyDiag, &QPushButton::clicked, this,
               &SettingsWidget::copyDiagnosticsRequested);

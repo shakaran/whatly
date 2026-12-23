@@ -46,6 +46,7 @@
 #include "customcss.h"
 #include "customjs.h"
 #include "diagnostics.h"
+#include "typingprobe.h"
 #include "debuglog.h"
 #include "setupwizard.h"
 #include "customtitlebar.h"
@@ -967,10 +968,17 @@ void MainWindow::initSettingWidget() {
             // Install (or remove) for future loads, and run it on every open
             // page so turning it on starts collecting without a reload.
             Diagnostics::install(WebEngineProfileManager::instance().profile());
-            if (Diagnostics::scrollProbeEnabled())
-              for (const Account &account : m_accounts)
-                if (pageOf(account))
-                  pageOf(account)->runJavaScript(Diagnostics::scrollProbeScript());
+            const bool on = Diagnostics::scrollProbeEnabled();
+            for (const Account &account : m_accounts) {
+              if (!pageOf(account))
+                continue;
+              if (on)
+                pageOf(account)->runJavaScript(Diagnostics::scrollProbeScript());
+              pageOf(account)->runJavaScript(on ? TypingProbe::script()
+                                                : TypingProbe::stopScript());
+            }
+            if (!on)
+              TypingProbe::remember(QString());
           });
 
   connect(m_settingsWidget, &SettingsWidget::copyDiagnosticsRequested,
@@ -984,16 +992,16 @@ void MainWindow::initSettingWidget() {
                   if (data.isEmpty()) {
                     QMessageBox::information(
                         m_settingsWidget, tr("Diagnostics"),
-                        tr("No scroll diagnostics recorded yet. Turn on "
-                           "collection, scroll a chat for a few seconds, then "
+                        tr("Nothing has been measured yet. Turn on collection, "
+                           "scroll a chat or type for a few seconds, then "
                            "copy."));
                     return;
                   }
                   QGuiApplication::clipboard()->setText(data);
-                  DebugLog::append(QStringLiteral("scroll diagnostics: ") + data);
+                  DebugLog::append(QStringLiteral("diagnostics: ") + data);
                   QMessageBox::information(
                       m_settingsWidget, tr("Diagnostics"),
-                      tr("Scroll diagnostics copied to the clipboard (and added "
+                      tr("The figures were copied to the clipboard (and added "
                          "to the log). Paste them into your bug report."));
                 });
           });
@@ -1314,6 +1322,11 @@ void MainWindow::alreadyRunning() {
 // ── Dialogs ───────────────────────────────────────────────────────────────────
 
 void MainWindow::showAbout() {
+  // For the bug report, if the diagnostics are on.
+  if (Diagnostics::scrollProbeEnabled() && m_webEngine && m_webEngine->page())
+    m_webEngine->page()->runJavaScript(
+        TypingProbe::readbackScript(),
+        [](const QVariant &v) { TypingProbe::remember(v.toString()); });
   About *about = new About(this);
   about->setWindowFlag(Qt::Dialog);
   about->setMinimumSize(about->sizeHint());
