@@ -212,6 +212,12 @@ set(SOURCES
     src/mainwindow_unread.cpp
     src/mainwindow_update.cpp
     src/mainwindow_window.cpp
+    src/settingswidget_ai.cpp
+    src/settingswidget_appearance.cpp
+    src/settingswidget_connections.cpp
+    src/settingswidget_performance.cpp
+    src/settingswidget_search.cpp
+    src/settingswidget_spelling.cpp
     src/mainwindow_accounts.cpp
     src/mainwindow_lock.cpp
     src/mainwindow_tray.cpp

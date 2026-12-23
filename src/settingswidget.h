@@ -23,6 +23,11 @@ namespace Ui {
 class SettingsWidget;
 }
 
+// The theme combo's two entries, in .ui order. The stored value is derived
+// from these, never from the item text — which is translated.
+inline constexpr int kThemeIndexDark = 0;
+inline constexpr int kThemeIndexLight = 1;
+
 class SettingsWidget : public QWidget {
   Q_OBJECT
 
