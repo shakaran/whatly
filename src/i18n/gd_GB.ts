@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Geàrr-chunntas gun leughadh</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Ùrlar</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Bun-roghainn (lean an aplacaid)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Soilleir</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Dorcha</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

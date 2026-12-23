@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>د نالوستو لنډیز</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>بڼه</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>اصلي (د اپلیکېشن په څېر)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>روښانه</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>تیاره</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

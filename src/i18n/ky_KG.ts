@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Окула электер жыйынтыгы</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Тема</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Демейки (колдонмодогудай)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Жарык</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Караңгы</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

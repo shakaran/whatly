@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Muhtasari wa yasiyosomwa</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Mandhari</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Chaguomsingi (fuata programu)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Meupe</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Meusi</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

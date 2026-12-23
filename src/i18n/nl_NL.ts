@@ -1620,6 +1620,22 @@ Je kunt elk account naar een eigen venster slepen: klik met de rechtermuisknop o
         <source>The file is too large to send over the web backend.</source>
         <translation>Het bestand is te groot om via de web-backend te versturen.</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Thema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Standaard (app volgen)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Licht</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Donker</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>สรุปข้อความที่ยังไม่อ่าน</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>ธีม</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>ค่าเริ่มต้น (ตามแอป)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>สว่าง</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>มืด</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

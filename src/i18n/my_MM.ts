@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>မဖတ်ရသေးသော အနှစ်ချုပ်</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>အပြင်အဆင်</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>မူလ (အက်ပ်အတိုင်း)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>အလင်း</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>အမှောင်</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

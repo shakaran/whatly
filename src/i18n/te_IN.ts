@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>చదవని వాటి సారాంశం</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>థీమ్</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>డిఫాల్ట్ (యాప్‌ను అనుసరించు)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>వెలుతురు</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>చీకటి</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

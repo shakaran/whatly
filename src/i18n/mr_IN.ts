@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>न वाचलेल्यांचा सारांश</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>थीम</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>डीफॉल्ट (ॲपप्रमाणे)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>फिकट</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>गडद</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

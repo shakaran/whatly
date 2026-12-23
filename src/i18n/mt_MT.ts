@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Sommarju ta&apos; dawk mhux moqrija</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Tema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Predefinit (segwi l-app)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Ċar</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Skur</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

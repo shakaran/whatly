@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Àkópọ̀ àwọn tí a kò tíì kà</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Ìrísí</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Àtilẹ̀wá (tẹ̀lé áàpù)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Mọ́lẹ̀</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Dúdú</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

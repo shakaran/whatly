@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>නොකියවූ සාරාංශය</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>තේමාව</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>පෙරනිමි (යෙදුමට අනුව)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>ආලෝකමත්</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>අඳුරු</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

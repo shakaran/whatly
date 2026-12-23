@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Cuunfaa kan hin dubbifamnee</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Bifa</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Durtii (akka appichaa)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Ifa</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Dukkana</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

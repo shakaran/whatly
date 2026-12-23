@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>ສະຫຼຸບຂໍ້ຄວາມທີ່ຍັງບໍ່ໄດ້ອ່ານ</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>ຮູບແບບສີ</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>ຄ່າເລີ່ມຕົ້ນ (ຕາມແອັບ)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>ສະຫວ່າງ</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>ມືດ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

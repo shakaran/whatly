@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Iwwersiicht vun den ongeliesene Chats</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Design</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Standard (wéi d&apos;App)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Hell</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Däischter</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

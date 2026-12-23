@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Soo koobidda aan la akhrin</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Muuqaalka</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Caadiga (raac app-ka)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Iftiin</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Madow</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>ያልተነበቡ ማጠቃለያ</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>ገጽታ</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>ነባሪ (መተግበሪያውን ተከተል)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>ብርሃን</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>ጨለማ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

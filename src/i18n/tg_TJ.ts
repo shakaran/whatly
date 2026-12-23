@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Хулосаи нохондаҳо</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Мавзӯи намуд</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Пешфарз (мувофиқи барнома)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Равшан</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Торик</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

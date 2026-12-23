@@ -1605,6 +1605,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>תקציר שלא נקרא</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>ערכת נושא</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>ברירת מחדל (לפי האפליקציה)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>בהיר</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>כהה</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

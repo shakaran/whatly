@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Okalmadyklaryň jemlemesi</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Tema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Deslapky (programma ýaly)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Ýagty</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Garaňky</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

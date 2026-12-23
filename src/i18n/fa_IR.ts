@@ -1620,6 +1620,22 @@ Open Settings now?</source>
         <source>Chat summary</source>
         <translation>خلاصه گفتگو</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>پوسته</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>پیش‌فرض (مطابق برنامه)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>روشن</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>تیره</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

@@ -1620,6 +1620,22 @@ Open Settings now?</source>
         <source>Chat summary</source>
         <translation>聊天摘要</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>主題</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>預設（與應用程式相同）</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>淺色</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

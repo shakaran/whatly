@@ -1620,6 +1620,22 @@ Vous pouvez extraire n&apos;importe quel compte dans sa propre fenêtre : faites
         <source>The file is too large to send over the web backend.</source>
         <translation>Le fichier est trop volumineux pour être envoyé via le backend web.</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Thème</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Par défaut (comme l&apos;application)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Clair</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Sombre</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

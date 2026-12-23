@@ -1620,6 +1620,22 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>Chat summary</source>
         <translation>Tóm tắt cuộc trò chuyện</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Giao diện</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Mặc định (theo ứng dụng)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Sáng</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Tối</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

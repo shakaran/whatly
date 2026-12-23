@@ -1605,6 +1605,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Lugemata sõnumite kokkuvõte</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Teema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Vaikimisi (nagu rakendusel)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Hele</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Tume</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

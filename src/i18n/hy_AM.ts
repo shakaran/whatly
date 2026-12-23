@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Չկարդացվածների ամփոփագիր</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Ոճ</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Լռելյայն (ինչպես հավելվածում)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Լուսավոր</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Մուգ</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

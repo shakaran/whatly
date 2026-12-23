@@ -1625,6 +1625,22 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>Collapse the chat list</source>
         <translation>Faldi la liston de babiloj</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Etoso</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Defaŭlta (laŭ la aplikaĵo)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Hela</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Malhela</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

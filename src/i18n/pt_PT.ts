@@ -1620,6 +1620,22 @@ Você pode puxar qualquer conta para sua própria janela: clique com o botão di
         <source>The file is too large to send over the web backend.</source>
         <translation>O ficheiro é grande demais para ser enviado pelo backend web.</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Tema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Predefinição (seguir a aplicação)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Claro</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Escuro</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

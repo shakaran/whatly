@@ -1605,6 +1605,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Souhrn nepřečtených</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Motiv</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Výchozí (podle aplikace)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Světlý</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Tmavý</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

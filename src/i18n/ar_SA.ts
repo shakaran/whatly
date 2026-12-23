@@ -1620,6 +1620,22 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>The file is too large to send over the web backend.</source>
         <translation>الملف كبير جدًا على الإرسال عبر واجهة الويب الخلفية.</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>المظهر</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>الافتراضي (حسب التطبيق)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>فاتح</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>داكن</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

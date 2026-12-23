@@ -1620,6 +1620,22 @@ Możesz wyciągnąć dowolne konto do własnego okna: kliknij kartę prawym przy
         <source>The file is too large to send over the web backend.</source>
         <translation>Plik jest za duży, aby wysłać go przez backend web.</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Motyw</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Domyślny (jak w aplikacji)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Jasny</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Ciemny</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

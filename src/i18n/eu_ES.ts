@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Irakurri gabeen laburpena</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Gaia</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Lehenetsia (aplikazioaren berdina)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Argia</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Iluna</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

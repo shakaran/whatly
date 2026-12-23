@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Taƙaitaccen abubuwan da ba a karanta ba</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Jigo</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Na asali (bi manhajar)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Mai haske</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Mai duhu</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

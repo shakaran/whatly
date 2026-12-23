@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Isifinyezo sokungafundiwe</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Itimu</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Okuzenzakalelayo (landela uhlelo lokusebenza)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Okukhanyayo</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Okumnyama</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

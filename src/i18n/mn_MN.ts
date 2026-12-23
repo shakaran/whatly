@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Уншаагүй чатуудын тойм</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Загвар</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Анхдагч (аппын дагуу)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Гэрэлтэй</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Харанхуй</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

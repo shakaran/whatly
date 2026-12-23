@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>വായിക്കാത്തവയുടെ സംഗ്രഹം</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>തീം</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>സ്വതവേയുള്ളത് (ആപ്പിലേതുപോലെ)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>ലൈറ്റ്</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>ഡാർക്ക്</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

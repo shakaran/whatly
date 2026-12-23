@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Nelasīto kopsavilkums</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Motīvs</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Noklusējums (kā lietotnē)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Gaišs</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Tumšs</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

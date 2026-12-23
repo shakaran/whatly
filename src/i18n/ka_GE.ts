@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>წაუკითხავების შეჯამება</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>თემა</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>ნაგულისხმევი (აპის მიხედვით)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>ღია</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>მუქი</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

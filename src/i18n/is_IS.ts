@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Yfirlit ólesinna</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Þema</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Sjálfgefið (fylgja forritinu)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Ljóst</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Dökkt</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

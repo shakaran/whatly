@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Rezumat al necititelor</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Temă</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Implicită (ca în aplicație)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Deschisă</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Întunecată</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

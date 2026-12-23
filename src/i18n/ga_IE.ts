@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Achoimre ar na cinn neamhléite</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Téama</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Réamhshocrú (lean an aip)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Geal</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Dorcha</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

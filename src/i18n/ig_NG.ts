@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Nchịkọta ihe a gụbeghị</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Isiokwu ngosi</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Nke ndabara (soro ngwa a)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Na-enwu enwu</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Gbara ọchịchịrị</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

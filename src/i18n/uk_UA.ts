@@ -1620,6 +1620,22 @@ Open Settings now?</source>
         <source>Chat summary</source>
         <translation>Підсумок чату</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Тема</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Типово (як у програмі)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Світла</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Темна</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>

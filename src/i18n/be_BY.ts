@@ -1606,6 +1606,22 @@ Open Settings now?</source>
         <source>Unread digest</source>
         <translation>Дайджэст непрачытанага</translation>
     </message>
+    <message>
+        <source>Theme</source>
+        <translation>Тэма</translation>
+    </message>
+    <message>
+        <source>Default (follow app)</source>
+        <translation>Прадвызначана (як у праграме)</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Светлая</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Цёмная</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
