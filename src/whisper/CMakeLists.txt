@@ -2,16 +2,24 @@
 set(GGML ${CMAKE_CURRENT_SOURCE_DIR}/ggml)
 set(CPU ${GGML}/ggml-cpu)
 
+set(CPU_SOURCES
+    ${CPU}/ggml-cpu.c ${CPU}/ggml-cpu.cpp ${CPU}/repack.cpp ${CPU}/hbm.cpp
+    ${CPU}/quants.c ${CPU}/traits.cpp ${CPU}/amx/amx.cpp ${CPU}/amx/mmq.cpp
+    ${CPU}/tiled/tiled.cpp ${CPU}/tiled/tiled-kernel.cpp ${CPU}/binary-ops.cpp
+    ${CPU}/unary-ops.cpp ${CPU}/vec.cpp ${CPU}/ops.cpp ${CPU}/llamafile/sgemm.cpp)
+if(WHATLY_WHISPER_ARCH STREQUAL "x86")
+    list(APPEND CPU_SOURCES ${CPU}/arch/x86/quants.c ${CPU}/arch/x86/repack.cpp)
+else()
+    list(APPEND CPU_SOURCES ${CPU}/arch/arm/quants.c ${CPU}/arch/arm/repack.cpp)
+endif()
+
 add_library(whatly-whisper STATIC
     whisper.cpp no-aneforge.cpp
     ${GGML}/ggml.c ${GGML}/ggml.cpp ${GGML}/ggml-alloc.c ${GGML}/ggml-backend.cpp
     ${GGML}/ggml-backend-meta.cpp ${GGML}/ggml-backend-reg.cpp
     ${GGML}/ggml-backend-dl.cpp ${GGML}/ggml-opt.cpp ${GGML}/ggml-quants.c
     ${GGML}/ggml-threading.cpp ${GGML}/gguf.cpp
-    ${CPU}/ggml-cpu.c ${CPU}/ggml-cpu.cpp ${CPU}/repack.cpp ${CPU}/hbm.cpp
-    ${CPU}/quants.c ${CPU}/traits.cpp ${CPU}/amx/amx.cpp ${CPU}/amx/mmq.cpp
-    ${CPU}/tiled/tiled.cpp ${CPU}/tiled/tiled-kernel.cpp ${CPU}/binary-ops.cpp
-    ${CPU}/unary-ops.cpp ${CPU}/vec.cpp ${CPU}/ops.cpp ${CPU}/llamafile/sgemm.cpp)
+    ${CPU_SOURCES})
 
 target_include_directories(whatly-whisper
     PUBLIC include
@@ -45,21 +53,17 @@ if(NOT MSVC)
     target_compile_options(whatly-whisper PRIVATE $<$<CONFIG:Debug>:-O2>)
 endif()
 
+# Processors since about 2013. Transcriber::supported() asks before using it, but
+# the other files have code that runs when Whatly starts, on any processor: only
+# these may have the options. tools/check_startup_cpu.sh looks for mistakes.
 if(WHATLY_WHISPER_ARCH STREQUAL "x86")
-    target_sources(whatly-whisper PRIVATE
-        ${CPU}/arch/x86/quants.c ${CPU}/arch/x86/repack.cpp)
-    # Processors since about 2013. Transcriber::supported() asks before using it.
     if(MSVC)
-        target_compile_options(whatly-whisper PRIVATE /arch:AVX2)
-        target_compile_definitions(whatly-whisper PRIVATE
-            GGML_AVX2 GGML_FMA GGML_F16C __BMI2__ GGML_BMI2)
+        set(ARCH_FLAGS /arch:AVX2)
+        set(ARCH_DEFS GGML_AVX2 GGML_FMA GGML_F16C __BMI2__ GGML_BMI2)
     else()
-        target_compile_options(whatly-whisper PRIVATE
-            -msse4.2 -mf16c -mfma -mbmi2 -mavx -mavx2)
-        target_compile_definitions(whatly-whisper PRIVATE
-            GGML_SSE42 GGML_F16C GGML_FMA GGML_BMI2 GGML_AVX GGML_AVX2)
+        set(ARCH_FLAGS -msse4.2 -mf16c -mfma -mbmi2 -mavx -mavx2)
+        set(ARCH_DEFS GGML_SSE42 GGML_F16C GGML_FMA GGML_BMI2 GGML_AVX GGML_AVX2)
     endif()
-else()
-    target_sources(whatly-whisper PRIVATE
-        ${CPU}/arch/arm/quants.c ${CPU}/arch/arm/repack.cpp)
+    set_source_files_properties(${CPU_SOURCES} PROPERTIES
+        COMPILE_OPTIONS "${ARCH_FLAGS}" COMPILE_DEFINITIONS "${ARCH_DEFS}")
 endif()

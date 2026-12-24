@@ -38,6 +38,9 @@ jobs:
       - name: Build the tests
         run: cmake --build build --target tst_ui_assets tst_logic
 
+      - name: Nothing needs a recent processor just to start
+        run: tools/check_startup_cpu.sh build/src/whisper
+
       # Real speech, with the same model that people download.
       - name: Fetch a speech model and a recording
         run: |
