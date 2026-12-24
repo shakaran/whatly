@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.8.0
+Version:        7.9.0
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,19 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Thu Dec 24 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.0-1
+- Turn voice notes into text on this computer, with nothing sent anywhere.
+- Search all the exported chats at once, export several chats, and list the
+  chats waiting for a reply and the unread ones of every account.
+- Mark as read and remind later from a notification, and open in the system
+  player the videos that cannot be played.
+- Encrypt the profile backup and keep the access keys in the system keyring.
+- Add an optional MCP server, new message events in the local API, portable
+  mode, sorted downloads and per-account themes (#146).
+- Improve screen reader support and right-to-left languages.
+- Fix screen sharing in calls (#148), documents sent with --send --file,
+  scheduled messages that failed, and a crash on exit.
+
 * Sun Dec 06 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.8.0-1
 - Expand interface translations from 30 to 91 languages.
 - Add non-blocking disconnect banner, draft preservation across watchdog reloads,

@@ -120,6 +120,19 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.9.0" date="2026-12-24">
+      <description>
+        <ul>
+          <li>Turn voice notes into text on this computer, with nothing sent anywhere</li>
+          <li>Search all the exported chats at once, export several chats, and list the chats waiting for a reply and the unread ones of every account</li>
+          <li>Mark as read and remind later from a notification, and open in the system player the videos that cannot be played</li>
+          <li>Encrypt the profile backup and keep the access keys in the system keyring</li>
+          <li>Add an optional MCP server, new message events in the local API, portable mode, sorted downloads and per-account themes (#146)</li>
+          <li>Improve screen reader support and right-to-left languages</li>
+          <li>Fix screen sharing in calls (#148), documents sent with --send --file, scheduled messages that failed, and a crash on exit</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.8.0" date="2026-12-06">
       <description>
         <ul>

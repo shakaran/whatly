@@ -1,3 +1,19 @@
+whatly (7.9.0) unstable; urgency=medium
+
+  * Turn voice notes into text on this computer, with nothing sent anywhere.
+  * Search all the exported chats at once, export several chats, and list the
+    chats waiting for a reply and the unread ones of every account.
+  * Mark as read and remind later from a notification, and open in the system
+    player the videos that cannot be played.
+  * Encrypt the profile backup and keep the access keys in the system keyring.
+  * Add an optional MCP server, new message events in the local API, portable
+    mode, sorted downloads and per-account themes (#146).
+  * Improve screen reader support and right-to-left languages.
+  * Fix screen sharing in calls (#148), documents sent with --send --file,
+    scheduled messages that failed, and a crash on exit.
+
+ -- Ángel Guzmán Maeso <angel@guzmanmaeso.com>  Thu, 24 Dec 2026 02:20:00 +0100
+
 whatly (7.8.0) unstable; urgency=medium
 
   * Expand interface translations from 30 to 91 languages.
