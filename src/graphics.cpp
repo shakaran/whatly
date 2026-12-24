@@ -173,8 +173,14 @@ void prepare(int argc, char *argv[]) {
 }
 
 void cleanEnvironment() {
-  if (g_setXcbIntegration)
+#ifdef Q_OS_LINUX
+  if (g_setXcbIntegration) {
+    // Qt reads the variable the first time that something asks about OpenGL, not
+    // when it starts, so ask before taking it away.
+    QOpenGLContext::supportsThreadedOpenGL();
     qunsetenv("QT_XCB_GL_INTEGRATION");
+  }
+#endif
   g_setXcbIntegration = false;
 }
 
