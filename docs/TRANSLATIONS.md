@@ -24,6 +24,10 @@ interface helps nobody, not because they are good.
 of strings in your language is a genuinely useful contribution, and you do not
 need to know C++ to do it.
 
+In *Settings*, every language that no native speaker has reviewed says so. When one
+of them has been read from start to end, add its code to `kReviewedLanguages` in
+`src/settingswidget_appearance.cpp`.
+
 ## How the pieces fit together
 
 | | |
@@ -50,6 +54,13 @@ Then rebuild and check it in the app. Only translations marked *finished* are
 compiled in; an empty or unfinished one falls back to English, which is why the
 odd untranslatable string (`Form`, `-`, the About dialog's rich-text blob, all of
 which are Qt Designer artefacts or overwritten at runtime) is simply left alone.
+
+## Right to left
+
+Arabic, Hebrew, Persian, Pashto and Urdu mirror the whole interface: `main.cpp` sets
+the direction from the language. In these, wrap anything that must be read from left
+to right, such as `--disable-gpu` or `.tar.gz`, between U+2066 and U+2069, or it
+comes out jumbled.
 
 ## Adding a new language
 
@@ -78,3 +89,27 @@ new strings appear (existing translations are preserved):
 
 They are optional. Without them CMake prints a warning, skips the translations
 and the interface stays English — the build still succeeds.
+
+## For the maintainer: opening it on Weblate
+
+Not set up yet. [Hosted Weblate](https://hosted.weblate.org/hosting/) has a free plan
+for public libre projects, with a limit of 160,000 strings. Whatly is at about
+100,000 (its strings, times its languages plus one).
+
+1. Create the project and apply for the free plan.
+2. Give access to this repository only, with the
+   [Hosted Weblate GitHub App](https://github.com/apps/hosted-weblate), and choose the
+   GitHub backend, so that translations arrive as pull requests.
+3. Add one component:
+
+   | Setting | Value |
+   |---|---|
+   | File format | Qt Linguist translation file (version 2) |
+   | File mask | `src/i18n/*.ts` |
+   | Monolingual base language file | empty |
+   | Template for new translations | `src/i18n/en_GB.ts` |
+   | Translation license | MIT |
+
+4. Change the link in `SettingsWidget::updateLanguageNote()` to the project's page.
+
+A new language still needs its line in `CMakeLists.txt`.

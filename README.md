@@ -218,6 +218,11 @@ On top of upstream WhatSie, this fork adds:
   anywhere, and the other person is not told that you heard it. Off by default;
   turn it on in *Settings → AI & translation*, which downloads a speech model
   once. It uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp).
+- **Search in all your exported chats** by words, chat and date, with the messages
+  around each result. Nothing is indexed or copied: it reads the folder you
+  exported to.
+- **Portable mode** (Windows and Linux): with a folder called `whatly-portable` next
+  to the program, everything is kept in it. See [Portable mode](#portable-mode).
 - **Accessible**: every control has a name for screen readers, and the keyboard
   goes through *Settings* in the order you see.
 - **Settings, reorganised** — the long settings list is grouped into themed,
@@ -442,10 +447,31 @@ otherwise [build from source](#build-from-source-linux).
 
 ### Windows
 
-Grab the `.msi` installer or the portable `.zip` from the latest
+```
+winget install shakaran.whatly
+```
+
+The winget package is updated by its community, usually a day or so after each
+release. Or grab the `.msi` installer or the `.zip` from the latest
 [release](https://github.com/shakaran/whatly/releases), or the artifact from the
 **Windows Build** CI run. See [docs/WINDOWS_BUILD.md](docs/WINDOWS_BUILD.md) to
 build it yourself.
+
+#### Portable mode
+
+Make a folder called `whatly-portable` next to `whatly.exe` (the one in the `.zip`),
+or next to the AppImage on Linux. While it is there, Whatly keeps everything in it:
+session, settings, dictionaries and logs. Without it, Whatly works as usual. To
+bring your current session, use *Settings → Storage → Export profile* and import it
+in the portable one.
+
+- **Whoever has the folder can open your WhatsApp session.** The app lock does not
+  encrypt it. Keep it on an encrypted drive, and if you lose it, unlink the device
+  from your phone.
+- Access keys stay in the folder, not in the computer's keyring.
+- It does not start with the system. Qt and the system may still leave font and
+  graphics caches on the computer, and an empty certificate store on Linux.
+- Not on macOS, nor for the snap, the Flatpak or a system-wide install.
 
 Free Windows code signing is provided by [SignPath.io](https://signpath.io),
 with a certificate issued by the [SignPath Foundation](https://signpath.org).
