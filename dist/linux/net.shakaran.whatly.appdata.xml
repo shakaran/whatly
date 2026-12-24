@@ -120,6 +120,13 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.9.2" date="2026-12-24">
+      <description>
+        <ul>
+          <li>Start on systems without libOpenGL, which the fix in 7.9.1 did not achieve</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.9.1" date="2026-12-24">
       <description>
         <ul>

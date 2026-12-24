@@ -1,3 +1,9 @@
+whatly (7.9.2) unstable; urgency=medium
+
+  * Start on systems without libOpenGL, which the fix in 7.9.1 did not achieve.
+
+ -- Ángel Guzmán Maeso <angel@guzmanmaeso.com>  Thu, 24 Dec 2026 11:54:01 +0100
+
 whatly (7.9.1) unstable; urgency=medium
 
   * Start on systems without libOpenGL: the .deb, the AppImage and the bundled
