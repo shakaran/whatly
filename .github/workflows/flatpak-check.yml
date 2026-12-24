@@ -1,0 +1,87 @@
+name: Flatpak check
+
+# Builds the Flatpak of this commit and starts it with and without an OpenGL
+# driver, on X11 and on Wayland. A Flatpak gets its driver from an extension that
+# may be missing or not match the system, and then Whatly closed without a word
+# (issue #138). Nothing is published.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packaging/flatpak/**'
+      - 'src/graphics.*'
+      - 'src/main.cpp'
+      - 'src/performance.*'
+      - '.github/workflows/flatpak-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flatpak-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  start:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+
+      - name: Install the tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq flatpak flatpak-builder xvfb dbus-x11 weston
+          flatpak remote-add --if-not-exists --user \
+            flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+      - name: Build and install this commit
+        run: |
+          # This tree, not the tag that the manifest names.
+          python3 - <<'PY'
+          import re
+          p = "packaging/flatpak/net.shakaran.whatly.yml"
+          t = open(p).read()
+          t = re.sub(r'(?s)    sources:.*$',
+                     "    sources:\n      - type: dir\n        path: ../../\n", t)
+          open(p, "w").write(t)
+          PY
+          flatpak-builder --user --install --install-deps-from=flathub \
+            --disable-rofiles-fuse --force-clean fp-build \
+            packaging/flatpak/net.shakaran.whatly.yml
+
+      - name: Start it
+        run: |
+          cat > start.sh <<'SH'
+          # start.sh <x11|wayland> <with|without>
+          set -u
+          app=(flatpak run net.shakaran.whatly --self-test)
+          rm -rf ~/.var/app/net.shakaran.whatly
+          echo "== $1, $2 OpenGL"
+          for try in 1 2; do # the page comes from the network
+            if [ "$1" = x11 ]; then
+              timeout 150 xvfb-run -a dbus-run-session -- "${app[@]}" >out.txt 2>&1
+            else
+              export XDG_RUNTIME_DIR=/run/user/$(id -u)
+              weston --backend=headless-backend.so --socket=wl-check --idle-time=0 >weston.txt 2>&1 &
+              w=$!
+              for _ in $(seq 50); do [ -S "$XDG_RUNTIME_DIR/wl-check" ] && break; sleep .2; done
+              WAYLAND_DISPLAY=wl-check XDG_SESSION_TYPE=wayland \
+                timeout 150 dbus-run-session -- "${app[@]}" >out.txt 2>&1
+              kill $w; wait $w || true
+            fi
+            grep -E "self-test: ok.*drawing $2 OpenGL" out.txt && exit 0
+          done
+          tail -40 out.txt
+          find ~/.var/app/net.shakaran.whatly -name whatly-webengine.log -exec tail -40 {} +
+          exit 1
+          SH
+          bash start.sh x11 with
+          bash start.sh wayland with
+          flatpak --user list --runtime --columns=ref | grep '\.GL\.' |
+            xargs -r flatpak --user uninstall -y --noninteractive --force-remove
+          bash start.sh x11 without
+          bash start.sh wayland without
