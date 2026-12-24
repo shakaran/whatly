@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 sense llegir</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Mode portàtil</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cerca als xats exportats</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Cerca als xats exportats…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ho desa tot en aquesta carpeta:
+%1
+
+Qui tingui la carpeta pot obrir la teva sessió de WhatsApp. El bloqueig de l&apos;aplicació no la xifra, així que desa-la en una unitat xifrada i, si la perds, desvincula el dispositiu des del telèfon.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ No s&apos;envia res mentre el Whatly està blocat, i no s&apos;obre cap xat ni e
         <source>Notification style</source>
         <translation>Estil de notificació</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ajuda a millorar-la</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Cap parlant nadiu no ha revisat encara aquesta traducció.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>S&apos;està transcrivint… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Tots els xats</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Qualsevol data</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Xat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Xats: %1. Missatges: %2. Només es cerca en el que has exportat.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Trieu la carpeta amb els xats exportats</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Trobats: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Trobats: %1. Es mostren els %2 més recents.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>De</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Darrers 12 mesos</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Darrers 30 dies</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Darrers 7 dies</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Missatge</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Obre el xat</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Obre la carpeta</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>S&apos;estan llegint els xats exportats…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultats</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cerca als xats exportats</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Cerca a tots els xats</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Cerca en una altra carpeta…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>El missatge i els del voltant</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>No hi ha xats exportats a %1. Primer fes servir «Exporta diversos xats».</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Tu</translation>
     </message>
 </context>
 </TS>

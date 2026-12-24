@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 непрочетени</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Преносим режим</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Търсене в експортираните чатове</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Търсене в експортираните чатове…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly пази всичко в тази папка:
+%1
+
+Всеки, който разполага с папката, може да отвори сесията ви в WhatsApp. Заключването на приложението не я шифрова, затова я дръжте на шифровано устройство и ако я загубите, премахнете свързаното устройство от телефона си.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>Стил на известията</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Помогнете за подобряването му</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Този превод все още не е прегледан от носител на езика.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Преобразуване в текст… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Всички чатове</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Всяка дата</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Чатове: %1. Съобщения: %2. Търси се само в това, което сте експортирали.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Изберете папката с експортираните чатове</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Дата</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Намерени: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Намерени: %1. Показани са най-новите %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>От</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Последните 12 месеца</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Последните 30 дни</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Последните 7 дни</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Съобщение</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Отвори чата</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Отвори папката</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Четене на експортираните чатове…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Резултати</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Търсене в експортираните чатове</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Търсене във всички чатове</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Търсене в друга папка…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Съобщението и тези около него</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>В %1 няма експортирани чатове. Първо използвайте „Експортиране на няколко чата“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Вие</translation>
     </message>
 </context>
 </TS>

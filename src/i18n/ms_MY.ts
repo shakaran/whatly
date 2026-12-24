@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 belum dibaca</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Mod mudah alih</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cari dalam sembang yang dieksport</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Cari dalam sembang yang dieksport…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly menyimpan semuanya dalam folder ini:
+%1
+
+Sesiapa yang memiliki folder ini boleh membuka sesi WhatsApp anda. Kunci aplikasi tidak menyulitkannya, jadi simpan folder ini pada pemacu yang disulitkan dan nyahpautkan peranti daripada telefon anda jika anda kehilangannya.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Tiada apa-apa dihantar semasa Whatly dikunci, dan tiada sembang dibuka atau dita
         <source>Notification style</source>
         <translation>Gaya pemberitahuan</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Bantu memperbaikinya</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Belum ada penutur jati yang menyemak terjemahan ini.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Mentranskripsikan… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Semua sembang</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Sebarang tarikh</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sembang</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Sembang: %1. Mesej: %2. Hanya kandungan yang telah anda eksport dicari.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Pilih folder yang mengandungi sembang yang dieksport</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Tarikh</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Ditemui: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Ditemui: %1. %2 yang terbaharu dipaparkan.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Dari</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 bulan lepas</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 hari lepas</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 hari lepas</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesej</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buka sembang</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Buka folder</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Membaca sembang yang dieksport…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Hasil</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cari dalam sembang yang dieksport</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Cari dalam semua sembang</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Cari dalam folder lain…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mesej ini dan mesej di sekitarnya</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Tiada sembang yang dieksport dalam %1. Gunakan “Eksport beberapa sembang” dahulu.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Anda</translation>
     </message>
 </context>
 </TS>

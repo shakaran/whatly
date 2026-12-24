@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ongelies</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portabele Modus</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>An den exportéierte Chats sichen</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>An den exportéierte Chats sichen…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hält alles an dësem Dossier:
+%1
+
+Wien den Dossier huet, kann Är WhatsApp-Sessioun opmaachen. D&apos;App-Spär verschlësselt en net, dofir haalt en op engem verschlësselte Lafwierk, an trennt den Apparat vun Ärem Telefon aus, wann Dir en verléiert.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Näischt gëtt geschéckt, soulaang Whatly gespaart ass, a kee Chat gëtt opgema
         <source>Notification style</source>
         <translation>Notifikatiounsstil</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Hëllefen, se ze verbesseren</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Nach kee Mammesproochler huet dës Iwwersetzung nogekuckt.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Gëtt transkribéiert… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>All Chats</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>All Datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chats: %1. Messagen: %2. Et gëtt nëmmen an deem gesicht, wat Dir exportéiert hutt.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Wielt den Dossier mat den exportéierte Chats</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zoumaachen</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Fonnt: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Fonnt: %1. Déi %2 neist gi gewisen.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Vun</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Lescht 12 Méint</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Lescht 30 Deeg</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Lescht 7 Deeg</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Noriicht</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chat opmaachen</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Dossier opmaachen</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Exportéiert Chats gi gelies…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultater</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>An den exportéierte Chats sichen</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>An alle Chats sichen</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>An engem aneren Dossier sichen…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>De Message an déi ronderëm</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Et gi keng exportéiert Chats an %1. Benotzt fir d&apos;éischt „Méi wéi ee Chat exportéieren“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Dir</translation>
     </message>
 </context>
 </TS>

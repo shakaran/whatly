@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 окула элек</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Портативдик режим</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспорттолгон маектерден издөө</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Экспорттолгон маектерден издөө…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly баарын ушул папкада сактайт:
+%1
+
+Бул папка кимдин колунда болсо, ошол сиздин WhatsApp сеансыңызды ача алат. Тиркеме кулпусу аны шифрлебейт, андыктан аны шифрленген дискте сактаңыз, ал эми жоготуп алсаңыз, телефонуңуздан түзмөктү ажыратыңыз.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly кулпуланып турганда эч нерсе жөнөтүлбө�
         <source>Notification style</source>
         <translation>Билдирме стили</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Аны жакшыртууга жардам берүү</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Бул котормону эне тилинде сүйлөгөн эч ким азырынча текшере элек.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Текстке айландырылууда… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Бардык маектер</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Каалаган күн</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Маек</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Маектер: %1. Билдирүүлөр: %2. Сиз экспорттогон маектерден гана изделет.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Экспорттолгон маектер бар папканы тандаңыз</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Жабуу</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Күнү</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Табылганы: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Табылганы: %1. Эң жаңы %2 билдирүү көрсөтүлдү.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Башталышы:</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Акыркы 12 ай</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Акыркы 30 күн</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Акыркы 7 күн</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Билдирүү</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Маекти ачуу</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Папканы ачуу</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Экспорттолгон маектер окулууда…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Натыйжалар</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспорттолгон маектерден издөө</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Бардык маектерден издөө</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Башка папкадан издөө…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Билдирүү жана анын айланасындагылар</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 ичинде экспорттолгон маектер жок. Адегенде «Бир нече маекти экспорттоо» аракетин колдонуңуз.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Сиз</translation>
     </message>
 </context>
 </TS>

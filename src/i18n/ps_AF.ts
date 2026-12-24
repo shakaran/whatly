@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1، %2 نالوستي</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>د لېږد وړ حالت</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>په صادر شویو چټونو کې لټون</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>په صادر شویو چټونو کې لټون…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly هر څه په دې پوښۍ کې ساتي:
+%1
+
+هر څوک چې دا پوښۍ ولري، ستاسو د WhatsApp ناسته پرانیستلی شي. د کاریال قلف دا نه کوډوي، نو په کوډ شوي ډرایو کې یې وساتئ، او که درڅخه ورکه شوه، له خپل ټلیفون څخه د وسیلې تړاو لرې کړئ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -3128,7 +3150,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="710"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Load a .css file to restyle WhatsApp Web — the community stylesheets (catppuccin and the like) work here. Applied on top of the chat theme.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;د WhatsApp Web د بیا سټایل کولو لپاره یو .css فایل بار کړئ — د ټولنې سټایل پاڼې (لکه catppuccin او ورته نور) دلته کار کوي. د چټ له بڼې پر سر پلي کېږي.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;د WhatsApp Web د بیا سټایل کولو لپاره یو ⁦.css⁩ فایل بار کړئ — د ټولنې سټایل پاڼې (لکه catppuccin او ورته نور) دلته کار کوي. د چټ له بڼې پر سر پلي کېږي.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="713"/>
@@ -3492,7 +3514,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1601"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
-        <translation>دا حساب (ترتیبات، ناسته او اېډآنونه) په یوه .tar.gz ارشیف کې خوندي کړئ. دا ارشیف ستاسو ننوتلې ناسته لري — پټ یې وساتئ.</translation>
+        <translation>دا حساب (ترتیبات، ناسته او اېډآنونه) په یوه ⁦.tar.gz⁩ ارشیف کې خوندي کړئ. دا ارشیف ستاسو ننوتلې ناسته لري — پټ یې وساتئ.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1604"/>
@@ -3502,7 +3524,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1611"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
-        <translation>له یوه .tar.gz ارشیف څخه حساب بېرته راوستل. دا اوسنۍ ډېټا پر سر لیکي او بیا پیلولو ته اړتیا لري.</translation>
+        <translation>له یوه ⁦.tar.gz⁩ ارشیف څخه حساب بېرته راوستل. دا اوسنۍ ډېټا پر سر لیکي او بیا پیلولو ته اړتیا لري.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1614"/>
@@ -3522,7 +3544,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1655"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
-        <translation>په بشپړه توګه پر CPU انځورول (--disable-gpu). په ځینو GPU/ډرایور تنظیماتو کې تشې کړکۍ او د پیل لوېدنې سموي. پر Linux اصلي حالت دی.</translation>
+        <translation>په بشپړه توګه پر CPU انځورول (⁦--disable-gpu⁩). په ځینو GPU/ډرایور تنظیماتو کې تشې کړکۍ او د پیل لوېدنې سموي. پر Linux اصلي حالت دی.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1658"/>
@@ -3532,7 +3554,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1665"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
-        <translation>پاڼه پر CPU ترکیب کړئ (--disable-gpu-compositing). پر ځینو ډرایورونو د زړو چوکاټونو رپېدا مخنیوی کوي.</translation>
+        <translation>پاڼه پر CPU ترکیب کړئ (⁦--disable-gpu-compositing⁩). پر ځینو ډرایورونو د زړو چوکاټونو رپېدا مخنیوی کوي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1668"/>
@@ -3542,7 +3564,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1675"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
-        <translation>د GPU VSync بند کړئ (--disable-gpu-vsync). ښايي د شلېدو په بیه د ننوتنې ځنډ کم کړي.</translation>
+        <translation>د GPU VSync بند کړئ (⁦--disable-gpu-vsync⁩). ښايي د شلېدو په بیه د ننوتنې ځنډ کم کړي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1678"/>
@@ -3552,7 +3574,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1685"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
-        <translation>د GPU پروسس په اصلي پروسس کې دننه وچلوئ (--in-process-gpu). د ځینو سېنډباکس شویو تنظیماتو لپاره یوه حل لاره ده.</translation>
+        <translation>د GPU پروسس په اصلي پروسس کې دننه وچلوئ (⁦--in-process-gpu⁩). د ځینو سېنډباکس شویو تنظیماتو لپاره یوه حل لاره ده.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1688"/>
@@ -3562,7 +3584,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1695"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
-        <translation>چټکتیا حتمي کړئ آن کله چې ډرایور بندلېست شوی وي (--ignore-gpu-blocklist). د GPU بېرته چالانولو لپاره دا وازمایئ.</translation>
+        <translation>چټکتیا حتمي کړئ آن کله چې ډرایور بندلېست شوی وي (⁦--ignore-gpu-blocklist⁩). د GPU بېرته چالانولو لپاره دا وازمایئ.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1698"/>
@@ -3572,7 +3594,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1705"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
-        <translation>هر څه په یوه پروسس کې وچلوئ (--single-process). لږه حافظه کاروي خو ثبات یې کم دی.</translation>
+        <translation>هر څه په یوه پروسس کې وچلوئ (⁦--single-process⁩). لږه حافظه کاروي خو ثبات یې کم دی.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1708"/>
@@ -3582,7 +3604,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1715"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
-        <translation>د هر سایټ لپاره یو انځورونکی پروسس شریک کړئ (--process-per-site). د حافظې کارول کموي.</translation>
+        <translation>د هر سایټ لپاره یو انځورونکی پروسس شریک کړئ (⁦--process-per-site⁩). د حافظې کارول کموي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1718"/>
@@ -3592,7 +3614,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1725"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
-        <translation>د JavaScript له انجن څخه وغواړئ چې د سرعت په لږ بیه لږه حافظه وکاروي (V8 --optimize-for-size). د هغه کاریال لپاره سپارښتنه کېږي چې په ټرې کې پاتې کېږي. کله چې لاندې د JavaScript د حافظې حد ټاکل شوی وي نو له پامه غورځول کېږي.</translation>
+        <translation>د JavaScript له انجن څخه وغواړئ چې د سرعت په لږ بیه لږه حافظه وکاروي (V8 ⁦--optimize-for-size⁩). د هغه کاریال لپاره سپارښتنه کېږي چې په ټرې کې پاتې کېږي. کله چې لاندې د JavaScript د حافظې حد ټاکل شوی وي نو له پامه غورځول کېږي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1728"/>
@@ -3663,7 +3685,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1808"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
-        <translation>د LibreTranslate ورته &quot;/translate&quot; URL، لکه د خپل‌کوربه بڼې لپاره http://localhost:5000/translate.</translation>
+        <translation>د LibreTranslate ورته &quot;⁦/translate⁩&quot; URL، لکه د خپل‌کوربه بڼې لپاره http://localhost:5000/translate.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1811"/>
@@ -3714,7 +3736,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1878"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
-        <translation>د OpenAI ورته /chat/completions URL، لکه https://api.openai.com/v1/chat/completions یا د سیمه‌ییز Ollama لپاره http://localhost:11434/v1/chat/completions.</translation>
+        <translation>د OpenAI ورته ⁦/chat/completions⁩ URL، لکه https://api.openai.com/v1/chat/completions یا د سیمه‌ییز Ollama لپاره http://localhost:11434/v1/chat/completions.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1881"/>
@@ -3799,7 +3821,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2038"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
-        <translation>د JavaScript هیپ محدود کړئ (V8 --max-old-space-size). 0 = خپلکاره. که کاریال ډېره RAM کاروي نو کم یې کړئ.</translation>
+        <translation>د JavaScript هیپ محدود کړئ (V8 ⁦--max-old-space-size⁩). 0 = خپلکاره. که کاریال ډېره RAM کاروي نو کم یې کړئ.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2044"/>
@@ -3992,7 +4014,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2388"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
-        <translation>په WhatsApp Web د چلولو لپاره .js فایلونه بار کړئ. هر اېډآن په خپل سېنډباکس کې چلېږي، نو یو خراب شوی یې نور یا پاڼه نشي لوېدای. د لرې کولو پرته د غیر فعالولو لپاره یې نښه لیرې کړئ. بدلونونه له بیا پیل وروسته پلي کېږي.</translation>
+        <translation>په WhatsApp Web د چلولو لپاره ⁦.js⁩ فایلونه بار کړئ. هر اېډآن په خپل سېنډباکس کې چلېږي، نو یو خراب شوی یې نور یا پاڼه نشي لوېدای. د لرې کولو پرته د غیر فعالولو لپاره یې نښه لیرې کړئ. بدلونونه له بیا پیل وروسته پلي کېږي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2410"/>
@@ -4038,7 +4060,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2530"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
-        <translation>د Meta WhatsApp Business Cloud API له لارې په `--send --backend cloud` سره ولېږئ — د WhatsApp Web چلېدلې ناستې ته اړتیا نشته. د لاسرسي نښه هغه ده چې تاسو یې له Meta څخه ورکوئ؛ دا د دې حساب په تنظیماتو کې ساتل کېږي او Whatly یې هیڅکله پخپله نه اخلي.</translation>
+        <translation>د Meta WhatsApp Business Cloud API له لارې په ⁦`--send --backend cloud`⁩ سره ولېږئ — د WhatsApp Web چلېدلې ناستې ته اړتیا نشته. د لاسرسي نښه هغه ده چې تاسو یې له Meta څخه ورکوئ؛ دا د دې حساب په تنظیماتو کې ساتل کېږي او Whatly یې هیڅکله پخپله نه اخلي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2540"/>
@@ -4279,7 +4301,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="1641"/>
         <source>Stylesheets (*.css);;All files (*)</source>
-        <translation>سټایل پاڼې (*.css);;ټول فایلونه (*)</translation>
+        <translation>سټایل پاڼې (*⁦.css⁩);;ټول فایلونه (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1648"/>
@@ -4401,7 +4423,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="2247"/>
         <source>JavaScript (*.js);;All files (*)</source>
-        <translation>JavaScript (*.js);;ټول فایلونه (*)</translation>
+        <translation>JavaScript (*⁦.js⁩);;ټول فایلونه (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="2252"/>
@@ -4640,6 +4662,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
     <message>
         <source>Notification style</source>
         <translation>د خبرتیا بڼه</translation>
+    </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>په ښه کولو کې یې مرسته وکړئ</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>تر اوسه هېڅ مورنۍ ژبي ویونکي دا ژباړه نه ده کتلې.</translation>
     </message>
 </context>
 <context>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>په متن بدلېږي… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ټول چټونه</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>هره نېټه</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>چټ</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>چټونه: %1. پیغامونه: %2. یوازې په هغو څه کې لټون کېږي چې تاسو صادر کړي دي.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>هغه پوښۍ وټاکئ چې صادر شوي چټونه پکې دي</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تړل</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>نېټه</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>وموندل شول: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>وموندل شول: %1. تر ټولو نوي %2 ښودل شوي دي.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>له</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>وروستۍ 12 میاشتې</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>وروستۍ 30 ورځې</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>وروستۍ 7 ورځې</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>پیغام</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>چټ پرانیستل</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>پوښۍ پرانیستل</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>صادر شوي چټونه لوستل کېږي…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>پایلې</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>په صادر شویو چټونو کې لټون</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>په ټولو چټونو کې لټون</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>په بله پوښۍ کې لټون…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>پیغام او د هغه شاوخوا پیغامونه</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>په %1 کې صادر شوي چټونه نشته. لومړی «څو چټونه صادرول» وکاروئ.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>تاسو</translation>
     </message>
 </context>
 </TS>

@@ -1695,6 +1695,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 שלא נקראו</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>מצב נייד</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>חיפוש בצ&apos;אטים המיוצאים</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>חיפוש בצ&apos;אטים המיוצאים…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly שומר הכול בתיקייה הזו:
+%1
+
+כל מי שהתיקייה בידיו יכול לפתוח את חיבור ה-WhatsApp שלך. נעילת היישום אינה מצפינה אותה, ולכן כדאי לשמור אותה בכונן מוצפן, ואם היא אובדת יש לבטל את קישור המכשיר מהטלפון.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -3521,7 +3543,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1655" />
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
-        <translation>רינדור מלא על גבי המעבד (--disable-gpu). פותר חלונות ריקים וקריסות הפעלה בחלק מהגדרות ה-GPU/דרייברים. ברירת מחדל ב-Linux.</translation>
+        <translation>רינדור מלא על גבי המעבד (⁦--disable-gpu⁩). פותר חלונות ריקים וקריסות הפעלה בחלק מהגדרות ה-GPU/דרייברים. ברירת מחדל ב-Linux.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1658" />
@@ -3531,7 +3553,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1665" />
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
-        <translation>הרכבת הדף על גבי המעבד (--disable-gpu-compositing). מונע הבהוב של פריימים מיושנים בחלק מהדרייברים.</translation>
+        <translation>הרכבת הדף על גבי המעבד (⁦--disable-gpu-compositing⁩). מונע הבהוב של פריימים מיושנים בחלק מהדרייברים.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1668" />
@@ -3541,7 +3563,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1675" />
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
-        <translation>השבתת GPU VSync (--disable-gpu-vsync). עשוי להפחית השהיית קלט על חשבון קריעת מסך.</translation>
+        <translation>השבתת GPU VSync (⁦--disable-gpu-vsync⁩). עשוי להפחית השהיית קלט על חשבון קריעת מסך.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1678" />
@@ -3551,7 +3573,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1685" />
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
-        <translation>הרצת תהליך ה-GPU בתוך התהליך הראשי (--in-process-gpu). מעקף עבור חלק מהסביבות המבודדות.</translation>
+        <translation>הרצת תהליך ה-GPU בתוך התהליך הראשי (⁦--in-process-gpu⁩). מעקף עבור חלק מהסביבות המבודדות.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1688" />
@@ -3561,7 +3583,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1695" />
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
-        <translation>כפיית האצה גם כאשר הדרייבר נמצא ברשימת החסימה (--ignore-gpu-blocklist). נסו זאת כדי להפעיל מחדש את ה-GPU.</translation>
+        <translation>כפיית האצה גם כאשר הדרייבר נמצא ברשימת החסימה (⁦--ignore-gpu-blocklist⁩). נסו זאת כדי להפעיל מחדש את ה-GPU.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1698" />
@@ -3571,7 +3593,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1705" />
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
-        <translation>הרצת הכול בתהליך יחיד (--single-process). צורך פחות זיכרון אך יציב פחות.</translation>
+        <translation>הרצת הכול בתהליך יחיד (⁦--single-process⁩). צורך פחות זיכרון אך יציב פחות.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1708" />
@@ -3581,7 +3603,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1715" />
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
-        <translation>שיתוף תהליך רינדור אחד לכל אתר (--process-per-site). מפחית צריכת זיכרון.</translation>
+        <translation>שיתוף תהליך רינדור אחד לכל אתר (⁦--process-per-site⁩). מפחית צריכת זיכרון.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1718" />
@@ -3591,7 +3613,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1725" />
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
-        <translation>בקשה ממנוע ה-JavaScript לצרוך פחות זיכרון על חשבון פגיעה קלה במהירות (V8 --optimize-for-size). מומלץ ליישום שנשאר במגש. מתעלם מכך כשמוגבל למטה זיכרון JavaScript.</translation>
+        <translation>בקשה ממנוע ה-JavaScript לצרוך פחות זיכרון על חשבון פגיעה קלה במהירות (V8 ⁦--optimize-for-size⁩). מומלץ ליישום שנשאר במגש. מתעלם מכך כשמוגבל למטה זיכרון JavaScript.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1728" />
@@ -3662,7 +3684,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1808" />
         <source>A LibreTranslate-compatible "/translate" URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
-        <translation>כתובת URL של "/translate" התואמת ל-LibreTranslate, לדוגמה http://localhost:5000/translate למופע באירוח עצמי.</translation>
+        <translation>כתובת URL של "⁦/translate⁩" התואמת ל-LibreTranslate, לדוגמה http://localhost:5000/translate למופע באירוח עצמי.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1811" />
@@ -3713,7 +3735,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1878" />
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
-        <translation>כתובת URL של /chat/completions התואמת ל-OpenAI, לדוגמה https://api.openai.com/v1/chat/completions או http://localhost:11434/v1/chat/completions עבור Ollama מקומי.</translation>
+        <translation>כתובת URL של ⁦/chat/completions⁩ התואמת ל-OpenAI, לדוגמה https://api.openai.com/v1/chat/completions או http://localhost:11434/v1/chat/completions עבור Ollama מקומי.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1881" />
@@ -3798,7 +3820,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2038" />
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
-        <translation>הגבלת ערימת ה-JavaScript (V8 --max-old-space-size). 0 = אוטומטי. הנמיכו אם היישום צורך יותר מדי RAM.</translation>
+        <translation>הגבלת ערימת ה-JavaScript (V8 ⁦--max-old-space-size⁩). 0 = אוטומטי. הנמיכו אם היישום צורך יותר מדי RAM.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2044" />
@@ -4037,7 +4059,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2530" />
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account's config and Whatly never obtains it itself.</source>
-        <translation>שליחה באמצעות `--send --backend cloud` דרך Meta WhatsApp Business Cloud API — אין צורך בהפעלת WhatsApp Web רצה. אסימון הגישה מסופק על ידכם מ-Meta; הוא נשמר בתצורת חשבון זה ו-Whatly לעולם אינו משיג אותו בעצמו.</translation>
+        <translation>שליחה באמצעות ⁦`--send --backend cloud`⁩ דרך Meta WhatsApp Business Cloud API — אין צורך בהפעלת WhatsApp Web רצה. אסימון הגישה מסופק על ידכם מ-Meta; הוא נשמר בתצורת חשבון זה ו-Whatly לעולם אינו משיג אותו בעצמו.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2540" />
@@ -4278,7 +4300,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="1641" />
         <source>Stylesheets (*.css);;All files (*)</source>
-        <translation>גיליונות סגנון (*.css);;כל הקבצים (*)</translation>
+        <translation>גיליונות סגנון (*⁦.css⁩);;כל הקבצים (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1648" />
@@ -4400,7 +4422,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="2247" />
         <source>JavaScript (*.js);;All files (*)</source>
-        <translation>JavaScript (*.js);;כל הקבצים (*)</translation>
+        <translation>JavaScript (*⁦.js⁩);;כל הקבצים (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="2252" />
@@ -4639,6 +4661,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
     <message>
         <source>Notification style</source>
         <translation>סגנון התראות</translation>
+    </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>עזרה בשיפור התרגום</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>אף דובר ילידי עדיין לא בדק את התרגום הזה.</translation>
     </message>
 </context>
 <context>
@@ -5317,6 +5347,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>מתבצע תמלול… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>כל הצ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>כל תאריך</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>צ&apos;אט</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>צ&apos;אטים: %1. הודעות: %2. החיפוש מתבצע רק במה שייצאת.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>בחירת התיקייה עם הצ&apos;אטים המיוצאים</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>סגירה</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>תאריך</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>נמצאו: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>נמצאו: %1. מוצגות %2 החדשות ביותר.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>מ-</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 החודשים האחרונים</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 הימים האחרונים</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 הימים האחרונים</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>פתיחת הצ&apos;אט</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>פתיחת התיקייה</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>הצ&apos;אטים המיוצאים נקראים…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>תוצאות</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>חיפוש בצ&apos;אטים המיוצאים</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>חיפוש בכל הצ&apos;אטים</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>חיפוש בתיקייה אחרת…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>ההודעה וההודעות שסביבה</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>אין צ&apos;אטים מיוצאים ב-%1. יש להשתמש קודם ב״ייצוא של כמה צ&apos;אטים״.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>את/ה</translation>
     </message>
 </context>
 </TS>

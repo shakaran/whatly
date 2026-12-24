@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, neprebrano: %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Prenosni način</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Iskanje po izvoženih klepetih</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Išči po izvoženih klepetih…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hrani vse v tej mapi:
+%1
+
+Kdor ima mapo, lahko odpre vašo sejo WhatsApp. Zaklepanje aplikacije je ne šifrira, zato jo hranite na šifriranem pogonu, če jo izgubite, pa v telefonu prekinite povezavo z napravo.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ko je Whatly zaklenjen, se ne pošlje nič, noben klepet pa se ne odpre ali ozna
         <source>Notification style</source>
         <translation>Slog obvestil</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Pomagajte ga izboljšati</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Tega prevoda še ni pregledal noben naravni govorec.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Prepisovanje… %1 %</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Vsi klepeti</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Kateri koli datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Klepet</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Klepeti: %1. Sporočila: %2. Išče se samo po tem, kar ste izvozili.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Izberite mapo z izvoženimi klepeti</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zapri</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Najdeno: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Najdeno: %1. Prikazanih je najnovejših %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Od</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Zadnjih 12 mesecev</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Zadnjih 30 dni</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Zadnjih 7 dni</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Sporočilo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Odpri klepet</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Odpri mapo</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Branje izvoženih klepetov…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultati</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Iskanje po izvoženih klepetih</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Išči po vseh klepetih</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Išči v drugi mapi…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Sporočilo in tista okoli njega</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>V mapi %1 ni izvoženih klepetov. Najprej uporabite »Izvozi več klepetov«.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Vi</translation>
     </message>
 </context>
 </TS>

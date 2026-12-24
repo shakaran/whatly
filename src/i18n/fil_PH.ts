@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 hindi pa nababasa</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portable na mode</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Maghanap sa mga na-export na chat</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Maghanap sa mga na-export na chat…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Itinatago ng Whatly ang lahat sa folder na ito:
+%1
+
+Mabubuksan ng sinumang may hawak ng folder ang iyong session sa WhatsApp. Hindi ito ine-encrypt ng lock ng app, kaya itago ito sa naka-encrypt na drive, at i-unlink ang device mula sa iyong telepono kung mawala mo ito.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Walang ipinapadala habang naka-lock ang Whatly, at walang chat na binubuksan o m
         <source>Notification style</source>
         <translation>Estilo ng abiso</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Tumulong na pagandahin ito</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Wala pang katutubong nagsasalita na nakasuri sa salin na ito.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Tina-transcribe… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Lahat ng chat</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Anumang petsa</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Mga chat: %1. Mga mensahe: %2. Ang mga na-export mo lang ang hinahanapan.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Piliin ang folder na may mga na-export na chat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Isara</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Petsa</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Nahanap: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Nahanap: %1. Ipinapakita ang pinakabagong %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Mula</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Nakaraang 12 buwan</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Nakaraang 30 araw</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Nakaraang 7 araw</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mensahe</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buksan ang chat</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Buksan ang folder</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Binabasa ang mga na-export na chat…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Mga resulta</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Maghanap sa mga na-export na chat</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Maghanap sa lahat ng chat</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Maghanap sa ibang folder…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ang mensahe at ang mga nakapaligid dito</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Walang na-export na chat sa %1. Gamitin muna ang “Mag-export ng ilang chat”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ikaw</translation>
     </message>
 </context>
 </TS>

@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 aan la akhrin</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Habka la qaadan karo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ka raadi sheekooyinka la dhoofiyay</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Ka raadi sheekooyinka la dhoofiyay…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly wax walba wuxuu ku kaydiyaa galkan:
+%1
+
+Qof kasta oo haysta galka wuu furi karaa fadhigaaga WhatsApp. Qufulka barnaamijku ma sireeyo galka, markaa ku hay kayd sireysan, haddii aad lumisana taleefankaaga ka fur xiriirka aaladda.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Waxba lama diro inta Whatly quful yahay, sheekana lama furo lamana calaamadeeyo 
         <source>Notification style</source>
         <translation>Qaabka ogeysiiska</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ka caawi hagaajinteeda</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Weli ma jiro qof afkan u dhashay oo dib u eegay turjumaaddan.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Qoraal ayaa loo beddelayaa… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Dhammaan sheekooyinka</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Taariikh kasta</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sheeko</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Sheekooyin: %1. Farriimo: %2. Waxa keliya ee la raadiyo waa waxa aad dhoofisay.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Dooro galka ay ku jiraan sheekooyinka la dhoofiyay</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Taariikhda</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>La helay: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>La helay: %1. Waxaa la muujinayaa %2 ee ugu cusub.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Laga bilaabo</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12kii bilood ee u dambeeyay</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30kii maalmood ee u dambeeyay</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7dii maalmood ee u dambeeyay</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Farriin</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fur sheekada</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fur galka</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Waxaa la akhrinayaa sheekooyinka la dhoofiyay…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Natiijooyinka</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ka raadi sheekooyinka la dhoofiyay</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Ka raadi dhammaan sheekooyinka</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Ka raadi gal kale…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Farriinta iyo kuwa ku xeeran</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Ma jiraan sheekooyin la dhoofiyay oo ku jira %1. Marka hore isticmaal “Dhoofi dhowr sheeko”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Adiga</translation>
     </message>
 </context>
 </TS>

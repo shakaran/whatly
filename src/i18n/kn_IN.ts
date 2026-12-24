@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ಓದದಿರುವವು</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>ಪೋರ್ಟಬಲ್ ಮೋಡ್</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕಿ</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕಿ…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ಎಲ್ಲವನ್ನೂ ಈ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಇಡುತ್ತದೆ:
+%1
+
+ಈ ಫೋಲ್ಡರ್ ಹೊಂದಿರುವ ಯಾರಾದರೂ ನಿಮ್ಮ WhatsApp ಸೆಷನ್ ತೆರೆಯಬಹುದು. ಅಪ್ಲಿಕೇಶನ್ ಲಾಕ್ ಇದನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಇದನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಡ್ರೈವ್‌ನಲ್ಲಿ ಇರಿಸಿ, ಮತ್ತು ಇದು ಕಳೆದುಹೋದರೆ ನಿಮ್ಮ ಫೋನ್‌ನಿಂದ ಸಾಧನವನ್ನು ಅನ್‌ಲಿಂಕ್ ಮಾಡಿ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly ಲಾಕ್ ಆಗಿರುವಾಗ ಏನನ್ನೂ ಕಳುಹಿ�
         <source>Notification style</source>
         <translation>ಅಧಿಸೂಚನೆ ಶೈಲಿ</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ಇದನ್ನು ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡಿ</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ಮಾತೃಭಾಷಿಕರು ಯಾರೂ ಈ ಅನುವಾದವನ್ನು ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ಎಲ್ಲಾ ಚಾಟ್‌ಗಳು</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ಯಾವುದೇ ದಿನಾಂಕ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ಚಾಟ್</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ಚಾಟ್‌ಗಳು: %1. ಸಂದೇಶಗಳು: %2. ನೀವು ರಫ್ತು ಮಾಡಿದವುಗಳಲ್ಲಿ ಮಾತ್ರ ಹುಡುಕಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳಿರುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ಮುಚ್ಚಿ</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>ದಿನಾಂಕ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>ಸಿಕ್ಕಿದ್ದು: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>ಸಿಕ್ಕಿದ್ದು: %1. ಇತ್ತೀಚಿನ %2 ತೋರಿಸಲಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>ಇಂದ</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>ಕಳೆದ 12 ತಿಂಗಳುಗಳು</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>ಕಳೆದ 30 ದಿನಗಳು</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>ಕಳೆದ 7 ದಿನಗಳು</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>ಸಂದೇಶ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ಚಾಟ್ ತೆರೆಯಿರಿ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳನ್ನು ಓದಲಾಗುತ್ತಿದೆ…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ಫಲಿತಾಂಶಗಳು</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕಿ</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ಎಲ್ಲಾ ಚಾಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕಿ</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>ಬೇರೆ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಹುಡುಕಿ…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>ಸಂದೇಶ ಮತ್ತು ಅದರ ಸುತ್ತಲಿನ ಸಂದೇಶಗಳು</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 ನಲ್ಲಿ ರಫ್ತು ಮಾಡಿದ ಚಾಟ್‌ಗಳಿಲ್ಲ. ಮೊದಲು “ಹಲವು ಚಾಟ್‌ಗಳನ್ನು ರಫ್ತು ಮಾಡಿ” ಬಳಸಿ.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>ನೀವು</translation>
     </message>
 </context>
 </TS>

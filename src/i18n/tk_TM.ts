@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 okalmadyk</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Göterilýän režim</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Eksport edilen söhbetlerde gözleg</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Eksport edilen söhbetlerde gözle…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ähli zady şu bukjada saklaýar:
+%1
+
+Bukja kimde bolsa, siziň WhatsApp sessiýaňyzy açyp biler. Programmanyň gulpy ony şifrlemeýär, şonuň üçin ony şifrlenen diskde saklaň we ýitirseňiz, telefonyňyzdan enjamyň baglanyşygyny aýryň.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly gulply wagty hiç zat iberilmeýär, hiç bir söhbet açylmaýar ýa-da 
         <source>Notification style</source>
         <translation>Bildiriş stili</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ony gowulandyrmaga kömek ediň</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Bu terjimäni entek hiç bir ene dilli adam gözden geçirmedi.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Tekste öwrülýär… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Ähli söhbetler</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Islendik sene</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Söhbet</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Söhbetler: %1. Habarlar: %2. Diňe eksport eden zatlaryňyzda gözlenýär.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Eksport edilen söhbetleriň bukjasyny saýlaň</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ýap</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Sene</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Tapyldy: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Tapyldy: %1. Iň täze %2 sanysy görkezilýär.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Başy</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Soňky 12 aý</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Soňky 30 gün</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Soňky 7 gün</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Hat</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Söhbeti aç</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Bukjany aç</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Eksport edilen söhbetler okalýar…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Netijeler</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Eksport edilen söhbetlerde gözleg</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Ähli söhbetlerde gözle</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Başga bukjada gözle…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Habar we onuň töweregindäkiler</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 içinde eksport edilen söhbet ýok. Ilki «Birnäçe söhbeti eksport et» buýrugyny ulanyň.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Siz</translation>
     </message>
 </context>
 </TS>

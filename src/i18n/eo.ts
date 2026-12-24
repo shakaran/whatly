@@ -1715,6 +1715,28 @@ Bonvolu unue agordi la pasvorton en la Agordoj.
         <source>%1, %2 unread</source>
         <translation>%1, %2 nelegitaj</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portebla reĝimo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Serĉi en eksportitaj babiloj</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Serĉi en eksportitaj babiloj…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly konservas ĉion en ĉi tiu dosierujo:
+%1
+
+Kiu ajn havas la dosierujon, tiu povas malfermi vian seancon de WhatsApp. La aplikaĵa ŝloso ne ĉifras ĝin, do konservu ĝin sur ĉifrita disko, kaj malligu la aparaton per via telefono, se vi perdos ĝin.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4667,6 +4689,14 @@ Nenio estas sendata dum Whatly estas ŝlosita, kaj neniu babilo estas malfermata
         <source>Notification style</source>
         <translation>Stilo de sciigoj</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Helpu plibonigi ĝin</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Neniu flua parolanto ankoraŭ kontrolis ĉi tiun tradukon.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5347,6 +5377,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transskribado… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Ĉiuj babiloj</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Iu ajn dato</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Babilo</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Babiloj: %1. Mesaĝoj: %2. Oni serĉas nur en tio, kion vi eksportis.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Elektu la dosierujon kun la eksportitaj babiloj</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermi</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Dato</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Trovitaj: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Trovitaj: %1. La plej novaj %2 estas montrataj.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>De</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Lastaj 12 monatoj</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Lastaj 30 tagoj</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Lastaj 7 tagoj</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesaĝo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Malfermi babilon</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Malfermi dosierujon</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Legado de la eksportitaj babiloj…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultoj</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Serĉi en eksportitaj babiloj</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Serĉi en ĉiuj babiloj</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Serĉi en alia dosierujo…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>La mesaĝo kaj tiuj ĉirkaŭ ĝi</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Ne estas eksportitaj babiloj en %1. Unue uzu “Eksporti plurajn babilojn”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Vi</translation>
     </message>
 </context>
 </TS>

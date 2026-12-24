@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 uleste</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portabel modus</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Søk i eksporterte chatter</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Søk i eksporterte chatter…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly lagrer alt i denne mappen:
+%1
+
+Alle som har mappen, kan åpne WhatsApp-økten din. Applåsen krypterer den ikke, så oppbevar den på en kryptert stasjon, og koble fra enheten på telefonen hvis du mister den.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ingenting sendes mens Whatly er låst, og ingen chat åpnes eller merkes som les
         <source>Notification style</source>
         <translation>Varselstil</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Hjelp til med å forbedre den</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ingen med norsk som morsmål har gått gjennom denne oversettelsen ennå.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transkriberer… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Alle chatter</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Alle datoer</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chatter: %1. Meldinger: %2. Det søkes bare i det du har eksportert.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Velg mappen med de eksporterte chattene</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Lukk</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Dato</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Funnet: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Funnet: %1. De nyeste %2 vises.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Fra</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Siste 12 måneder</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Siste 30 dager</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Siste 7 dager</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Melding</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Åpne chat</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Åpne mappe</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Leser de eksporterte chattene…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultater</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Søk i eksporterte chatter</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Søk i alle chatter</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Søk i en annen mappe…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Meldingen og de rundt den</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Det finnes ingen eksporterte chatter i %1. Bruk «Eksporter flere chatter» først.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Du</translation>
     </message>
 </context>
 </TS>

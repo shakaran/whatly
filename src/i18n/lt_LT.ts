@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, neskaitytų: %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Nešiojamasis režimas</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ieškoti eksportuotuose pokalbiuose</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Ieškoti eksportuotuose pokalbiuose…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly viską laiko šiame aplanke:
+%1
+
+Kiekvienas, turintis šį aplanką, gali atverti jūsų WhatsApp seansą. Programos užraktas jo nešifruoja, todėl laikykite jį šifruotame diske, o jei jį pamestumėte, telefone atsiekite įrenginį.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Kol Whatly užrakinta, niekas nesiunčiama, o pokalbiai neatidaromi ir nepažymi
         <source>Notification style</source>
         <translation>Pranešimų stilius</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Padėkite jį patobulinti</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Šio vertimo dar neperžiūrėjo joks gimtakalbis.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transkribuojama… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Visi pokalbiai</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Bet kuri data</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Pokalbis</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Pokalbiai: %1. Žinutės: %2. Ieškoma tik tarp to, ką eksportavote.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Pasirinkite aplanką su eksportuotais pokalbiais</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Rasta: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Rasta: %1. Rodomi naujausi: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Nuo</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Pastarieji 12 mėnesių</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Pastarosios 30 dienų</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Pastarosios 7 dienos</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Žinutė</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Atidaryti pokalbį</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Atidaryti aplanką</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Skaitomi eksportuoti pokalbiai…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultatai</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ieškoti eksportuotuose pokalbiuose</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Ieškoti visuose pokalbiuose</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Ieškoti kitame aplanke…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Žinutė ir greta jos esančios žinutės</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Aplanke %1 nėra eksportuotų pokalbių. Pirmiausia pasinaudokite „Eksportuoti kelis pokalbius“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Jūs</translation>
     </message>
 </context>
 </TS>

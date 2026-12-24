@@ -1695,6 +1695,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, nepřečtené: %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Přenosný režim</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Hledat v exportovaných chatech</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Hledat v exportovaných chatech…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ukládá vše do této složky:
+%1
+
+Kdokoli má tuto složku, může otevřít vaši relaci WhatsApp. Zámek aplikace ji nešifruje, proto ji mějte na šifrovaném disku, a pokud ji ztratíte, odpojte propojené zařízení v telefonu.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4640,6 +4662,14 @@ Když je Whatly uzamčen, nic se neodesílá a žádný chat se neotevírá ani 
         <source>Notification style</source>
         <translation>Styl oznámení</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Pomozte ho vylepšit</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Tento překlad zatím nezkontroloval žádný rodilý mluvčí.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5317,6 +5347,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Přepisování… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Všechny chaty</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Libovolné datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chaty: %1. Zprávy: %2. Prohledává se jen to, co jste exportovali.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Vyberte složku s exportovanými chaty</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zavřít</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Nalezeno: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Nalezeno: %1. Počet zobrazených nejnovějších: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Od</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Posledních 12 měsíců</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Posledních 30 dní</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Posledních 7 dní</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Zpráva</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otevřít chat</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Otevřít složku</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Načítání exportovaných chatů…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Výsledky</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Hledat v exportovaných chatech</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Hledat ve všech chatech</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Hledat v jiné složce…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Zpráva a zprávy kolem ní</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>V %1 nejsou žádné exportované chaty. Nejprve použijte „Exportovat více chatů“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Vy</translation>
     </message>
 </context>
 </TS>

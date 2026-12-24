@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 të palexuara</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Mënyra portative</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Kërkim në bisedat e eksportuara</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Kërko në bisedat e eksportuara…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ruan gjithçka në këtë dosje:
+%1
+
+Kushdo që e ka dosjen mund të hapë sesionin tuaj të WhatsApp. Kyçja e aplikacionit nuk e enkripton atë, ndaj mbajeni në një disk të enkriptuar dhe, nëse e humbni, hiqeni lidhjen e pajisjes nga telefoni juaj.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Asgjë nuk dërgohet ndërsa Whatly është i kyçur, dhe asnjë bisedë nuk hap
         <source>Notification style</source>
         <translation>Stili i njoftimeve</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ndihmoni për ta përmirësuar</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Asnjë folës amtar nuk e ka shqyrtuar ende këtë përkthim.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Duke transkriptuar… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Të gjitha bisedat</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Çdo datë</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Biseda</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Biseda: %1. Mesazhe: %2. Kërkohet vetëm në ato që keni eksportuar.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Zgjidhni dosjen me bisedat e eksportuara</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mbyll</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>U gjetën: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>U gjetën: %1. Shfaqen %2 më të rejat.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Nga</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 muajt e fundit</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 ditët e fundit</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 ditët e fundit</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesazhi</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Hap bisedën</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Hap dosjen</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Po lexohen bisedat e eksportuara…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultatet</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Kërkim në bisedat e eksportuara</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Kërko në të gjitha bisedat</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Kërko në një dosje tjetër…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mesazhi dhe ato përreth tij</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Nuk ka biseda të eksportuara në %1. Përdorni më parë „Eksporto disa biseda“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ju</translation>
     </message>
 </context>
 </TS>

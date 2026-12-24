@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 oxunmamış</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Daşına bilən rejim</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>İxrac edilmiş çatlarda axtar</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>İxrac edilmiş çatlarda axtar…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hər şeyi bu qovluqda saxlayır:
+%1
+
+Qovluğu əldə edən hər kəs WhatsApp sessiyanızı aça bilər. Tətbiq kilidi onu şifrələmir, ona görə də qovluğu şifrələnmiş diskdə saxlayın və itirsəniz, telefonunuzdan cihazın əlaqəsini kəsin.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly kilidli olduqda heç nə göndərilmir, heç bir çat açılmır və oxun
         <source>Notification style</source>
         <translation>Bildiriş üslubu</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Təkmilləşdirməyə kömək edin</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Bu tərcüməni hələ heç bir ana dili daşıyıcısı yoxlamayıb.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Mətnə çevrilir… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Bütün çatlar</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>İstənilən tarix</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Çat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Çatlar: %1. Mesajlar: %2. Yalnız ixrac etdikləriniz axtarılır.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>İxrac edilmiş çatların olduğu qovluğu seçin</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bağla</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Tarix</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Tapıldı: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Tapıldı: %1. Ən yeni %2 nəticə göstərilir.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Başlanğıc</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Son 12 ay</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Son 30 gün</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Son 7 gün</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesaj</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Çatı aç</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Qovluğu aç</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>İxrac edilmiş çatlar oxunur…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Nəticələr</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>İxrac edilmiş çatlarda axtar</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Bütün çatlarda axtar</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Başqa qovluqda axtar…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mesaj və ətrafındakılar</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Bu qovluqda ixrac edilmiş çat yoxdur: %1. Əvvəlcə «Bir neçə çatı ixrac et» seçimindən istifadə edin.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Siz</translation>
     </message>
 </context>
 </TS>

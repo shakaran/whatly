@@ -1710,6 +1710,28 @@ Mở Cài đặt ngay bây giờ?</translation>
         <source>%1, %2 unread</source>
         <translation>%1, %2 chưa đọc</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Chế độ di động</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Tìm trong các cuộc trò chuyện đã xuất</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Tìm trong các cuộc trò chuyện đã xuất…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly lưu mọi thứ trong thư mục này:
+%1
+
+Bất kỳ ai có thư mục này đều có thể mở phiên WhatsApp của bạn. Khóa ứng dụng không mã hóa thư mục, vì vậy hãy giữ nó trên ổ đĩa được mã hóa và hủy liên kết thiết bị từ điện thoại nếu bạn làm mất nó.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Không có gì được gửi khi Whatly đang khóa, và không cuộc trò chu
         <source>Notification style</source>
         <translation>Kiểu thông báo</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Giúp cải thiện bản dịch</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Chưa có người bản ngữ nào duyệt lại bản dịch này.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Bạn có muốn tải lại trang không?</translation>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Đang chép lời… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Tất cả cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Bất kỳ ngày nào</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Cuộc trò chuyện: %1. Tin nhắn: %2. Chỉ tìm trong những gì bạn đã xuất.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Chọn thư mục chứa các cuộc trò chuyện đã xuất</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ngày</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Tìm thấy: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Tìm thấy: %1. Đang hiển thị %2 tin nhắn mới nhất.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Từ</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 tháng qua</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 ngày qua</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 ngày qua</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Tin nhắn</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Mở cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Mở thư mục</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Đang đọc các cuộc trò chuyện đã xuất…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Kết quả</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Tìm trong các cuộc trò chuyện đã xuất</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Tìm trong tất cả cuộc trò chuyện</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Tìm trong thư mục khác…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Tin nhắn và các tin nhắn xung quanh</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Không có cuộc trò chuyện đã xuất nào trong %1. Trước tiên hãy dùng “Xuất nhiều cuộc trò chuyện”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Bạn</translation>
     </message>
 </context>
 </TS>

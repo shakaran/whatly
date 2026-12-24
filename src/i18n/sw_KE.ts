@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 haijasomwa</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Hali ya kubebeka</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Tafuta katika mazungumzo yaliyohamishwa</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Tafuta katika mazungumzo yaliyohamishwa…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly huhifadhi kila kitu katika folda hii:
+%1
+
+Yeyote aliye na folda hii anaweza kufungua kipindi chako cha WhatsApp. Kufuli la programu haliisimbi folda kwa njia fiche, kwa hiyo iweke kwenye hifadhi iliyosimbwa, na utenganishe kifaa kutoka kwenye simu yako ukiipoteza.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Hakuna kinachotumwa Whatly ikiwa imefungwa, na hakuna mazungumzo yanayofunguliwa
         <source>Notification style</source>
         <translation>Mtindo wa arifa</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Saidia kuiboresha</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Bado hakuna mzungumzaji asilia aliyekagua tafsiri hii.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Inanukuu… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Mazungumzo yote</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Tarehe yoyote</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Mazungumzo</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Mazungumzo: %1. Ujumbe: %2. Utafutaji hufanyika tu katika yale uliyohamisha.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Chagua folda yenye mazungumzo yaliyohamishwa</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Funga</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Tarehe</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Zilizopatikana: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Zilizopatikana: %1. Zinaonyeshwa %2 za hivi karibuni zaidi.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Kutoka</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Miezi 12 iliyopita</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Siku 30 zilizopita</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Siku 7 zilizopita</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Ujumbe</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fungua mazungumzo</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fungua folda</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Inasoma mazungumzo yaliyohamishwa…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Matokeo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Tafuta katika mazungumzo yaliyohamishwa</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Tafuta katika mazungumzo yote</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Tafuta katika folda nyingine…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ujumbe huo na ulio karibu nao</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Hakuna mazungumzo yaliyohamishwa katika %1. Tumia “Hamisha mazungumzo kadhaa” kwanza.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Wewe</translation>
     </message>
 </context>
 </TS>

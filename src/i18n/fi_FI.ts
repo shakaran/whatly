@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 lukematonta</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Kannettava tila</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Hae viedyistä keskusteluista</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Hae viedyistä keskusteluista…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly säilyttää kaiken tässä kansiossa:
+%1
+
+Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus ei salaa sitä, joten säilytä se salatulla asemalla ja poista laitteen linkitys puhelimestasi, jos kadotat sen.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Mitään ei lähetetä, kun Whatly on lukittu, eikä mitään keskustelua avata 
         <source>Notification style</source>
         <translation>Ilmoitustyyli</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Auta parantamaan sitä</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Kukaan äidinkielinen puhuja ei ole vielä tarkistanut tätä käännöstä.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Litteroidaan… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Kaikki keskustelut</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Mikä tahansa päivä</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Keskusteluja: %1. Viestejä: %2. Haku kattaa vain viemäsi keskustelut.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Valitse kansio, jossa viedyt keskustelut ovat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Päivämäärä</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Löytyi: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Löytyi: %1. Näytetään uusimmat %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Alkaen</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Viimeiset 12 kuukautta</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Viimeiset 30 päivää</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Viimeiset 7 päivää</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Viesti</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Avaa kansio</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Luetaan vietyjä keskusteluja…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Tulokset</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Hae viedyistä keskusteluista</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Hae kaikista keskusteluista</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Hae toisesta kansiosta…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Viesti ja sitä ympäröivät viestit</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Kansiossa %1 ei ole vietyjä keskusteluja. Käytä ensin toimintoa ”Vie useita keskusteluja”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Sinä</translation>
     </message>
 </context>
 </TS>

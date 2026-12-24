@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 olvasatlan</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Hordozható mód</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Keresés az exportált csevegésekben</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Keresés az exportált csevegésekben…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>A Whatly mindent ebben a mappában tárol:
+%1
+
+Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkalmazászár nem titkosítja, ezért tartsa titkosított meghajtón, és ha elveszíti, válassza le az eszközt a telefonjáról.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Semmi sem kerül elküldésre, amíg a Whatly zárolva van, és egyetlen cseveg�
         <source>Notification style</source>
         <translation>Értesítési stílus</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Segítsen javítani</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ezt a fordítást még nem ellenőrizte anyanyelvi beszélő.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Átírás folyamatban… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Minden csevegés</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Bármilyen dátum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Csevegés</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Csevegések: %1. Üzenetek: %2. A keresés csak az exportált tartalomra terjed ki.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Válassza ki az exportált csevegések mappáját</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Dátum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Találatok: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Találatok: %1. Megjelenítve a legújabb %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Ettől</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Utolsó 12 hónap</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Utolsó 30 nap</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Utolsó 7 nap</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Üzenet</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Csevegés megnyitása</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Mappa megnyitása</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Exportált csevegések beolvasása…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Találatok</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Keresés az exportált csevegésekben</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Keresés minden csevegésben</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Keresés másik mappában…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Az üzenet és a körülötte lévők</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Nincsenek exportált csevegések itt: %1. Először használja a „Több csevegés exportálása” funkciót.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ön</translation>
     </message>
 </context>
 </TS>

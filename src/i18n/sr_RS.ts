@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 непрочитано</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Преносиви режим</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Претрага извезених ћаскања</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Претражи извезена ћаскања…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly чува све у овој фасцикли:
+%1
+
+Ко год има фасциклу може да отвори вашу WhatsApp сесију. Закључавање апликације је не шифрује, зато је држите на шифрованом диску, а ако је изгубите, прекините везу са уређајем на телефону.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>Стил обавештења</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Помозите да се побољша</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ниједан изворни говорник још није прегледао овај превод.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Претварање у текст… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Сва ћаскања</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Било који датум</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Ћаскање</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Ћаскања: %1. Поруке: %2. Претражује се само оно што сте извезли.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Изаберите фасциклу са извезеним ћаскањима</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Датум</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Пронађено: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Пронађено: %1. Број приказаних најновијих: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Од</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Последњих 12 месеци</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Последњих 30 дана</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Последњих 7 дана</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Порука</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Отвори ћаскање</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Отвори фасциклу</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Читање извезених ћаскања…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Резултати</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Претрага извезених ћаскања</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Претражи сва ћаскања</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Претражи у другој фасцикли…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Порука и оне око ње</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Нема извезених ћаскања у %1. Прво употребите „Извези више ћаскања“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ви</translation>
     </message>
 </context>
 </TS>

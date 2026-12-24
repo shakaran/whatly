@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 irakurri gabe</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Modu eramangarria</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Bilatu esportatutako txatetan</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Bilatu esportatutako txatetan…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly-k dena karpeta honetan gordetzen du:
+%1
+
+Karpeta duen edonork ireki dezake zure WhatsApp saioa. Aplikazioaren blokeoak ez du zifratzen; beraz, gorde ezazu zifratutako unitate batean, eta, galtzen baduzu, kendu gailuaren lotura telefonotik.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ez da ezer bidaltzen Whatly blokeatuta dagoen bitartean, eta ez da txatik irekit
         <source>Notification style</source>
         <translation>Jakinarazpen-estiloa</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Lagundu hobetzen</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Jatorrizko hiztun batek ere ez du oraindik itzulpen hau berrikusi.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transkribatzen… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Txat guztiak</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Edozein data</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Txata</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Txatak: %1. Mezuak: %2. Esportatu duzunean bakarrik bilatzen da.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Aukeratu esportatutako txatak dituen karpeta</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Itxi</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Aurkituta: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Aurkituta: %1. Berrienak erakusten dira: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Noiztik</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Azken 12 hilabeteak</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Azken 30 egunak</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Azken 7 egunak</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mezua</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ireki txata</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Ireki karpeta</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Esportatutako txatak irakurtzen…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Emaitzak</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Bilatu esportatutako txatetan</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Bilatu txat guztietan</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Bilatu beste karpeta batean…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mezua eta ingurukoak</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Ez dago esportatutako txatik hemen: %1. Erabili lehenik «Esportatu hainbat txat».</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Zu</translation>
     </message>
 </context>
 </TS>

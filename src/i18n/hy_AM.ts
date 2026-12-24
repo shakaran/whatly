@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 չկարդացված</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Շարժական ռեժիմ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Որոնել արտահանված զրույցներում</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Որոնել արտահանված զրույցներում…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly-ն ամեն ինչ պահում է այս պանակում՝
+%1
+
+Ով ունի այս պանակը, կարող է բացել ձեր WhatsApp-ի աշխատաշրջանը։ Հավելվածի կողպումը չի գաղտնագրում այն, ուստի պահեք այն գաղտնագրված կրիչի վրա և կորցնելու դեպքում հեռախոսից անջատեք կապված սարքը։</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>Ծանուցումների ոճը</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Օգնել բարելավել այն</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Լեզվի ոչ մի կրող դեռ չի ստուգել այս թարգմանությունը։</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Վերածվում է տեքստի… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Բոլոր զրույցները</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Ցանկացած ամսաթիվ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Զրույց</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Զրույցներ՝ %1։ Հաղորդագրություններ՝ %2։ Որոնվում է միայն այն, ինչ արտահանել եք։</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Ընտրեք արտահանված զրույցների պանակը</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Փակել</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ամսաթիվ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Գտնվել է՝ %1։</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Գտնվել է՝ %1։ Ցուցադրվում են ամենանորերը՝ %2։</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Սկիզբ՝</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Վերջին 12 ամիսը</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Վերջին 30 օրը</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Վերջին 7 օրը</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Հաղորդագրություն</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Բացել զրույցը</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Բացել պանակը</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Արտահանված զրույցների ընթերցում…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Արդյունքներ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Որոնել արտահանված զրույցներում</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Որոնել բոլոր զրույցներում</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Որոնել այլ պանակում…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Հաղորդագրությունը և դրա շուրջ եղածները</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 պանակում արտահանված զրույցներ չկան։ Նախ օգտագործեք «Արտահանել մի քանի զրույց» հրամանը։</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Դուք</translation>
     </message>
 </context>
 </TS>

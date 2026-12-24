@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 уншаагүй</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Зөөврийн горим</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспортолсон чатаас хайх</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Экспортолсон чатаас хайх…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly бүх зүйлийг энэ хавтсанд хадгалдаг:
+%1
+
+Энэ хавтастай хэн ч таны WhatsApp сессийг нээж чадна. Програмын түгжээ үүнийг шифрлэдэггүй тул шифрлэгдсэн диск дээр хадгалж, хэрэв алдвал утаснаасаа төхөөрөмжийн холболтыг салгаарай.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly түгжигдсэн үед юу ч илгээхгүй бөгөөд ям�
         <source>Notification style</source>
         <translation>Мэдэгдлийн загвар</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Сайжруулахад туслаарай</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Энэ орчуулгыг төрөлх хэлтэй хүн хараахан хянаагүй байна.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Текст болгож байна… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Бүх чат</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Дурын огноо</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Чат: %1. Мессеж: %2. Зөвхөн таны экспортолсон зүйлээс хайна.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Экспортолсон чатууд байгаа хавтсыг сонгоно уу</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Хаах</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Огноо</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Олдсон: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Олдсон: %1. Хамгийн сүүлийн %2-г харуулж байна.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Эхлэх</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Сүүлийн 12 сар</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Сүүлийн 30 хоног</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Сүүлийн 7 хоног</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Зурвас</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Чат нээх</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Хавтас нээх</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Экспортолсон чатуудыг уншиж байна…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Үр дүн</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспортолсон чатаас хайх</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Бүх чатаас хайх</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Өөр хавтаснаас хайх…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Мессеж ба түүний өмнөх, дараах мессежүүд</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 дотор экспортолсон чат алга. Эхлээд «Хэд хэдэн чат экспортлох» үйлдлийг ашиглана уу.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Та</translation>
     </message>
 </context>
 </TS>

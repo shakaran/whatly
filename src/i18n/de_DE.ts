@@ -1710,6 +1710,28 @@ Sie können jedes Konto in ein eigenes Fenster ziehen: Klicken Sie mit der recht
         <source>%1, %2 unread</source>
         <translation>%1, %2 ungelesen</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portabler Modus</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Exportierte Chats durchsuchen</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Exportierte Chats durchsuchen…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly speichert alles in diesem Ordner:
+%1
+
+Wer den Ordner hat, kann deine WhatsApp-Sitzung öffnen. Die App-Sperre verschlüsselt ihn nicht. Bewahre ihn deshalb auf einem verschlüsselten Laufwerk auf und entferne das verknüpfte Gerät über dein Telefon, falls du ihn verlierst.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Solange Whatly gesperrt ist, wird nichts gesendet, und kein Chat wird geöffnet 
         <source>Notification style</source>
         <translation>Benachrichtigungsstil</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Hilf mit, sie zu verbessern</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Diese Übersetzung wurde noch nicht von einem Muttersprachler geprüft.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Möchten Sie die Seite neu laden?</translation>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Wird transkribiert… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Alle Chats</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Beliebiges Datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chats: %1. Nachrichten: %2. Durchsucht wird nur, was du exportiert hast.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Ordner mit den exportierten Chats wählen</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Schließen</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Gefunden: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Gefunden: %1. Die neuesten %2 werden angezeigt.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Von</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Letzte 12 Monate</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Letzte 30 Tage</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Letzte 7 Tage</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Nachricht</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chat öffnen</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Ordner öffnen</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Exportierte Chats werden gelesen…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Ergebnisse</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Exportierte Chats durchsuchen</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>In allen Chats suchen</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>In einem anderen Ordner suchen…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Die Nachricht und die umliegenden</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>In %1 gibt es keine exportierten Chats. Verwende zuerst „Mehrere Chats exportieren“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Du</translation>
     </message>
 </context>
 </TS>

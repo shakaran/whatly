@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1၊ မဖတ်ရသေးသော %2 ခု</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>သယ်ဆောင်ရလွယ်သောမုဒ်</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ထုတ်ယူထားသော ချတ်များတွင် ရှာဖွေရန်</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ထုတ်ယူထားသော ချတ်များတွင် ရှာဖွေရန်…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly သည် အရာအားလုံးကို ဤဖိုလ်ဒါတွင် သိမ်းဆည်းသည်-
+%1
+
+ဤဖိုလ်ဒါကို ရရှိသူ မည်သူမဆို သင်၏ WhatsApp စက်ရှင်ကို ဖွင့်နိုင်သည်။ အက်ပ်လော့ခ်သည် ၎င်းကို ကုဒ်ဝှက်မပေးသောကြောင့် ကုဒ်ဝှက်ထားသော ဒရိုက်တွင် သိမ်းထားပါ၊ ပျောက်ဆုံးပါက သင့်ဖုန်းမှ စက်ပစ္စည်းချိတ်ဆက်မှုကို ဖြုတ်ပါ။</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly ကို လော့ခ်ချထားစဉ် မည်သည့�
         <source>Notification style</source>
         <translation>အသိပေးချက် ပုံစံ</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ပိုကောင်းအောင် ကူညီပေးရန်</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ဤဘာသာပြန်ကို မိခင်ဘာသာစကားပြောသူ မည်သူမျှ မစစ်ဆေးရသေးပါ။</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>စာသားပြောင်းနေသည်… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ချတ်အားလုံး</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>မည်သည့်ရက်စွဲမဆို</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ချတ်</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ချတ်များ- %1။ မက်ဆေ့ချ်များ- %2။ သင် ထုတ်ယူထားသည်များကိုသာ ရှာဖွေပါသည်။</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ထုတ်ယူထားသော ချတ်များရှိသည့် ဖိုလ်ဒါကို ရွေးပါ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ပိတ်ရန်</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>ရက်စွဲ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>တွေ့ရှိမှု- %1။</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>တွေ့ရှိမှု- %1။ နောက်ဆုံး %2 ခုကို ပြထားသည်။</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>မှ</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>ပြီးခဲ့သော ၁၂ လ</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>ပြီးခဲ့သော ရက် ၃၀</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>ပြီးခဲ့သော ၇ ရက်</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>မက်ဆေ့ချ်</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ချတ်ဖွင့်ရန်</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ဖိုလ်ဒါဖွင့်ရန်</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ထုတ်ယူထားသော ချတ်များကို ဖတ်နေသည်…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ရလဒ်များ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ထုတ်ယူထားသော ချတ်များတွင် ရှာဖွေရန်</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ချတ်အားလုံးတွင် ရှာဖွေရန်</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>အခြားဖိုလ်ဒါတွင် ရှာဖွေရန်…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>ဤမက်ဆေ့ချ်နှင့် ၎င်း၏ ရှေ့နောက်ရှိ မက်ဆေ့ချ်များ</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 တွင် ထုတ်ယူထားသော ချတ်များ မရှိပါ။ “ချတ်အများအပြား ထုတ်ယူရန်” ကို ဦးစွာ အသုံးပြုပါ။</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>သင်</translation>
     </message>
 </context>
 </TS>

@@ -1710,6 +1710,28 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>%1, %2 unread</source>
         <translation>%1، %2 غير مقروءة</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>الوضع المحمول</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>البحث في المحادثات المُصدَّرة</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>البحث في المحادثات المُصدَّرة…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>يحتفظ Whatly بكل شيء في هذا المجلد:
+%1
+
+يمكن لأي شخص لديه المجلد فتح جلسة WhatsApp الخاصة بك. قفل التطبيق لا يشفّره، لذا احتفظ به على قرص مشفَّر، وألغِ ربط الجهاز من هاتفك إذا فقدته.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -3188,7 +3210,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="710"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Load a .css file to restyle WhatsApp Web — the community stylesheets (catppuccin and the like) work here. Applied on top of the chat theme.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;حمّل ملف .css لإعادة تصميم WhatsApp Web — أوراق أنماط المجتمع (مثل catppuccin) تعمل هنا. تُطبَّق فوق سمة المحادثة.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;حمّل ملف ⁦.css⁩ لإعادة تصميم WhatsApp Web — أوراق أنماط المجتمع (مثل catppuccin) تعمل هنا. تُطبَّق فوق سمة المحادثة.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="713"/>
@@ -3527,7 +3549,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1601"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
-        <translation>احفظ هذا الحساب (الإعدادات والجلسة والإضافات) في أرشيف .tar.gz. يحتوي الأرشيف على جلستك المسجَّلة الدخول — حافظ على خصوصيته.</translation>
+        <translation>احفظ هذا الحساب (الإعدادات والجلسة والإضافات) في أرشيف ⁦.tar.gz⁩. يحتوي الأرشيف على جلستك المسجَّلة الدخول — حافظ على خصوصيته.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1604"/>
@@ -3537,7 +3559,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1611"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
-        <translation>استعادة حساب من أرشيف .tar.gz. يؤدي هذا إلى استبدال البيانات الحالية ويتطلّب إعادة التشغيل.</translation>
+        <translation>استعادة حساب من أرشيف ⁦.tar.gz⁩. يؤدي هذا إلى استبدال البيانات الحالية ويتطلّب إعادة التشغيل.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1614"/>
@@ -3557,7 +3579,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1655"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
-        <translation>العرض بالكامل على المعالج (--disable-gpu). يُصلح النوافذ الفارغة وأعطال البدء في بعض إعدادات GPU/التعريف. الافتراضي على Linux.</translation>
+        <translation>العرض بالكامل على المعالج (⁦--disable-gpu⁩). يُصلح النوافذ الفارغة وأعطال البدء في بعض إعدادات GPU/التعريف. الافتراضي على Linux.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1658"/>
@@ -3567,7 +3589,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1665"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
-        <translation>تركيب الصفحة على المعالج (--disable-gpu-compositing). يتجنّب وميض الإطارات القديمة على بعض التعريفات.</translation>
+        <translation>تركيب الصفحة على المعالج (⁦--disable-gpu-compositing⁩). يتجنّب وميض الإطارات القديمة على بعض التعريفات.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1668"/>
@@ -3577,7 +3599,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1675"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
-        <translation>تعطيل مزامنة VSync لوحدة GPU (--disable-gpu-vsync). قد يقلّل تأخّر الإدخال على حساب تمزّق الصورة.</translation>
+        <translation>تعطيل مزامنة VSync لوحدة GPU (⁦--disable-gpu-vsync⁩). قد يقلّل تأخّر الإدخال على حساب تمزّق الصورة.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1678"/>
@@ -3587,7 +3609,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1685"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
-        <translation>تشغيل عملية GPU داخل العملية الرئيسية (--in-process-gpu). حل بديل لبعض الإعدادات المعزولة.</translation>
+        <translation>تشغيل عملية GPU داخل العملية الرئيسية (⁦--in-process-gpu⁩). حل بديل لبعض الإعدادات المعزولة.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1688"/>
@@ -3597,7 +3619,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1695"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
-        <translation>فرض التسريع حتى عندما يكون التعريف في قائمة الحظر (--ignore-gpu-blocklist). جرّب هذا لإعادة تشغيل GPU.</translation>
+        <translation>فرض التسريع حتى عندما يكون التعريف في قائمة الحظر (⁦--ignore-gpu-blocklist⁩). جرّب هذا لإعادة تشغيل GPU.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1698"/>
@@ -3607,7 +3629,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1705"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
-        <translation>تشغيل كل شيء في عملية واحدة (--single-process). يستهلك ذاكرة أقل لكنه أقل استقراراً.</translation>
+        <translation>تشغيل كل شيء في عملية واحدة (⁦--single-process⁩). يستهلك ذاكرة أقل لكنه أقل استقراراً.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1708"/>
@@ -3617,7 +3639,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1715"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
-        <translation>مشاركة عملية عرض واحدة لكل موقع (--process-per-site). يقلّل استهلاك الذاكرة.</translation>
+        <translation>مشاركة عملية عرض واحدة لكل موقع (⁦--process-per-site⁩). يقلّل استهلاك الذاكرة.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1718"/>
@@ -3627,7 +3649,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1725"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
-        <translation>يطلب من محرك JavaScript استخدام ذاكرة أقل مقابل انخفاض طفيف في السرعة (V8 --optimize-for-size). يُنصح به لتطبيق يبقى في شريط النظام. يُتجاهل عند تعيين حد لذاكرة JavaScript أدناه.</translation>
+        <translation>يطلب من محرك JavaScript استخدام ذاكرة أقل مقابل انخفاض طفيف في السرعة (V8 ⁦--optimize-for-size⁩). يُنصح به لتطبيق يبقى في شريط النظام. يُتجاهل عند تعيين حد لذاكرة JavaScript أدناه.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1728"/>
@@ -3698,7 +3720,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1808"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
-        <translation>عنوان &quot;/translate&quot; متوافق مع LibreTranslate، مثل http://localhost:5000/translate لخادم خاص بك.</translation>
+        <translation>عنوان &quot;⁦/translate⁩&quot; متوافق مع LibreTranslate، مثل http://localhost:5000/translate لخادم خاص بك.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1811"/>
@@ -3749,7 +3771,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1878"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
-        <translation>عنوان /chat/completions متوافق مع OpenAI، مثل https://api.openai.com/v1/chat/completions أو http://localhost:11434/v1/chat/completions لخادم Ollama محلي.</translation>
+        <translation>عنوان ⁦/chat/completions⁩ متوافق مع OpenAI، مثل https://api.openai.com/v1/chat/completions أو http://localhost:11434/v1/chat/completions لخادم Ollama محلي.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1881"/>
@@ -3834,7 +3856,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2038"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
-        <translation>حدّد سقف كومة JavaScript (V8 --max-old-space-size). 0 = تلقائي. قلّله إذا استهلك التطبيق الكثير من RAM.</translation>
+        <translation>حدّد سقف كومة JavaScript (V8 ⁦--max-old-space-size⁩). 0 = تلقائي. قلّله إذا استهلك التطبيق الكثير من RAM.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2044"/>
@@ -4113,7 +4135,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2530"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
-        <translation>أرسل باستخدام `--send --backend cloud` عبر Meta WhatsApp Business Cloud API — دون الحاجة إلى جلسة WhatsApp Web قيد التشغيل. رمز الوصول توفّره أنت من Meta؛ يُخزَّن في إعدادات هذا الحساب ولا يحصل عليه Whatly بنفسه أبدًا.</translation>
+        <translation>أرسل باستخدام ⁦`--send --backend cloud`⁩ عبر Meta WhatsApp Business Cloud API — دون الحاجة إلى جلسة WhatsApp Web قيد التشغيل. رمز الوصول توفّره أنت من Meta؛ يُخزَّن في إعدادات هذا الحساب ولا يحصل عليه Whatly بنفسه أبدًا.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2540"/>
@@ -4208,7 +4230,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="1641"/>
         <source>Stylesheets (*.css);;All files (*)</source>
-        <translation>أوراق الأنماط (*.css);;كل الملفات (*)</translation>
+        <translation>أوراق الأنماط (*⁦.css⁩);;كل الملفات (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1648"/>
@@ -4304,7 +4326,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="2247"/>
         <source>JavaScript (*.js);;All files (*)</source>
-        <translation>JavaScript (*.js);;كل الملفات (*)</translation>
+        <translation>JavaScript (*⁦.js⁩);;كل الملفات (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="2252"/>
@@ -4658,6 +4680,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
     <message>
         <source>Notification style</source>
         <translation>نمط الإشعارات</translation>
+    </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ساعد في تحسينها</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>لم يراجع هذه الترجمة أي متحدث أصلي بعد.</translation>
     </message>
 </context>
 <context>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>جارٍ التحويل إلى نص… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>كل المحادثات</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>أي تاريخ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>المحادثة</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>المحادثات: %1. الرسائل: %2. يشمل البحث ما صدَّرته فقط.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>اختر المجلد الذي يحتوي على المحادثات المُصدَّرة</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>إغلاق</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>التاريخ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>عدد النتائج: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>عدد النتائج: %1. المعروض هو أحدث %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>من</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>آخر 12 شهرًا</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>آخر 30 يومًا</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>آخر 7 أيام</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>الرسالة</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>فتح المحادثة</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>فتح المجلد</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>جارٍ قراءة المحادثات المُصدَّرة…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>النتائج</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>البحث في المحادثات المُصدَّرة</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>البحث في كل المحادثات</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>البحث في مجلد آخر…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>الرسالة وما حولها</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>لا توجد محادثات مُصدَّرة في %1. استخدم «تصدير عدة محادثات» أولًا.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>أنت</translation>
     </message>
 </context>
 </TS>

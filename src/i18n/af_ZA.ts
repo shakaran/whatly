@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ongelees</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Draagbare modus</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Deursoek uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Deursoek uitgevoerde kletse…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hou alles in hierdie gids:
+%1
+
+Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot enkripteer dit nie, so hou dit op &apos;n geënkripteerde skyf, en ontkoppel die toestel vanaf jou foon as jy dit verloor.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Niks word gestuur terwyl Whatly gesluit is nie, en geen klets word oopgemaak of 
         <source>Notification style</source>
         <translation>Kennisgewingstyl</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Help om dit te verbeter</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Geen moedertaalspreker het hierdie vertaling al nagegaan nie.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transkribeer tans… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Alle kletse</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Enige datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Kletse: %1. Boodskappe: %2. Slegs wat jy uitgevoer het, word deursoek.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Kies die gids met die uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Gevind: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Gevind: %1. Die nuutste %2 word gewys.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Van</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Laaste 12 maande</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Laaste 30 dae</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Laaste 7 dae</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Boodskap</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Maak gids oop</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Lees tans die uitgevoerde kletse…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultate</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Deursoek uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Soek in alle kletse</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Soek in &apos;n ander gids…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Die boodskap en dié daaromheen</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Daar is geen uitgevoerde kletse in %1 nie. Gebruik eers “Voer verskeie kletse uit”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Jy</translation>
     </message>
 </context>
 </TS>

@@ -1710,6 +1710,28 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>%1, %2 unread</source>
         <translation>%1, %2 अपठित</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>पोर्टेबल मोड</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>निर्यात की गई चैट में खोजें</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>निर्यात की गई चैट में खोजें…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly सब कुछ इस फ़ोल्डर में रखता है:
+%1
+
+जिसके पास यह फ़ोल्डर है, वह आपका WhatsApp सत्र खोल सकता है। ऐप लॉक इसे एन्क्रिप्ट नहीं करता, इसलिए इसे एन्क्रिप्टेड ड्राइव पर रखें, और अगर यह खो जाए तो अपने फ़ोन से डिवाइस को अनलिंक करें।</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Whatly के लॉक रहने पर कुछ भी नहीं भे
         <source>Notification style</source>
         <translation>सूचना शैली</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>इसे बेहतर बनाने में मदद करें</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>अभी तक किसी मातृभाषी ने इस अनुवाद की समीक्षा नहीं की है।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>टेक्स्ट में बदला जा रहा है… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>सभी चैट</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>कोई भी तारीख</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>चैट</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>चैट: %1. संदेश: %2. केवल वही खोजा जाता है जो आपने निर्यात किया है।</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>निर्यात की गई चैट वाला फ़ोल्डर चुनें</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बंद करें</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>तारीख</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>मिले: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>मिले: %1. सबसे नए %2 दिखाए गए हैं।</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>से</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>पिछले 12 महीने</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>पिछले 30 दिन</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>पिछले 7 दिन</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>संदेश</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>चैट खोलें</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>फ़ोल्डर खोलें</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>निर्यात की गई चैट पढ़ी जा रही हैं…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>परिणाम</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>निर्यात की गई चैट में खोजें</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>सभी चैट में खोजें</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>किसी दूसरे फ़ोल्डर में खोजें…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>संदेश और उसके आस-पास के संदेश</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 में निर्यात की गई कोई चैट नहीं है। पहले “कई चैट निर्यात करें” का उपयोग करें।</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>आप</translation>
     </message>
 </context>
 </TS>

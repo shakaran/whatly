@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 წაუკითხავი</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>პორტატული რეჟიმი</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ექსპორტირებულ ჩატებში ძიება</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ექსპორტირებულ ჩატებში ძიება…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ყველაფერს ამ საქაღალდეში ინახავს:
+%1
+
+ვისაც ეს საქაღალდე აქვს, შეუძლია თქვენი WhatsApp-ის სესიის გახსნა. აპლიკაციის დაბლოკვა მას არ შიფრავს, ამიტომ შეინახეთ დაშიფრულ დისკზე, ხოლო დაკარგვის შემთხვევაში ტელეფონიდან გააუქმეთ მოწყობილობის დაკავშირება.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>შეტყობინებების სტილი</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>დაგვეხმარეთ მის გაუმჯობესებაში</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ეს თარგმანი ჯერ არცერთ მშობლიურ ენაზე მოსაუბრეს არ შეუმოწმებია.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>მიმდინარეობს ტექსტად გადაყვანა… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ყველა ჩატი</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ნებისმიერი თარიღი</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ჩატი</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ჩატები: %1. შეტყობინებები: %2. ძიება ხდება მხოლოდ იმაში, რაც ექსპორტირებული გაქვთ.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>აირჩიეთ საქაღალდე ექსპორტირებული ჩატებით</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>დახურვა</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>თარიღი</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>ნაპოვნია: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>ნაპოვნია: %1. ნაჩვენებია უახლესი %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>დაწყება</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>ბოლო 12 თვე</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>ბოლო 30 დღე</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>ბოლო 7 დღე</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>შეტყობინება</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ჩატის გახსნა</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>საქაღალდის გახსნა</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ექსპორტირებული ჩატების წაკითხვა…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>შედეგები</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ექსპორტირებულ ჩატებში ძიება</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ყველა ჩატში ძიება</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>სხვა საქაღალდეში ძიება…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>შეტყობინება და მის გარშემო არსებული შეტყობინებები</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>საქაღალდეში %1 ექსპორტირებული ჩატები არ არის. ჯერ გამოიყენეთ „რამდენიმე ჩატის ექსპორტი“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>თქვენ</translation>
     </message>
 </context>
 </TS>

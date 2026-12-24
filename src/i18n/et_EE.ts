@@ -1695,6 +1695,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 lugemata</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Kaasaskantav režiim</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Otsi eksporditud vestlustest</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Otsi eksporditud vestlustest…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hoiab kõike selles kaustas:
+%1
+
+Igaüks, kelle käes see kaust on, saab avada sinu WhatsAppi seansi. Rakenduse lukustus seda ei krüpti, seega hoia kausta krüptitud kettal ja kui selle kaotad, eemalda seotud seade oma telefonist.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4640,6 +4662,14 @@ Kui Whatly on lukus, ei saadeta midagi, ning ühtegi vestlust ei avata ega märg
         <source>Notification style</source>
         <translation>Teavituse stiil</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Aita seda paremaks muuta</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ükski emakeelne kõneleja pole seda tõlget veel üle vaadanud.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5317,6 +5347,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transkribeerimine… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Kõik vestlused</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Mis tahes kuupäev</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Vestlus</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Vestlusi: %1. Sõnumeid: %2. Otsitakse ainult sellest, mille oled eksportinud.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Vali eksporditud vestlustega kaust</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sulge</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Kuupäev</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Leitud: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Leitud: %1. Kuvatakse uusimad %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Alates</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Viimased 12 kuud</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Viimased 30 päeva</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Viimased 7 päeva</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Sõnum</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ava vestlus</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Ava kaust</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Eksporditud vestluste lugemine…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Tulemused</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Otsi eksporditud vestlustest</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Otsi kõigist vestlustest</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Otsi teisest kaustast…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Sõnum ja seda ümbritsevad sõnumid</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Kaustas %1 pole eksporditud vestlusi. Kasuta kõigepealt käsku „Ekspordi mitu vestlust“.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Sina</translation>
     </message>
 </context>
 </TS>

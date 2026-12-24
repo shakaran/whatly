@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1، %2 غیر پڑھے</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>پورٹیبل موڈ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ایکسپورٹ شدہ چیٹس میں تلاش</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ایکسپورٹ شدہ چیٹس میں تلاش کریں…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly سب کچھ اس فولڈر میں رکھتا ہے:
+%1
+
+جس کے پاس بھی یہ فولڈر ہو وہ آپ کا WhatsApp سیشن کھول سکتا ہے۔ ایپ لاک اسے انکرپٹ نہیں کرتا، اس لیے اسے انکرپٹڈ ڈرائیو پر رکھیں، اور اگر یہ گم ہو جائے تو اپنے فون سے ڈیوائس کو ان لنک کر دیں۔</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -3128,7 +3150,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="710"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Load a .css file to restyle WhatsApp Web — the community stylesheets (catppuccin and the like) work here. Applied on top of the chat theme.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;WhatsApp Web کو نئے انداز میں ڈھالنے کے لیے ایک .css فائل لوڈ کریں — کمیونٹی اسٹائل شیٹس (catppuccin وغیرہ) یہاں کام کرتی ہیں۔ چیٹ تھیم کے اوپر لاگو ہوتا ہے۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;WhatsApp Web کو نئے انداز میں ڈھالنے کے لیے ایک ⁦.css⁩ فائل لوڈ کریں — کمیونٹی اسٹائل شیٹس (catppuccin وغیرہ) یہاں کام کرتی ہیں۔ چیٹ تھیم کے اوپر لاگو ہوتا ہے۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="713"/>
@@ -3492,7 +3514,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1601"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
-        <translation>اس اکاؤنٹ (ترتیبات، سیشن اور ایڈ آنز) کو ایک .tar.gz آرکائیو میں محفوظ کریں۔ آرکائیو میں آپ کا لاگ ان کیا ہوا سیشن ہوتا ہے — اسے نجی رکھیں۔</translation>
+        <translation>اس اکاؤنٹ (ترتیبات، سیشن اور ایڈ آنز) کو ایک ⁦.tar.gz⁩ آرکائیو میں محفوظ کریں۔ آرکائیو میں آپ کا لاگ ان کیا ہوا سیشن ہوتا ہے — اسے نجی رکھیں۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1604"/>
@@ -3502,7 +3524,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1611"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
-        <translation>ایک .tar.gz آرکائیو سے ایک اکاؤنٹ بحال کریں۔ یہ موجودہ ڈیٹا کو تبدیل کر دیتا ہے اور دوبارہ شروع کرنا ضروری ہے۔</translation>
+        <translation>ایک ⁦.tar.gz⁩ آرکائیو سے ایک اکاؤنٹ بحال کریں۔ یہ موجودہ ڈیٹا کو تبدیل کر دیتا ہے اور دوبارہ شروع کرنا ضروری ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1614"/>
@@ -3522,7 +3544,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1655"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
-        <translation>مکمل طور پر CPU پر رینڈر کریں (--disable-gpu)۔ کچھ GPU/ڈرائیور سیٹ اپ پر خالی ونڈوز اور شروع ہونے کے دوران کریش کو ٹھیک کرتا ہے۔ Linux پر ڈیفالٹ۔</translation>
+        <translation>مکمل طور پر CPU پر رینڈر کریں (⁦--disable-gpu⁩)۔ کچھ GPU/ڈرائیور سیٹ اپ پر خالی ونڈوز اور شروع ہونے کے دوران کریش کو ٹھیک کرتا ہے۔ Linux پر ڈیفالٹ۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1658"/>
@@ -3532,7 +3554,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1665"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
-        <translation>صفحے کو CPU پر کمپوزٹ کریں (--disable-gpu-compositing)۔ کچھ ڈرائیورز پر پرانے فریم کی جھلملاہٹ سے بچاتا ہے۔</translation>
+        <translation>صفحے کو CPU پر کمپوزٹ کریں (⁦--disable-gpu-compositing⁩)۔ کچھ ڈرائیورز پر پرانے فریم کی جھلملاہٹ سے بچاتا ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1668"/>
@@ -3542,7 +3564,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1675"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
-        <translation>GPU VSync غیر فعال کریں (--disable-gpu-vsync)۔ ٹیئرنگ کی قیمت پر ان پٹ لیگ کم کر سکتا ہے۔</translation>
+        <translation>GPU VSync غیر فعال کریں (⁦--disable-gpu-vsync⁩)۔ ٹیئرنگ کی قیمت پر ان پٹ لیگ کم کر سکتا ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1678"/>
@@ -3552,7 +3574,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1685"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
-        <translation>GPU پروسیس کو مرکزی پروسیس کے اندر چلائیں (--in-process-gpu)۔ کچھ سینڈ باکسڈ سیٹ اپ کے لیے ایک حل۔</translation>
+        <translation>GPU پروسیس کو مرکزی پروسیس کے اندر چلائیں (⁦--in-process-gpu⁩)۔ کچھ سینڈ باکسڈ سیٹ اپ کے لیے ایک حل۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1688"/>
@@ -3562,7 +3584,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1695"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
-        <translation>ڈرائیور بلاک لسٹ میں ہونے کے باوجود سرعت پر مجبور کریں (--ignore-gpu-blocklist)۔ GPU کو دوبارہ آن کرنے کے لیے یہ آزمائیں۔</translation>
+        <translation>ڈرائیور بلاک لسٹ میں ہونے کے باوجود سرعت پر مجبور کریں (⁦--ignore-gpu-blocklist⁩)۔ GPU کو دوبارہ آن کرنے کے لیے یہ آزمائیں۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1698"/>
@@ -3572,7 +3594,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1705"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
-        <translation>ہر چیز کو ایک ہی پروسیس میں چلائیں (--single-process)۔ کم میموری استعمال کرتا ہے لیکن کم مستحکم ہے۔</translation>
+        <translation>ہر چیز کو ایک ہی پروسیس میں چلائیں (⁦--single-process⁩)۔ کم میموری استعمال کرتا ہے لیکن کم مستحکم ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1708"/>
@@ -3582,7 +3604,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1715"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
-        <translation>فی سائٹ ایک رینڈرر پروسیس شیئر کریں (--process-per-site)۔ میموری کا استعمال کم کرتا ہے۔</translation>
+        <translation>فی سائٹ ایک رینڈرر پروسیس شیئر کریں (⁦--process-per-site⁩)۔ میموری کا استعمال کم کرتا ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1718"/>
@@ -3592,7 +3614,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1725"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
-        <translation>JavaScript انجن سے رفتار میں تھوڑی کمی کے عوض کم میموری استعمال کرنے کو کہیں (V8 --optimize-for-size)۔ ٹرے میں رہنے والی ایپ کے لیے تجویز کردہ۔ جب نیچے JavaScript میموری کی حد مقرر ہو تو نظر انداز کر دیا جاتا ہے۔</translation>
+        <translation>JavaScript انجن سے رفتار میں تھوڑی کمی کے عوض کم میموری استعمال کرنے کو کہیں (V8 ⁦--optimize-for-size⁩)۔ ٹرے میں رہنے والی ایپ کے لیے تجویز کردہ۔ جب نیچے JavaScript میموری کی حد مقرر ہو تو نظر انداز کر دیا جاتا ہے۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1728"/>
@@ -3663,7 +3685,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1808"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
-        <translation>ایک LibreTranslate سے مطابقت رکھنے والا &quot;/translate&quot; URL، مثلاً خود میزبان انسٹینس کے لیے http://localhost:5000/translate۔</translation>
+        <translation>ایک LibreTranslate سے مطابقت رکھنے والا &quot;⁦/translate⁩&quot; URL، مثلاً خود میزبان انسٹینس کے لیے http://localhost:5000/translate۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1811"/>
@@ -3714,7 +3736,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1878"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
-        <translation>ایک OpenAI سے مطابقت رکھنے والا /chat/completions URL، مثلاً https://api.openai.com/v1/chat/completions یا مقامی Ollama کے لیے http://localhost:11434/v1/chat/completions۔</translation>
+        <translation>ایک OpenAI سے مطابقت رکھنے والا ⁦/chat/completions⁩ URL، مثلاً https://api.openai.com/v1/chat/completions یا مقامی Ollama کے لیے http://localhost:11434/v1/chat/completions۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1881"/>
@@ -3799,7 +3821,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2038"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
-        <translation>JavaScript ہیپ کو محدود کریں (V8 --max-old-space-size)۔ 0 = خودکار۔ اگر ایپ بہت زیادہ RAM استعمال کرے تو اسے کم کریں۔</translation>
+        <translation>JavaScript ہیپ کو محدود کریں (V8 ⁦--max-old-space-size⁩)۔ 0 = خودکار۔ اگر ایپ بہت زیادہ RAM استعمال کرے تو اسے کم کریں۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2044"/>
@@ -3992,7 +4014,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2388"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
-        <translation>WhatsApp Web پر چلانے کے لیے .js فائلیں لوڈ کریں۔ ہر ایڈ آن اپنے سینڈ باکس میں چلتا ہے، لہٰذا ایک خراب ایڈ آن باقیوں یا صفحے کو ٹھپ نہیں کر سکتا۔ کسی ایڈ آن کو ہٹائے بغیر غیر فعال کرنے کے لیے اسے اَن ٹک کریں۔ تبدیلیاں دوبارہ شروع کرنے کے بعد لاگو ہوتی ہیں۔</translation>
+        <translation>WhatsApp Web پر چلانے کے لیے ⁦.js⁩ فائلیں لوڈ کریں۔ ہر ایڈ آن اپنے سینڈ باکس میں چلتا ہے، لہٰذا ایک خراب ایڈ آن باقیوں یا صفحے کو ٹھپ نہیں کر سکتا۔ کسی ایڈ آن کو ہٹائے بغیر غیر فعال کرنے کے لیے اسے اَن ٹک کریں۔ تبدیلیاں دوبارہ شروع کرنے کے بعد لاگو ہوتی ہیں۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2410"/>
@@ -4038,7 +4060,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2530"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
-        <translation>Meta WhatsApp Business Cloud API کے ذریعے `--send --backend cloud` سے بھیجیں — کسی چلتے ہوئے WhatsApp Web سیشن کی ضرورت نہیں۔ رسائی ٹوکن وہ ہے جو آپ Meta سے فراہم کرتے ہیں؛ یہ اس اکاؤنٹ کی کنفگ میں محفوظ ہوتا ہے اور Whatly کبھی اسے خود حاصل نہیں کرتا۔</translation>
+        <translation>Meta WhatsApp Business Cloud API کے ذریعے ⁦`--send --backend cloud`⁩ سے بھیجیں — کسی چلتے ہوئے WhatsApp Web سیشن کی ضرورت نہیں۔ رسائی ٹوکن وہ ہے جو آپ Meta سے فراہم کرتے ہیں؛ یہ اس اکاؤنٹ کی کنفگ میں محفوظ ہوتا ہے اور Whatly کبھی اسے خود حاصل نہیں کرتا۔</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2540"/>
@@ -4279,7 +4301,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="1641"/>
         <source>Stylesheets (*.css);;All files (*)</source>
-        <translation>سٹائل شیٹس (*.css);;تمام فائلیں (*)</translation>
+        <translation>سٹائل شیٹس (*⁦.css⁩);;تمام فائلیں (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1648"/>
@@ -4401,7 +4423,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="2247"/>
         <source>JavaScript (*.js);;All files (*)</source>
-        <translation>JavaScript (*.js);;تمام فائلیں (*)</translation>
+        <translation>JavaScript (*⁦.js⁩);;تمام فائلیں (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="2252"/>
@@ -4640,6 +4662,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
     <message>
         <source>Notification style</source>
         <translation>اطلاع کا اسٹائل</translation>
+    </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>اسے بہتر بنانے میں مدد کریں</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ابھی تک کسی اہلِ زبان نے اس ترجمے کا جائزہ نہیں لیا۔</translation>
     </message>
 </context>
 <context>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>متن میں بدلا جا رہا ہے… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>تمام چیٹس</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>کوئی بھی تاریخ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>چیٹ</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>چیٹس: %1۔ پیغامات: %2۔ صرف وہی تلاش کیا جاتا ہے جو آپ نے ایکسپورٹ کیا ہے۔</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ایکسپورٹ شدہ چیٹس والا فولڈر منتخب کریں</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بند کریں</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>تاریخ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>ملے: %1۔</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>ملے: %1۔ تازہ ترین %2 دکھائے جا رہے ہیں۔</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>سے</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>گزشتہ 12 مہینے</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>گزشتہ 30 دن</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>گزشتہ 7 دن</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>پیغام</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>چیٹ کھولیں</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>فولڈر کھولیں</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ایکسپورٹ شدہ چیٹس پڑھی جا رہی ہیں…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>نتائج</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ایکسپورٹ شدہ چیٹس میں تلاش</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>تمام چیٹس میں تلاش کریں</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>کسی اور فولڈر میں تلاش کریں…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>پیغام اور اس کے آس پاس کے پیغامات</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 میں کوئی ایکسپورٹ شدہ چیٹ نہیں ہے۔ پہلے “متعدد چیٹس ایکسپورٹ کریں” استعمال کریں۔</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>آپ</translation>
     </message>
 </context>
 </TS>

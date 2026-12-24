@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 necitite</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Mod portabil</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Caută în conversațiile exportate</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Caută în conversațiile exportate…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly păstrează totul în acest folder:
+%1
+
+Oricine are folderul vă poate deschide sesiunea WhatsApp. Blocarea aplicației nu îl criptează, așa că păstrați-l pe o unitate criptată și deconectați dispozitivul de pe telefon dacă îl pierdeți.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nu se trimite nimic cât timp Whatly este blocat și nicio conversație nu este 
         <source>Notification style</source>
         <translation>Stilul notificării</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ajutați la îmbunătățirea ei</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Niciun vorbitor nativ nu a revizuit încă această traducere.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Se transcrie… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Toate conversațiile</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Orice dată</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Conversație</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Conversații: %1. Mesaje: %2. Se caută numai în ceea ce ați exportat.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Alegeți folderul cu conversațiile exportate</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Închide</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Găsite: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Găsite: %1. Sunt afișate cele mai noi %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>De la</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Ultimele 12 luni</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Ultimele 30 de zile</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Ultimele 7 zile</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesaj</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Deschide conversația</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Deschide folderul</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Se citesc conversațiile exportate…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultate</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Caută în conversațiile exportate</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Caută în toate conversațiile</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Caută în alt folder…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mesajul și cele din jurul lui</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Nu există conversații exportate în %1. Folosiți mai întâi „Exportă mai multe conversații”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Dvs.</translation>
     </message>
 </context>
 </TS>

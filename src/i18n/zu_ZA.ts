@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 okungafundiwe</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Imodi ephathekayo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Sesha ezingxoxweni ezikhishiwe</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Sesha ezingxoxweni ezikhishiwe…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>I-Whatly igcina yonke into kule folda:
+%1
+
+Noma ubani onale folda angavula iseshini yakho ye-WhatsApp. Ukukhiya uhlelo lokusebenza akuyibetheli le folda, ngakho yigcine kudrayivu ebethelwe, futhi ususe ukuxhunywa kwedivayisi ocingweni lwakho uma ulahlekelwa yiyo.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Akukho okuthunyelwayo ngenkathi i-Whatly ikhiyiwe, futhi ayikho ingxoxo evulwayo
         <source>Notification style</source>
         <translation>Isitayela sesaziso</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Siza ukukuthuthukisa</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Akekho umuntu okhuluma lolu limi lwebele osebuyekeze lokhu kuhumusha okwamanje.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Iguqula ibe umbhalo… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Zonke izingxoxo</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Noma yiluphi usuku</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Ingxoxo</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Izingxoxo: %1. Imilayezo: %2. Kuseshwa kuphela lokho okukhiphile.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Khetha ifolda enezingxoxo ezikhishiwe</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Usuku</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Okutholakele: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Okutholakele: %1. Kuboniswa okusha kakhulu okungu-%2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Kusuka</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Izinyanga ezingu-12 ezedlule</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Izinsuku ezingu-30 ezedlule</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Izinsuku ezingu-7 ezedlule</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Umlayezo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Vula ingxoxo</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Vula ifolda</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Kufundwa izingxoxo ezikhishiwe…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Imiphumela</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Sesha ezingxoxweni ezikhishiwe</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Sesha kuzo zonke izingxoxo</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Sesha kwenye ifolda…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Umlayezo naleyo ewuzungezile</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Azikho izingxoxo ezikhishiwe ku-%1. Sebenzisa “Khipha izingxoxo eziningana” kuqala.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Wena</translation>
     </message>
 </context>
 </TS>

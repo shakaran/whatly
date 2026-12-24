@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 gun leughadh</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Modh so-ghiùlain</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Lorg sna cabadaichean às-phortaichte</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Lorg sna cabadaichean às-phortaichte…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Tha Whatly a&apos; cumail a h-uile rud sa phasgan seo:
+%1
+
+&apos;S urrainn do dhuine sam bith aig a bheil am pasgan an seisean WhatsApp agad fhosgladh. Chan eil glas na h-aplacaid ga chrioptachadh, mar sin cùm e air draibh crioptaichte, agus dì-cheangail an t-uidheam on fhòn agad ma chailleas tu e.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Cha tèid dad a chur fhad &apos;s a tha Whatly glaiste, agus cha tèid cabadaich
         <source>Notification style</source>
         <translation>Stoidhle nam brathan</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Cuidich le bhith ga leasachadh</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Cha do rinn fileantach dùthchasach lèirmheas air an eadar-theangachadh seo fhathast.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Ga thar-sgrìobhadh… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>A h-uile cabadaich</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Ceann-latha sam bith</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Cabadaich</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Cabadaichean: %1. Teachdaireachdan: %2. Cha lorgar ach anns na dh&apos;às-phortaich thu.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Tagh am pasgan sa bheil na cabadaichean às-phortaichte</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ceann-latha</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Air a lorg: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Air a lorg: %1. Tha an fheadhainn as ùire (%2) gan sealltainn.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Bho</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>An 12 mìos mu dheireadh</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>An 30 latha mu dheireadh</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>An 7 latha mu dheireadh</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Teachdaireachd</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Fosgail a&apos; chabadaich</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fosgail am pasgan</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>A&apos; leughadh nan cabadaichean às-phortaichte…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Toraidhean</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Lorg sna cabadaichean às-phortaichte</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Lorg sa h-uile cabadaich</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Lorg ann am pasgan eile…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>An teachdaireachd agus an fheadhainn timcheall oirre</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Chan eil cabadaich às-phortaichte sam bith ann an %1. Cleachd “Às-phortaich iomadh cabadaich” an toiseach.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Thusa</translation>
     </message>
 </context>
 </TS>

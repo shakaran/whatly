@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 படிக்காதவை</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>கையடக்கப் பயன்முறை</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்களில் தேடல்</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்களில் தேடு…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly அனைத்தையும் இந்தக் கோப்புறையில் வைத்திருக்கிறது:
+%1
+
+கோப்புறையை வைத்திருக்கும் எவரும் உங்கள் WhatsApp அமர்வைத் திறக்க முடியும். செயலிப் பூட்டு அதை மறையாக்கம் செய்யாது, எனவே அதை மறையாக்கம் செய்யப்பட்ட இயக்ககத்தில் வைத்திருக்கவும்; அதைத் தொலைத்துவிட்டால் உங்கள் தொலைபேசியிலிருந்து சாதனத்தின் இணைப்பை நீக்கவும்.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly பூட்டப்பட்டிருக்கும்போது 
         <source>Notification style</source>
         <translation>அறிவிப்பு பாணி</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>இதை மேம்படுத்த உதவுங்கள்</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>தாய்மொழியாகப் பேசும் எவரும் இந்த மொழிபெயர்ப்பை இன்னும் சரிபார்க்கவில்லை.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>உரையாக்குகிறது… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>எல்லா உரையாடல்களும்</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>எந்தத் தேதியும்</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>உரையாடல்</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>உரையாடல்கள்: %1. செய்திகள்: %2. நீங்கள் ஏற்றுமதி செய்தவற்றில் மட்டுமே தேடப்படும்.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்கள் உள்ள கோப்புறையைத் தேர்ந்தெடு</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>தேதி</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>கண்டறியப்பட்டவை: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>கண்டறியப்பட்டவை: %1. மிகச் சமீபத்திய %2 காட்டப்படுகின்றன.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>முதல்</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>கடந்த 12 மாதங்கள்</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>கடந்த 30 நாட்கள்</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>கடந்த 7 நாட்கள்</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>செய்தி</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>உரையாடலைத் திற</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>கோப்புறையைத் திற</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்கள் படிக்கப்படுகின்றன…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>முடிவுகள்</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ஏற்றுமதி செய்யப்பட்ட உரையாடல்களில் தேடல்</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>எல்லா உரையாடல்களிலும் தேடு</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>வேறு கோப்புறையில் தேடு…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>செய்தியும் அதைச் சுற்றியுள்ளவையும்</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 இல் ஏற்றுமதி செய்யப்பட்ட உரையாடல்கள் எதுவும் இல்லை. முதலில் “பல உரையாடல்களை ஏற்றுமதி செய்” என்பதைப் பயன்படுத்தவும்.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>நீங்கள்</translation>
     </message>
 </context>
 </TS>

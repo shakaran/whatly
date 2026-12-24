@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 μη αναγνωσμένα</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Φορητή λειτουργία</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Αναζήτηση στις εξαγόμενες συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Αναζήτηση στις εξαγόμενες συνομιλίες…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Το Whatly κρατά τα πάντα σε αυτόν τον φάκελο:
+%1
+
+Όποιος έχει τον φάκελο μπορεί να ανοίξει τη συνεδρία σας στο WhatsApp. Το κλείδωμα εφαρμογής δεν τον κρυπτογραφεί, γι&apos; αυτό κρατήστε τον σε κρυπτογραφημένη μονάδα και, αν τον χάσετε, αποσυνδέστε τη συσκευή από το τηλέφωνό σας.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>Στυλ ειδοποιήσεων</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Βοηθήστε να βελτιωθεί</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Κανένας φυσικός ομιλητής δεν έχει ελέγξει ακόμη αυτή τη μετάφραση.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Γίνεται μεταγραφή… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Όλες οι συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Οποιαδήποτε ημερομηνία</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Συνομιλία</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Συνομιλίες: %1. Μηνύματα: %2. Η αναζήτηση γίνεται μόνο σε όσα έχετε εξαγάγει.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Επιλέξτε τον φάκελο με τις εξαγόμενες συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ημερομηνία</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Βρέθηκαν: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Βρέθηκαν: %1. Εμφανίζονται τα %2 πιο πρόσφατα.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Από</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Τελευταίοι 12 μήνες</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Τελευταίες 30 ημέρες</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Τελευταίες 7 ημέρες</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Μήνυμα</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Άνοιγμα συνομιλίας</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Άνοιγμα φακέλου</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Ανάγνωση των εξαγόμενων συνομιλιών…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Αποτελέσματα</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Αναζήτηση στις εξαγόμενες συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Αναζήτηση σε όλες τις συνομιλίες</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Αναζήτηση σε άλλον φάκελο…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Το μήνυμα και τα γύρω από αυτό</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Δεν υπάρχουν εξαγόμενες συνομιλίες στο %1. Χρησιμοποιήστε πρώτα την «Εξαγωγή πολλών συνομιλιών».</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Εσείς</translation>
     </message>
 </context>
 </TS>

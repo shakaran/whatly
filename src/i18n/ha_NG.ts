@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ba a karanta ba</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Yanayin tafi-da-gidanka</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Bincika hirarrakin da aka fitar</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Bincika hirarrakin da aka fitar…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly yana adana komai a wannan babban fayil:
+%1
+
+Duk wanda ke da babban fayil ɗin zai iya buɗe zaman WhatsApp ɗinka. Kulle manhaja ba ya ɓoye bayanansa, don haka ajiye shi a faifan da aka ɓoye bayanansa, kuma ka cire haɗin na&apos;urar daga wayarka idan ya ɓace.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ba a aika komai yayin da Whatly yake a kulle, kuma ba a buɗe wata hira ko a yi 
         <source>Notification style</source>
         <translation>Salon sanarwa</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Taimaka wajen inganta ta</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Babu wani ɗan asalin harshen da ya duba wannan fassarar tukuna.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Ana mayarwa rubutu… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Duk hirarraki</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Kowace rana</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Hira</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Hirarraki: %1. Saƙonni: %2. Ana bincika abin da ka fitar kawai.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Zaɓi babban fayil ɗin da ke ɗauke da hirarrakin da aka fitar</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Kwanan wata</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>An samo: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>An samo: %1. Ana nuna %2 mafi sabunta.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Daga</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Watanni 12 da suka gabata</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Kwanaki 30 da suka gabata</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Kwanaki 7 da suka gabata</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Saƙo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Buɗe hira</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Buɗe jaka</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Ana karanta hirarrakin da aka fitar…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Sakamako</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Bincika hirarrakin da aka fitar</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Bincika a duk hirarraki</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Bincika a wani babban fayil…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Saƙon da waɗanda ke kewaye da shi</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Babu hirarrakin da aka fitar a %1. Fara amfani da “Fitar da hirarraki da yawa” tukuna.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Kai</translation>
     </message>
 </context>
 </TS>

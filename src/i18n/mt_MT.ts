@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 mhux moqrija</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Modalità portabbli</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Fittex fiċ-chats esportati</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Fittex fiċ-chats esportati…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly iżomm kollox f&apos;dan il-fowlder:
+%1
+
+Kull min ikollu l-fowlder jista&apos; jiftaħ is-sessjoni tiegħek ta&apos; WhatsApp. Is-serratura tal-app ma tikkriptahx, għalhekk żommu fuq drajv ikkriptat, u jekk titilfu, ħoll ir-rabta tat-tagħmir mit-telefown tiegħek.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ma jintbagħat xejn waqt li Whatly ikun imsakkar, u l-ebda chat ma tinfetaħ jew
         <source>Notification style</source>
         <translation>Stil tan-notifika</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Għin biex ittejjibha</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Għadu ħadd li l-Malti hu lsien twelidu ma rreveda din it-traduzzjoni.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Qed jiġi traskritt… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Iċ-chats kollha</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Kwalunkwe data</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chats: %1. Messaġġi: %2. It-tfittxija ssir biss f&apos;dak li esportajt.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Agħżel il-fowlder biċ-chats esportati</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Agħlaq</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Misjuba: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Misjuba: %1. Qed jintwerew l-aktar %2 riċenti.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Minn</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>L-aħħar 12-il xahar</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>L-aħħar 30 jum</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>L-aħħar 7 ijiem</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Messaġġ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Iftaħ iċ-chat</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Iftaħ il-fowlder</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Qed jinqraw iċ-chats esportati…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Riżultati</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Fittex fiċ-chats esportati</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Fittex fiċ-chats kollha</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Fittex f&apos;fowlder ieħor…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Il-messaġġ u dawk ta&apos; madwaru</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>M&apos;hemmx chats esportati f&apos;%1. L-ewwel uża “Esporta diversi chats”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Int</translation>
     </message>
 </context>
 </TS>

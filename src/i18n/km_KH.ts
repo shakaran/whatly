@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, មិនទាន់អាន %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>មុខងារចល័ត</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ស្វែងរកក្នុងការជជែកដែលបាននាំចេញ</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ស្វែងរកក្នុងការជជែកដែលបាននាំចេញ…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly រក្សាទុកអ្វីៗទាំងអស់ក្នុងថតនេះ៖
+%1
+
+អ្នកណាដែលមានថតនេះអាចបើកវគ្គ WhatsApp របស់អ្នកបាន។ ការចាក់សោកម្មវិធីមិនអ៊ិនគ្រីបវាទេ ដូច្នេះសូមរក្សាវាទុកក្នុងថាសដែលបានអ៊ិនគ្រីប ហើយផ្ដាច់ឧបករណ៍ចេញពីទូរសព្ទរបស់អ្នក ប្រសិនបើអ្នកបាត់វា។</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>រចនាប័ទ្មការជូនដំណឹង</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ជួយកែលម្អវា</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>មិនទាន់មានម្ចាស់ភាសាណាម្នាក់បានពិនិត្យការបកប្រែនេះនៅឡើយទេ។</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>កំពុងបំប្លែងទៅជាអត្ថបទ… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ការជជែកទាំងអស់</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>កាលបរិច្ឆេទណាក៏បាន</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ការជជែក</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ការជជែក៖ %1។ សារ៖ %2។ ស្វែងរកតែក្នុងអ្វីដែលអ្នកបាននាំចេញប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ជ្រើសរើសថតដែលមានការជជែកដែលបាននាំចេញ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>បិទ</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>កាលបរិច្ឆេទ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>រកឃើញ៖ %1។</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>រកឃើញ៖ %1។ កំពុងបង្ហាញ %2 ដែលថ្មីបំផុត។</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>ចាប់ពី</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 ខែចុងក្រោយ</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 ថ្ងៃចុងក្រោយ</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 ថ្ងៃចុងក្រោយ</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>សារ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>បើកការជជែក</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>បើកថត</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>កំពុងអានការជជែកដែលបាននាំចេញ…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>លទ្ធផល</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ស្វែងរកក្នុងការជជែកដែលបាននាំចេញ</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ស្វែងរកក្នុងការជជែកទាំងអស់</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>ស្វែងរកក្នុងថតផ្សេង…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>សារនេះ និងសារនៅជុំវិញវា</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>គ្មានការជជែកដែលបាននាំចេញនៅក្នុង %1 ទេ។ សូមប្រើ «នាំចេញការជជែកច្រើន» ជាមុនសិន។</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>អ្នក</translation>
     </message>
 </context>
 </TS>

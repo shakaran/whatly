@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 оқылмаған</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Портативті режим</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспортталған чаттардан іздеу</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Экспортталған чаттардан іздеу…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly барлығын осы қалтада сақтайды:
+%1
+
+Бұл қалта кімнің қолында болса, сол сіздің WhatsApp сеансыңызды аша алады. Қолданба құлпы оны шифрламайды, сондықтан оны шифрланған дискіде сақтаңыз, ал жоғалтып алсаңыз, телефоныңыздан құрылғының байланысын ажыратыңыз.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly құлыптаулы кезде ештеңе жіберілмейді, ә
         <source>Notification style</source>
         <translation>Хабарландыру стилі</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Оны жақсартуға көмектесу</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Бұл аударманы әлі ешбір ана тілінде сөйлеуші тексерген жоқ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Мәтінге айналдырылуда… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Барлық чаттар</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Кез келген күн</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Чаттар: %1. Хабарлар: %2. Тек сіз экспорттаған чаттардан ізделеді.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Экспортталған чаттар қалтасын таңдаңыз</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Жабу</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Күні</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Табылғаны: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Табылғаны: %1. Ең жаңа %2 хабар көрсетілген.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Басталуы</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Соңғы 12 ай</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Соңғы 30 күн</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Соңғы 7 күн</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Хабарлама</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Чатты ашу</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Қалтаны ашу</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Экспортталған чаттар оқылуда…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Нәтижелер</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Экспортталған чаттардан іздеу</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Барлық чаттардан іздеу</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Басқа қалтадан іздеу…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Хабар және оның айналасындағылар</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 ішінде экспортталған чаттар жоқ. Алдымен «Бірнеше чатты экспорттау» әрекетін пайдаланыңыз.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Сіз</translation>
     </message>
 </context>
 </TS>

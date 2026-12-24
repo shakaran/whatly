@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 azifundwanga</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Imo ephathwayo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Khangela kwiincoko ezithunyelwe ngaphandle</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Khangela kwiincoko ezithunyelwe ngaphandle…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>I-Whatly igcina yonke into kulo vimba:
+%1
+
+Nabani na onalo vimba angavula iseshoni yakho ye-WhatsApp. Isitshixo se-app asimguquleli kwikhowudi efihlakeleyo, ngoko ke mgcine kwidrayivu efihlwe ngekhowudi, uze uqhawule isixhobo kwifowuni yakho ukuba ulahlekelwe nguye.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Akukho nto ithunyelwayo ngelixa i-Whatly itshixiwe, kwaye akukho ncoko ivulwayo 
         <source>Notification style</source>
         <translation>Isitayile sesaziso</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Nceda ukuyiphucula</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Akukabikho mntu ulwimi lwakhe lweenkobe ilulo olu ophonononge olu guqulelo.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Iguqulela kumbhalo… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Zonke iincoko</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Nawuphi na umhla</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Incoko</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Iincoko: %1. Imiyalezo: %2. Kukhangelwa kuphela koko ukuthumele ngaphandle.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Khetha uvimba oneencoko ezithunyelwe ngaphandle</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vala</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Umhla</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Ezifunyenweyo: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Ezifunyenweyo: %1. Kuboniswa ezintsha kakhulu eziyi-%2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Ukusuka</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Iinyanga ezili-12 ezidlulileyo</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Iintsuku ezingama-30 ezidlulileyo</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Iintsuku ezisi-7 ezidlulileyo</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Umyalezo</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Vula incoko</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Vula uvimba</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Kufundwa iincoko ezithunyelwe ngaphandle…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Iziphumo</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Khangela kwiincoko ezithunyelwe ngaphandle</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Khangela kuzo zonke iincoko</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Khangela komnye uvimba…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Umyalezo naleyo iwungqongileyo</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Akukho zincoko zithunyelwe ngaphandle ku-%1. Sebenzisa “Thumela ngaphandle iincoko eziliqela” kuqala.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Wena</translation>
     </message>
 </context>
 </TS>

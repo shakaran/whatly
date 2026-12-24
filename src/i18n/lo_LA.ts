@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, ຍັງບໍ່ໄດ້ອ່ານ %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>ໂໝດພົກພາ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ຄົ້ນຫາແຊັດທີ່ສົ່ງອອກແລ້ວ</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ຄົ້ນຫາແຊັດທີ່ສົ່ງອອກແລ້ວ…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ເກັບທຸກຢ່າງໄວ້ໃນໂຟນເດີນີ້:
+%1
+
+ໃຜກໍຕາມທີ່ມີໂຟນເດີນີ້ ສາມາດເປີດເຊສຊັນ WhatsApp ຂອງທ່ານໄດ້. ການລັອກແອັບບໍ່ໄດ້ເຂົ້າລະຫັດໂຟນເດີນີ້, ສະນັ້ນຄວນເກັບມັນໄວ້ໃນໄດຣຟ໌ທີ່ເຂົ້າລະຫັດ ແລະ ຍົກເລີກການເຊື່ອມຕໍ່ອຸປະກອນຈາກໂທລະສັບຂອງທ່ານ ຖ້າທ່ານເຮັດມັນເສຍ.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>ຮູບແບບການແຈ້ງເຕືອນ</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ຊ່ວຍປັບປຸງຄຳແປ</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ຍັງບໍ່ມີເຈົ້າຂອງພາສາກວດທານຄຳແປນີ້ເທື່ອ.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>ກຳລັງຖອດເປັນຕົວໜັງສື… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>ແຊັດທັງໝົດ</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ວັນທີໃດກໍໄດ້</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ແຊັດ</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ແຊັດ: %1. ຂໍ້ຄວາມ: %2. ຄົ້ນຫາສະເພາະສິ່ງທີ່ທ່ານໄດ້ສົ່ງອອກແລ້ວເທົ່ານັ້ນ.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ເລືອກໂຟນເດີທີ່ມີແຊັດທີ່ສົ່ງອອກແລ້ວ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>ວັນທີ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>ພົບ: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>ພົບ: %1. ສະແດງ %2 ລາຍການຫຼ້າສຸດ.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>ຈາກ</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 ເດືອນຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 ວັນຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 ວັນຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>ຂໍ້ຄວາມ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ເປີດແຊັດ</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ເປີດໂຟນເດີ</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ກຳລັງອ່ານແຊັດທີ່ສົ່ງອອກແລ້ວ…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ຜົນການຄົ້ນຫາ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ຄົ້ນຫາແຊັດທີ່ສົ່ງອອກແລ້ວ</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ຄົ້ນຫາໃນທຸກແຊັດ</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>ຄົ້ນຫາໃນໂຟນເດີອື່ນ…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>ຂໍ້ຄວາມນີ້ ແລະ ຂໍ້ຄວາມທີ່ຢູ່ອ້ອມຂ້າງ</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>ບໍ່ມີແຊັດທີ່ສົ່ງອອກແລ້ວໃນ %1. ກະລຸນາໃຊ້ “ສົ່ງອອກຫຼາຍແຊັດ” ກ່ອນ.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>ທ່ານ</translation>
     </message>
 </context>
 </TS>

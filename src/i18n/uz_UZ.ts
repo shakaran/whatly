@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ta o‘qilmagan</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Portativ rejim</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Eksport qilingan chatlardan qidirish</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Eksport qilingan chatlardan qidirish…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly hamma narsani shu jildda saqlaydi:
+%1
+
+Jild kimda bo‘lsa, o‘sha WhatsApp seansingizni ocha oladi. Ilova qulfi uni shifrlamaydi, shuning uchun uni shifrlangan diskda saqlang va yo‘qotib qo‘ysangiz, telefoningizdan qurilmani uzing.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly qulflangan paytda hech narsa yuborilmaydi, hech bir chat ochilmaydi yoki 
         <source>Notification style</source>
         <translation>Bildirishnoma uslubi</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Uni yaxshilashga yordam bering</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Bu tarjimani hali birorta ona tilida so‘zlashuvchi ko‘rib chiqmagan.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Matnga aylantirilmoqda… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Barcha chatlar</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Istalgan sana</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chatlar: %1. Xabarlar: %2. Faqat siz eksport qilgan chatlardan qidiriladi.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Eksport qilingan chatlar jildini tanlang</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Yopish</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Sana</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Topildi: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Topildi: %1. Eng yangi %2 tasi ko‘rsatilmoqda.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Dan</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Oxirgi 12 oy</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Oxirgi 30 kun</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Oxirgi 7 kun</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Xabar</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chatni ochish</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Jildni ochish</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Eksport qilingan chatlar o‘qilmoqda…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Natijalar</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Eksport qilingan chatlardan qidirish</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Barcha chatlardan qidirish</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Boshqa jilddan qidirish…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Xabar va uning atrofidagilar</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 ichida eksport qilingan chatlar yo‘q. Avval «Bir nechta chatni eksport qilish» buyrug‘idan foydalaning.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Siz</translation>
     </message>
 </context>
 </TS>

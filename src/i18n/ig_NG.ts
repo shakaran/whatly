@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 a gụbeghị</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Ọnọdụ mbughari</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Chọọ na mkparịta ụka ndị e bupụrụ</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Chọọ na mkparịta ụka ndị e bupụrụ…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly na-edebe ihe niile na folda a:
+%1
+
+Onye ọ bụla nwere folda a nwere ike imepe nnọkọ WhatsApp gị. Mkpọchi ngwa anaghị ezo ya ezo, ya mere debe ya na draịvụ e zoro ezo, ma wepụ njikọ ngwaọrụ ahụ site na ekwentị gị ma ọ bụrụ na ọ furu efu.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ A naghị eziga ihe ọ bụla mgbe Whatly kpọchiri akpọchi, a naghịkwa em
         <source>Notification style</source>
         <translation>Ụdị ngosipụta</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Nyere aka mee ka ọ ka mma</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ọ nwebeghị onye na-asụ asụsụ a kemgbe nwata nyochara ntụgharị a.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Na-agbanwe ka ọ bụrụ ederede… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Mkparịta ụka niile</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Ụbọchị ọ bụla</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Mkparịta ụka: %1. Ozi: %2. Ọ bụ naanị ihe ị bupụrụ ka a na-achọ n&apos;ime ya.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Họrọ folda nwere mkparịta ụka ndị e bupụrụ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ụbọchị</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Achọtara: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Achọtara: %1. E gosiri %2 kacha ọhụrụ.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Site na</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Ọnwa 12 gara aga</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Ụbọchị 30 gara aga</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Ụbọchị 7 gara aga</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Ozi</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Meghee mkparịta ụka</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Meghee folda</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Na-agụ mkparịta ụka ndị e bupụrụ…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Nsonaazụ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Chọọ na mkparịta ụka ndị e bupụrụ</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Chọọ na mkparịta ụka niile</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Chọọ na folda ọzọ…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ozi ahụ na ndị gbara ya gburugburu</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Enweghị mkparịta ụka e bupụrụ na %1. Buru ụzọ jiri “Bupụ ọtụtụ mkparịta ụka”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Gị</translation>
     </message>
 </context>
 </TS>

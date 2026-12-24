@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 nepročitanih</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Prijenosni način rada</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Pretraži izvezene razgovore</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Pretraži izvezene razgovore…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly sve čuva u ovoj mapi:
+%1
+
+Tko god ima tu mapu, može otvoriti vašu WhatsApp sesiju. Zaključavanje aplikacije ne šifrira mapu, stoga je držite na šifriranom disku, a ako je izgubite, prekinite vezu s uređajem putem telefona.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ništa se ne šalje dok je Whatly zaključan i nijedan se razgovor ne otvara nit
         <source>Notification style</source>
         <translation>Stil obavijesti</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Pomozite ga poboljšati</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Nijedan izvorni govornik još nije pregledao ovaj prijevod.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Pretvaranje u tekst… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Svi razgovori</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Bilo koji datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Razgovor</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Razgovori: %1. Poruke: %2. Pretražuje se samo ono što ste izvezli.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Odaberite mapu s izvezenim razgovorima</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zatvori</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Pronađeno: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Pronađeno: %1. Broj prikazanih najnovijih: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Od</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Posljednjih 12 mjeseci</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Posljednjih 30 dana</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Posljednjih 7 dana</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Poruka</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Otvori razgovor</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Otvori mapu</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Čitanje izvezenih razgovora…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultati</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Pretraži izvezene razgovore</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Pretraži sve razgovore</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Pretraži drugu mapu…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Poruka i one oko nje</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>U mapi %1 nema izvezenih razgovora. Najprije upotrijebite „Izvezi više razgovora”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Vi</translation>
     </message>
 </context>
 </TS>

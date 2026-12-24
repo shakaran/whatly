@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, ยังไม่อ่าน %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>โหมดพกพา</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ค้นหาแชทที่ส่งออก</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ค้นหาแชทที่ส่งออก…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly เก็บทุกอย่างไว้ในโฟลเดอร์นี้:
+%1
+
+ใครก็ตามที่มีโฟลเดอร์นี้จะเปิดเซสชัน WhatsApp ของคุณได้ การล็อกแอปไม่ได้เข้ารหัสโฟลเดอร์ จึงควรเก็บไว้ในไดรฟ์ที่เข้ารหัส และยกเลิกการเชื่อมโยงอุปกรณ์จากโทรศัพท์ของคุณหากทำโฟลเดอร์หาย</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>รูปแบบการแจ้งเตือน</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ช่วยปรับปรุงคำแปล</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>ยังไม่มีเจ้าของภาษาตรวจทานคำแปลนี้</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>กำลังถอดเสียง… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>แชททั้งหมด</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>วันที่ใดก็ได้</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>แชท</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>แชท: %1 ข้อความ: %2 ค้นหาเฉพาะสิ่งที่คุณส่งออกไว้เท่านั้น</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>เลือกโฟลเดอร์ที่มีแชทที่ส่งออก</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ปิด</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>วันที่</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>พบ: %1</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>พบ: %1 แสดง %2 รายการล่าสุด</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>ตั้งแต่</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 เดือนที่ผ่านมา</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 วันที่ผ่านมา</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 วันที่ผ่านมา</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>ข้อความ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>เปิดแชท</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>เปิดโฟลเดอร์</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>กำลังอ่านแชทที่ส่งออก…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ผลลัพธ์</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ค้นหาแชทที่ส่งออก</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>ค้นหาในแชททั้งหมด</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>ค้นหาในโฟลเดอร์อื่น…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>ข้อความนี้และข้อความรอบข้าง</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>ไม่มีแชทที่ส่งออกใน %1 โปรดใช้ “ส่งออกหลายแชท” ก่อน</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>คุณ</translation>
     </message>
 </context>
 </TS>

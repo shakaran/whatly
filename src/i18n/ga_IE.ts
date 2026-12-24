@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 neamhléite</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Mód iniompartha</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cuardaigh na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Cuardaigh na comhráite easpórtáilte…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Coinníonn Whatly gach rud san fhillteán seo:
+%1
+
+Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a oscailt. Ní chriptíonn glas na haipe é, mar sin coinnigh ar thiomántán criptithe é, agus dínasc an gléas ó do ghuthán má chailleann tú é.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Ní sheoltar aon rud fad atá Whatly faoi ghlas, agus ní osclaítear aon chomhr
         <source>Notification style</source>
         <translation>Stíl na bhfógraí</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Cabhraigh lena fheabhsú</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Níl an t-aistriúchán seo seiceáilte ag cainteoir dúchais fós.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Á thras-scríobh… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Gach comhrá</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Dáta ar bith</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Comhrá</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Comhráite: %1. Teachtaireachtaí: %2. Ní chuardaítear ach an méid atá easpórtáilte agat.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Roghnaigh an fillteán ina bhfuil na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Dáta</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Aimsithe: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Aimsithe: %1. Taispeántar na cinn is nuaí (%2).</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Ó</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>An 12 mhí seo caite</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>An 30 lá seo caite</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>An 7 lá seo caite</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Teachtaireacht</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Oscail an comhrá</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Oscail an fillteán</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Na comhráite easpórtáilte á léamh…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Torthaí</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Cuardaigh na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Cuardaigh i ngach comhrá</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Cuardaigh i bhfillteán eile…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>An teachtaireacht agus na cinn timpeall uirthi</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Níl aon chomhrá easpórtáilte in %1. Úsáid “Easpórtáil roinnt comhráite” ar dtús.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Tusa</translation>
     </message>
 </context>
 </TS>

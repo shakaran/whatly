@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, nelasīti: %2</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Pārnēsājamais režīms</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Meklēt eksportētajās tērzēšanās</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Meklēt eksportētajās tērzēšanās…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly visu glabā šajā mapē:
+%1
+
+Ikviens, kam ir šī mape, var atvērt jūsu WhatsApp sesiju. Lietotnes bloķēšana to nešifrē, tāpēc glabājiet to šifrētā diskā un, ja to pazaudējat, atsaistiet ierīci savā tālrunī.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Kamēr Whatly ir bloķēts, nekas netiek sūtīts, un neviena tērzēšana netie
         <source>Notification style</source>
         <translation>Paziņojumu stils</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Palīdziet to uzlabot</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Šo tulkojumu vēl nav pārskatījis neviens, kam šī ir dzimtā valoda.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Notiek transkribēšana… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Visas tērzēšanas</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Jebkurš datums</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Tērzēšana</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Tērzēšanas: %1. Ziņas: %2. Tiek meklēts tikai eksportētajā saturā.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Izvēlieties mapi ar eksportētajām tērzēšanām</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Aizvērt</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datums</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Atrasts: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Atrasts: %1. Tiek rādītas jaunākās: %2.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Pēdējie 12 mēneši</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Pēdējās 30 dienas</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Pēdējās 7 dienas</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Ziņojums</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Atvērt tērzēšanu</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Atvērt mapi</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Tiek lasītas eksportētās tērzēšanas…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Rezultāti</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Meklēt eksportētajās tērzēšanās</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Meklēt visās tērzēšanās</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Meklēt citā mapē…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ziņa un tai apkārt esošās ziņas</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Mapē %1 nav eksportētu tērzēšanu. Vispirms izmantojiet „Eksportēt vairākas tērzēšanas”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Jūs</translation>
     </message>
 </context>
 </TS>

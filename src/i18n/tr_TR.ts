@@ -1710,6 +1710,28 @@ Herhangi bir hesabı kendi penceresine çıkarabilirsiniz: sekmesine sağ tıkla
         <source>%1, %2 unread</source>
         <translation>%1, %2 okunmamış</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Taşınabilir mod</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Dışa aktarılan sohbetlerde arama</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Dışa aktarılan sohbetlerde ara…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly her şeyi bu klasörde tutar:
+%1
+
+Klasörü ele geçiren herkes WhatsApp oturumunuzu açabilir. Uygulama kilidi klasörü şifrelemez; bu yüzden onu şifreli bir sürücüde saklayın ve kaybederseniz telefonunuzdan cihazın bağlantısını kaldırın.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Whatly kilitliyken hiçbir şey gönderilmez ve hiçbir sohbet açılmaz ya da o
         <source>Notification style</source>
         <translation>Bildirim stili</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>İyileştirmeye yardım edin</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Bu çeviriyi henüz anadili bu olan biri gözden geçirmedi.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Sayfayı yeniden yüklemek ister misiniz?</translation>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Yazıya dökülüyor… %%1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Tüm sohbetler</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Herhangi bir tarih</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sohbet</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Sohbetler: %1. Mesajlar: %2. Yalnızca dışa aktardıklarınızda arama yapılır.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Dışa aktarılan sohbetlerin bulunduğu klasörü seçin</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Kapat</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Tarih</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Bulunan: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Bulunan: %1. En yeni %2 tanesi gösteriliyor.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Başlangıç</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Son 12 ay</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Son 30 gün</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Son 7 gün</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mesaj</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Sohbeti aç</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Klasörü aç</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Dışa aktarılan sohbetler okunuyor…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Sonuçlar</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Dışa aktarılan sohbetlerde arama</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Tüm sohbetlerde ara</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Başka bir klasörde ara…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Mesaj ve çevresindekiler</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 içinde dışa aktarılmış sohbet yok. Önce “Birden fazla sohbeti dışa aktar” seçeneğini kullanın.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Siz</translation>
     </message>
 </context>
 </TS>

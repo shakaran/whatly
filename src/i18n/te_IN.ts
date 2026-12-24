@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 చదవనివి</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>పోర్టబుల్ మోడ్</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లలో శోధన</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లలో శోధించు…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly అన్నింటినీ ఈ ఫోల్డర్‌లో ఉంచుతుంది:
+%1
+
+ఈ ఫోల్డర్ ఉన్న ఎవరైనా మీ WhatsApp సెషన్‌ను తెరవగలరు. యాప్ లాక్ దీన్ని ఎన్‌క్రిప్ట్ చేయదు, కాబట్టి దీన్ని ఎన్‌క్రిప్ట్ చేసిన డ్రైవ్‌లో ఉంచండి, దీన్ని పోగొట్టుకుంటే మీ ఫోన్ నుండి పరికరాన్ని అన్‌లింక్ చేయండి.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly లాక్ అయి ఉన్నప్పుడు ఏదీ పంప
         <source>Notification style</source>
         <translation>నోటిఫికేషన్ శైలి</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>దీన్ని మెరుగుపరచడంలో సహాయపడండి</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>మాతృభాషగా మాట్లాడేవారు ఎవరూ ఈ అనువాదాన్ని ఇంకా సమీక్షించలేదు.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>టెక్స్ట్‌గా మారుస్తోంది… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>అన్ని చాట్‌లు</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ఏ తేదీ అయినా</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>చాట్</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>చాట్‌లు: %1. సందేశాలు: %2. మీరు ఎగుమతి చేసిన వాటిలో మాత్రమే శోధన జరుగుతుంది.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లు ఉన్న ఫోల్డర్‌ను ఎంచుకోండి</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయి</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>తేదీ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>కనుగొన్నవి: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>కనుగొన్నవి: %1. సరికొత్త %2 చూపబడుతున్నాయి.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>నుండి</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>గత 12 నెలలు</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>గత 30 రోజులు</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>గత 7 రోజులు</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>సందేశం</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>చాట్‌ను తెరువు</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ఫోల్డర్‌ను తెరువు</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లను చదువుతోంది…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ఫలితాలు</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>ఎగుమతి చేసిన చాట్‌లలో శోధన</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>అన్ని చాట్‌లలో శోధించు</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>మరో ఫోల్డర్‌లో శోధించు…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>సందేశం మరియు దాని చుట్టూ ఉన్నవి</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 లో ఎగుమతి చేసిన చాట్‌లు ఏవీ లేవు. ముందుగా “పలు చాట్‌లను ఎగుమతి చేయి”ని ఉపయోగించండి.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>మీరు</translation>
     </message>
 </context>
 </TS>

@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 sen ler</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Modo portátil</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Buscar nas conversas exportadas</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Buscar nas conversas exportadas…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly gárdao todo neste cartafol:
+%1
+
+Quen teña o cartafol pode abrir a túa sesión de WhatsApp. O bloqueo da aplicación non o cifra, así que gárdao nunha unidade cifrada e, se o perdes, desvincula o dispositivo desde o teléfono.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Non se envía nada mentres Whatly está bloqueado, e non se abre nin se marca co
         <source>Notification style</source>
         <translation>Estilo das notificacións</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Axudar a mellorala</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ningún falante nativo revisou aínda esta tradución.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Transcribindo… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Todas as conversas</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Calquera data</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Conversa</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Conversas: %1. Mensaxes: %2. Só se busca no que exportaches.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Escolle o cartafol coas conversas exportadas</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pechar</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Atopadas: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Atopadas: %1. Móstranse as %2 máis recentes.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>De</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Últimos 12 meses</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Últimos 30 días</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Últimos 7 días</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Mensaxe</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Abrir a conversa</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Abrir o cartafol</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Lendo as conversas exportadas…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultados</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Buscar nas conversas exportadas</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Buscar en todas as conversas</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Buscar noutro cartafol…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>A mensaxe e as que a rodean</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Non hai conversas exportadas en %1. Usa antes «Exportar varias conversas».</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ti</translation>
     </message>
 </context>
 </TS>

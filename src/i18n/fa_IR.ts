@@ -1710,6 +1710,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1، %2 خوانده‌نشده</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>حالت قابل‌حمل</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>جستجو در گفتگوهای خروجی‌گرفته‌شده</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>جستجو در گفتگوهای خروجی‌گرفته‌شده…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly همه چیز را در این پوشه نگه می‌دارد:
+%1
+
+هر کسی که این پوشه را داشته باشد می‌تواند نشست WhatsApp شما را باز کند. قفل برنامه آن را رمزگذاری نمی‌کند، پس آن را روی یک درایو رمزگذاری‌شده نگه دارید و اگر گمش کردید، اتصال دستگاه را از تلفن خود لغو کنید.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -3143,7 +3165,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="710"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Load a .css file to restyle WhatsApp Web — the community stylesheets (catppuccin and the like) work here. Applied on top of the chat theme.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;یک فایل .css بارگذاری کنید تا ظاهر WhatsApp Web تغییر کند — شیوه‌نامه‌های جامعه کاربری (مانند catppuccin و مشابه آن) در اینجا کار می‌کنند. این روی تم چت اعمال می‌شود.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;یک فایل ⁦.css⁩ بارگذاری کنید تا ظاهر WhatsApp Web تغییر کند — شیوه‌نامه‌های جامعه کاربری (مانند catppuccin و مشابه آن) در اینجا کار می‌کنند. این روی تم چت اعمال می‌شود.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="713"/>
@@ -3507,7 +3529,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1601"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
-        <translation>ذخیره این حساب (تنظیمات، نشست و افزونه‌ها) در یک بایگانی .tar.gz. این بایگانی شامل نشست واردشده شماست — آن را خصوصی نگه دارید.</translation>
+        <translation>ذخیره این حساب (تنظیمات، نشست و افزونه‌ها) در یک بایگانی ⁦.tar.gz⁩. این بایگانی شامل نشست واردشده شماست — آن را خصوصی نگه دارید.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1604"/>
@@ -3517,7 +3539,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1611"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
-        <translation>بازگردانی یک حساب از بایگانی .tar.gz. این کار داده‌های فعلی را رونویسی می‌کند و نیاز به راه‌اندازی مجدد دارد.</translation>
+        <translation>بازگردانی یک حساب از بایگانی ⁦.tar.gz⁩. این کار داده‌های فعلی را رونویسی می‌کند و نیاز به راه‌اندازی مجدد دارد.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1614"/>
@@ -3547,7 +3569,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1655"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
-        <translation>رندر کاملاً روی CPU (--disable-gpu). خرابی پنجره خالی و خرابی هنگام شروع را در برخی تنظیمات GPU/درایور برطرف می‌کند. پیش‌فرض در لینوکس.</translation>
+        <translation>رندر کاملاً روی CPU (⁦--disable-gpu⁩). خرابی پنجره خالی و خرابی هنگام شروع را در برخی تنظیمات GPU/درایور برطرف می‌کند. پیش‌فرض در لینوکس.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1658"/>
@@ -3557,7 +3579,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1665"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
-        <translation>ترکیب صفحه روی CPU (--disable-gpu-compositing). از پرش فریم قدیمی در برخی درایورها جلوگیری می‌کند.</translation>
+        <translation>ترکیب صفحه روی CPU (⁦--disable-gpu-compositing⁩). از پرش فریم قدیمی در برخی درایورها جلوگیری می‌کند.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1668"/>
@@ -3567,7 +3589,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1675"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
-        <translation>غیرفعال کردن VSync در GPU (--disable-gpu-vsync). ممکن است تأخیر ورودی را کاهش دهد اما باعث پارگی تصویر شود.</translation>
+        <translation>غیرفعال کردن VSync در GPU (⁦--disable-gpu-vsync⁩). ممکن است تأخیر ورودی را کاهش دهد اما باعث پارگی تصویر شود.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1678"/>
@@ -3577,7 +3599,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1685"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
-        <translation>اجرای فرآیند GPU درون فرآیند اصلی (--in-process-gpu). راه‌حلی برای برخی تنظیمات سندباکس‌شده.</translation>
+        <translation>اجرای فرآیند GPU درون فرآیند اصلی (⁦--in-process-gpu⁩). راه‌حلی برای برخی تنظیمات سندباکس‌شده.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1688"/>
@@ -3587,7 +3609,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1695"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
-        <translation>اجبار شتاب‌دهی حتی زمانی که درایور در فهرست مسدود است (--ignore-gpu-blocklist). برای روشن کردن دوباره GPU این را امتحان کنید.</translation>
+        <translation>اجبار شتاب‌دهی حتی زمانی که درایور در فهرست مسدود است (⁦--ignore-gpu-blocklist⁩). برای روشن کردن دوباره GPU این را امتحان کنید.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1698"/>
@@ -3597,7 +3619,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1705"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
-        <translation>اجرای همه چیز در یک فرآیند واحد (--single-process). حافظه کمتری استفاده می‌کند اما پایداری کمتری دارد.</translation>
+        <translation>اجرای همه چیز در یک فرآیند واحد (⁦--single-process⁩). حافظه کمتری استفاده می‌کند اما پایداری کمتری دارد.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1708"/>
@@ -3607,7 +3629,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1715"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
-        <translation>اشتراک یک فرآیند رندر به ازای هر سایت (--process-per-site). مصرف حافظه را کاهش می‌دهد.</translation>
+        <translation>اشتراک یک فرآیند رندر به ازای هر سایت (⁦--process-per-site⁩). مصرف حافظه را کاهش می‌دهد.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1718"/>
@@ -3617,7 +3639,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1725"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
-        <translation>درخواست از موتور جاوااسکریپت برای استفاده از حافظه کمتر با هزینه‌ای اندک در سرعت (V8 --optimize-for-size). برای برنامه‌ای که در سینی می‌ماند توصیه می‌شود. زمانی که محدودیت حافظه جاوااسکریپت در زیر تنظیم شده باشد نادیده گرفته می‌شود.</translation>
+        <translation>درخواست از موتور جاوااسکریپت برای استفاده از حافظه کمتر با هزینه‌ای اندک در سرعت (V8 ⁦--optimize-for-size⁩). برای برنامه‌ای که در سینی می‌ماند توصیه می‌شود. زمانی که محدودیت حافظه جاوااسکریپت در زیر تنظیم شده باشد نادیده گرفته می‌شود.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1728"/>
@@ -3688,7 +3710,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1808"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
-        <translation>یک آدرس «/translate» سازگار با LibreTranslate، مثلاً http://localhost:5000/translate برای یک نمونه خودمیزبان.</translation>
+        <translation>یک آدرس «⁦/translate⁩» سازگار با LibreTranslate، مثلاً http://localhost:5000/translate برای یک نمونه خودمیزبان.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1811"/>
@@ -3739,7 +3761,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="1878"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
-        <translation>یک آدرس «/chat/completions» سازگار با OpenAI، مثلاً https://api.openai.com/v1/chat/completions یا http://localhost:11434/v1/chat/completions برای یک Ollama محلی.</translation>
+        <translation>یک آدرس «⁦/chat/completions⁩» سازگار با OpenAI، مثلاً https://api.openai.com/v1/chat/completions یا http://localhost:11434/v1/chat/completions برای یک Ollama محلی.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="1881"/>
@@ -3824,7 +3846,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2038"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
-        <translation>محدود کردن heap جاوااسکریپت (V8 --max-old-space-size). 0 = خودکار. اگر برنامه رم زیادی مصرف می‌کند، آن را کاهش دهید.</translation>
+        <translation>محدود کردن heap جاوااسکریپت (V8 ⁦--max-old-space-size⁩). 0 = خودکار. اگر برنامه رم زیادی مصرف می‌کند، آن را کاهش دهید.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2044"/>
@@ -4007,7 +4029,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2388"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
-        <translation>بارگذاری فایل‌های .js برای اجرا روی WhatsApp Web. هر افزونه در سندباکس مستقل خودش اجرا می‌شود، بنابراین یک افزونه خراب نمی‌تواند بقیه یا صفحه را از کار بیندازد. علامت یک افزونه را بردارید تا بدون حذف آن غیرفعال شود. تغییرات پس از راه‌اندازی مجدد اعمال می‌شوند.</translation>
+        <translation>بارگذاری فایل‌های ⁦.js⁩ برای اجرا روی WhatsApp Web. هر افزونه در سندباکس مستقل خودش اجرا می‌شود، بنابراین یک افزونه خراب نمی‌تواند بقیه یا صفحه را از کار بیندازد. علامت یک افزونه را بردارید تا بدون حذف آن غیرفعال شود. تغییرات پس از راه‌اندازی مجدد اعمال می‌شوند.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2410"/>
@@ -4053,7 +4075,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.ui" line="2530"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
-        <translation>ارسال با `--send --backend cloud` از طریق Meta WhatsApp Business Cloud API — نیازی به نشست در حال اجرای WhatsApp Web نیست. توکن دسترسی چیزی است که شما از Meta تهیه می‌کنید؛ در پیکربندی این حساب ذخیره می‌شود و Whatly هرگز خودش آن را به دست نمی‌آورد.</translation>
+        <translation>ارسال با ⁦`--send --backend cloud`⁩ از طریق Meta WhatsApp Business Cloud API — نیازی به نشست در حال اجرای WhatsApp Web نیست. توکن دسترسی چیزی است که شما از Meta تهیه می‌کنید؛ در پیکربندی این حساب ذخیره می‌شود و Whatly هرگز خودش آن را به دست نمی‌آورد.</translation>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="2540"/>
@@ -4294,7 +4316,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="1641"/>
         <source>Stylesheets (*.css);;All files (*)</source>
-        <translation>شیوه‌نامه‌ها (*.css);;همه فایل‌ها (*)</translation>
+        <translation>شیوه‌نامه‌ها (*⁦.css⁩);;همه فایل‌ها (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="1648"/>
@@ -4416,7 +4438,7 @@ Please setup the password in the Settings first.</source>
     <message>
         <location filename="../settingswidget.cpp" line="2247"/>
         <source>JavaScript (*.js);;All files (*)</source>
-        <translation>جاوااسکریپت (*.js);;همه فایل‌ها (*)</translation>
+        <translation>جاوااسکریپت (*⁦.js⁩);;همه فایل‌ها (*)</translation>
     </message>
     <message>
         <location filename="../settingswidget.cpp" line="2252"/>
@@ -4658,6 +4680,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
     <message>
         <source>Notification style</source>
         <translation>سبک اعلان</translation>
+    </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>به بهبود آن کمک کنید</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>هنوز هیچ گویشور بومی این ترجمه را بازبینی نکرده است.</translation>
     </message>
 </context>
 <context>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>در حال تبدیل به متن… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>همهٔ گفتگوها</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>هر تاریخی</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>گفتگو</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>گفتگوها: %1. پیام‌ها: %2. فقط در آنچه خروجی گرفته‌اید جستجو می‌شود.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>پوشهٔ گفتگوهای خروجی‌گرفته‌شده را انتخاب کنید</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بستن</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>تاریخ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>یافت‌شده: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>یافت‌شده: %1. جدیدترین %2 مورد نمایش داده می‌شود.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>از</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>۱۲ ماه گذشته</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>۳۰ روز گذشته</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>۷ روز گذشته</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>پیام</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>باز کردن گفتگو</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>باز کردن پوشه</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>در حال خواندن گفتگوهای خروجی‌گرفته‌شده…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>نتایج</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>جستجو در گفتگوهای خروجی‌گرفته‌شده</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>جستجو در همهٔ گفتگوها</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>جستجو در پوشه‌ای دیگر…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>پیام و پیام‌های اطراف آن</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>در %1 هیچ گفتگوی خروجی‌گرفته‌شده‌ای نیست. ابتدا از «خروجی گرفتن از چند گفتگو» استفاده کنید.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>شما</translation>
     </message>
 </context>
 </TS>

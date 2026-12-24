@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 tí a kò tíì kà</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Ipò alágbèéká</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Wá nínú àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Wá nínú àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ń tọ́jú ohun gbogbo sínú fódà yìí:
+%1
+
+Ẹnikẹ́ni tó bá ní fódà náà lè ṣí ìjókòó WhatsApp rẹ. Ìtìpa áàpù kì í sọ ọ́ di àṣírí oníkóòdù, nítorí náà tọ́jú rẹ̀ sórí awakọ̀ ìpamọ́ tí a fi kóòdù dáàbò bò, kí o sì yọ ẹ̀rọ náà kúrò nínú àwọn ẹ̀rọ tí a so mọ́ láti orí fóònù rẹ tí ó bá sọnù.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ A kì í fi ohunkóhun ránṣẹ́ nígbà tí Whatly bá wà ní títì, a kì
         <source>Notification style</source>
         <translation>Àṣà ìfitọ́nilétí</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Ṣèrànwọ́ láti mú un dára sí i</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Kò tíì sí ẹni tí èdè yìí jẹ́ èdè abínibí rẹ̀ tó ṣàyẹ̀wò ìtumọ̀ yìí.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Ń yí i padà sí ọ̀rọ̀ kíkọ… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Gbogbo ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Ọjọ́ èyíkéyìí</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Àwọn ìfọ̀rọ̀wérọ̀: %1. Àwọn ìfiranṣẹ́: %2. Ohun tí o ti kó jáde nìkan ni a ń wá nínú rẹ̀.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Yan fódà tí àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde wà nínú rẹ̀</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pa dé</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Ọjọ́</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>A rí: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>A rí: %1. A ń fi %2 tó tuntun jù lọ hàn.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Láti</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Oṣù 12 tó kọjá</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Ọjọ́ 30 tó kọjá</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Ọjọ́ 7 tó kọjá</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Ìfiranṣẹ́</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Ṣí ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Ṣí fódà</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>A ń ka àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Àwọn àbájáde</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Wá nínú àwọn ìfọ̀rọ̀wérọ̀ tí a kó jáde</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Wá nínú gbogbo ìfọ̀rọ̀wérọ̀</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Wá nínú fódà mìíràn…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ìfiranṣẹ́ náà àti àwọn tó yí i ká</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Kò sí ìfọ̀rọ̀wérọ̀ tí a kó jáde nínú %1. Kọ́kọ́ lo “Kó ọ̀pọ̀ ìfọ̀rọ̀wérọ̀ jáde”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ìwọ</translation>
     </message>
 </context>
 </TS>

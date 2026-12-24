@@ -1710,6 +1710,28 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>%1, %2 unread</source>
         <translation>%1, 읽지 않음 %2개</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>휴대용 모드</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>내보낸 채팅 검색</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>내보낸 채팅 검색…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly는 모든 데이터를 이 폴더에 보관합니다:
+%1
+
+이 폴더를 가진 사람은 누구나 내 WhatsApp 세션을 열 수 있습니다. 앱 잠금은 폴더를 암호화하지 않으므로 암호화된 드라이브에 보관하고, 분실한 경우 휴대전화에서 기기 연결을 해제하세요.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Whatly가 잠겨 있는 동안에는 아무것도 전송되지 않으며, 채팅
         <source>Notification style</source>
         <translation>알림 스타일</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>번역 개선 돕기</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>아직 원어민이 이 번역을 검토하지 않았습니다.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>텍스트로 변환 중… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>모든 채팅</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>모든 날짜</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>채팅</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>채팅: %1. 메시지: %2. 내보낸 채팅만 검색합니다.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>내보낸 채팅이 있는 폴더 선택</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>날짜</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>검색됨: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>검색됨: %1. 최신 %2개를 표시합니다.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>시작</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>지난 12개월</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>지난 30일</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>지난 7일</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>메시지</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>채팅 열기</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>폴더 열기</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>내보낸 채팅을 읽는 중…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>결과</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>내보낸 채팅 검색</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>모든 채팅에서 검색</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>다른 폴더에서 검색…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>메시지와 그 앞뒤 메시지</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1에 내보낸 채팅이 없습니다. 먼저 ‘여러 채팅 내보내기’를 사용하세요.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>나</translation>
     </message>
 </context>
 </TS>

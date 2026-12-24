@@ -1710,6 +1710,28 @@ You can pull any account out into its own window: right-click its tab and choose
         <source>%1, %2 unread</source>
         <translation>%1、未読 %2 件</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>ポータブルモード</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>エクスポートしたチャットを検索</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>エクスポートしたチャットを検索…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly はすべてのデータをこのフォルダーに保存します:
+%1
+
+このフォルダーを持っている人は誰でも、あなたの WhatsApp セッションを開けます。アプリロックではフォルダーは暗号化されないため、暗号化されたドライブに保管し、紛失した場合はスマートフォンからデバイスのリンクを解除してください。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Whatly がロックされている間は何も送信されず、チャットが�
         <source>Notification style</source>
         <translation>通知のスタイル</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>翻訳の改善に協力する</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>この翻訳はまだネイティブスピーカーによる確認を受けていません。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>文字起こし中… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>すべてのチャット</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>すべての期間</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>チャット</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>チャット: %1、メッセージ: %2。検索対象はエクスポート済みのものだけです。</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>エクスポートしたチャットのフォルダーを選択</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>日付</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>見つかった件数: %1</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>見つかった件数: %1。新しい順に %2 件を表示しています。</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>開始</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>過去 12 か月</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>過去 30 日間</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>過去 7 日間</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>メッセージ</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>チャットを開く</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>フォルダーを開く</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>エクスポートしたチャットを読み込んでいます…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>検索結果</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>エクスポートしたチャットを検索</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>すべてのチャットを検索</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>別のフォルダーを検索…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>メッセージとその前後</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 にはエクスポートしたチャットがありません。先に「複数のチャットをエクスポート」を使用してください。</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>あなた</translation>
     </message>
 </context>
 </TS>

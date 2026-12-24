@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 нохонда</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Ҳолати сайёр</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ҷустуҷӯ дар чатҳои содиршуда</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Ҷустуҷӯ дар чатҳои содиршуда…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly ҳама чизро дар ин ҷузвдон нигоҳ медорад:
+%1
+
+Ҳар касе, ки ин ҷузвдонро дорад, метавонад ҷаласаи WhatsApp-и шуморо кушояд. Қулфи барнома онро рамзгузорӣ намекунад, бинобар ин онро дар диски рамзгузоришуда нигоҳ доред ва агар онро гум кунед, пайвасти дастгоҳро аз телефони худ қатъ кунед.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
         <source>Notification style</source>
         <translation>Услуби огоҳинома</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Барои беҳтар кардани он кӯмак кунед</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Ин тарҷумаро ҳоло ягон соҳибзабон аз назар нагузаронидааст.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Табдил ба матн… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Ҳамаи чатҳо</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Санаи дилхоҳ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Чатҳо: %1. Паёмҳо: %2. Ҷустуҷӯ танҳо дар он чизе, ки шумо содир кардаед, анҷом меёбад.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Ҷузвдони дорои чатҳои содиршударо интихоб кунед</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Пӯшидан</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Сана</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Ёфт шуд: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Ёфт шуд: %1. %2 паёми навтарин нишон дода мешавад.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Аз</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>12 моҳи охир</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>30 рӯзи охир</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>7 рӯзи охир</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Паём</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Кушодани чат</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Кушодани ҷузвдон</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Хондани чатҳои содиршуда…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Натиҷаҳо</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Ҷустуҷӯ дар чатҳои содиршуда</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Ҷустуҷӯ дар ҳамаи чатҳо</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Ҷустуҷӯ дар ҷузвдони дигар…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Паём ва паёмҳои атрофи он</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Дар %1 чатҳои содиршуда нестанд. Аввал «Содироти якчанд чат»-ро истифода баред.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Шумо</translation>
     </message>
 </context>
 </TS>

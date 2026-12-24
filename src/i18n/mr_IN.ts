@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 न वाचलेले</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>पोर्टेबल मोड</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>निर्यात केलेल्या चॅट्समध्ये शोधा</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>निर्यात केलेल्या चॅट्समध्ये शोधा…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly सर्व काही या फोल्डरमध्ये ठेवते:
+%1
+
+ज्याच्याकडे हे फोल्डर आहे तो तुमचे WhatsApp सत्र उघडू शकतो. अ‍ॅप लॉक ते एन्क्रिप्ट करत नाही, म्हणून ते एन्क्रिप्ट केलेल्या ड्राइव्हवर ठेवा आणि ते हरवल्यास तुमच्या फोनवरून डिव्हाइस अनलिंक करा.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly लॉक असताना काहीही पाठवले जा
         <source>Notification style</source>
         <translation>सूचना शैली</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ते सुधारण्यास मदत करा</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>अद्याप कोणत्याही मातृभाषिक व्यक्तीने हे भाषांतर तपासलेले नाही.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>मजकुरात रूपांतर करत आहे… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>सर्व चॅट्स</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>कोणतीही तारीख</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>चॅट</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>चॅट्स: %1. संदेश: %2. तुम्ही निर्यात केलेल्या चॅट्समध्येच शोधले जाते.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>निर्यात केलेल्या चॅट्सचे फोल्डर निवडा</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बंद करा</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>तारीख</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>सापडले: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>सापडले: %1. सर्वात नवीन %2 दाखवले आहेत.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>पासून</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>मागील 12 महिने</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>मागील 30 दिवस</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>मागील 7 दिवस</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>संदेश</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>चॅट उघडा</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>फोल्डर उघडा</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>निर्यात केलेल्या चॅट्स वाचत आहे…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>परिणाम</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>निर्यात केलेल्या चॅट्समध्ये शोधा</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>सर्व चॅट्समध्ये शोधा</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>दुसऱ्या फोल्डरमध्ये शोधा…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>संदेश आणि त्याच्या आसपासचे संदेश</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 मध्ये निर्यात केलेल्या चॅट्स नाहीत. आधी “अनेक चॅट्स निर्यात करा” वापरा.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>तुम्ही</translation>
     </message>
 </context>
 </TS>

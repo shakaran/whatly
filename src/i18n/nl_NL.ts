@@ -1710,6 +1710,28 @@ Je kunt elk account naar een eigen venster slepen: klik met de rechtermuisknop o
         <source>%1, %2 unread</source>
         <translation>%1, %2 ongelezen</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Draagbare modus</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Geëxporteerde chats doorzoeken</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Geëxporteerde chats doorzoeken…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly bewaart alles in deze map:
+%1
+
+Wie de map heeft, kan uw WhatsApp-sessie openen. De app-vergrendeling versleutelt de map niet. Bewaar deze daarom op een versleutelde schijf en ontkoppel het apparaat via uw telefoon als u de map kwijtraakt.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Er wordt niets verzonden zolang Whatly is vergrendeld, en er wordt geen chat geo
         <source>Notification style</source>
         <translation>Meldingsstijl</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Help mee deze te verbeteren</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Deze vertaling is nog niet door een moedertaalspreker nagekeken.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Wilt u de pagina herladen?</translation>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Bezig met transcriberen… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Alle chats</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Elke datum</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Chat</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Chats: %1. Berichten: %2. Er wordt alleen gezocht in wat u hebt geëxporteerd.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Kies de map met de geëxporteerde chats</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluiten</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Gevonden: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Gevonden: %1. De nieuwste %2 worden getoond.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Van</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Afgelopen 12 maanden</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Afgelopen 30 dagen</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Afgelopen 7 dagen</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Bericht</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Chat openen</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Map openen</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Geëxporteerde chats lezen…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Resultaten</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Geëxporteerde chats doorzoeken</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Zoeken in alle chats</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Zoeken in een andere map…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Het bericht en de berichten eromheen</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Er zijn geen geëxporteerde chats in %1. Gebruik eerst “Meerdere chats exporteren”.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>U</translation>
     </message>
 </context>
 </TS>

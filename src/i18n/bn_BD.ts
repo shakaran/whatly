@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2টি অপঠিত</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>পোর্টেবল মোড</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>এক্সপোর্ট করা চ্যাটে খুঁজুন</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>এক্সপোর্ট করা চ্যাটে খুঁজুন…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly সবকিছু এই ফোল্ডারে রাখে:
+%1
+
+ফোল্ডারটি যার কাছে থাকবে, সে আপনার WhatsApp সেশন খুলতে পারবে। অ্যাপ লক এটিকে এনক্রিপ্ট করে না, তাই এটি একটি এনক্রিপ্ট করা ড্রাইভে রাখুন, আর হারিয়ে ফেললে আপনার ফোন থেকে ডিভাইসটি আনলিঙ্ক করুন।</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly লক থাকা অবস্থায় কিছুই পাঠা
         <source>Notification style</source>
         <translation>বিজ্ঞপ্তির শৈলী</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>এটি উন্নত করতে সাহায্য করুন</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>কোনো মাতৃভাষী এখনও এই অনুবাদটি পর্যালোচনা করেননি।</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>লেখায় রূপান্তর করা হচ্ছে… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>সব চ্যাট</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>যেকোনো তারিখ</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>চ্যাট</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>চ্যাট: %1। বার্তা: %2। আপনি যা এক্সপোর্ট করেছেন, শুধু তাতেই খোঁজা হয়।</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>এক্সপোর্ট করা চ্যাটগুলো যে ফোল্ডারে আছে সেটি বাছুন</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>বন্ধ করুন</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>তারিখ</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>পাওয়া গেছে: %1।</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>পাওয়া গেছে: %1। সবচেয়ে নতুন %2টি দেখানো হচ্ছে।</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>থেকে</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>গত ১২ মাস</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>গত ৩০ দিন</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>গত ৭ দিন</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>বার্তা</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>চ্যাট খুলুন</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ফোল্ডার খুলুন</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>এক্সপোর্ট করা চ্যাটগুলো পড়া হচ্ছে…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ফলাফল</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>এক্সপোর্ট করা চ্যাটে খুঁজুন</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>সব চ্যাটে খুঁজুন</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>অন্য ফোল্ডারে খুঁজুন…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>বার্তাটি ও তার আশেপাশের বার্তা</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1-এ এক্সপোর্ট করা কোনো চ্যাট নেই। আগে “একাধিক চ্যাট এক্সপোর্ট করুন” ব্যবহার করুন।</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>আপনি</translation>
     </message>
 </context>
 </TS>

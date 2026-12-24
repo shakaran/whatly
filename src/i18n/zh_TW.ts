@@ -1710,6 +1710,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1，%2 則未讀</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>可攜模式</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>搜尋已匯出的聊天記錄</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>搜尋已匯出的聊天記錄…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly 將所有內容保存在此資料夾中：
+%1
+
+任何取得此資料夾的人都能開啟您的 WhatsApp 工作階段。應用程式鎖定不會將其加密，因此請將它存放在加密的磁碟機上；如果遺失，請從手機取消連結該裝置。</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4659,6 +4681,14 @@ Whatly 鎖定期間不會傳送任何內容，也不會開啟任何聊天或將�
         <source>Notification style</source>
         <translation>通知樣式</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>協助改進翻譯</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>尚無母語人士審閱過此翻譯。</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5339,6 +5369,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>正在轉文字… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>所有聊天</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>任何日期</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>聊天：%1。訊息：%2。僅搜尋您已匯出的內容。</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>選擇存放已匯出聊天記錄的資料夾</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>關閉</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>日期</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>找到：%1。</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>找到：%1。顯示最新的 %2 則。</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>從</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>最近 12 個月</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>最近 30 天</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>最近 7 天</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>訊息</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>開啟聊天</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>開啟資料夾</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>正在讀取已匯出的聊天記錄…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>結果</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>搜尋已匯出的聊天記錄</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>在所有聊天中搜尋</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>在其他資料夾中搜尋…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>該訊息及其前後訊息</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 中沒有已匯出的聊天記錄。請先使用「匯出多個聊天記錄」。</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>您</translation>
     </message>
 </context>
 </TS>

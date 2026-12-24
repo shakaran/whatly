@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, නොකියවූ %2 ක්</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>අතේ ගෙන යා හැකි ප්‍රකාරය</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>නිර්යාත කළ කතාබහ තුළ සොයන්න</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>නිර්යාත කළ කතාබහ තුළ සොයන්න…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly සියල්ල මෙම ෆෝල්ඩරයේ තබා ගනී:
+%1
+
+මෙම ෆෝල්ඩරය ඇති ඕනෑම අයෙකුට ඔබේ WhatsApp සැසිය විවෘත කළ හැක. යෙදුම් අගුල එය සංකේතනය නොකරයි, එබැවින් එය සංකේතනය කළ ධාවකයක තබන්න, එය නැති වුවහොත් ඔබේ දුරකථනයෙන් උපාංගයේ සබැඳිය ඉවත් කරන්න.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly අගුළු දමා ඇති විට කිසිවක් ය�
         <source>Notification style</source>
         <translation>දැනුම්දීම් විලාසය</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>එය වැඩිදියුණු කිරීමට උදවු වන්න</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>මවු බස කතා කරන කිසිවෙකු තවම මෙම පරිවර්තනය සමාලෝචනය කර නැත.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>පෙළට හරවමින්… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>සියලුම කතාබහ</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ඕනෑම දිනයක්</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>කතාබහ</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>කතාබහ: %1. පණිවිඩ: %2. සොයන්නේ ඔබ නිර්යාත කළ දේ තුළ පමණි.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>නිර්යාත කළ කතාබහ ඇති ෆෝල්ඩරය තෝරන්න</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>වසන්න</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>දිනය</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>හමු විය: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>හමු විය: %1. නවතම %2 පෙන්වයි.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>සිට</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>පසුගිය මාස 12</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>පසුගිය දින 30</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>පසුගිය දින 7</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>පණිවිඩය</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>කතාබහ විවෘත කරන්න</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ෆෝල්ඩරය විවෘත කරන්න</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>නිර්යාත කළ කතාබහ කියවමින්…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ප්‍රතිඵල</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>නිර්යාත කළ කතාබහ තුළ සොයන්න</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>සියලුම කතාබහ තුළ සොයන්න</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>වෙනත් ෆෝල්ඩරයක සොයන්න…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>පණිවිඩය සහ ඒ අවට ඇති පණිවිඩ</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 තුළ නිර්යාත කළ කතාබහ නැත. පළමුව “කතාබහ කිහිපයක් නිර්යාත කරන්න” භාවිත කරන්න.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>ඔබ</translation>
     </message>
 </context>
 </TS>

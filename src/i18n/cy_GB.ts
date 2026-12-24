@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 heb eu darllen</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Modd cludadwy</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Chwilio&apos;r sgyrsiau a allforiwyd</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Chwilio&apos;r sgyrsiau a allforiwyd…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Mae Whatly yn cadw popeth yn y ffolder hon:
+%1
+
+Gall pwy bynnag sydd â&apos;r ffolder agor eich sesiwn WhatsApp. Nid yw clo&apos;r ap yn ei hamgryptio, felly cadwch hi ar yriant wedi&apos;i amgryptio, a datgysylltwch y ddyfais o&apos;ch ffôn os byddwch yn ei cholli.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Nid oes dim yn cael ei anfon tra bo Whatly wedi&apos;i gloi, ac nid oes unrhyw s
         <source>Notification style</source>
         <translation>Arddull hysbysiadau</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Helpwch i&apos;w wella</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Nid oes siaradwr brodorol wedi adolygu&apos;r cyfieithiad hwn eto.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Wrthi&apos;n trawsgrifio… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Pob sgwrs</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Unrhyw ddyddiad</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Sgwrs</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Sgyrsiau: %1. Negeseuon: %2. Dim ond yr hyn rydych wedi&apos;i allforio sy&apos;n cael ei chwilio.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Dewiswch y ffolder sy&apos;n cynnwys y sgyrsiau a allforiwyd</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Dyddiad</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Canfuwyd: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Canfuwyd: %1. Dangosir y %2 diweddaraf.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>O</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Y 12 mis diwethaf</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Y 30 diwrnod diwethaf</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Y 7 diwrnod diwethaf</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Neges</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Agor y sgwrs</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Agor y ffolder</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Yn darllen y sgyrsiau a allforiwyd…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Canlyniadau</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Chwilio&apos;r sgyrsiau a allforiwyd</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Chwilio ym mhob sgwrs</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Chwilio mewn ffolder arall…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Y neges a&apos;r rhai o&apos;i chwmpas</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Nid oes sgyrsiau wedi&apos;u hallforio yn %1. Defnyddiwch “Allforio sawl sgwrs” yn gyntaf.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Chi</translation>
     </message>
 </context>
 </TS>

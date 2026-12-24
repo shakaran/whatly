@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 വായിക്കാത്തവ</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>പോർട്ടബിൾ മോഡ്</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകളിൽ തിരയുക</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകളിൽ തിരയുക…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly എല്ലാം ഈ ഫോൾഡറിൽ സൂക്ഷിക്കുന്നു:
+%1
+
+ഈ ഫോൾഡർ കൈവശമുള്ള ആർക്കും നിങ്ങളുടെ WhatsApp സെഷൻ തുറക്കാനാകും. ആപ്പ് ലോക്ക് ഇതിനെ എൻക്രിപ്റ്റ് ചെയ്യുന്നില്ല, അതിനാൽ ഇത് എൻക്രിപ്റ്റ് ചെയ്ത ഡ്രൈവിൽ സൂക്ഷിക്കുക, നഷ്ടപ്പെട്ടാൽ നിങ്ങളുടെ ഫോണിൽ നിന്ന് ഉപകരണം അൺലിങ്ക് ചെയ്യുക.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Whatly ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ �
         <source>Notification style</source>
         <translation>അറിയിപ്പ് ശൈലി</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>ഇത് മെച്ചപ്പെടുത്താൻ സഹായിക്കുക</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>മാതൃഭാഷ സംസാരിക്കുന്ന ആരും ഈ വിവർത്തനം ഇതുവരെ പരിശോധിച്ചിട്ടില്ല.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>ടെക്സ്റ്റാക്കുന്നു… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>എല്ലാ ചാറ്റുകളും</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>ഏത് തീയതിയും</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>ചാറ്റ്</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>ചാറ്റുകൾ: %1. സന്ദേശങ്ങൾ: %2. നിങ്ങൾ എക്സ്‌പോർട്ട് ചെയ്തവയിൽ മാത്രമാണ് തിരയുന്നത്.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകളുള്ള ഫോൾഡർ തിരഞ്ഞെടുക്കുക</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>തീയതി</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>കണ്ടെത്തിയത്: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>കണ്ടെത്തിയത്: %1. ഏറ്റവും പുതിയ %2 എണ്ണം കാണിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>മുതൽ</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>കഴിഞ്ഞ 12 മാസം</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>കഴിഞ്ഞ 30 ദിവസം</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>കഴിഞ്ഞ 7 ദിവസം</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>സന്ദേശം</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>ചാറ്റ് തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>ഫോൾഡർ തുറക്കുക</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകൾ വായിക്കുന്നു…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>ഫലങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകളിൽ തിരയുക</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>എല്ലാ ചാറ്റുകളിലും തിരയുക</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>മറ്റൊരു ഫോൾഡറിൽ തിരയുക…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>സന്ദേശവും അതിന് മുമ്പും ശേഷവുമുള്ളവയും</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 എന്നതിൽ എക്സ്‌പോർട്ട് ചെയ്ത ചാറ്റുകളൊന്നുമില്ല. ആദ്യം “ഒന്നിലധികം ചാറ്റുകൾ എക്സ്‌പോർട്ട് ചെയ്യുക” ഉപയോഗിക്കുക.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>നിങ്ങൾ</translation>
     </message>
 </context>
 </TS>

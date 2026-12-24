@@ -1696,6 +1696,28 @@ Open Settings now?</source>
         <source>%1, %2 unread</source>
         <translation>%1, %2 hin dubbifamne</translation>
     </message>
+    <message>
+        <source>Portable mode</source>
+        <translation>Haalata baatamaa</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Haasaalee al-ergaman keessa barbaadi</translation>
+    </message>
+    <message>
+        <source>Search exported chats…</source>
+        <translation>Haasaalee al-ergaman keessa barbaadi…</translation>
+    </message>
+    <message>
+        <source>Whatly keeps everything in this folder:
+%1
+
+Whoever has the folder can open your WhatsApp session. The app lock does not encrypt it, so keep it on an encrypted drive, and unlink the device from your phone if you lose it.</source>
+        <translation>Whatly waan hunda fooldarii kana keessa kaa&apos;a:
+%1
+
+Namni fooldarii kana qabu kamiyyuu seeshinii WhatsApp kee banuu danda&apos;a. Qulfiin appii fooldarii kana hin icciteessu, kanaafuu diskii iccitaa&apos;e irra kaa&apos;i, yoo si jalaa bade immoo bilbila kee irraa walqabannaa meeshaa sanaa addaan kuti.</translation>
+    </message>
 </context>
 <context>
     <name>MediaStuck</name>
@@ -4641,6 +4663,14 @@ Yeroo Whatly qulfame wanti ergamu hin jiru, haasaan kamiyyuus hin banamu yookaan
         <source>Notification style</source>
         <translation>Akkaataa beeksisaa</translation>
     </message>
+    <message>
+        <source>Help to improve it</source>
+        <translation>Fooyyessuuf gargaari</translation>
+    </message>
+    <message>
+        <source>No native speaker has reviewed this translation yet.</source>
+        <translation>Namni afaan kana afaan dhalootaa godhatu hiikkaa kana hanga ammaatti hin sakattaane.</translation>
+    </message>
 </context>
 <context>
     <name>SetupWizard</name>
@@ -5318,6 +5348,105 @@ Do you want to reload the page ?</source>
     <message>
         <source>Transcribing… %1%</source>
         <translation>Gara barreeffamaatti jijjiiraa jira… %1%</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <source>All chats</source>
+        <translation>Haasaalee hunda</translation>
+    </message>
+    <message>
+        <source>Any date</source>
+        <translation>Guyyaa kamiyyuu</translation>
+    </message>
+    <message>
+        <source>Chat</source>
+        <translation>Haasaa</translation>
+    </message>
+    <message>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Haasaalee: %1. Ergaawwan: %2. Kan barbaadamu waan ati al-ergite qofa keessa.</translation>
+    </message>
+    <message>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Fooldarii haasaaleen al-ergaman keessa jiran fili</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cufi</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Guyyaa</translation>
+    </message>
+    <message>
+        <source>Found: %1.</source>
+        <translation>Argame: %1.</translation>
+    </message>
+    <message>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Argame: %1. Kanneen haaraa %2 agarsiifamaniiru.</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>Irraa</translation>
+    </message>
+    <message>
+        <source>Last 12 months</source>
+        <translation>Ji&apos;oottan 12 darban</translation>
+    </message>
+    <message>
+        <source>Last 30 days</source>
+        <translation>Guyyoota 30 darban</translation>
+    </message>
+    <message>
+        <source>Last 7 days</source>
+        <translation>Guyyoota 7 darban</translation>
+    </message>
+    <message>
+        <source>Message</source>
+        <translation>Ergaa</translation>
+    </message>
+    <message>
+        <source>Open chat</source>
+        <translation>Haasaa bani</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>Fooldarii bani</translation>
+    </message>
+    <message>
+        <source>Reading the exported chats…</source>
+        <translation>Haasaalee al-ergaman dubbisaa jira…</translation>
+    </message>
+    <message>
+        <source>Results</source>
+        <translation>Bu&apos;aawwan</translation>
+    </message>
+    <message>
+        <source>Search exported chats</source>
+        <translation>Haasaalee al-ergaman keessa barbaadi</translation>
+    </message>
+    <message>
+        <source>Search in all chats</source>
+        <translation>Haasaalee hunda keessa barbaadi</translation>
+    </message>
+    <message>
+        <source>Search in another folder…</source>
+        <translation>Fooldarii biraa keessa barbaadi…</translation>
+    </message>
+    <message>
+        <source>The message and those around it</source>
+        <translation>Ergaa kana fi kanneen naannoo isaa jiran</translation>
+    </message>
+    <message>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>%1 keessa haasaaleen al-ergaman hin jiran. Dura “Haasaalee hedduu al-ergi” fayyadami.</translation>
+    </message>
+    <message>
+        <source>You</source>
+        <translation>Ati</translation>
     </message>
 </context>
 </TS>
