@@ -20,7 +20,7 @@
 static QList<QToolButton *> sectionHeaders(const QWidget *page) {
   QList<QToolButton *> headers;
   for (auto *tb : page->findChildren<QToolButton *>())
-    if (tb->arrowType() == Qt::DownArrow || tb->arrowType() == Qt::RightArrow)
+    if (tb->arrowType() != Qt::NoArrow)
       headers << tb;
   return headers;
 }

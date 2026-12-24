@@ -267,6 +267,25 @@ void SettingsWidget::updateChatWallpaperButtons() {
 // The translations are compiled into the binary as :/i18n/<locale>.qm, so the
 // picker is built by listing them: dropping a new .ts into src/i18n and adding
 // it to CMakeLists is all it takes for a language to show up here.
+// Read from start to end by a native speaker. See docs/TRANSLATIONS.md.
+static const QStringList kReviewedLanguages = {QStringLiteral("it_IT")};
+
+void SettingsWidget::updateLanguageNote() {
+  QString code = ui->languageComboBox->currentData().toString();
+  if (code.isEmpty())
+    code = QLocale::system().name();
+  // Without a translation it is English, the language it is written in.
+  const bool automatic = !code.startsWith(QLatin1String("en")) &&
+                         ui->languageComboBox->findData(code) >= 0 &&
+                         !kReviewedLanguages.contains(code);
+  m_languageNote->setVisible(automatic);
+  m_languageNote->setText(
+      QStringLiteral("%1 <a href=\"https://github.com/shakaran/whatly/blob/main/docs/"
+                     "TRANSLATIONS.md\">%2</a>")
+          .arg(tr("No native speaker has reviewed this translation yet.").toHtmlEscaped(),
+               tr("Help to improve it").toHtmlEscaped()));
+}
+
 void SettingsWidget::populateLanguages() {
   const QString current = SettingsManager::instance()
                               .settings()

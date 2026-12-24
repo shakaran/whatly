@@ -5961,6 +5961,11 @@ private slots:
     QVERIFY(!btn.isEmpty());
     QVERIFY(row.contains(btn));
     QVERIFY(!DictionaryRowDelegate::noteRect(row).isEmpty());
+    // Right to left, the button is on the other side.
+    const QRect mirrored = DictionaryRowDelegate::actionRect(row, Qt::RightToLeft);
+    QCOMPARE(mirrored.left() - row.left(), row.right() - btn.right());
+    QVERIFY(DictionaryRowDelegate::noteRect(row, Qt::RightToLeft).left() >
+            mirrored.right());
     QVERIFY(DictionaryRowDelegate::actionRect(QRect(0, 0, 4, 24)).isEmpty());
 
     QListView view;

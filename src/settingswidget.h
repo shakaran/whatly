@@ -292,6 +292,8 @@ private:
   // Fills the language picker from the .qm files compiled into the binary, so
   // adding a translation needs no code change.
   void populateLanguages();
+  void updateLanguageNote();
+  QLabel *m_languageNote = nullptr;
   // Whether a wheel over this widget has content of its own to scroll in that
   // direction. The page's own scroll area does not count — scrolling the page is
   // what the caller falls back to.

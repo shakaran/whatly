@@ -1464,6 +1464,42 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     QTRY_COMPARE(list->topLevelItemCount(), 0);
   }
 
+  void settingsAreMirroredRightToLeft() {
+    qApp->setLayoutDirection(Qt::RightToLeft);
+    const auto reset =
+        qScopeGuard([] { qApp->setLayoutDirection(Qt::LeftToRight); });
+    SettingsWidget settings(nullptr, 0, QString(), QString());
+    int closed = 0;
+    const auto buttons = settings.findChildren<QToolButton *>();
+    for (QToolButton *b : buttons) {
+      QVERIFY(b->arrowType() != Qt::RightArrow); // it would point outwards
+      closed += b->arrowType() == Qt::LeftArrow;
+    }
+    QVERIFY(closed > 0);
+  }
+
+  void anUnreviewedLanguageSaysSo() {
+    SettingsWidget settings(nullptr, 0, QString(), QString());
+    auto *box = settings.findChild<QComboBox *>("languageComboBox");
+    auto *note = settings.findChild<QLabel *>("languageNote");
+    QVERIFY(note);
+    const auto shown = [&](const char *code) {
+      const int i = box->findData(QString::fromLatin1(code));
+      const QSignalBlocker quiet(&settings);
+      if (i >= 0)
+        box->setCurrentIndex(i);
+      return i >= 0 && note->isVisibleTo(note->parentWidget());
+    };
+    for (const char *code : {"ja_JP", "it_IT"}) // this program carries none
+      if (box->findData(QString::fromLatin1(code)) < 0)
+        box->addItem(QString::fromLatin1(code), QString::fromLatin1(code));
+    const QVariant before = SettingsManager::instance().settings().value("language");
+    QVERIFY(shown("ja_JP"));
+    QVERIFY(!shown("it_IT"));
+    QVERIFY(!shown("en"));
+    SettingsManager::instance().settings().setValue("language", before);
+  }
+
   void theSpeechModelIsChosenInSettings() {
     if (!Speech::supported())
       QSKIP("not in this build or not on this processor");

@@ -336,6 +336,9 @@ static void installTranslations() {
   for (const QString &candidate : candidates) {
     if (appTranslator->load(QStringLiteral(":/i18n/%1.qm").arg(candidate))) {
       qApp->installTranslator(appTranslator);
+      // Qt works it out from a translation of its own, which it has for some of
+      // these languages, not for Urdu, and not in every package.
+      qApp->setLayoutDirection(locale.textDirection());
       qInfo() << "Loaded interface translation for" << candidate;
       return;
     }

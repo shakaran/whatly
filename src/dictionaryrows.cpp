@@ -180,20 +180,24 @@ DictionaryRowDelegate::DictionaryRowDelegate(QAbstractItemView *view)
   m_clock.start(); // the spinner's angle comes off this, not off a per-row counter
 }
 
-QRect DictionaryRowDelegate::actionRect(const QRect &row) {
+QRect DictionaryRowDelegate::actionRect(const QRect &row,
+                                        Qt::LayoutDirection direction) {
   const int side = qMin(row.height() - 2 * kMargin + 4, kMaxButton);
   if (side <= 0 || row.width() < side + 2 * kMargin)
     return QRect();
-  return QRect(row.right() - kMargin - side, row.top() + (row.height() - side) / 2,
-               side, side);
+  return QStyle::visualRect(direction, row,
+                            QRect(row.right() - kMargin - side,
+                                  row.top() + (row.height() - side) / 2, side, side));
 }
 
-QRect DictionaryRowDelegate::noteRect(const QRect &row) {
+QRect DictionaryRowDelegate::noteRect(const QRect &row,
+                                      Qt::LayoutDirection direction) {
   const QRect button = actionRect(row);
   if (button.isEmpty())
     return QRect();
-  return QRect(row.left(), row.top(), button.left() - kGap - row.left(),
-               row.height());
+  return QStyle::visualRect(direction, row,
+                            QRect(row.left(), row.top(),
+                                  button.left() - kGap - row.left(), row.height()));
 }
 
 void DictionaryRowDelegate::paint(QPainter *painter,
@@ -212,7 +216,7 @@ void DictionaryRowDelegate::paint(QPainter *painter,
   back.features &= ~QStyleOptionViewItem::HasDecoration;
   style->drawControl(QStyle::CE_ItemViewItem, &back, painter, widget);
 
-  const QRect button = actionRect(option.rect);
+  const QRect button = actionRect(option.rect, option.direction);
   const QString note = noteText(index);
   const int noteWidth =
       note.isEmpty() ? 0 : option.fontMetrics.horizontalAdvance(note) + kGap;
@@ -223,7 +227,12 @@ void DictionaryRowDelegate::paint(QPainter *painter,
   // what makes a long name elide before the note rather than run under it.
   QStyleOptionViewItem body(option);
   if (!button.isEmpty())
-    body.rect.setRight(button.left() - kGap - noteWidth);
+    body.rect = QStyle::visualRect(
+        option.direction, option.rect,
+        option.rect.adjusted(0, 0,
+                             actionRect(option.rect).left() - kGap - noteWidth -
+                                 option.rect.right(),
+                             0));
   if (waiting) {
     // The spinner takes the tick box's place while the file is on its way, and the
     // real tick box comes back — ticked — the moment it lands. An empty greyed box
@@ -262,9 +271,14 @@ void DictionaryRowDelegate::paint(QPainter *painter,
     painter->setPen(selected
                         ? ink
                         : option.palette.color(QPalette::Disabled, QPalette::Text));
-    painter->drawText(QRect(button.left() - kGap - noteWidth, option.rect.top(),
-                            noteWidth - kGap, option.rect.height()),
-                      Qt::AlignRight | Qt::AlignVCenter, note);
+    painter->drawText(
+        QStyle::visualRect(option.direction, option.rect,
+                           QRect(actionRect(option.rect).left() - kGap - noteWidth,
+                                 option.rect.top(), noteWidth - kGap,
+                                 option.rect.height())),
+        int(QStyle::visualAlignment(option.direction, Qt::AlignRight) |
+            Qt::AlignVCenter),
+        note);
     painter->restore();
   }
 

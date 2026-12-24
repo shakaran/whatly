@@ -91,8 +91,9 @@ int AccountTabBar::accountTabCount() const {
 
 int AccountTabBar::dropSlotAt(int x) const {
   const int n = accountTabCount();
+  // Right to left, the first tab is the one on the right.
   for (int i = 0; i < n; ++i)
-    if (x < tabRect(i).center().x())
+    if (isRightToLeft() ? x > tabRect(i).center().x() : x < tabRect(i).center().x())
       return i;
   return n;
 }
@@ -297,11 +298,11 @@ void AccountTabBar::paintEvent(QPaintEvent *event) {
   const int n = accountTabCount();
   int x;
   if (n == 0)
-    x = 0;
+    x = isRightToLeft() ? width() : 0;
   else if (m_dropSlot >= n)
-    x = tabRect(n - 1).right();
+    x = isRightToLeft() ? tabRect(n - 1).left() : tabRect(n - 1).right();
   else
-    x = tabRect(m_dropSlot).left();
+    x = isRightToLeft() ? tabRect(m_dropSlot).right() : tabRect(m_dropSlot).left();
   const int top = n > 0 ? tabRect(0).top() : 0;
 
   QPainter p(this);

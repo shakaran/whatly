@@ -5,6 +5,9 @@
 #include "ui_settingswidget.h"
 
 #include "mainwindow.h"
+#include <QRegularExpression>
+#include <QStyleOptionToolButton>
+#include <QStylePainter>
 #include <QDialogButtonBox>
 #include <QDebug>
 #include <QFileDialog>
@@ -75,6 +78,37 @@ extern QString defaultUserAgentStr;
 extern int defaultAppAutoLockDuration;
 extern bool defaultAppAutoLock;
 extern double defaultZoomFactorMaximized;
+
+namespace {
+// Qt leaves room for the arrow on the right in right-to-left languages, but
+// draws it on the left all the same. Here it goes in its room.
+class SectionHeader : public QToolButton {
+public:
+  using QToolButton::QToolButton;
+
+protected:
+  void paintEvent(QPaintEvent *event) override {
+    if (!isRightToLeft())
+      return QToolButton::paintEvent(event);
+    QStylePainter painter(this);
+    QStyleOptionToolButton option;
+    initStyleOption(&option);
+    option.features &= ~QStyleOptionToolButton::Arrow;
+    QPixmap room(option.iconSize);
+    room.fill(Qt::transparent);
+    option.icon = room;
+    painter.drawComplexControl(QStyle::CC_ToolButton, option);
+    QStyleOption arrow;
+    arrow.initFrom(this);
+    const int side = option.iconSize.height();
+    arrow.rect = QRect(width() - side - 6, (height() - side) / 2, side, side);
+    painter.drawPrimitive(arrowType() == Qt::DownArrow
+                              ? QStyle::PE_IndicatorArrowDown
+                              : QStyle::PE_IndicatorArrowLeft,
+                          arrow);
+  }
+};
+} // namespace
 
 SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
                                QString engineCachePath,
@@ -530,6 +564,14 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
     auto *basics = newSection(tr("Basics"));
     moveRow(body(basics), ui->languageLabel, ui->languageComboBox, G,
             restartButton());
+    m_languageNote = new QLabel(this);
+    m_languageNote->setObjectName(QStringLiteral("languageNote"));
+    m_languageNote->setWordWrap(true);
+    m_languageNote->setOpenExternalLinks(true);
+    body(basics)->addWidget(m_languageNote);
+    connect(ui->languageComboBox, &QComboBox::currentIndexChanged, this,
+            &SettingsWidget::updateLanguageNote);
+    updateLanguageNote();
     moveLayout(body(basics), ui->gridLayout_7); // default download location
     moveWidget(body(basics), ui->useNativeFileDialog, G);
     moveWidget(body(basics), ui->identifyInLinkedDevicesCheckBox, G);
@@ -763,12 +805,16 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
       sv->setContentsMargins(0, 0, 0, 0);
       sv->setSpacing(0);
 
-      auto *header = new QToolButton(section);
-      header->setText(box->title());
+      auto *header = new SectionHeader(section);
+      // An ampersand on its own would be taken for a keyboard shortcut.
+      static const QRegularExpression lone(QStringLiteral("(?<!&)&(?=\\s)"));
+      header->setText(box->title().replace(lone, QStringLiteral("&&")));
       header->setCheckable(true);
       header->setChecked(open);
       header->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
-      header->setArrowType(open ? Qt::DownArrow : Qt::RightArrow);
+      const auto closed =
+          header->isRightToLeft() ? Qt::LeftArrow : Qt::RightArrow;
+      header->setArrowType(open ? Qt::DownArrow : closed);
       header->setAutoRaise(true);
       header->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Fixed);
       header->setStyleSheet("QToolButton { border: none; font-weight: bold; "
@@ -787,9 +833,9 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
 
       QObject::connect(
           header, &QToolButton::toggled, box,
-          [box, header, section, scrollArea](bool on) {
+          [box, header, section, scrollArea, closed](bool on) {
             box->setVisible(on);
-            header->setArrowType(on ? Qt::DownArrow : Qt::RightArrow);
+            header->setArrowType(on ? Qt::DownArrow : closed);
             if (!on || !scrollArea)
               return;
             // Newly revealed content may extend past the bottom of the window;
@@ -980,7 +1026,8 @@ bool SettingsWidget::eventFilter(QObject *obj, QEvent *event) {
       const auto action = static_cast<DictionaryRows::Action>(
           index.data(DictionaryRows::ActionRole).toInt());
       if (action != DictionaryRows::Action::None &&
-          DictionaryRowDelegate::actionRect(view->visualRect(index))
+          DictionaryRowDelegate::actionRect(view->visualRect(index),
+                                            view->layoutDirection())
               .contains(me->pos())) {
         const QString code = index.data(DictionaryRows::CodeRole).toString();
         if (action == DictionaryRows::Action::Download)

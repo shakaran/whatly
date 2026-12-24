@@ -84,8 +84,10 @@ public:
 
   // The button's square at the right-hand end of `row`, and the space left of it
   // for the note. Both empty when the row is too narrow to hold them.
-  static QRect actionRect(const QRect &row);
-  static QRect noteRect(const QRect &row);
+  static QRect actionRect(const QRect &row,
+                          Qt::LayoutDirection direction = Qt::LeftToRight);
+  static QRect noteRect(const QRect &row,
+                        Qt::LayoutDirection direction = Qt::LeftToRight);
 
   void paint(QPainter *painter, const QStyleOptionViewItem &option,
              const QModelIndex &index) const override;

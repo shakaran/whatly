@@ -90,6 +90,7 @@ QString offerScript() {
       'box-shadow:0 2px 12px rgba(0,0,0,.4)';
     var text = document.createElement('span');
     text.textContent = TEXT;
+    text.dir = 'auto';
     var open = document.createElement('button');
     open.textContent = OPEN;
     open.style.cssText = 'padding:8px 14px;border:0;border-radius:6px;background:#00a884;' +

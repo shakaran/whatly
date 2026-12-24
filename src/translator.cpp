@@ -183,6 +183,7 @@ QString toastScript(const QString &text, bool persistent, bool top) {
     var t = document.createElement('div');
     t.id = 'whatly-translate-toast';
     t.textContent = TEXT;
+    t.dir = 'auto';
     t.style.cssText = 'position:fixed;z-index:100000;max-width:min(560px,80vw);' +
       'background:#202c33;color:#e9edef;padding:10px 14px;border-radius:10px;' +
       'box-shadow:0 6px 22px rgba(0,0,0,.5);font-size:14px;line-height:1.4;' +
