@@ -1,3 +1,9 @@
+## Unreleased
+
+### Fixed
+
+- **The bundled `.rpm` and the `.deb` ask for every library that they need.** On a minimal system without a desktop, the `.rpm` was installed but did not start.
+
 ## 7.9.2 (2026-12-24)
 
 ### Fixed

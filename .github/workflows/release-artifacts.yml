@@ -634,7 +634,9 @@ jobs:
           fpm "${common[@]}" -t deb \
             -d libglib2.0-0 -d libnss3 -d libxcomposite1 -d libxdamage1 \
             -d libxrandr2 -d libxkbcommon0 -d libasound2 \
-            -d libegl1 -d libgl1 -d libgbm1 \
+            -d libegl1 -d libgl1 -d libgbm1 -d libfontconfig1 \
+            -d libfreetype6 -d libexpat1 -d libxcb-dri3-0 -d libx11-xcb1 \
+            -d libwayland-client0 -d libgmp10 \
             -d fonts-noto-core \
             -p "whatly_${ver}_amd64.deb" opt usr
           # Named "whatly-bundle", not "whatly": this is the bundled-Qt, /opt
@@ -649,7 +651,12 @@ jobs:
             -d glib2 -d nss -d libXcomposite -d libXdamage -d libXrandr \
             -d libxkbcommon -d alsa-lib \
             -d 'libEGL.so.1()(64bit)' -d 'libGL.so.1()(64bit)' \
-            -d 'libgbm.so.1()(64bit)' \
+            -d 'libgbm.so.1()(64bit)' -d 'libfontconfig.so.1()(64bit)' \
+            -d 'libfreetype.so.6()(64bit)' -d 'libexpat.so.1()(64bit)' \
+            -d 'libxcb-dri3.so.0()(64bit)' -d 'libX11-xcb.so.1()(64bit)' \
+            -d 'libwayland-client.so.0()(64bit)' -d 'libgmp.so.10()(64bit)' \
+            -d 'libgpg-error.so.0()(64bit)' -d 'libcom_err.so.2()(64bit)' \
+            -d 'libz.so.1()(64bit)' \
             -p "whatly-bundle-${ver}-1.x86_64.rpm" opt usr
 
       - name: Attach to release

@@ -13,6 +13,9 @@ on:
       tag:
         description: 'Release to check (e.g. v7.9.0). 7.8.0 and older have no --self-test'
         required: true
+      fedora_extra:
+        description: 'More packages for the Fedora check, for a release that does not ask for all it needs'
+        required: false
 
 permissions:
   contents: read
@@ -116,9 +119,11 @@ jobs:
       - name: Download the bundled rpm
         run: gh release download "$TAG" --pattern 'whatly-bundle-*.x86_64.rpm'
       - name: Install and start it on Fedora
+        env:
+          EXTRA: ${{ github.event.inputs.fedora_extra }}
         run: |
-          docker run --rm --shm-size=1g -v "$PWD:/pkg:ro" fedora:latest bash -c '
-            dnf install -y -q /pkg/whatly-bundle-*.rpm xorg-x11-server-Xvfb dbus-daemon &&
+          docker run --rm --shm-size=1g -e EXTRA -v "$PWD:/pkg:ro" fedora:latest bash -c '
+            dnf install -y -q /pkg/whatly-bundle-*.rpm xorg-x11-server-Xvfb dbus-daemon $EXTRA &&
             useradd tester &&
             runuser -u tester -- timeout 180 xvfb-run -a dbus-run-session -- whatly --self-test'
 
