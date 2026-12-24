@@ -8,6 +8,7 @@
 #include "portable.h"
 #include "safemode.h"
 #include "customtitlebar.h"
+#include "graphics.h"
 #include "performance.h"
 #include "networkproxy.h"
 #include "utils.h"
@@ -367,6 +368,9 @@ static void setChromiumFlags() {
 #endif
   if (const QString perf = Performance::chromiumFlagFragment(); !perf.isEmpty())
     flags += QLatin1Char(' ') + perf;
+  // The user may have turned the GPU on in the settings; there is none to use.
+  if (Graphics::isSoftware() && !flags.contains(QLatin1String("--disable-gpu ")))
+    flags += QStringLiteral(" --disable-gpu --disable-gpu-compositing");
 
   // With the custom (frameless) window frame, WhatsApp Web stops fetching older
   // messages after switching chats and back (issue #104) — the page behaves as
@@ -431,12 +435,10 @@ static void quietFontFallbackWarnings() {
     qputenv("QT_LOGGING_RULES", existing + ';' + rule);
 }
 
-// Falling back to XCB only when the Wayland backing store actually fails, rather
-// than forcing it on every NVIDIA-on-Wayland session (issue #84). Forcing it up
-// front was too broad: a Wayland setup that works then ran on XWayland, where the
-// NVIDIA GL stack can crash the renderer in a loop. Instead a message handler
-// watches Qt's own log for the one failure that means the window cannot paint,
-// and relaunchInXcbIfBlank() switches platforms once if it appears.
+// A driver can pass the check in Graphics::prepare() and still leave the window
+// blank (issue #84, NVIDIA on Wayland). A message handler watches Qt's own log
+// for that one failure, and restartIfBlank() then tries the next thing: XCB
+// where there is an X server, and software drawing if not or if that fails too.
 #ifdef Q_OS_LINUX
 static QtMessageHandler g_prevMsgHandler = nullptr;
 static std::atomic<bool> g_rhiBackingStoreFailed{false};
@@ -453,49 +455,23 @@ static void rhiWatchMessageHandler(QtMsgType type, const QMessageLogContext &ctx
     g_prevMsgHandler(type, ctx, msg);
 }
 
-// Arms the watch when the policy says to; returns whether it was armed so the
-// caller knows to schedule the post-startup check. Must run before QApplication.
-static bool armWaylandRhiFallback() {
-  const bool userChosePlatform =
-      !qEnvironmentVariableIsEmpty("QT_QPA_PLATFORM");
-  const bool waylandSession =
-      !qEnvironmentVariableIsEmpty("WAYLAND_DISPLAY") ||
-      qgetenv("XDG_SESSION_TYPE") == QByteArrayLiteral("wayland");
-  const bool alreadyTried =
-      qgetenv("WHATLY_XCB_FALLBACK") == QByteArrayLiteral("1");
-  if (!Utils::shouldArmWaylandRhiFallback(userChosePlatform, waylandSession,
-                                          alreadyTried))
-    return false;
-  g_prevMsgHandler = qInstallMessageHandler(rhiWatchMessageHandler);
-  return true;
-}
-
-// If the backing store failed, relaunch this same process once on XCB, guarded
-// by WHATLY_XCB_FALLBACK so a failure there does not loop. Called shortly after
-// the window is shown, by which point the failure (if any) has been logged.
-static void relaunchInXcbIfBlank(int argc, char *argv[]) {
+// Called shortly after the window is shown, by which point the failure (if any)
+// has been logged.
+static void restartIfBlank(int argc, char *argv[]) {
   if (!g_rhiBackingStoreFailed.load())
     return;
-  qInfo().noquote()
-      << "whatly: the Wayland backing store could not initialise a renderer "
-         "(issue #84); relaunching on the XCB platform. Set "
-         "QT_QPA_PLATFORM=wayland to force Wayland.";
-  QStringList args;
-  for (int i = 1; i < argc; ++i) {
-    const QString a = QString::fromLocal8Bit(argv[i]);
-    if (a.startsWith(QLatin1String("--restart-wait=")))
-      continue; // stale from a previous restart; not ours to carry
-    args << a;
-  }
-  QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
-  env.insert(QStringLiteral("QT_QPA_PLATFORM"), QStringLiteral("xcb"));
-  env.insert(QStringLiteral("WHATLY_XCB_FALLBACK"), QStringLiteral("1"));
-  QProcess proc;
-  proc.setProgram(QCoreApplication::applicationFilePath());
-  proc.setArguments(args);
-  proc.setProcessEnvironment(env);
-  if (proc.startDetached())
-    qApp->quit();
+  const Graphics::Fallback next = Graphics::nextFallback();
+  if (next == Graphics::Fallback::None)
+    return;
+  qWarning().noquote()
+      << QStringLiteral("whatly: the window could not be drawn (issue #84); "
+                        "starting again %1")
+             .arg(next == Graphics::Fallback::Xcb
+                      ? QStringLiteral("on X11. Set QT_QPA_PLATFORM=wayland to "
+                                       "force Wayland.")
+                      : QStringLiteral("without OpenGL."));
+  Graphics::restartAtExit(argc, argv, next);
+  qApp->quit();
 }
 #endif
 
@@ -556,11 +532,19 @@ static void startSelfTest(MainWindow *window) {
         QStringLiteral("!!(window.MediaSource&&MediaSource.isTypeSupported("
                        "'video/mp4; codecs=\"avc1.42E01E, mp4a.40.2\"'))"),
         [finish](const QVariant &mp4) {
-          finish(true, QStringLiteral("Qt %1, Chromium %2, MP4 video %3")
+#ifdef Q_OS_LINUX
+          // The page loads just the same behind a window that shows nothing.
+          if (g_rhiBackingStoreFailed.load())
+            return finish(false, QStringLiteral("the window cannot be drawn"));
+#endif
+          finish(true, QStringLiteral("Qt %1, Chromium %2, MP4 video %3, %4")
                            .arg(QLatin1String(qVersion()),
                                 QLatin1String(qWebEngineChromiumVersion()),
                                 mp4.toBool() ? QStringLiteral("supported")
-                                             : QStringLiteral("not supported")));
+                                             : QStringLiteral("not supported"),
+                                Graphics::isSoftware()
+                                    ? QStringLiteral("drawing without OpenGL")
+                                    : QStringLiteral("drawing with OpenGL")));
         });
   });
 }
@@ -633,12 +617,14 @@ int main(int argc, char *argv[]) {
   // Chromium flags built next can escalate to safer rendering (issue #3).
   Performance::evaluateStartup();
 
+  // Before the flags and before QApplication, which fixes how Qt draws.
+  Graphics::prepare(argc, argv);
+
   setChromiumFlags();
 #ifdef Q_OS_LINUX
-  // Watch for the Wayland backing-store RHI failure (issue #84); if it happens,
-  // relaunchInXcbIfBlank() below switches to XCB once. Must be armed before
-  // QApplication so the handler sees the failure as the window is created.
-  const bool rhiWatchArmed = armWaylandRhiFallback();
+  // Must be in place before QApplication, to see the failure as the window is
+  // created.
+  g_prevMsgHandler = qInstallMessageHandler(rhiWatchMessageHandler);
 #endif
 
   // The account id is folded into SingleApplication's instance key (it hashes
@@ -650,6 +636,7 @@ int main(int argc, char *argv[]) {
                              1000,
                              // Not the same program as an installed one.
                              AppProfile::id() + Portable::root());
+  Graphics::cleanEnvironment();
   instance.setQuitOnLastWindowClosed(false);
 
 #ifdef Q_OS_WIN
@@ -1398,6 +1385,16 @@ int main(int argc, char *argv[]) {
   // before the first profile is created, while no database is open. See #43.
   SessionBackup::runStartupRecovery();
 
+  // Arm the start-up crash watch before anything that touches the engine or the
+  // graphics driver: markStartupSucceeded() (on the first successful load)
+  // disarms it, so if the process dies before that the next launch escalates to
+  // safer rendering. Later than this and a crash while the window is built,
+  // which is when a driver is first used, went unnoticed (issue #138).
+  Performance::armStartupWatch();
+  // Quitting before the page loads, with no network for instance, is no crash.
+  QObject::connect(&instance, &QCoreApplication::aboutToQuit, &instance,
+                   &Performance::disarmStartupWatch);
+
   // Initialise the single persistent WebEngine profile before any page is created.
   WebEngineProfileManager::instance();
 
@@ -1537,11 +1534,6 @@ int main(int argc, char *argv[]) {
     }
   }
 
-  // Arm the start-up crash watch just before we commit to loading the page:
-  // markStartupSucceeded() (on the first successful load) disarms it, so if the
-  // process dies before that the next launch escalates to safer rendering.
-  Performance::armStartupWatch();
-
   if (QSystemTrayIcon::isSystemTrayAvailable() &&
       SettingsManager::instance()
           .settings()
@@ -1555,7 +1547,7 @@ int main(int argc, char *argv[]) {
   // If we are here because a previous start crashed before the page loaded, let
   // the user know rendering was dialled back — and how to tune it — once the UI
   // is up. It self-heals: a clean load resets the level back to normal.
-  if (Performance::recoveryLevel() > 0) {
+  if (Performance::justRecovered()) {
     QTimer::singleShot(1500, &whatly, [&whatly] {
       whatly.showNotification(
           QApplication::applicationDisplayName(),
@@ -1590,11 +1582,9 @@ int main(int argc, char *argv[]) {
 #endif
 
 #ifdef Q_OS_LINUX
-  // A short beat after the window is shown, check whether the Wayland backing
-  // store failed to get a renderer and, if so, relaunch once on XCB (issue #84).
-  if (rhiWatchArmed)
-    QTimer::singleShot(1500, &whatly,
-                       [argc, argv]() { relaunchInXcbIfBlank(argc, argv); });
+  // A short beat after the window is shown, check that it could be drawn.
+  QTimer::singleShot(1500, &whatly,
+                     [argc, argv]() { restartIfBlank(argc, argv); });
 #endif
 
   return instance.exec();

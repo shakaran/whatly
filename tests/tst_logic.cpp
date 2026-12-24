@@ -120,6 +120,7 @@
 #include "linkeddevicename.h"
 #include "accounttabbar.h"
 #include "performance.h"
+#include "graphics.h"
 #include "trayicon.h"
 #include "accounttabbar.h"
 #include "chatnav.h"
@@ -208,18 +209,40 @@ private slots:
         QStringLiteral("Uncaught TypeError: foo is not a function")));
     QVERIFY(!Utils::isServiceWorkerRegistrationFailure(QString()));
   }
-  // Arm the Wayland RHI-failure watch (and possible one-shot XCB relaunch) only
-  // on a Wayland session the user did not override, and never on the relaunch
-  // that already switched to XCB (issue #84).
-  void waylandRhiFallbackPolicy() {
-    // Wayland, not overridden, first attempt: arm it.
-    QVERIFY(Utils::shouldArmWaylandRhiFallback(false, true, false));
+  // What to try when the window is blank (issues #84 and #138).
+  void graphicsFallbackPolicy() {
+    using namespace Graphics;
+    FallbackInput wayland;
+    wayland.waylandSession = true;
+    wayland.hasX11 = true;
+    QCOMPARE(nextFallback(wayland), Fallback::Xcb);
+    // A Flatpak on Wayland has no X server: it would only close.
+    FallbackInput flatpak = wayland;
+    flatpak.hasX11 = false;
+    QCOMPARE(nextFallback(flatpak), Fallback::Software);
+    FallbackInput x11;
+    x11.hasX11 = true;
+    QCOMPARE(nextFallback(x11), Fallback::Software);
     // The user's own platform choice always wins.
-    QVERIFY(!Utils::shouldArmWaylandRhiFallback(true, true, false));
-    // Not a Wayland session: nothing to fall back from.
-    QVERIFY(!Utils::shouldArmWaylandRhiFallback(false, false, false));
-    // Already the XCB fallback attempt: never arm again (no relaunch loop).
-    QVERIFY(!Utils::shouldArmWaylandRhiFallback(false, true, true));
+    FallbackInput chosen = wayland;
+    chosen.userChosePlatform = true;
+    QCOMPARE(nextFallback(chosen), Fallback::Software);
+    chosen.userChoseRenderer = true;
+    QCOMPARE(nextFallback(chosen), Fallback::None);
+    // One step at a time, and then stop: never a loop.
+    FallbackInput again = wayland;
+    again.triedXcb = true;
+    QCOMPARE(nextFallback(again), Fallback::Software);
+    again.software = true;
+    QCOMPARE(nextFallback(again), Fallback::None);
+  }
+  // A panel may ask for the unread count every few seconds.
+  void graphicsCheckOnlyWhenAWindowOpens() {
+    char prog[] = "whatly", unread[] = "--unread", link[] = "whatsapp://send";
+    char *plain[] = {prog, link, nullptr};
+    char *query[] = {prog, unread, nullptr};
+    QVERIFY(Graphics::opensWindow(2, plain));
+    QVERIFY(!Graphics::opensWindow(2, query));
   }
   // Offer the in-place AppImage update only when it is an AppImage, the tool is
   // present, and the running image path is known (issue #85).
@@ -3411,7 +3434,9 @@ private slots:
     Performance::setUnloadOffscreenWindows(false); // else a prior run leaks in
 
     // No start-up crash recovery pending: level 0, watch disarmed.
-    Performance::markStartupSucceeded();
+    for (const char *key : {"perf/startupPending", "perf/recoveryLevel",
+                            "perf/recoveredStarts", "perf/recoveryKeptBy"})
+      Performance::settings().remove(QLatin1String(key));
   }
 
   void emptyWhenAllOff() {
@@ -3458,10 +3483,65 @@ private slots:
     QCOMPARE(Performance::recoveryLevel(), 2);
 
     // A clean load resets everything.
+    Performance::armStartupWatch();
     Performance::markStartupSucceeded();
     QCOMPARE(Performance::recoveryLevel(), 0);
     QVERIFY(!Performance::chromiumFlagFragment().contains(
         QLatin1String("--disable-software-rasterizer")));
+  }
+
+  // Crash, rescue, crash, rescue: the normal way never works on this system, so
+  // stay in safe rendering until another version (issue #138).
+  void recoveryStaysWhenItIsAlwaysNeeded() {
+    const QString version = QCoreApplication::applicationVersion();
+    const auto restore = qScopeGuard(
+        [version] { QCoreApplication::setApplicationVersion(version); });
+    QCoreApplication::setApplicationVersion(QStringLiteral("1.0"));
+    const auto crash = [] { Performance::armStartupWatch(); };
+    const auto rescued = [] {
+      Performance::evaluateStartup();
+      QVERIFY(Performance::justRecovered());
+      Performance::armStartupWatch();
+      Performance::markStartupSucceeded();
+      Performance::markStartupSucceeded(); // a reload is not another start
+    };
+    crash();
+    rescued();
+    QCOMPARE(Performance::recoveryLevel(), 0);
+    crash();
+    rescued();
+    QCOMPARE(Performance::recoveryLevel(), 1);
+
+    // Kept on the next start, without telling the user again.
+    Performance::evaluateStartup();
+    QCOMPARE(Performance::recoveryLevel(), 1);
+    QVERIFY(!Performance::justRecovered());
+
+    // Another version tries the normal way again.
+    QCoreApplication::setApplicationVersion(QStringLiteral("1.1"));
+    Performance::evaluateStartup();
+    QCOMPARE(Performance::recoveryLevel(), 0);
+  }
+
+  // Two crashes with normal starts in between are bad luck, not a pattern.
+  void recoveryForgetsAfterANormalStart() {
+    for (int i = 0; i < 3; ++i) {
+      Performance::armStartupWatch(); // crashes
+      Performance::evaluateStartup();
+      Performance::armStartupWatch();
+      Performance::markStartupSucceeded();
+      QCOMPARE(Performance::recoveryLevel(), 0);
+      Performance::evaluateStartup();
+      Performance::armStartupWatch();
+      Performance::markStartupSucceeded(); // a normal start
+    }
+  }
+
+  void quittingBeforeThePageLoadsIsNotACrash() {
+    Performance::armStartupWatch();
+    Performance::disarmStartupWatch();
+    Performance::evaluateStartup();
+    QCOMPARE(Performance::recoveryLevel(), 0);
   }
 
   // The recovery flags must not duplicate a switch the user's own GPU settings

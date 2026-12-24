@@ -116,11 +116,21 @@ void evaluateStartup();
 // Current recovery level: 0 = normal, higher = safer (and slower) rendering.
 int recoveryLevel();
 
-// Mark that a GUI launch is about to load the page. Call right before the
-// window is shown, on the primary GUI path only.
+// Whether this very launch raised that level, to tell the user once and not on
+// every start that keeps it.
+bool justRecovered();
+
+// Mark that a GUI launch is about to start the engine. Call before the first
+// profile is created, on the primary GUI path only.
 void armStartupWatch();
 
+// Undo that for a start that is given up on purpose, which is not a crash.
+void disarmStartupWatch();
+
 // WhatsApp Web loaded successfully: clear the pending flag and reset recovery.
+// If safe rendering has now rescued two starts with no normal one in between,
+// the normal way always crashes here: keep the level until the next version
+// instead of crashing every other time.
 void markStartupSucceeded();
 
 // Build the extra QTWEBENGINE_CHROMIUM_FLAGS fragment from the settings above,

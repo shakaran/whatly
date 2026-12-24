@@ -313,6 +313,7 @@ set(SOURCES
     src/mediatest.cpp
     src/messageproposal.cpp
     src/safemode.cpp
+    src/graphics.cpp
     src/sealedfile.cpp
     src/waselectors.cpp
     src/monocypher/monocypher.c
@@ -428,6 +429,7 @@ set(HEADERS
     src/mediatest.h
     src/messageproposal.h
     src/safemode.h
+    src/graphics.h
     src/sealedfile.h
     src/waselectors.h
     src/cloudwebhook.h

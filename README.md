@@ -499,6 +499,12 @@ is **Settings → Performance & Privacy**: turn GPU acceleration back on, ignore
 driver blocklist, or pick the workaround that fits your setup — no environment
 variable needed (the change applies after a restart).
 
+Before it opens the window, Whatly also checks that OpenGL works, and draws
+without it if it does not: a missing or broken driver makes it slower, but it
+opens. To skip the check and always draw without OpenGL, start it with
+`WHATLY_SOFTWARE_RENDERING=1`. Setting `QT_QUICK_BACKEND`, `QSG_RHI_BACKEND` or
+`QT_XCB_GL_INTEGRATION` yourself also skips it.
+
 If you prefer, you can still drive Chromium directly with your own flags (a
 **non-empty** value takes over the base flags completely; leave out
 `--disable-gpu`):

@@ -2,6 +2,8 @@
 
 ### Fixed
 
+- **Whatly opens when OpenGL does not work.** With no graphics driver that it could use, or with one that crashes, it closed without a message or showed an empty window, above all in the Flatpak. It now tries OpenGL before opening the window and draws without it if that fails (#138).
+- **A crash while the window is being built counts as a failed start.** The next start uses safe rendering, as it already did for later crashes. If that is needed every time, it stays until the next version instead of crashing every other time. Closing Whatly before the page loads no longer counts as a crash.
 - **The bundled `.rpm` and the `.deb` ask for every library that they need.** On a minimal system without a desktop, the `.rpm` was installed but did not start.
 
 ## 7.9.2 (2026-12-24)

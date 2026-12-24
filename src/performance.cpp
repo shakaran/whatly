@@ -3,6 +3,7 @@
 #include "safemode.h"
 #include "common.h"
 
+#include <QCoreApplication>
 #include <QSettings>
 #include <QStringList>
 #include <QWebEngineProfile>
@@ -20,6 +21,8 @@ constexpr bool kDefaultDisableGpuCompositing = true;
 
 // Cap on how far start-up crash recovery escalates the rendering flags.
 constexpr int kMaxRecoveryLevel = 2;
+
+bool g_justRecovered = false;
 
 bool b(const QString &key, bool def) {
   return Performance::settings().value(key, def).toBool();
@@ -150,11 +153,23 @@ void setInterfaceScaleFactor(double factor) {
 }
 
 void evaluateStartup() {
+  g_justRecovered = false;
   if (SafeMode::isOn())
     return; // already the safest start; leave the record for the next one
   QSettings &s = settings();
-  if (!s.value(QStringLiteral("perf/startupPending"), false).toBool())
+  if (!s.value(QStringLiteral("perf/startupPending"), false).toBool()) {
+    // A new version may have fixed it: give the normal way another chance.
+    if (const QVariant kept = s.value(QStringLiteral("perf/recoveryKeptBy"));
+        kept.isValid() &&
+        kept.toString() != QCoreApplication::applicationVersion()) {
+      s.setValue(QStringLiteral("perf/recoveryLevel"), 0);
+      s.remove(QStringLiteral("perf/recoveryKeptBy"));
+      s.remove(QStringLiteral("perf/recoveredStarts"));
+      s.sync();
+    }
     return;
+  }
+  g_justRecovered = true;
   // The previous GUI launch armed the watch but never cleared it → it crashed
   // before the page loaded. Bump the recovery level (capped) and consume the
   // pending flag so this crash is counted exactly once.
@@ -174,6 +189,15 @@ int recoveryLevel() {
       kMaxRecoveryLevel);
 }
 
+bool justRecovered() { return g_justRecovered; }
+
+void disarmStartupWatch() {
+  if (SafeMode::isOn())
+    return;
+  settings().setValue(QStringLiteral("perf/startupPending"), false);
+  settings().sync();
+}
+
 void armStartupWatch() {
   if (SafeMode::isOn())
     return;
@@ -185,8 +209,22 @@ void markStartupSucceeded() {
   if (SafeMode::isOn())
     return;
   QSettings &s = settings();
+  // Every page that loads calls this; only the first one ends a start.
+  if (!s.value(QStringLiteral("perf/startupPending"), false).toBool())
+    return;
   s.setValue(QStringLiteral("perf/startupPending"), false);
-  s.setValue(QStringLiteral("perf/recoveryLevel"), 0);
+  const QString starts = QStringLiteral("perf/recoveredStarts");
+  if (recoveryLevel() == 0) {
+    s.remove(starts);
+  } else if (!s.contains(QStringLiteral("perf/recoveryKeptBy"))) {
+    const int rescued = s.value(starts, 0).toInt() + 1;
+    s.setValue(starts, rescued);
+    if (rescued < 2)
+      s.setValue(QStringLiteral("perf/recoveryLevel"), 0);
+    else
+      s.setValue(QStringLiteral("perf/recoveryKeptBy"),
+                 QCoreApplication::applicationVersion());
+  }
   s.sync();
 }
 

@@ -750,14 +750,6 @@ bool Utils::isServiceWorkerRegistrationFailure(const QString &consoleMessage) {
              QLatin1String("service-worker-registration-failure"));
 }
 
-bool Utils::shouldArmWaylandRhiFallback(bool userChosePlatform,
-                                        bool waylandSession, bool alreadyTried) {
-  // The user's own platform choice always wins; only watch on a Wayland session,
-  // and never on the relaunch that already switched to XCB (or a failure there
-  // would relaunch forever).
-  return !userChosePlatform && waylandSession && !alreadyTried;
-}
-
 QString Utils::appImageUpdateTool() {
   // The current name first, then the older one; either updates in place.
   QString tool = QStandardPaths::findExecutable(
