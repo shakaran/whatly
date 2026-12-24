@@ -1,4 +1,5 @@
 #include "utils.h"
+#include "portable.h"
 #include "safemode.h"
 #include "common.h"
 #include "typingprobe.h"
@@ -77,6 +78,14 @@ static bool isSafeToDelete(const QString &path) {
   if (!info.isAbsolute() || clean == QLatin1String("/") ||
       clean == QDir::homePath() || clean == QDir::rootPath())
     return false;
+
+  if (Portable::isActive()) {
+    const QStringList own = {Portable::root() + QStringLiteral("/data"),
+                             Portable::root() + QStringLiteral("/cache")};
+    for (const QString &base : own)
+      if (clean == base || clean.startsWith(base + QLatin1Char('/')))
+        return true;
+  }
 
   // Must live under a location the app actually owns. Anything else — the home
   // directory, the working directory, a system path — is refused outright.
@@ -190,7 +199,7 @@ QString Utils::convertSectoDay(qint64 secs) {
  */
 QString
 Utils::returnPath(QString pathname,
-                  QString standardLocation = QStandardPaths::writableLocation(
+                  QString standardLocation = Portable::location(
                       QStandardPaths::AppLocalDataLocation)) {
   QChar sepe = QDir::separator();
   QDir d(standardLocation + sepe + pathname);

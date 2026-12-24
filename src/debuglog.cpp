@@ -1,4 +1,5 @@
 #include "debuglog.h"
+#include "portable.h"
 
 #include <QDateTime>
 #include <QDir>
@@ -111,7 +112,7 @@ void captureNativeStderr() {
   if (::isatty(STDERR_FILENO))
     return;
   const QString dir =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
   if (dir.isEmpty())
     return;
   QDir().mkpath(dir);

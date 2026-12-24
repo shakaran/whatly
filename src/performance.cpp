@@ -1,4 +1,5 @@
 #include "performance.h"
+#include "portable.h"
 #include "safemode.h"
 #include "common.h"
 
@@ -37,11 +38,11 @@ QSettings &settings() {
   // them. That also means setting an application name cannot redirect it — so
   // without the escape hatch below, running the test suite rewrites the
   // developer's own settings (see tests/CMakeLists.txt).
-  static QSettings s(QSettings::NativeFormat, QSettings::UserScope, kOrgName,
-                     qEnvironmentVariableIsEmpty("WHATLY_SETTINGS_APP")
-                         ? kAppName
-                         : qEnvironmentVariable("WHATLY_SETTINGS_APP"));
-  return s;
+  static QSettings *s = Portable::openSettings(
+      kOrgName, qEnvironmentVariableIsEmpty("WHATLY_SETTINGS_APP")
+                    ? kAppName
+                    : qEnvironmentVariable("WHATLY_SETTINGS_APP"));
+  return *s;
 }
 
 bool disableGpu() { return b(QStringLiteral("perf/disableGpu"), kDefaultDisableGpu); }

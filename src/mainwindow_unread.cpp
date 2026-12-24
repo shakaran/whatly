@@ -1,5 +1,6 @@
 // Counting unread chats, and showing the count in the tray and the launcher.
 #include "mainwindow.h"
+#include "portable.h"
 
 #include "appprofile.h"
 #include "chatnav.h"
@@ -28,7 +29,7 @@
 // --profile account has its own.
 static QString unreadCountFile() {
   QString dir =
-      QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation);
+      Portable::location(QStandardPaths::RuntimeLocation);
   if (dir.isEmpty())
     dir = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
   return dir + QStringLiteral("/whatly-unread") + AppProfile::suffix();

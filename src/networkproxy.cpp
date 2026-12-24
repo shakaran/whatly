@@ -1,4 +1,5 @@
 #include "networkproxy.h"
+#include "portable.h"
 #include "common.h"
 #include "secretstore.h"
 
@@ -12,11 +13,11 @@ QSettings &settings() {
   // reason it ignores the application name — see Performance::settings(). The
   // WHATLY_SETTINGS_APP escape hatch keeps the test suite out of the developer's
   // real proxy configuration.
-  static QSettings s(QSettings::NativeFormat, QSettings::UserScope, kOrgName,
-                     qEnvironmentVariableIsEmpty("WHATLY_SETTINGS_APP")
-                         ? kAppName
-                         : qEnvironmentVariable("WHATLY_SETTINGS_APP"));
-  return s;
+  static QSettings *s = Portable::openSettings(
+      kOrgName, qEnvironmentVariableIsEmpty("WHATLY_SETTINGS_APP")
+                    ? kAppName
+                    : qEnvironmentVariable("WHATLY_SETTINGS_APP"));
+  return *s;
 }
 
 QString mode() {

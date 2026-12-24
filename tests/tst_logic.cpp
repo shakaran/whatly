@@ -87,6 +87,7 @@
 #include "updatechecker.h"
 #include "windowsupdate.h"
 #include "transcriber.h"
+#include "portable.h"
 #include "storageinfo.h"
 #include "shortcuts.h"
 #include "backup.h"
@@ -7525,6 +7526,51 @@ private slots:
 // ─────────────────────────────────────────────────────────────────────────────
 // Updating the Windows .msi: which file is accepted, what is run, and that a
 // file which is not the published one never gets that far.
+class TstPortable : public QObject {
+  Q_OBJECT
+private slots:
+  void aFolderNextToTheProgramTurnsItOn() {
+    QTemporaryDir dir;
+    const QString program = dir.filePath("whatly");
+    QVERIFY(Portable::rootFor(program).isEmpty());
+    QVERIFY(Portable::rootFor(QString()).isEmpty());
+    QFile file(dir.filePath("whatly-portable")); // a file is not a folder
+    QVERIFY(file.open(QIODevice::WriteOnly));
+    file.close();
+    QVERIFY(Portable::rootFor(program).isEmpty());
+    QVERIFY(file.remove() && QDir(dir.path()).mkdir("whatly-portable"));
+    QCOMPARE(Portable::rootFor(program), dir.filePath("whatly-portable"));
+  }
+
+  void everythingStaysInsideIt() {
+    QTemporaryDir dir;
+    const auto usual = Portable::location(QStandardPaths::AppDataLocation);
+    QCOMPARE(usual, QStandardPaths::writableLocation(QStandardPaths::AppDataLocation));
+    const bool canStart = Autostart::isSupported();
+    Portable::setRoot(dir.path());
+    const auto reset = qScopeGuard([] { Portable::setRoot(QString()); });
+    for (const auto type :
+         {QStandardPaths::AppDataLocation, QStandardPaths::AppLocalDataLocation,
+          QStandardPaths::CacheLocation, QStandardPaths::RuntimeLocation})
+      QVERIFY(Portable::location(type).startsWith(dir.path() + '/'));
+    QCOMPARE(Portable::location(QStandardPaths::DocumentsLocation),
+             QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation));
+    {
+      const std::unique_ptr<QSettings> s(Portable::openSettings("o", "whatly-work"));
+      s->setValue("a/b", 1);
+    }
+    QVERIFY(QFileInfo::exists(dir.filePath("whatly-work.conf")));
+    QVERIFY(!Autostart::isSupported());
+    QVERIFY(!SecretStore::keyringAvailable());
+    // Its cache can be cleared.
+    QVERIFY(QDir().mkpath(dir.filePath("cache/x")));
+    Utils utils;
+    QVERIFY(utils.delete_cache(dir.filePath("cache/x")));
+    Portable::setRoot(QString());
+    QCOMPARE(Autostart::isSupported(), canStart);
+  }
+};
+
 class TstSpeech : public QObject {
   Q_OBJECT
 private slots:
@@ -7548,6 +7594,7 @@ private slots:
 
   void itNeedsAModel() {
     Speech::setEnabled(true);
+    Speech::setCurrentModel(QString());
     QVERIFY(!Speech::isEnabled());
     QCOMPARE(Speech::currentModel(), QString());
     const auto place = [](const Speech::Model &m, qint64 size) {
@@ -7860,6 +7907,7 @@ int main(int argc, char *argv[]) {
   { TstCloudApiNet t;         run(&t); }
   { TstUpdateCheckNet t;      run(&t); }
   { TstWindowsUpdate t;       run(&t); }
+  { TstPortable t;            run(&t); }
   { TstSpeech t;              run(&t); }
   { TstWidgets t;             run(&t); }
   { TstFileOps t;             run(&t); }

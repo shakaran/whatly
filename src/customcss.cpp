@@ -1,4 +1,5 @@
 #include "customcss.h"
+#include "portable.h"
 #include "settingsmanager.h"
 #include "appprofile.h"
 
@@ -37,7 +38,7 @@ namespace {
 QString cssPath() {
   // Per-account: the default account keeps custom.css (no migration on upgrade);
   // a named --profile account gets its own custom-<name>.css.
-  return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) +
+  return Portable::location(QStandardPaths::AppDataLocation) +
          QStringLiteral("/custom") + AppProfile::suffix() +
          QStringLiteral(".css");
 }
@@ -82,7 +83,7 @@ bool setFromFile(const QString &path, QString *error) {
   in.close();
 
   const QString dir =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
   if (!QDir().mkpath(dir)) {
     if (error)
       *error = QObject::tr("Cannot create %1").arg(dir);

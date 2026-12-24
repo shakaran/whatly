@@ -1,4 +1,5 @@
 #include "dictionaries.h"
+#include "portable.h"
 #include "settingsmanager.h"
 
 #include <QCoreApplication>
@@ -81,7 +82,7 @@ QString dictionaryPath() {
 
 QString userDictionaryPath() {
   const QString base =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
   if (base.isEmpty())
     return QString();
   return base + QStringLiteral("/qtwebengine_dictionaries");

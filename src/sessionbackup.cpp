@@ -1,4 +1,5 @@
 #include "sessionbackup.h"
+#include "portable.h"
 
 #include "appprofile.h"
 #include "backup.h"
@@ -38,7 +39,7 @@ QString dataRoot() {
                                .value(QStringLiteral("storage/dataDir"))
                                .toString();
   return override.isEmpty()
-             ? QStandardPaths::writableLocation(
+             ? Portable::location(
                    QStandardPaths::AppLocalDataLocation)
              : override;
 }

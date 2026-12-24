@@ -5,6 +5,7 @@
 #include <QSocketNotifier>
 
 #include "accessibility.h"
+#include "portable.h"
 #include "safemode.h"
 #include "customtitlebar.h"
 #include "performance.h"
@@ -239,7 +240,7 @@ static int runUnreadQuery(int argc, char *argv[]) {
     return -1;
 
   QString dir =
-      QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation);
+      Portable::location(QStandardPaths::RuntimeLocation);
   if (dir.isEmpty())
     dir = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
   QFile f(dir + QStringLiteral("/whatly-unread") + AppProfile::suffix());
@@ -562,6 +563,7 @@ static void startSelfTest(MainWindow *window) {
 }
 
 int main(int argc, char *argv[]) {
+  Portable::init(); // before anything that has a place on disk
   quietFontFallbackWarnings(); // before the first log; the rules are read once
   DebugLog::install();   // before anything can log
 
@@ -642,7 +644,9 @@ int main(int argc, char *argv[]) {
   // collapses into the running one. The default account passes nothing, keeping
   // its key byte-for-byte what it was.
   SingleApplication instance(argc, argv, true, SingleApplication::Mode::User,
-                             1000, AppProfile::id());
+                             1000,
+                             // Not the same program as an installed one.
+                             AppProfile::id() + Portable::root());
   instance.setQuitOnLastWindowClosed(false);
 
 #ifdef Q_OS_WIN
@@ -696,8 +700,10 @@ int main(int argc, char *argv[]) {
   // WhatsApp session alike. QSettings caches whatever it reads the first time it
   // is opened, so the copy must be in place before that first read, which
   // installTranslations() below triggers.
-  migrateLegacyUserData();
-  migrateAppRename();
+  if (!Portable::isActive()) {
+    migrateLegacyUserData();
+    migrateAppRename();
+  }
 
   installTranslations();
   clearSilentlyDeniedPermissions();

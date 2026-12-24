@@ -1,4 +1,5 @@
 #include "autostart.h"
+#include "portable.h"
 
 #include <QCoreApplication>
 #include <QDir>
@@ -32,6 +33,8 @@ QString autostartFilePath() {
 namespace Autostart {
 
 bool isSupported() {
+  if (Portable::isActive())
+    return false; // it would leave a trace of itself on this computer
 #if defined(Q_OS_LINUX) || defined(Q_OS_WIN)
   return true;
 #else

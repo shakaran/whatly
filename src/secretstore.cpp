@@ -1,4 +1,5 @@
 #include "secretstore.h"
+#include "portable.h"
 
 #include <QDebug>
 #include <QHash>
@@ -321,7 +322,10 @@ SecretStore::Backend *backend() {
   if (g_backendSet)
     return g_backend;
   static SystemBackend system;
-  return qEnvironmentVariableIsSet("WHATLY_NO_KEYRING") ? nullptr : &system;
+  // This computer's keyring would stay behind when the folder is moved.
+  return Portable::isActive() || qEnvironmentVariableIsSet("WHATLY_NO_KEYRING")
+             ? nullptr
+             : &system;
 }
 
 struct Known {

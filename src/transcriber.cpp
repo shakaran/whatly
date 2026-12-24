@@ -1,4 +1,5 @@
 #include "transcriber.h"
+#include "portable.h"
 #include "settingsmanager.h"
 
 #include <QCoreApplication>
@@ -66,7 +67,7 @@ bool Speech::supported() {
 }
 
 QString Speech::modelPath(const QString &id) {
-  return QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) +
+  return Portable::location(QStandardPaths::AppLocalDataLocation) +
          QStringLiteral("/speech/%1.bin").arg(id);
 }
 

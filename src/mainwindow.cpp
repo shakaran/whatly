@@ -2,6 +2,7 @@
 // zoom, and navigation helpers.
 // WebEngine, tray, and lock logic live in mainwindow_webengine/tray/lock.cpp.
 #include "mainwindow.h"
+#include "portable.h"
 #include "appprofile.h"
 
 #include <QSessionManager>
@@ -365,19 +366,40 @@ MainWindow::MainWindow(QWidget *parent)
 #endif
   QTimer::singleShot(4000, this, [this]() { m_updateChecker->check(false); });
 
+  const auto explainPortable = [this] {
+    if (Portable::isActive() &&
+        !SettingsManager::instance().settings().value("portable/explained").toBool()) {
+      auto *note = new QMessageBox(
+          QMessageBox::Information, tr("Portable mode"),
+          tr("Whatly keeps everything in this folder:\n%1\n\nWhoever has the folder "
+             "can open your WhatsApp session. The app lock does not encrypt it, so "
+             "keep it on an encrypted drive, and unlink the device from your phone if "
+             "you lose it.").arg(QDir::toNativeSeparators(Portable::root())),
+          QMessageBox::Ok, this);
+      note->setAttribute(Qt::WA_DeleteOnClose);
+      connect(note, &QDialog::finished, this, [] {
+        SettingsManager::instance().settings().setValue("portable/explained", true);
+      });
+      note->open();
+    }
+  };
+
   // First-run wizard: shown once, after the window is up, and only when it has
   // not been completed for this account. Deferred to the event loop so the main
   // window paints behind it first.
   if (!SetupWizard::isCompleted()) {
-    QTimer::singleShot(0, this, [this]() {
+    QTimer::singleShot(0, this, [this, explainPortable]() {
       auto *wizard = new SetupWizard(this);
       wizard->setAttribute(Qt::WA_DeleteOnClose);
       // Mark completed even if dismissed, so it does not reappear every launch.
       connect(wizard, &QDialog::rejected, this, []() {
         SetupWizard::markCompleted();
       });
+      connect(wizard, &QDialog::finished, this, explainPortable);
       wizard->show();
     });
+  } else {
+    QTimer::singleShot(0, this, explainPortable);
   }
 }
 

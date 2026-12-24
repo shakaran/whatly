@@ -1,4 +1,5 @@
 #include "customjs.h"
+#include "portable.h"
 #include "settingsmanager.h"
 #include "appprofile.h"
 
@@ -15,7 +16,7 @@ static const char kScriptName[] = "whatly-custom-js";
 namespace {
 
 QString addonsDir() {
-  return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) +
+  return Portable::location(QStandardPaths::AppDataLocation) +
          QStringLiteral("/jsaddons") + AppProfile::suffix();
 }
 

@@ -1,5 +1,6 @@
 // WebEngine page/profile lifecycle, reload, download, and page-theme handling.
 #include "utils.h"
+#include "portable.h"
 #include "waselectors.h"
 #include "mainwindow.h"
 
@@ -715,7 +716,7 @@ QString MainWindow::currentDataDir() const {
                                .value(QStringLiteral("storage/dataDir"))
                                .toString();
   return override.isEmpty()
-             ? QStandardPaths::writableLocation(
+             ? Portable::location(
                    QStandardPaths::AppLocalDataLocation)
              : override;
 }

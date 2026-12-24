@@ -1,4 +1,5 @@
 #include "moreapps.h"
+#include "portable.h"
 #include "ui_moreapps.h"
 
 #include <QDesktopServices>
@@ -30,7 +31,7 @@ void MoreApps::initNetworkManager(QNetworkAccessManager *nam) {
   mNetworkManager = nam;
 
   QString diskCachePath =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
 
   // use internal nam
   if (mNetworkManager == nullptr) {

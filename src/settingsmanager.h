@@ -5,6 +5,7 @@
 #include <QSettings>
 
 #include "appprofile.h"
+#include "portable.h"
 
 // One QSettings, but scoped to the active account (see AppProfile). The default
 // account keeps the file the app has always used — whatly.conf — so nothing
@@ -22,10 +23,9 @@ public:
 
 private:
   SettingsManager()
-      : m_settings(new QSettings(QSettings::NativeFormat, QSettings::UserScope,
-                                 QCoreApplication::organizationName(),
-                                 QCoreApplication::applicationName() +
-                                     AppProfile::suffix())) {}
+      : m_settings(Portable::openSettings(QCoreApplication::organizationName(),
+                                          QCoreApplication::applicationName() +
+                                              AppProfile::suffix())) {}
 
   QSettings *m_settings;
 };

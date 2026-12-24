@@ -1,4 +1,5 @@
 #include "mediafetch.h"
+#include "portable.h"
 
 #include <QCoreApplication>
 #include <QDateTime>
@@ -164,7 +165,7 @@ QString takeVideoScript() {
 // Not the system's temporary folder: in a snap that one is private, and the
 // player, which runs outside, would find nothing there.
 static QString folder() {
-  return QStandardPaths::writableLocation(QStandardPaths::CacheLocation) +
+  return Portable::location(QStandardPaths::CacheLocation) +
          QStringLiteral("/videos");
 }
 

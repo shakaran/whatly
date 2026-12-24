@@ -1,4 +1,5 @@
 #include "scheduledmessages.h"
+#include "portable.h"
 #include "waselectors.h"
 #include "appprofile.h"
 
@@ -105,7 +106,7 @@ ScheduledMessages::ScheduledMessages(QObject *parent) : QObject(parent) {
 
 QString ScheduledMessages::storagePath() const {
   const QString dir =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
   QDir().mkpath(dir);
   return dir + QStringLiteral("/whatly-scheduled") + AppProfile::suffix() +
          QStringLiteral(".json");

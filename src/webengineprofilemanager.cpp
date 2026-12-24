@@ -1,4 +1,5 @@
 #include "webengineprofilemanager.h"
+#include "portable.h"
 #include "safemode.h"
 #include "appprofile.h"
 #include "common.h"
@@ -97,10 +98,10 @@ void WebEngineProfileManager::configureProfile(QWebEngineProfile *profile,
         SettingsManager::instance().settings()
             .value(QStringLiteral("storage/dataDir")).toString();
     const QString dataPath = dataDirOverride.isEmpty()
-        ? QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation)
+        ? Portable::location(QStandardPaths::AppLocalDataLocation)
         : dataDirOverride;
     const QString cachePath = dataDirOverride.isEmpty()
-        ? QStandardPaths::writableLocation(QStandardPaths::CacheLocation)
+        ? Portable::location(QStandardPaths::CacheLocation)
         : dataDirOverride + QStringLiteral("/cache");
 
     // Default account keeps ".../QtWebEngine"; a named one gets its own sibling

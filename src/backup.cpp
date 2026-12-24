@@ -1,4 +1,5 @@
 #include "backup.h"
+#include "portable.h"
 #include "appprofile.h"
 #include "sealedfile.h"
 #include "settingsmanager.h"
@@ -73,7 +74,7 @@ QString engineRoot() {
                             .settings()
                             .value(QStringLiteral("storage/dataDir"))
                             .toString();
-  return moved.isEmpty() ? QStandardPaths::writableLocation(
+  return moved.isEmpty() ? Portable::location(
                                QStandardPaths::AppLocalDataLocation)
                          : moved;
 }
@@ -174,12 +175,12 @@ bool exportProfile(const QString &archive, QString *error,
     const QString staged = staging.filePath(QStringLiteral("whatly.conf"));
     QFile::copy(conf, staged);
     // This computer's keyring does not travel with the archive.
-    QSettings copy(staged, QSettings::NativeFormat);
+    QSettings copy(staged, SettingsManager::instance().settings().format());
     SecretStore::copyPlain(SettingsManager::instance().settings(), copy);
   }
   // App data (WebEngine storage, custom css/js) → staging/appdata/
   const QString appData =
-      QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+      Portable::location(QStandardPaths::AppDataLocation);
   if (QFileInfo::exists(appData) &&
       !copyDirRecursive(appData, staging.filePath(QStringLiteral("appdata")),
                         error))
@@ -232,7 +233,7 @@ bool importProfile(const QString &archive, QString *error,
   const QString stagedData = staging.filePath(QStringLiteral("appdata"));
   if (QFileInfo::exists(stagedData)) {
     const QString appData =
-        QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+        Portable::location(QStandardPaths::AppDataLocation);
     if (!copyDirRecursive(stagedData, appData, error))
       return false;
   }

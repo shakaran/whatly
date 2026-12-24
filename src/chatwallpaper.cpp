@@ -1,4 +1,5 @@
 #include "chatwallpaper.h"
+#include "portable.h"
 #include "settingsmanager.h"
 
 #include <QDir>
@@ -45,7 +46,7 @@ static const char kScriptTemplate[] = R"JS(
 namespace {
 
 QString storageDir() {
-  return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+  return Portable::location(QStandardPaths::AppDataLocation);
 }
 
 QString imagePath() { return storageDir() + QStringLiteral("/chat-wallpaper.jpg"); }
