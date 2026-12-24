@@ -43,6 +43,9 @@ public:
   void cancel();
   bool isRunning() const { return m_running; }
 
+  // Where the exports go, as chosen in the window.
+  static QString folder();
+
   // JSON [{"id","name"}], most recent first.
   static QString listScript();
 

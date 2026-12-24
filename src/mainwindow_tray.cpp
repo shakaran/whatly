@@ -205,6 +205,12 @@ void MainWindow::createActions() {
           &MainWindow::exportSeveralChats);
   addAction(m_exportChatsAction);
 
+  m_searchExportsAction = new QAction(tr("Search exported chats…"), this);
+  m_searchExportsAction->setIcon(QIcon::fromTheme(QStringLiteral("edit-find")));
+  connect(m_searchExportsAction, &QAction::triggered, this,
+          &MainWindow::searchExportedChats);
+  addAction(m_searchExportsAction);
+
   m_awaitingReplyAction = new QAction(tr("Waiting for a reply…"), this);
   connect(m_awaitingReplyAction, &QAction::triggered, this,
           &MainWindow::showAwaitingReply);
@@ -409,6 +415,7 @@ void MainWindow::createActions() {
        tr("Translate message box")},
       {m_exportChatAction, "exportChat", tr("Export chat")},
       {m_exportChatsAction, "exportChats", tr("Export several chats")},
+      {m_searchExportsAction, "searchExports", tr("Search exported chats")},
       {m_awaitingReplyAction, "awaitingReply", tr("Waiting for a reply")},
       {m_unreadInboxAction, "unreadInbox", tr("Unread in all accounts")},
       {m_aiSummarizeAction, "aiSummarize", tr("AI: Summarise chat")},

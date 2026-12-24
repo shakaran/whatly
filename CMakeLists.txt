@@ -248,6 +248,7 @@ set(SOURCES
     src/updatechecker.cpp
     src/windowsupdate.cpp
     src/checkeddownload.cpp
+    src/chatsearch.cpp
     src/portable.cpp
     src/transcriber.cpp
     src/voicenotes.cpp
@@ -367,6 +368,7 @@ set(HEADERS
     src/updatechecker.h
     src/windowsupdate.h
     src/checkeddownload.h
+    src/chatsearch.h
     src/portable.h
     src/transcriber.h
     src/voicenotes.h

@@ -394,6 +394,15 @@ void BulkExporter::done(const QString &error) {
   cancel();
 }
 
+QString BulkExporter::folder() {
+  return SettingsManager::instance()
+      .settings()
+      .value(QStringLiteral("export/dir"),
+             QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) +
+                 QStringLiteral("/Whatly"))
+      .toString();
+}
+
 BulkExportDialog::BulkExportDialog(QWebEnginePage *page, QWidget *parent)
     : QDialog(parent), m_exporter(new BulkExporter(page, this)) {
   setWindowTitle(tr("Export several chats"));
@@ -429,10 +438,7 @@ BulkExportDialog::BulkExportDialog(QWebEnginePage *page, QWidget *parent)
   top->addWidget(m_media);
 
   m_folder = new QLineEdit(QDir::toNativeSeparators(
-      s.value(QStringLiteral("export/dir"),
-              QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) +
-                  QStringLiteral("/Whatly"))
-          .toString()));
+      BulkExporter::folder()));
   m_folder->setReadOnly(true);
   m_folder->setAccessibleName(tr("Folder"));
   auto *change = new QPushButton(tr("Change…"));

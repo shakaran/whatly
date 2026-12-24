@@ -79,6 +79,7 @@
 #include "diagnostics.h"
 #include "mediafetch.h"
 #include "speechsettings.h"
+#include "chatsearch.h"
 #include "transcriber.h"
 #include "voicenotes.h"
 #include "typingprobe.h"
@@ -1401,6 +1402,66 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
                  QStringLiteral("0"));
     Speech::removeModel(Speech::models().first().id);
     QStandardPaths::setTestModeEnabled(false);
+  }
+
+  static bool putChat(const QString &dir, const QByteArray &id, const QByteArray &json) {
+    QDir().mkpath(dir);
+    QFile a(dir + "/chat.json"), b(dir + "/whatly-export.json");
+    return a.open(QIODevice::WriteOnly) && a.write(json) == json.size() &&
+           b.open(QIODevice::WriteOnly) && b.write("{\"chat\":\"" + id + "\"}") > 0;
+  }
+
+  void exportedChatsAreSearchedTogether() {
+    QTemporaryDir dir;
+    QVERIFY(putChat(dir.filePath("Ana"), "1@c.us",
+                    R"([{"id":"a","t":100,"sender":"Ana","direction":"in","type":"text",)"
+                    R"("text":"Mañana comemos en el CAFÉ de siempre"},)"
+                    R"({"id":"b","t":300,"sender":"","direction":"out","type":"text",)"
+                    R"("text":"El café, de acuerdo"}])"));
+    QVERIFY(putChat(dir.filePath("Bob"), "2@c.us",
+                    R"([{"id":"c","t":200,"sender":"Bob","direction":"in","type":"text",)"
+                    R"("text":"Un cafe rápido"}])"));
+    QVERIFY(putChat(dir.filePath("Broken"), "3@c.us", "[{"));
+    std::atomic<bool> stop{false};
+    const auto chats = ChatSearch::load(dir.path(), stop);
+    QCOMPARE(chats.size(), 2);
+    const auto found = [&](const QString &q, int chat = -1, qint64 since = 0) {
+      QString ids;
+      for (const auto &h : ChatSearch::find(chats, q, chat, since))
+        ids += chats[h.chat].messages[h.message].id;
+      return ids;
+    };
+    QCOMPARE(found("cafe"), QStringLiteral("bca")); // the newest first
+    QCOMPARE(found("  CAFÉ  "), QStringLiteral("bca"));
+    QCOMPARE(found("siempre manana"), QStringLiteral("a")); // in any order
+    QCOMPARE(found("\"siempre manana\""), QString());
+    QCOMPARE(found("cafe", 1), QStringLiteral("c"));
+    QCOMPARE(found("cafe", -1, 200), QStringLiteral("bc"));
+    QCOMPARE(found("cafe bob"), QStringLiteral("c")); // who said it counts
+    QCOMPARE(found("   "), QString());
+    const QString far = QString(400, 'x') + " aguja " + QString(400, 'y');
+    QVERIFY(ChatSearch::excerpt(far, "aguja").contains("aguja"));
+    stop = true;
+    QVERIFY(ChatSearch::load(dir.path(), stop).isEmpty());
+
+    QSettings &s = SettingsManager::instance().settings();
+    const QVariant before = s.value("export/dir");
+    s.setValue("export/dir", dir.path());
+    ChatSearchDialog d;
+    s.setValue("export/dir", before);
+    auto *query = d.findChild<QLineEdit *>("searchQuery");
+    auto *list = d.findChild<QTreeWidget *>("searchResults");
+    QTRY_COMPARE(d.findChild<QComboBox *>("searchChat")->count(), 3);
+    query->setText("cafe");
+    QTRY_COMPARE(list->topLevelItemCount(), 3);
+    QVERIFY(d.findChild<QPlainTextEdit *>("searchContext")->toPlainText()
+                .contains("siempre")); // the message before
+    QSignalSpy open(&d, &ChatSearchDialog::openChat);
+    emit list->itemActivated(list->topLevelItem(0), 0);
+    QCOMPARE(open.count(), 1);
+    QCOMPARE(open.first().at(1).toString(), QStringLiteral("1@c.us"));
+    query->setText("nothing like it");
+    QTRY_COMPARE(list->topLevelItemCount(), 0);
   }
 
   void theSpeechModelIsChosenInSettings() {

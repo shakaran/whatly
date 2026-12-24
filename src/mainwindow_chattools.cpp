@@ -6,6 +6,7 @@
 #include "bulkexport.h"
 #include "chatexport.h"
 #include "chatnav.h"
+#include "chatsearch.h"
 #include "common.h"
 #include "notificationrules.h"
 #include "scheduledmessages.h"
@@ -281,6 +282,19 @@ void MainWindow::exportSeveralChats() {
   if (m_lockWidget && m_lockWidget->getIsLocked())
     return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
   showChatDialog(new BulkExportDialog(m_webEngine->page(), this));
+}
+
+void MainWindow::searchExportedChats() {
+  if (m_lockWidget && m_lockWidget->getIsLocked())
+    return showNotification(QString(), tr("Whatly is locked. Unlock it first."));
+  auto *dialog = new ChatSearchDialog(this);
+  connect(dialog, &ChatSearchDialog::openChat, this,
+          [this](const QString &name, const QString &chatId) {
+            const int i = accountIndexForView(m_webEngine);
+            if (i >= 0)
+              openChatByName(m_accounts[i].id, name, chatId);
+          });
+  showChatDialog(dialog);
 }
 
 void MainWindow::showAwaitingReply() {

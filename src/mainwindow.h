@@ -514,6 +514,7 @@ private:
   // progress, then write a .txt + .json + media/ folder into a chosen directory.
   QAction *m_exportChatAction = nullptr;
   QAction *m_exportChatsAction = nullptr;
+  QAction *m_searchExportsAction = nullptr;
   QAction *m_awaitingReplyAction = nullptr;
   QAction *m_unreadInboxAction = nullptr;
   QTimer *m_exportPollTimer = nullptr;
@@ -523,6 +524,7 @@ private:
   void showChatDialog(QDialog *dialog);
   QList<QPointer<QDialog>> m_chatDialogs;
   void exportSeveralChats();
+  void searchExportedChats();
   void showAwaitingReply();
   void showUnreadInbox();
   // Reads the completed collector payload from the page and writes the
