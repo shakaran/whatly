@@ -4024,9 +4024,9 @@ private slots:
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
-// The Flatpak manifests must grant read access to the standard media folders so
+// The Flatpak manifest must grant read access to the standard media folders so
 // files dragged from a host file manager can be attached (#32), while staying
-// scoped: no whole-home or host access, which the Flathub sandbox forbids.
+// scoped: no whole-home or host access.
 class TstFlatpakManifest : public QObject {
   Q_OBJECT
   static QString read(const QString &rel) {
@@ -4038,8 +4038,7 @@ class TstFlatpakManifest : public QObject {
 private slots:
   void mediaDirsGrantedAndScoped() {
     const QStringList manifests = {
-        QStringLiteral("packaging/flatpak/net.shakaran.whatly.yml"),
-        QStringLiteral("packaging/flathub/net.shakaran.whatly.yml")};
+        QStringLiteral("packaging/flatpak/net.shakaran.whatly.yml")};
     for (const QString &rel : manifests) {
       const QString m = read(rel);
       QVERIFY2(!m.isEmpty(), qPrintable(rel));
