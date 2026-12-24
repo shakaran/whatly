@@ -93,5 +93,11 @@ jobs:
       - name: Build
         run: cmake --build build --target tst_settings
 
+      # Linked like the released program, and with the same Qt.
+      - name: Nothing asks for libOpenGL, which many systems do not have
+        run: |
+          readelf -d build/tests/tst_settings | grep NEEDED
+          ! readelf -d build/tests/tst_settings | grep -E 'NEEDED.*lib(OpenGL|GLX)'
+
       - name: Run
         run: xvfb-run -a dbus-run-session -- ctest --test-dir build --output-on-failure -R settings

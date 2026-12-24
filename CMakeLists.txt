@@ -45,6 +45,10 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
 # Find required packages.
+# libGL, which Qt itself needs, and not libOpenGL, which many systems do not have:
+# linked to it, 7.8.0 to 7.9.1 did not start there.
+set(OpenGL_GL_PREFERENCE LEGACY)
+
 # Qt ${QT_VERSION_MAJOR}.${QT_VERSION_MINOR} is a hard floor for two independent reasons, so it cannot simply
 # be lowered to match an older distro Qt:
 #   * the code uses QWebEnginePermission / QWebEnginePage::permissionRequested,
@@ -614,12 +618,6 @@ if(WHATLY_TRANSCRIBE AND WHATLY_WHISPER_ARCH)
     target_link_libraries(whatly-speech INTERFACE whatly-whisper)
     target_compile_definitions(whatly-speech INTERFACE WHATLY_TRANSCRIBE)
     target_link_libraries(whatly PRIVATE whatly-speech)
-endif()
-
-# Qt hands libOpenGL and libGLX to the linker and Whatly calls neither. Kept, they
-# stop it from starting where libOpenGL is not installed.
-if(UNIX AND NOT APPLE)
-    target_link_options(whatly PRIVATE -Wl,--as-needed)
 endif()
 
 target_link_libraries(whatly PRIVATE

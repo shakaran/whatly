@@ -1,3 +1,9 @@
+## Unreleased
+
+### Fixed
+
+- **The `.deb`, the `.AppImage` and the bundled `.rpm` start on systems without `libOpenGL`.** The fix in 7.9.1 did not work: the `.AppImage` still closed, and the `.deb` and the bundled `.rpm` were not published.
+
 ## 7.9.1 (2026-12-24)
 
 ### Fixed
