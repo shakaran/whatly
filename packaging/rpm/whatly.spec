@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.9.0
+Version:        7.9.1
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,10 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Thu Dec 24 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.1-1
+- Start on systems without libOpenGL: the .deb, the AppImage and the bundled
+  .rpm asked for it without using it.
+
 * Thu Dec 24 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.0-1
 - Turn voice notes into text on this computer, with nothing sent anywhere.
 - Search all the exported chats at once, export several chats, and list the

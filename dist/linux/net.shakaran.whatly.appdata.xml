@@ -120,6 +120,13 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.9.1" date="2026-12-24">
+      <description>
+        <ul>
+          <li>Start on systems without libOpenGL: the .deb, the AppImage and the bundled .rpm asked for it without using it</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.9.0" date="2026-12-24">
       <description>
         <ul>
