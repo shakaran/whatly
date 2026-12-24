@@ -614,6 +614,12 @@ jobs:
           else
             echo "ok: qtwebengine_locales/*.pak present"
           fi
+          # Not on every system, and nothing here calls it: 7.8.0 and 7.9.0 did
+          # not start without it.
+          if readelf -d "$root/bin/whatly" | grep -E 'NEEDED.*lib(OpenGL|GLX)'; then
+            echo "::error::whatly is linked to a library that it does not use"
+            fail=1
+          fi
           exit $fail
 
       - name: Build .deb and .rpm
@@ -628,6 +634,7 @@ jobs:
           fpm "${common[@]}" -t deb \
             -d libglib2.0-0 -d libnss3 -d libxcomposite1 -d libxdamage1 \
             -d libxrandr2 -d libxkbcommon0 -d libasound2 \
+            -d libegl1 -d libgl1 -d libgbm1 \
             -d fonts-noto-core \
             -p "whatly_${ver}_amd64.deb" opt usr
           # Named "whatly-bundle", not "whatly": this is the bundled-Qt, /opt
@@ -641,6 +648,8 @@ jobs:
             --description "WhatsApp Web desktop client (Qt WebEngine bundled, installs to /opt/whatly)" \
             -d glib2 -d nss -d libXcomposite -d libXdamage -d libXrandr \
             -d libxkbcommon -d alsa-lib \
+            -d 'libEGL.so.1()(64bit)' -d 'libGL.so.1()(64bit)' \
+            -d 'libgbm.so.1()(64bit)' \
             -p "whatly-bundle-${ver}-1.x86_64.rpm" opt usr
 
       - name: Attach to release

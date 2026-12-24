@@ -1,3 +1,9 @@
+## Unreleased
+
+### Fixed
+
+- **The `.deb`, the `.AppImage` and the bundled `.rpm` start on systems without `libOpenGL`.** They closed with `libOpenGL.so.0: cannot open shared object file`. Whatly does not use that library and no longer asks for it.
+
 ## 7.9.0 (2026-12-24)
 
 ### New

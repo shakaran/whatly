@@ -616,6 +616,12 @@ if(WHATLY_TRANSCRIBE AND WHATLY_WHISPER_ARCH)
     target_link_libraries(whatly PRIVATE whatly-speech)
 endif()
 
+# Qt hands libOpenGL and libGLX to the linker and Whatly calls neither. Kept, they
+# stop it from starting where libOpenGL is not installed.
+if(UNIX AND NOT APPLE)
+    target_link_options(whatly PRIVATE -Wl,--as-needed)
+endif()
+
 target_link_libraries(whatly PRIVATE
     Qt${QT_VERSION_MAJOR}::Core
     Qt${QT_VERSION_MAJOR}::Gui
