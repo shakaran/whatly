@@ -4,6 +4,9 @@
 
 - **Whatly opens when OpenGL does not work.** With no graphics driver that it could use, or with one that crashes, it closed without a message or showed an empty window, above all in the Flatpak. It now tries OpenGL before opening the window and draws without it if that fails (#138).
 - **A crash while the window is being built counts as a failed start.** The next start uses safe rendering, as it already did for later crashes. If that is needed every time, it stays until the next version instead of crashing every other time. Closing Whatly before the page loads no longer counts as a crash.
+- **"Restart now" works in the AppImage.** The new Whatly never opened and used 100% of a processor core, also after an update from inside the AppImage. The update to this version still runs the old code: if Whatly does not come back, end the `whatly` process and open it again (#98).
+- **Starting with the system works in the AppImage.** The entry named a temporary folder that was gone at the next login. One that is already there is corrected the next time you open Whatly.
+- **The AppImage says its name, version and architecture in its `.desktop` file**, for the tools that add AppImages to the menu (#152).
 - **The bundled `.rpm` and the `.deb` ask for every library that they need.** On a minimal system without a desktop, the `.rpm` was installed but did not start.
 
 ## 7.9.2 (2026-12-24)

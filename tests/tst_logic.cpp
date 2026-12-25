@@ -5481,6 +5481,50 @@ private slots:
     Autostart::setEnabled(false);
     QVERIFY(Autostart::setEnabled(false));
   }
+#ifdef Q_OS_LINUX
+  void theEntryStartsTheAppImageAndNotItsMount() {
+    QTemporaryDir dir;
+    const auto mount = qgetenv("APPDIR"), image = qgetenv("APPIMAGE");
+    const auto reset = qScopeGuard([&] {
+      mount.isNull() ? qunsetenv("APPDIR") : qputenv("APPDIR", mount);
+      image.isNull() ? qunsetenv("APPIMAGE") : qputenv("APPIMAGE", image);
+      Autostart::setEnabled(false);
+    });
+    qputenv("APPDIR", QCoreApplication::applicationDirPath().toUtf8());
+    qputenv("APPIMAGE", "/apps/My 100% $app/Whatly.AppImage");
+    QVERIFY(Autostart::setEnabled(true));
+    const QString path =
+        QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) +
+        "/autostart/net.shakaran.whatly.desktop";
+    const auto exec = [&path] {
+      QFile f(path);
+      if (!f.open(QIODevice::ReadOnly))
+        return QString();
+      const QString all = QString::fromUtf8(f.readAll());
+      return all.section("\nExec=", 1).section('\n', 0, 0);
+    };
+    QCOMPARE(exec(), QString(R"("/apps/My 100%% \\$app/Whatly.AppImage")"));
+
+    // What earlier versions wrote is put right, and nothing else is touched.
+    const auto write = [&path](const QByteArray &program) {
+      QFile f(path);
+      return f.open(QIODevice::WriteOnly) &&
+             f.write("[Desktop Entry]\nExec=" + program + "\n") > 0;
+    };
+    qputenv("APPIMAGE", "/apps/Whatly.AppImage");
+    QVERIFY(write("/tmp/.mount_WhatlyGone/usr/bin/whatly"));
+    Autostart::repair();
+    QCOMPARE(exec(), QString("/apps/Whatly.AppImage"));
+    for (const QByteArray other : {"/bin/sh", "/gone/my-script", "whatly"}) {
+      QVERIFY(write(other));
+      Autostart::repair();
+      QCOMPARE(exec(), QString(other));
+    }
+    Autostart::setEnabled(false);
+    Autostart::repair();
+    QVERIFY(!Autostart::isEnabled());
+  }
+#endif
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -7624,6 +7668,27 @@ private slots:
     QVERIFY(Portable::rootFor(program).isEmpty());
     QVERIFY(file.remove() && QDir(dir.path()).mkdir("whatly-portable"));
     QCOMPARE(Portable::rootFor(program), dir.filePath("whatly-portable"));
+  }
+
+  // Restarting an AppImage from inside its mount left the new process without
+  // its libraries, at 100% CPU (issue #98).
+  void anAppImageIsStartedByItsFile() {
+    const QString image = "/apps/Whatly.AppImage", mount = "/tmp/.mount_WhatX";
+    const QString inside = mount + "/usr/bin/whatly", usual = "/usr/bin/whatly";
+    QCOMPARE(Portable::programFrom(inside, mount, image), image);
+    QCOMPARE(Portable::programFrom(usual, QString(), QString()), usual);
+    // Started from another AppImage, whose variables it inherited.
+    QCOMPARE(Portable::programFrom(usual, mount, image), usual);
+    QCOMPARE(Portable::programFrom(mount + "Y/whatly", mount, image),
+             mount + "Y/whatly");
+    QCOMPARE(Portable::programFrom(inside, mount, QString()), inside);
+    // The mount is reached through a link: TMPDIR may be one.
+    QTemporaryDir dir;
+    QVERIFY(QDir(dir.path()).mkdir("real") &&
+            QFile::link(dir.filePath("real"), dir.filePath("link")));
+    const QString real = QFileInfo(dir.filePath("real")).canonicalFilePath();
+    QCOMPARE(Portable::programFrom(real + "/whatly", dir.filePath("link"), image),
+             image);
   }
 
   void everythingStaysInsideIt() {

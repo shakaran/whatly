@@ -18,6 +18,14 @@ void init();
 QString root();
 bool isActive();
 
+// The file that starts Whatly, to run it again now or at the next login. For an
+// AppImage that is the .AppImage and not the program inside it, which is on a
+// mount that goes away when this process ends.
+QString programFile();
+// The same, from the running program and what the AppImage runtime said.
+QString programFrom(const QString &running, const QString &mount,
+                    const QString &image);
+
 // The folder that `program` would use, or "" if there is none it can write in.
 QString rootFor(const QString &program);
 void setRoot(const QString &root); // for tests

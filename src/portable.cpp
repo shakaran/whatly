@@ -1,5 +1,6 @@
 #include "portable.h"
 
+#include <QCoreApplication>
 #include <QDir>
 #include <QFileInfo>
 #include <QSettings>
@@ -18,6 +19,28 @@ QString Portable::rootFor(const QString &program) {
   return dir.isDir() && dir.isWritable() ? dir.absoluteFilePath() : QString();
 }
 
+QString Portable::programFrom(const QString &running, const QString &mount,
+                              const QString &image) {
+  // The variables may also be another AppImage's, inherited from it.
+  if (image.isEmpty() || mount.isEmpty())
+    return running;
+  const QString real = QFileInfo(mount).canonicalFilePath();
+  const bool inside =
+      running.startsWith(mount + QLatin1Char('/')) ||
+      (!real.isEmpty() && running.startsWith(real + QLatin1Char('/')));
+  return inside ? image : running;
+}
+
+QString Portable::programFile() {
+  const QString running = QCoreApplication::applicationFilePath();
+#ifdef Q_OS_LINUX
+  return programFrom(running, qEnvironmentVariable("APPDIR"),
+                     qEnvironmentVariable("APPIMAGE"));
+#else
+  return running;
+#endif
+}
+
 void Portable::init() {
   QString program;
 #if defined(Q_OS_WIN)
@@ -25,12 +48,9 @@ void Portable::init() {
   const DWORD n = GetModuleFileNameW(nullptr, path, DWORD(std::size(path)));
   program = QDir::fromNativeSeparators(QString::fromWCharArray(path, int(n)));
 #elif defined(Q_OS_LINUX)
-  program = QFileInfo(QStringLiteral("/proc/self/exe")).symLinkTarget();
-  // An AppImage runs from a mount of its own: what counts is where the file is.
-  // The variables may also be another AppImage's, inherited from it.
-  const QString mount = qEnvironmentVariable("APPDIR");
-  if (!mount.isEmpty() && program.startsWith(mount + QLatin1Char('/')))
-    program = qEnvironmentVariable("APPIMAGE");
+  program = programFrom(
+      QFileInfo(QStringLiteral("/proc/self/exe")).symLinkTarget(),
+      qEnvironmentVariable("APPDIR"), qEnvironmentVariable("APPIMAGE"));
 #endif
   setRoot(rootFor(program));
 }

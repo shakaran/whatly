@@ -420,6 +420,10 @@ chmod +x Whatly-*-x86_64.AppImage
 ./Whatly-*-x86_64.AppImage
 ```
 
+If you move the file, turn *start with the system* off and on again. In 7.9.2 and
+older, *Restart now* leaves a `whatly` process at 100% CPU and opens nothing: end it
+and open the AppImage again.
+
 **Debian/Ubuntu and Fedora** — `debian/` and `packaging/rpm/whatly.spec` build a
 native `.deb` and RPM; see [packaging/README.md](packaging/README.md).
 

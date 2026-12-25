@@ -4,6 +4,7 @@
 #include "appimagesignature.h"
 #include "cloudapi.h"
 #include "common.h"
+#include "portable.h"
 #include "settingsmanager.h"
 #include "updatechecker.h"
 #include "utils.h"
@@ -244,8 +245,10 @@ void MainWindow::startInstallerUpdate() {
   download->start();
 }
 
-// Come back as the SAME program, launched the SAME way. applicationFilePath()
-// rather than argv[0] (which can be a bare name found on PATH), and the real
+// Come back as the SAME program, launched the SAME way. programFile() rather
+// than argv[0] (which can be a bare name found on PATH) or the running file
+// (in an AppImage it goes away with this process, and the new one spun for ever
+// looking for its libraries: #98), and the real
 // argument list rather than a reconstruction of it, so --profile=work or a
 // --send still means what it meant.
 //
@@ -270,7 +273,7 @@ void MainWindow::restartApp() {
   saveWindowLayout();
   SettingsManager::instance().settings().sync(); // the new process reads these
 
-  const QString exePath = QCoreApplication::applicationFilePath();
+  const QString exePath = Portable::programFile();
   const auto failed = [this]() {
     // Nothing has been closed yet, so a failure here costs the user nothing
     // beyond the message.

@@ -4,6 +4,7 @@
 #include <QFont>
 #include <QSocketNotifier>
 
+#include "autostart.h"
 #include "accessibility.h"
 #include "portable.h"
 #include "safemode.h"
@@ -531,12 +532,18 @@ static void startSelfTest(MainWindow *window) {
     view->page()->runJavaScript(
         QStringLiteral("!!(window.MediaSource&&MediaSource.isTypeSupported("
                        "'video/mp4; codecs=\"avc1.42E01E, mp4a.40.2\"'))"),
-        [finish](const QVariant &mp4) {
+        [finish, window](const QVariant &mp4) {
 #ifdef Q_OS_LINUX
           // The page loads just the same behind a window that shows nothing.
           if (g_rhiBackingStoreFailed.load())
             return finish(false, QStringLiteral("the window cannot be drawn"));
 #endif
+          // Then the result is that of the new process (tools/restart_check.sh).
+          if (qEnvironmentVariableIsSet("WHATLY_SELF_TEST_RESTART")) {
+            qunsetenv("WHATLY_SELF_TEST_RESTART");
+            QTextStream(stdout) << "self-test restarts Whatly\n";
+            return window->restartApp();
+          }
           finish(true, QStringLiteral("Qt %1, Chromium %2, MP4 video %3, %4")
                            .arg(QLatin1String(qVersion()),
                                 QLatin1String(qWebEngineChromiumVersion()),
@@ -1379,6 +1386,8 @@ int main(int argc, char *argv[]) {
                       << instance.primaryUser();
     return 0;
   }
+
+  Autostart::repair();
 
   // Recover a linked session from its snapshot if the profile was wiped by a
   // corrupt IndexedDB, and refresh the snapshot of any healthy one. Must run

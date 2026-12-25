@@ -4,6 +4,8 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QFileInfo>
+#include <QRegularExpression>
 #include <QStandardPaths>
 #include <QTextStream>
 
@@ -26,6 +28,20 @@ QString autostartFilePath() {
       QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) +
       QStringLiteral("/autostart");
   return dir + QStringLiteral("/net.shakaran.whatly.desktop");
+}
+
+// A path as the Exec key wants it: quoted if it has anything special, and with
+// the backslashes doubled, because the file format unescapes them first.
+QString execValue(QString path) {
+  static const QRegularExpression special(
+      QStringLiteral("[^A-Za-z0-9_@+=:,./-]"));
+  if (!path.contains(special))
+    return path;
+  static const QRegularExpression escaped(QStringLiteral("([\"`$\\\\])"));
+  path.replace(escaped, QStringLiteral("\\\\1"));
+  path.replace(QLatin1Char('\\'), QLatin1String("\\\\"));
+  path.replace(QLatin1Char('%'), QLatin1String("%%"));
+  return QLatin1Char('"') + path + QLatin1Char('"');
 }
 #endif
 } // namespace
@@ -85,7 +101,7 @@ bool setEnabled(bool enabled) {
       << "Type=Application\n"
       << "Name=Whatly\n"
       << "Icon=net.shakaran.whatly\n"
-      << "Exec=" << QCoreApplication::applicationFilePath() << "\n"
+      << "Exec=" << execValue(Portable::programFile()) << "\n"
       << "Terminal=false\n"
       << "X-GNOME-Autostart-enabled=true\n";
   f.close();
@@ -93,6 +109,25 @@ bool setEnabled(bool enabled) {
 #else
   Q_UNUSED(enabled);
   return false;
+#endif
+}
+
+void repair() {
+#ifdef Q_OS_LINUX
+  QFile f(autostartFilePath());
+  if (!isSupported() || !f.open(QIODevice::ReadOnly | QIODevice::Text))
+    return;
+  QString program;
+  while (!f.atEnd() && program.isEmpty()) {
+    const QString line = QString::fromUtf8(f.readLine()).trimmed();
+    if (line.startsWith(QLatin1String("Exec=")))
+      program = line.mid(5);
+  }
+  f.close();
+  // Only what Whatly itself wrote: one plain path, to a file that is not there.
+  if (program.startsWith(QLatin1Char('/')) && !QFileInfo::exists(program) &&
+      program.endsWith(QLatin1String("/whatly")))
+    setEnabled(true);
 #endif
 }
 

@@ -16,6 +16,10 @@ bool isEnabled();
 // minimised to the tray.
 bool setEnabled(bool enabled);
 
+// Point the entry at this program again if the one it names is gone: the
+// AppImage wrote the path of its own temporary mount, which never started.
+void repair();
+
 // True on platforms where autostart is implemented (Linux, Windows).
 bool isSupported();
 
