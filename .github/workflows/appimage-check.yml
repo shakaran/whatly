@@ -1,0 +1,62 @@
+name: AppImage check
+
+# Builds the AppImage of this commit, starts it and makes it restart itself. An
+# AppImage runs from a mount that goes away with the process, so what works in
+# any other package can fail here (issue #98). Nothing is published.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packaging/appimage/**'
+      - 'dist/linux/**'
+      - 'src/main.cpp'
+      - 'src/mainwindow_update.cpp'
+      - 'src/portable.*'
+      - 'src/graphics.*'
+      - 'tools/restart_check.sh'
+      - '.github/workflows/appimage-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: appimage-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  start:
+    runs-on: ubuntu-22.04 # as the published one
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+      - name: Install Qt
+        uses: jurplel/install-qt-action@b344308e4483fc892e0d27b3cd1b173ebdd95f06 # v4
+        with:
+          version: '6.10.3'
+          modules: 'qtwebengine qtwebchannel qtpositioning qtserialport'
+          cache: true
+      - name: Install the tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ninja-build libx11-dev libxcb1-dev \
+            libfuse2 libnss3 xvfb dbus-x11 libegl1 libgl1 libgbm1
+      - name: Build it
+        env:
+          APPIMAGE_EXTRACT_AND_RUN: 1 # for the packaging tools
+        run: QMAKE="$QT_ROOT_DIR/bin/qmake" bash packaging/appimage/build-appimage.sh
+      - name: Check the desktop file
+        run: |
+          ./Whatly-*-x86_64.AppImage --appimage-extract 'usr/share/applications/*' >/dev/null
+          grep '^X-AppImage-' squashfs-root/usr/share/applications/net.shakaran.whatly.desktop
+      - name: Start it and restart it
+        run: |
+          # Without the Qt of the runner, and mounted as on a user's computer.
+          unset LD_LIBRARY_PATH QT_PLUGIN_PATH QML2_IMPORT_PATH
+          for try in 1 2; do # the page comes from the network
+            HOME=$(mktemp -d) timeout 330 xvfb-run -a dbus-run-session -- \
+              tools/restart_check.sh ./Whatly-*-x86_64.AppImage && exit 0
+          done
+          exit 1

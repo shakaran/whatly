@@ -110,6 +110,11 @@ jobs:
               run=(flatpak run net.shakaran.whatly) ;;
           esac
           timeout 180 xvfb-run -a dbus-run-session -- "${run[@]}" --self-test
+          if [ "$PACKAGE" = appimage ]; then
+            gh api "repos/$GH_REPO/contents/tools/restart_check.sh?ref=$TAG" \
+              -H 'Accept: application/vnd.github.raw' > restart_check.sh
+            timeout 330 xvfb-run -a dbus-run-session -- bash restart_check.sh "${run[@]}"
+          fi
 
   fedora:
     if: github.event_name == 'workflow_dispatch' || startsWith(github.event.workflow_run.head_branch, 'v')
