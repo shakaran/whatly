@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.9.2
+Version:        7.9.3
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,12 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Fri Dec 25 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.3-1
+- Open without OpenGL when the graphics driver is missing or does not work.
+- Restart now and start with the system work in the AppImage.
+- The AppImage says its name, version and architecture in its .desktop file.
+- The .deb and the bundled .rpm ask for every library that they need.
+
 * Thu Dec 24 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.2-1
 - Start on systems without libOpenGL, which the fix in 7.9.1 did not achieve.
 

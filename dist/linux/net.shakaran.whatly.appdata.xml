@@ -120,6 +120,16 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.9.3" date="2026-12-25">
+      <description>
+        <ul>
+          <li>Open without OpenGL when the graphics driver is missing or does not work</li>
+          <li>Restart now and start with the system work in the AppImage</li>
+          <li>The AppImage says its name, version and architecture in its .desktop file</li>
+          <li>The .deb and the bundled .rpm ask for every library that they need</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.9.2" date="2026-12-24">
       <description>
         <ul>

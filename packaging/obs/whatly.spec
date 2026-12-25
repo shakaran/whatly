@@ -7,7 +7,7 @@
 #
 
 Name:           whatly
-Version:        7.9.2
+Version:        7.9.3
 Release:        0
 Summary:        Feature-rich WhatsApp Web client based on Qt WebEngine
 License:        MIT

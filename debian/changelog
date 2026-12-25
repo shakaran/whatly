@@ -1,3 +1,12 @@
+whatly (7.9.3) unstable; urgency=medium
+
+  * Open without OpenGL when the graphics driver is missing or does not work.
+  * Restart now and start with the system work in the AppImage.
+  * The AppImage says its name, version and architecture in its .desktop file.
+  * The .deb and the bundled .rpm ask for every library that they need.
+
+ -- Ángel Guzmán Maeso <angel@guzmanmaeso.com>  Fri, 25 Dec 2026 14:44:26 +0100
+
 whatly (7.9.2) unstable; urgency=medium
 
   * Start on systems without libOpenGL, which the fix in 7.9.1 did not achieve.
