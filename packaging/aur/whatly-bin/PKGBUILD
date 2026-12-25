@@ -30,7 +30,7 @@ package() {
   # Desktop entry (point Exec at the wrapper) and icon for integration.
   install -Dm644 squashfs-root/net.shakaran.whatly.desktop \
     "$pkgdir/usr/share/applications/net.shakaran.whatly.desktop"
-  sed -i 's|^Exec=.*|Exec=whatly %U|' \
+  sed -i -e 's|^Exec=.*|Exec=whatly %U|' -e '/^X-AppImage-/d' \
     "$pkgdir/usr/share/applications/net.shakaran.whatly.desktop"
 
   local icon="squashfs-root/usr/share/icons/hicolor/scalable/apps/net.shakaran.whatly.svg"

@@ -381,6 +381,7 @@ jobs:
             "$qtbase/linuxdeploy-plugin-qt-x86_64.AppImage"
           chmod +x linuxdeploy*.AppImage
           tag="${{ github.event.inputs.tag || github.ref_name }}"
+          bash packaging/appimage/desktop-fields.sh AppDir "${tag#v}"
           export QMAKE="$QT_ROOT_DIR/bin/qmake"
           export UPDATE_INFORMATION="gh-releases-zsync|shakaran|whatly|latest|Whatly-*-x86_64.AppImage.zsync"
           export OUTPUT="Whatly-${tag#v}-x86_64.AppImage"

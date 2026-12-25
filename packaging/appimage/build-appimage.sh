@@ -30,6 +30,7 @@ cmake -S . -B build-appimage -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL
 cmake --build build-appimage --parallel
 rm -rf AppDir
 DESTDIR="$PWD/AppDir" cmake --install build-appimage
+bash packaging/appimage/desktop-fields.sh AppDir "$VERSION"
 
 echo "==> Bundle Qt + pack the AppImage (with .zsync)"
 export UPDATE_INFORMATION="gh-releases-zsync|shakaran|whatly|latest|Whatly-*-x86_64.AppImage.zsync"
