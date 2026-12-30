@@ -49,7 +49,7 @@ reading for that profile too.
 | Tool | What it does |
 |---|---|
 | `list_chats` | Lists chats with their unread count. With `unread_only`, adds a preview of the last message. Opens nothing and marks nothing as read. |
-| `read_messages` | Reads the latest messages of the open chat. With `chat`, it opens that chat first. |
+| `read_messages` | Reads the latest messages of the open chat. With `chat`, it opens that chat first. With `chat` and `before`, it reads older messages from the history without opening the chat. |
 | `propose_message` | Asks you to send a text to a chat. Whatly shows the account, the chat and the exact text. Nothing is sent unless you press **Send** there. |
 
 ## Limits
@@ -60,7 +60,10 @@ reading for that profile too.
 - `list_chats` only sees the chats WhatsApp Web has loaded in its list, up to
   100. Older chats are missing from the result.
 - `read_messages` only sees messages already loaded in the conversation, up to
-  200. It does not scroll back through the history.
+  200. For older ones, give `chat` and `before` (a time in Unix seconds): it
+  returns up to 200 messages older than that, each with its time in `t`. Ask
+  again with the `t` of the first one while `more` is true. Going far back can
+  take several requests, and WhatsApp Web only has what your phone has synced.
 - Photos, videos, voice notes and other messages without text are left out.
 - Chats are found by exact name. If two have the same name, the first one in the
   list is used.

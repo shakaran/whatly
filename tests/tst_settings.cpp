@@ -1227,6 +1227,49 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
         "function require(m){return mods[m]}</script>");
   }
 
+  void olderMessagesAreReadInPages() {
+    QWebEngineProfile profile;
+    QWebEnginePage page(&profile);
+    QSignalSpy loaded(&page, &QWebEnginePage::loadFinished);
+    page.setHtml(fakeStore());
+    QVERIFY(loaded.wait(15000));
+    ChatReader reader;
+    int status = 0;
+    QJsonObject body;
+    const auto run = [&](const QString &chat, int limit, qint64 before) {
+      status = 0;
+      reader.read(&page,
+                  {LocalApi::ReadCommand::Kind::Messages, limit, false, chat, before},
+                  [&](int s, const QByteArray &json) {
+                    status = s;
+                    body = QJsonDocument::fromJson(json).object();
+                  });
+      [&] { QTRY_VERIFY_WITH_TIMEOUT(status != 0, 15000); }();
+    };
+    run(QStringLiteral("Ana"), 1, 1000);
+    QCOMPARE(status, 200);
+    QCOMPARE(body["messages"].toArray().size(), 1);
+    QCOMPARE(body["messages"][0]["text"].toString(), QStringLiteral("bye"));
+    QCOMPARE(body["messages"][0]["from"].toString(), QStringLiteral("me"));
+    QVERIFY(body["more"].toBool());
+    // On from the oldest one: these were not loaded at first.
+    run(QStringLiteral("Ana"), 5, body["messages"][0]["t"].toInteger());
+    QCOMPARE(body["messages"].toArray().size(), 2);
+    QCOMPARE(body["messages"][0]["text"].toString(), QStringLiteral("hi"));
+    QCOMPARE(body["messages"][0]["from"].toString(), QStringLiteral("Ana"));
+    QCOMPARE(body["messages"][1]["text"].toString(), QStringLiteral("look"));
+    QVERIFY(!body["more"].toBool());
+    run(QStringLiteral("Ana"), 5, 100);
+    QCOMPARE(status, 200);
+    QVERIFY(body["messages"].toArray().isEmpty() && !body["more"].toBool());
+    for (const QString &name : {QStringLiteral("Nobody"), QStringLiteral("Hidden")}) {
+      run(name, 5, 1000);
+      QCOMPARE(status, 404);
+    }
+    // No chat was opened for any of it.
+    QCOMPARE(ask(&page, QStringLiteral("String(opened.length)")), QStringLiteral("0"));
+  }
+
   static QByteArray contents(const QString &path) {
     QFile f(path);
     return f.open(QIODevice::ReadOnly) ? f.readAll() : QByteArray();

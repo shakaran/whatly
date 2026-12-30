@@ -230,6 +230,14 @@ bool parseReadPath(const QString &path, ReadCommand *out, QString *error) {
     if (cmd.chat.trimmed().isEmpty())
       return fail(QStringLiteral("chat must not be empty"));
   }
+  if (query.hasQueryItem(QStringLiteral("before"))) {
+    bool ok = false;
+    cmd.before = query.queryItemValue(QStringLiteral("before")).toLongLong(&ok);
+    if (!ok || cmd.before < 1)
+      return fail(QStringLiteral("before must be a time in Unix seconds"));
+    if (cmd.chat.isEmpty())
+      return fail(QStringLiteral("before needs a chat"));
+  }
   if (out)
     *out = cmd;
   return true;

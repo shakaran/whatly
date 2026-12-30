@@ -25,6 +25,7 @@ private:
   void readChats();
   void openChat();
   void pollMessages();
+  void pollHistory();
   void finish(int status, const QByteArray &json);
   void fail(int status, const QString &message);
 

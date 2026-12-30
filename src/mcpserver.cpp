@@ -167,7 +167,10 @@ QJsonArray tools() {
            "conversation already open in Whatly. With `chat` (the exact name "
            "from list_chats), OPENS that conversation in Whatly, which can mark "
            "it as read and send read receipts: ask the user first. Only "
-           "messages already loaded are returned; media is left out.")},
+           "messages already loaded are returned; media is left out. For "
+           "older ones, give `chat` and `before`: that reads the history "
+           "without opening the chat. Repeat with `before` set to the `t` of "
+           "the first message returned, while `more` is true.")},
       {QStringLiteral("inputSchema"),
        QJsonObject{
            {QStringLiteral("type"), QStringLiteral("object")},
@@ -177,6 +180,12 @@ QJsonArray tools() {
                  QJsonObject{{QStringLiteral("type"), QStringLiteral("string")},
                              {QStringLiteral("description"),
                               QStringLiteral("Exact chat name")}}},
+                {QStringLiteral("before"),
+                 QJsonObject{{QStringLiteral("type"), QStringLiteral("integer")},
+                             {QStringLiteral("minimum"), 1},
+                             {QStringLiteral("description"),
+                              QStringLiteral("Unix seconds. Only messages older "
+                                             "than this. Needs chat.")}}},
                 {QStringLiteral("limit"),
                  limitSchema(LocalApi::kMaxMessages,
                              LocalApi::kDefaultMessages)}}},
@@ -262,14 +271,23 @@ HttpCall callForTool(const QString &name, const QJsonObject &args,
   }
 
   const QJsonValue chat = args.value(QStringLiteral("chat"));
-  if (chat.isUndefined())
+  const QJsonValue before = args.value(QStringLiteral("before"));
+  if (!before.isUndefined() && before.toInteger(-1) < 1)
+    return fail(QStringLiteral("before must be a time in Unix seconds"));
+  if (chat.isUndefined()) {
+    if (!before.isUndefined())
+      return fail(QStringLiteral("before needs a chat"));
     return {QStringLiteral("/messages") + query, {}};
+  }
   // An empty name is refused rather than read as "the open chat": the caller
   // asked for a specific one and would be handed another.
   if (!chat.isString() || chat.toString().trimmed().isEmpty())
     return fail(QStringLiteral("chat must be a non-empty name"));
   return {QStringLiteral("/messages") + query + QStringLiteral("&chat=") +
-              QString::fromLatin1(QUrl::toPercentEncoding(chat.toString())),
+              QString::fromLatin1(QUrl::toPercentEncoding(chat.toString())) +
+              (before.isUndefined()
+                   ? QString()
+                   : QStringLiteral("&before=%1").arg(before.toInteger())),
           {}};
 }
 

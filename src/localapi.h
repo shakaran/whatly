@@ -96,13 +96,17 @@ bool authorized(const Request &req, const QString &token);
 bool parseSendBody(const QByteArray &body, Messaging::SendCommand *out,
                    QString *error);
 
-// A read request: GET /chats?limit=N[&unread=1] or GET /messages?limit=N[&chat=X].
+// A read request: GET /chats?limit=N[&unread=1] or GET /messages?limit=N[&chat=X
+// [&before=T]].
 struct ReadCommand {
   enum class Kind { Chats, Messages };
   Kind kind = Kind::Chats;
   int limit = 0;
   bool unreadOnly = false;
   QString chat; // exact chat name; empty = the conversation already open
+  // Unix seconds: only messages older than this, from the chat's history and
+  // without opening it. 0 = the latest ones, from the screen. Needs `chat`.
+  qint64 before = 0;
 };
 using ReadReply = std::function<void(int status, const QByteArray &json)>;
 using ReadHandler = std::function<void(const ReadCommand &, const ReadReply &)>;

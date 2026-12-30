@@ -49,7 +49,11 @@ void ChatReader::read(QWebEnginePage *page, const LocalApi::ReadCommand &cmd,
   });
   if (cmd.kind == LocalApi::ReadCommand::Kind::Chats)
     readChats();
-  else if (cmd.chat.isEmpty())
+  else if (cmd.before > 0) {
+    m_page->runJavaScript(
+        ChatNav::startHistoryScript(cmd.chat, cmd.limit, cmd.before));
+    pollHistory();
+  } else if (cmd.chat.isEmpty())
     pollMessages();
   else
     openChat();
@@ -144,6 +148,31 @@ void ChatReader::pollMessages() {
         QTimer::singleShot(kPollMs, self, [self, gen]() {
           if (self && gen == self->m_generation)
             self->pollMessages();
+        });
+      });
+}
+
+void ChatReader::pollHistory() {
+  if (!m_page)
+    return fail(503, QStringLiteral("No WhatsApp window is open."));
+  const quint64 gen = m_generation;
+  QPointer<ChatReader> self(this);
+  m_page->runJavaScript(
+      ChatNav::historyResultScript(), [self, gen](const QVariant &v) {
+        if (!self || gen != self->m_generation)
+          return;
+        const QByteArray raw = v.toString().toUtf8();
+        if (!raw.isEmpty()) {
+          const QString error = QJsonDocument::fromJson(raw)
+                                    .object()
+                                    .value(QStringLiteral("error"))
+                                    .toString();
+          return error.isEmpty() ? self->finish(200, raw)
+                                 : self->fail(404, error);
+        }
+        QTimer::singleShot(kPollMs, self, [self, gen]() {
+          if (self && gen == self->m_generation)
+            self->pollHistory();
         });
       });
 }

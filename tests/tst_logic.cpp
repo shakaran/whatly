@@ -2372,6 +2372,16 @@ private slots:
     QVERIFY(LocalApi::parseReadPath(p, &cmd, &e));
     QCOMPARE(cmd.chat, QStringLiteral("Ñu +1&limit=9\r\nX: y"));
     QCOMPARE(cmd.limit, 3);
+    QVERIFY(LocalApi::parseReadPath(
+        Mcp::callForTool("read_messages", {{"chat", "Ana"}, {"before", 1790000000}},
+                         &e).path, &cmd, &e));
+    QCOMPARE(cmd.before, qint64(1790000000));
+    for (const QJsonObject &bad :
+         {QJsonObject{{"before", 5}}, QJsonObject{{"chat", "Ana"}, {"before", 0}},
+          QJsonObject{{"chat", "Ana"}, {"before", "x"}}})
+      QVERIFY(Mcp::callForTool("read_messages", bad, &e).path.isEmpty());
+    QVERIFY(!LocalApi::parseReadPath("/messages?before=5", &cmd, &e));
+    QVERIFY(!LocalApi::parseReadPath("/messages?chat=Ana&before=x", &cmd, &e));
     QVERIFY(Mcp::callForTool("read_messages", {{"chat", " "}}, &e).path.isEmpty());
     QVERIFY(Mcp::callForTool("read_messages", {{"limit", 201}}, &e).path.isEmpty());
     QVERIFY(Mcp::callForTool("list_chats", {{"limit", "5"}}, &e).path.isEmpty());

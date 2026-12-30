@@ -146,6 +146,83 @@ QString readMessagesScript(int limit) {
 )JS").arg(qMax(1, limit)));
 }
 
+QString startHistoryScript(const QString &name, int limit, qint64 before) {
+  return QStringLiteral(R"JS(
+(function(){
+  var NAME = %1, LIMIT = %2, BEFORE = %3, BUDGET = 8000;
+  var job = window.__whatlyHistory = { result: '' };
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function time(t) {
+    var d = new Date(t * 1000);
+    return d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()) +
+           ' ' + two(d.getHours()) + ':' + two(d.getMinutes());
+  }
+  function sender(m, chat) {
+    if (m.id.fromMe) return 'me';
+    if (chat.id.server !== 'g.us') return chat.formattedTitle || '';
+    var s = m.senderObj || {}, name = '';
+    try { name = window.require('WAWebFrontendContactGetters').getFormattedName(s); }
+    catch (e) {}
+    return name || s.name || s.pushname || m.notifyName || '';
+  }
+  function text(m) {
+    // The body of anything with a file is a thumbnail, not text.
+    return String((m.type === 'chat' ? m.body : m.type === 'poll_creation' ? m.pollName
+      : m.type === 'vcard' ? m.vcardFormattedName : m.caption) || '');
+  }
+  (async function () {
+    var chats = window.require('WAWebChatCollection').ChatCollection.getModelsArray()
+      .filter(function (c) { return c.formattedTitle === NAME && !c.isLocked; });
+    if (chats.length !== 1)
+      throw new Error(chats.length ? 'More than one chat has that name.'
+                                   : 'No chat has exactly that name.');
+    var chat = chats[0], end = Date.now() + BUDGET;
+    var load = window.require('WAWebChatLoadMessages').loadEarlierMsgs;
+    var loaded = function () {
+      return chat.msgs.getModelsArray().slice()
+        .sort(function (a, b) { return a.t - b.t; });
+    };
+    var found = function () {
+      return loaded().filter(function (m) { return m.t < BEFORE && text(m); });
+    };
+    // One more than asked for: that is how it knows whether there are more.
+    var none = 0, late = false;
+    while (none < 3 && found().length <= LIMIT) {
+      var state = chat.msgs.msgLoadState;
+      if (state && state.noEarlierMsgs) { none = 3; break; }
+      if (Date.now() > end) { late = true; break; }
+      var got = await Promise.race([load({ chat: chat }),
+        sleep(Math.max(1, end - Date.now())).then(function () { return 'late'; })]);
+      if (got === 'late') { late = true; break; }
+      if (got && got.length) none = 0;
+      else { none++; await sleep(200); }
+    }
+    var all = found();
+    // Nothing yet, but there may be: an empty answer would say that there is not.
+    if (late && !all.length) {
+      var first = loaded()[0];
+      throw new Error('Still loading older messages' +
+        (first ? ', back to ' + time(first.t) + ' so far' : '') + '. Ask again.');
+    }
+    var from = Math.max(0, all.length - LIMIT);
+    while (from > 0 && all[from - 1].t === all[from].t) from--;
+    job.result = JSON.stringify({ chat: NAME, more: from > 0 || none < 3,
+      messages: all.slice(from).map(function (m) {
+        return { from: sender(m, chat), time: time(m.t), text: text(m), t: m.t };
+      }) });
+  })().catch(function (e) {
+    job.result = JSON.stringify({ error: String((e && e.message) || e) });
+  });
+})();
+)JS").arg(jsonString(name)).arg(qMax(1, limit)).arg(before);
+}
+
+QString historyResultScript() {
+  return QStringLiteral(
+      "(window.__whatlyHistory ? window.__whatlyHistory.result : '')");
+}
+
 QString markReadScript(const QString &name, const QString &id) {
   return QStringLiteral(R"JS(
 (function(){

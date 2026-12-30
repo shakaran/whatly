@@ -1,5 +1,9 @@
 ## Unreleased
 
+### New
+
+- **AI clients can read older messages.** `read_messages` takes `before`, a time in Unix seconds, and returns the messages older than that from the chat's history, up to 200 at a time. It does not open the chat or mark it as read. Like the rest of the MCP server, it is off by default.
+
 ### Fixed
 
 - **Messages with several lines keep their line breaks** when they are sent by contact or group name, with `whatly --send`, the local API or a message proposed by an AI client. They arrived as a single line.

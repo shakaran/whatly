@@ -58,6 +58,16 @@ QString currentChatNameScript();
 // conversation is open.
 QString readMessagesScript(int limit);
 
+// JS that starts reading the history of the chat called `name`, without opening
+// it: the newest `limit` messages with text older than `before` (Unix seconds).
+// It loads older ones as needed, for a few seconds at most; what it loaded stays,
+// so asking again goes on from there. historyResultScript() returns '' while it
+// runs, then {"chat","more","messages":[{"from","time","text","t"}]} or {"error"}.
+// Messages sent in the same second are never split between two pages, so there
+// can be a few more than `limit`.
+QString startHistoryScript(const QString &name, int limit, qint64 before);
+QString historyResultScript();
+
 // JS that opens the chat whose row title matches `name` exactly, by dispatching
 // the pointer/mouse sequence WhatsApp Web's list rows react to (a plain click is
 // ignored). Returns "ok" / "not-found" / "no-pane". The name is JSON-escaped, so
