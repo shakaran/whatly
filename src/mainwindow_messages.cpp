@@ -681,8 +681,7 @@ QString MainWindow::nameSenderScriptSource() {
         // only pressing the preview's own Send avoids firing the composer's.
         if (job.attach && job.attach.b64) {
           if (job.text && !captioned) {
-            comp.focus();
-            try { document.execCommand('insertText', false, job.text); } catch (e) {}
+            try { wa.type(comp, job.text); } catch (e) {}
             captioned = true;
             return;
           }
@@ -719,9 +718,14 @@ QString MainWindow::nameSenderScriptSource() {
             finish(false, 'draft');
             return;
           }
-          comp.focus();
-          try { document.execCommand('insertText', false, job.text); } catch (e) {}
+          try { wa.type(comp, job.text); } catch (e) {}
           typed = true;
+          return;
+        }
+        // All in one line, it is not the text that was asked for.
+        if (!presses && /\S\s*\n\s*\S/.test(job.text || '') &&
+            comp && comp.innerText.trim().indexOf('\n') < 0) {
+          finish(false, 'the line breaks were lost, so it was not sent');
           return;
         }
         var btn = sendButton();

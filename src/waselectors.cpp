@@ -79,6 +79,24 @@ const char *const kPageObject = R"JS((function () {
     };
     return read(el).replace(/\s+/g, ' ').trim();
   };
+  // Types into the message box. insertText drops the line breaks there, so text
+  // with several lines goes in as a paste, which WhatsApp's editor handles.
+  wa.type = function (box, text) {
+    box.focus();
+    if (text.indexOf('\n') < 0)
+      return document.execCommand('insertText', false, text);
+    var data = new DataTransfer();
+    data.setData('text/plain', text);
+    var paste = new ClipboardEvent('paste',
+      { clipboardData: data, bubbles: true, cancelable: true });
+    box.dispatchEvent(paste);
+    if (paste.defaultPrevented) return true; // the editor took it
+    text.split('\n').forEach(function (line, i) {
+      if (i) document.execCommand('insertLineBreak', false, null);
+      if (line) document.execCommand('insertText', false, line);
+    });
+    return true;
+  };
   wa.press = function (btn) {
     var r = btn.getBoundingClientRect();
     var cx = r.left + r.width / 2, cy = r.top + r.height / 2;

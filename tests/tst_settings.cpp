@@ -1093,7 +1093,7 @@ function show(n){document.querySelector('#main').innerHTML=
   '<header><span data-testid="conversation-info-header-chat-title">'+n+'</span></header><footer><div role="textbox" contenteditable="true" data-tab="10">'+
   draft+'</div><button><span data-icon="wds-ic-send-filled">s</span></button></footer>';
  document.querySelector('footer button').addEventListener('click',function(){
-  var b=document.querySelector('footer [role=textbox]'); sent.push(n+':'+b.textContent); b.textContent='';});}
+  var b=document.querySelector('footer [role=textbox]'); sent.push(n+':'+b.innerText.trim()); b.textContent='';});}
 // Another chat stays open for a while after the click.
 document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('click',function(){
  setTimeout(function(){show(r.querySelector('span').title);},2500);});});
@@ -1101,12 +1101,13 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
     page.setHtml(QString::fromUtf8(html), QUrl("https://example.org/"));
     QVERIFY(loaded.wait(15000));
     page.runJavaScript(MainWindow::nameSenderScriptSource());
-    const auto send = [&](const QString &draft, const QString &id) {
+    const auto send = [&](const QString &draft, const QString &id,
+                          const QString &text = QStringLiteral("hello")) {
       page.runJavaScript(QStringLiteral(
           "draft='%1';sent=[];results=[];show('Ana Two');"
           "sessionStorage.setItem('whatlyNameJob',JSON.stringify({kind:'name',"
-          "query:'Ana',text:'hello',id:'%2',exact:true,deadline:Date.now()+12000}))")
-                             .arg(draft, id));
+          "query:'Ana',text:'%3',id:'%2',exact:true,deadline:Date.now()+12000}))")
+                             .arg(draft, id, text));
       // Shared: a poll can answer after the wait is over.
       const auto out = std::make_shared<QString>();
       [&] {
@@ -1123,6 +1124,17 @@ document.querySelectorAll('[role=row]').forEach(function(r){r.addEventListener('
              QStringLiteral(R"([["Ana:hello"],["p1|true|"]])"));
     QCOMPARE(send("half written", "p2"),
              QStringLiteral(R"([[],["p2|false|draft"]])"));
+    const QString lines = QStringLiteral("one\\n\\n- two");
+    QCOMPARE(send(QString(), "p3", lines),
+             QStringLiteral(R"([["Ana:one\n\n- two"],["p3|true|"]])"));
+    // An editor that takes the paste and puts it all in one line.
+    page.runJavaScript(QStringLiteral(
+        "document.addEventListener('paste',function(e){e.preventDefault();"
+        "e.target.textContent=e.clipboardData.getData('text/plain')"
+        ".replace(/\\n/g,'');})"));
+    QCOMPARE(send(QString(), "p4", lines),
+             QStringLiteral("[[],[\"p4|false|the line breaks were lost, so it was "
+                            "not sent\"]]"));
   }
 
   // Sent, never opened and "cannot tell" have to come back as three things.

@@ -1,3 +1,9 @@
+## Unreleased
+
+### Fixed
+
+- **Messages with several lines keep their line breaks** when they are sent by contact or group name, with `whatly --send`, the local API or a message proposed by an AI client. They arrived as a single line.
+
 ## 7.9.3 (2026-12-25)
 
 ### Fixed
