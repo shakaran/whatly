@@ -56,6 +56,10 @@ static const char kScriptTemplate[] = R"JS(
     W.privacyBlurButton = FLAGS.privacyBlurButton;
     W.zoomButtons = FLAGS.zoomButtons;
     W.chatListStripButton = FLAGS.chatListStripButton;
+    W.hideSidebarStatus = FLAGS.hideSidebarStatus;
+    W.hideSidebarChannels = FLAGS.hideSidebarChannels;
+    W.hideSidebarCommunities = FLAGS.hideSidebarCommunities;
+    W.hideSidebarMetaAI = FLAGS.hideSidebarMetaAI;
   } else {
     W = window.__whatlyWebTweaks = FLAGS;
   }
@@ -308,7 +312,90 @@ R"JS(
     return true;
   };
 
+  var SIDEBAR_RULES = [
+    {
+      flag: 'hideSidebarStatus',
+      iconRe: /status/i,
+      labelRe: /\b(status|estado|statut|stato|статус|statusupdate)\b/i
+    },
+    {
+      flag: 'hideSidebarChannels',
+      iconRe: /newsletter|channel/i,
+      labelRe: /\b(channels?|canales|chaînes?|canali|kanäle|canais|каналы)\b/i
+    },
+    {
+      flag: 'hideSidebarCommunities',
+      iconRe: /communit/i,
+      labelRe: /\b(communit(y|ies)|comunidades|communautés?|comunità|communitys|сообщества)\b/i
+    },
+    {
+      flag: 'hideSidebarMetaAI',
+      iconRe: /meta-?ai/i,
+      labelRe: /meta\s*ai/i
+    }
+  ];
+
+  var matchesSidebarRule = function (btn, rule) {
+    var icon = btn.querySelector('[data-icon]');
+    var iconName = icon ? (icon.getAttribute('data-icon') || '') : '';
+    if (iconName && rule.iconRe.test(iconName)) return true;
+    var label = (btn.getAttribute('aria-label') || '') + ' ' +
+                (btn.getAttribute('title') || '');
+    if (label.trim() && rule.labelRe.test(label)) return true;
+    if (rule.flag === 'hideSidebarMetaAI') {
+      var img = btn.querySelector('img');
+      if (img) {
+        var meta = (img.getAttribute('alt') || '') + ' ' +
+                   (img.getAttribute('src') || '');
+        if (/meta.?ai|meta_ai|ai-studio/i.test(meta)) return true;
+      }
+    }
+    return false;
+  };
+
+  var syncSidebarVisibility = function () {
+    try {
+      var rail = railButtons();
+      for (var i = 0; i < rail.length; i++) {
+        var btn = rail[i];
+        if (btn.closest('[id^="whatly-"]')) continue;
+        // Never touch the bottom profile avatar button.
+        var img = btn.querySelector('img');
+        var isMetaAi = img && /meta.?ai|meta_ai/i.test(
+            (img.getAttribute('alt') || '') + ' ' +
+            (btn.getAttribute('aria-label') || ''));
+        if (img && !isMetaAi) continue;
+
+        var hide = false;
+        for (var r = 0; r < SIDEBAR_RULES.length; r++) {
+          var rule = SIDEBAR_RULES[r];
+          if (W[rule.flag] && matchesSidebarRule(btn, rule)) {
+            hide = true;
+            break;
+          }
+        }
+        var target = btn.closest('[role="listitem"]') || btn;
+        for (var j = 0; j < rail.length; j++) {
+          if (rail[j] !== btn && !rail[j].closest('[id^="whatly-"]')) {
+            var w = wrapperSharedWith(btn, rail[j]);
+            if (w) { target = w; break; }
+          }
+        }
+        if (hide) {
+          if (target.getAttribute('data-whatly-sidebar-hidden') !== '1') {
+            target.setAttribute('data-whatly-sidebar-hidden', '1');
+            target.style.display = 'none';
+          }
+        } else if (target.getAttribute('data-whatly-sidebar-hidden') === '1') {
+          target.removeAttribute('data-whatly-sidebar-hidden');
+          target.style.display = '';
+        }
+      }
+    } catch (e) { /* never break the page */ }
+  };
+
   var install = function () {
+    syncSidebarVisibility();
     if (settled()) return;   // the common case, and it costs nothing
     try {
       // Each one goes directly above the avatar, so inserting them in order
@@ -381,7 +468,11 @@ R"JS(
     }
   };
 
-  window.__whatlyInstallThemeButton = function () { install(); repaint(); };
+  window.__whatlyInstallThemeButton = function () {
+    syncSidebarVisibility();
+    install();
+    repaint();
+  };
 
   // WhatsApp rebuilds the rail on navigation, so the buttons have to be put
   // back. A MutationObserver over the body is the obvious way and the wrong
@@ -450,15 +541,29 @@ QString scriptSource() {
       s.value(QStringLiteral("webtweaks/zoomButtons"), true).toBool();
   const bool stripButton =
       s.value(QStringLiteral("webtweaks/chatListStripButton"), true).toBool();
+  const bool hideStatus =
+      s.value(QStringLiteral("webtweaks/hideSidebarStatus"), false).toBool();
+  const bool hideChannels =
+      s.value(QStringLiteral("webtweaks/hideSidebarChannels"), false).toBool();
+  const bool hideCommunities =
+      s.value(QStringLiteral("webtweaks/hideSidebarCommunities"), false).toBool();
+  const bool hideMetaAI =
+      s.value(QStringLiteral("webtweaks/hideSidebarMetaAI"), false).toBool();
 
   const QString flags =
       QStringLiteral("{\"dismissExpressionsPanel\":%1,\"themeToggleButton\":%2,"
                      "\"privacyBlurButton\":%3,\"zoomButtons\":%4,"
-                     "\"chatListStripButton\":%5}")
+                     "\"chatListStripButton\":%5,\"hideSidebarStatus\":%6,"
+                     "\"hideSidebarChannels\":%7,\"hideSidebarCommunities\":%8,"
+                     "\"hideSidebarMetaAI\":%9}")
           .arg(QLatin1String(jsBool(dismiss)), QLatin1String(jsBool(themeButton)),
                QLatin1String(jsBool(blurButton)),
                QLatin1String(jsBool(zoomButtons)),
-               QLatin1String(jsBool(stripButton)));
+               QLatin1String(jsBool(stripButton)),
+               QLatin1String(jsBool(hideStatus)),
+               QLatin1String(jsBool(hideChannels)),
+               QLatin1String(jsBool(hideCommunities)),
+               QLatin1String(jsBool(hideMetaAI)));
 
   // The injected buttons' accessible labels, translated. QObject::tr with an
   // explicit "WebTweaks" context so they land in the translation catalogue.
@@ -512,7 +617,16 @@ void install(QWebEngineProfile *profile) {
       s.value(QStringLiteral("webtweaks/zoomButtons"), true).toBool();
   const bool stripButton =
       s.value(QStringLiteral("webtweaks/chatListStripButton"), true).toBool();
-  if (!dismiss && !themeButton && !blurButton && !zoomButtons && !stripButton)
+  const bool hideStatus =
+      s.value(QStringLiteral("webtweaks/hideSidebarStatus"), false).toBool();
+  const bool hideChannels =
+      s.value(QStringLiteral("webtweaks/hideSidebarChannels"), false).toBool();
+  const bool hideCommunities =
+      s.value(QStringLiteral("webtweaks/hideSidebarCommunities"), false).toBool();
+  const bool hideMetaAI =
+      s.value(QStringLiteral("webtweaks/hideSidebarMetaAI"), false).toBool();
+  if (!dismiss && !themeButton && !blurButton && !zoomButtons && !stripButton &&
+      !hideStatus && !hideChannels && !hideCommunities && !hideMetaAI)
     return; // nothing enabled → do not inject on fresh loads
 
   QWebEngineScript script;

@@ -2,10 +2,12 @@
 
 ### New
 
+- **Options to hide sidebar icons.** Appearance settings now include independent toggles to hide **Status**, **Channels**, **Communities**, and **Meta AI** in WhatsApp Web's left navigation rail (#156).
 - **AI clients can read older messages.** `read_messages` takes `before`, a time in Unix seconds, and returns the messages older than that from the chat's history, up to 200 at a time. It does not open the chat or mark it as read. Like the rest of the MCP server, it is off by default.
 
 ### Fixed
 
+- **Settings flush to disk immediately on language change and shutdown.** Changing the interface language or quitting Whatly now calls `QSettings::sync()` explicitly so changes are not lost across restarts, including in Flatpak (#153).
 - **Messages with several lines keep their line breaks** when they are sent by contact or group name, with `whatly --send`, the local API or a message proposed by an AI client. They arrived as a single line.
 
 ## 7.9.3 (2026-12-25)

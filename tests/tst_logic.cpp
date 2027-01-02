@@ -1156,6 +1156,25 @@ private slots:
                  .contains(QLatin1String("getBoundingClientRect")));
   }
 
+  void webTweaksSidebarHideFlags() {
+    QSettings &s = SettingsManager::instance().settings();
+    s.setValue(QStringLiteral("webtweaks/hideSidebarStatus"), true);
+    s.setValue(QStringLiteral("webtweaks/hideSidebarChannels"), false);
+    s.setValue(QStringLiteral("webtweaks/hideSidebarCommunities"), true);
+    s.setValue(QStringLiteral("webtweaks/hideSidebarMetaAI"), true);
+    const QString src = WebTweaks::scriptSource();
+    QVERIFY(src.contains(QLatin1String("\"hideSidebarStatus\":true")));
+    QVERIFY(src.contains(QLatin1String("\"hideSidebarChannels\":false")));
+    QVERIFY(src.contains(QLatin1String("\"hideSidebarCommunities\":true")));
+    QVERIFY(src.contains(QLatin1String("\"hideSidebarMetaAI\":true")));
+    QVERIFY(src.contains(QLatin1String("syncSidebarVisibility")));
+    QVERIFY(src.contains(QLatin1String("data-whatly-sidebar-hidden")));
+    s.remove(QStringLiteral("webtweaks/hideSidebarStatus"));
+    s.remove(QStringLiteral("webtweaks/hideSidebarChannels"));
+    s.remove(QStringLiteral("webtweaks/hideSidebarCommunities"));
+    s.remove(QStringLiteral("webtweaks/hideSidebarMetaAI"));
+  }
+
   // #7: the always-on HD receive flag script overrides wa_web_show_hd_photo.
   void webTweaksHdFlagScript() {
     const QString hd = WebTweaks::hdFlagScriptSource();

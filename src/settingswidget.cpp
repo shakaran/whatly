@@ -591,6 +591,29 @@ SettingsWidget::SettingsWidget(QWidget *parent, int screenNumber,
     moveWidget(body(appearance), ui->themeToggleButtonCheckBox, G);
     moveWidget(body(appearance), ui->zoomButtonsCheckBox, G);
     moveWidget(body(appearance), ui->chatListStripButtonCheckBox, G);
+    auto addSidebarToggle = [this, appearance, &body](const QString &label,
+                                                      const char *key) {
+      auto *cb = new QCheckBox(label, this);
+      cb->setChecked(SettingsManager::instance()
+                         .settings()
+                         .value(QLatin1String(key), false)
+                         .toBool());
+      connect(cb, &QCheckBox::toggled, this, [this, key](bool checked) {
+        QSettings &s = SettingsManager::instance().settings();
+        s.setValue(QLatin1String(key), checked);
+        s.sync();
+        emit webTweaksChanged();
+      });
+      body(appearance)->addWidget(cb);
+    };
+    addSidebarToggle(tr("Hide Status in sidebar"),
+                     "webtweaks/hideSidebarStatus");
+    addSidebarToggle(tr("Hide Channels in sidebar"),
+                     "webtweaks/hideSidebarChannels");
+    addSidebarToggle(tr("Hide Communities in sidebar"),
+                     "webtweaks/hideSidebarCommunities");
+    addSidebarToggle(tr("Hide Meta AI in sidebar"),
+                     "webtweaks/hideSidebarMetaAI");
     moveRow(body(appearance), ui->chatListPreviewSizeLabel,
             ui->chatListPreviewSizeComboBox, G);
     moveWidget(body(appearance), ui->smoothScrollingCheckBox, G);
