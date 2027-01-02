@@ -4,23 +4,23 @@
 <context>
     <name>About</name>
     <message>
-        <location filename="../about.cpp" line="88"/>
+        <location filename="../about.cpp" line="95"/>
         <source>Version: </source>
         <translation>Verzió: </translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="144"/>
+        <location filename="../about.cpp" line="151"/>
         <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Hiba bejelentése</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="145"/>
+        <location filename="../about.cpp" line="152"/>
         <source>The debug information was too long for the browser to carry, so it has been copied to your clipboard instead. Paste it into the issue.</source>
         <translation>A hibakeresési adatok túl hosszúak voltak a böngésző számára, ezért a vágólapra másoltuk őket. Illessze be a hibajegybe.</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="152"/>
+        <location filename="../about.cpp" line="159"/>
         <source> | About</source>
         <translation> | Névjegy</translation>
     </message>
@@ -93,27 +93,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AiClient</name>
     <message>
-        <location filename="../aiassistant.cpp" line="241"/>
+        <location filename="../aiassistant.cpp" line="239"/>
         <source>No AI endpoint is configured (Settings → AI assistant).</source>
         <translation>Nincs AI-végpont beállítva (Beállítások → AI-asszisztens).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="245"/>
+        <location filename="../aiassistant.cpp" line="243"/>
         <source>No AI model is configured (Settings → AI assistant).</source>
         <translation>Nincs AI-modell beállítva (Beállítások → AI-asszisztens).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="249"/>
+        <location filename="../aiassistant.cpp" line="247"/>
         <source>There is nothing to send to the assistant.</source>
         <translation>Nincs mit elküldeni az asszisztensnek.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="289"/>
+        <location filename="../aiassistant.cpp" line="287"/>
         <source>The assistant took too long and was cancelled.</source>
         <translation>Az asszisztens válasza túl sokáig tartott, ezért megszakítottuk.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="292"/>
+        <location filename="../aiassistant.cpp" line="290"/>
         <source>The assistant request failed.</source>
         <translation>Az asszisztens kérése sikertelen volt.</translation>
     </message>
@@ -176,6 +176,199 @@ Please try again.</source>
     </message>
 </context>
 <context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Chat</source>
+        <translation>Csevegés</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="184"/>
+        <source>Chats waiting: %1</source>
+        <translation>Várakozó csevegések: %1</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="99"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="70"/>
+        <source>Days without an answer:</source>
+        <translation>Válasz nélküli napok:</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="75"/>
+        <source>Include groups</source>
+        <translation>Csoportokkal együtt</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="185"/>
+        <source>Nobody owes you a reply.</source>
+        <translation>Senki sem tartozik Önnek válasszal.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="95"/>
+        <source>Open chat</source>
+        <translation>Csevegés megnyitása</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="91"/>
+        <source>Reading your chats…</source>
+        <translation>Csevegések beolvasása…</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="97"/>
+        <source>Remind me tomorrow</source>
+        <translation>Emlékeztessen holnap</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="65"/>
+        <source>Waiting for a reply</source>
+        <translation>Válaszra vár</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="158"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Your last message</source>
+        <translation>Az Ön utolsó üzenete</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="502"/>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 üzenet</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="444"/>
+        <source>Change…</source>
+        <translation>Módosítás…</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="430"/>
+        <source>Chats</source>
+        <translation>Csevegések</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="514"/>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Exportált csevegések: %1. Új üzenetek: %2.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="481"/>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Válasszon mappát az exportált csevegéseknek</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="458"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="413"/>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Minden csevegés a saját mappájába kerül. A csevegések nem nyílnak meg, és nem lesznek olvasottnak jelölve. Azok az üzenetek, amelyeket a WhatsApp csak a telefonján tárol, kimaradnak.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="454"/>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Export</source>
+        <translation>Exportálás</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="408"/>
+        <source>Export several chats</source>
+        <translation>Több csevegés exportálása</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="419"/>
+        <source>Filter chats</source>
+        <translation>Csevegések szűrése</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="443"/>
+        <source>Folder</source>
+        <translation>Mappa</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="435"/>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Fényképekkel, videókkal, hangfájlokkal és dokumentumokkal együtt</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="516"/>
+        <source>Not exported:</source>
+        <translation>Nem exportált:</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="433"/>
+        <source>Only what is new since the last export</source>
+        <translation>Csak az utolsó exportálás óta érkezett újdonságok</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="457"/>
+        <source>Open folder</source>
+        <translation>Mappa megnyitása</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="421"/>
+        <source>Select all</source>
+        <translation>Összes kijelölése</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="422"/>
+        <source>Select none</source>
+        <translation>Kijelölés törlése</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Stop</source>
+        <translation>Leállítás</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="541"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="192"/>
+        <source>The account was closed.</source>
+        <translation>A fiókot bezárták.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="355"/>
+        <location filename="../bulkexport.cpp" line="383"/>
+        <source>The files could not be written.</source>
+        <translation>Nem sikerült írni a fájlokat.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="262"/>
+        <location filename="../bulkexport.cpp" line="278"/>
+        <source>The folder could not be created.</source>
+        <translation>Nem sikerült létrehozni a mappát.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="273"/>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Az előző exportálást nem sikerült beolvasni, ezért változatlan maradt.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="292"/>
+        <location filename="../bulkexport.cpp" line="300"/>
+        <source>WhatsApp was reloaded.</source>
+        <translation>A WhatsApp újratöltődött.</translation>
+    </message>
+</context>
+<context>
     <name>CertificateErrorDialog</name>
     <message>
         <location filename="../certificateerrordialog.ui" line="14"/>
@@ -221,6 +414,131 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Elvetés</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <location filename="../chatsearch.cpp" line="258"/>
+        <source>All chats</source>
+        <translation>Minden csevegés</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="152"/>
+        <source>Any date</source>
+        <translation>Bármilyen dátum</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="147"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Chat</source>
+        <translation>Csevegés</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="296"/>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Csevegések: %1. Üzenetek: %2. A keresés csak az exportált tartalomra terjed ki.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="224"/>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Válassza ki az exportált csevegések mappáját</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="188"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="151"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Date</source>
+        <translation>Dátum</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="302"/>
+        <source>Found: %1.</source>
+        <translation>Találatok: %1.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="299"/>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Találatok: %1. Megjelenítve a legújabb %2.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>From</source>
+        <translation>Ettől</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="155"/>
+        <source>Last 12 months</source>
+        <translation>Utolsó 12 hónap</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="154"/>
+        <source>Last 30 days</source>
+        <translation>Utolsó 30 nap</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="153"/>
+        <source>Last 7 days</source>
+        <translation>Utolsó 7 nap</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Message</source>
+        <translation>Üzenet</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="185"/>
+        <source>Open chat</source>
+        <translation>Csevegés megnyitása</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="186"/>
+        <source>Open folder</source>
+        <translation>Mappa megnyitása</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="245"/>
+        <source>Reading the exported chats…</source>
+        <translation>Exportált csevegések beolvasása…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="164"/>
+        <source>Results</source>
+        <translation>Találatok</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="138"/>
+        <source>Search exported chats</source>
+        <translation>Keresés az exportált csevegésekben</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="143"/>
+        <source>Search in all chats</source>
+        <translation>Keresés minden csevegésben</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="187"/>
+        <source>Search in another folder…</source>
+        <translation>Keresés másik mappában…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="172"/>
+        <source>The message and those around it</source>
+        <translation>Az üzenet és a körülötte lévők</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="273"/>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Nincsenek exportált csevegések itt: %1. Először használja a „Több csevegés exportálása” funkciót.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="54"/>
+        <source>You</source>
+        <translation>Ön</translation>
     </message>
 </context>
 <context>
@@ -356,6 +674,29 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>DownloadFolders</name>
+    <message>
+        <location filename="../downloadfolders.cpp" line="30"/>
+        <source>Audio</source>
+        <translation>Hang</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="31"/>
+        <source>Documents</source>
+        <translation>Dokumentumok</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="26"/>
+        <source>Images</source>
+        <translation>Képek</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="28"/>
+        <source>Videos</source>
+        <translation>Videók</translation>
+    </message>
+</context>
+<context>
     <name>DownloadManagerWidget</name>
     <message>
         <location filename="../downloadmanagerwidget.ui" line="20"/>
@@ -388,12 +729,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Letöltési mappa megnyitása</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="43"/>
+        <location filename="../downloadmanagerwidget.cpp" line="78"/>
         <source>File with same name already exist!</source>
         <translation>Már létezik ilyen nevű fájl!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="44"/>
+        <location filename="../downloadmanagerwidget.cpp" line="79"/>
         <source>Save file with a new name?</source>
         <translation>Menti a fájlt új néven?</translation>
     </message>
@@ -412,57 +753,57 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Fájl megnyitása rendszeralkalmazással</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="58"/>
+        <location filename="../downloadwidget.cpp" line="59"/>
         <source>%L1 B</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="60"/>
+        <location filename="../downloadwidget.cpp" line="61"/>
         <source>%L1 KiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="62"/>
+        <location filename="../downloadwidget.cpp" line="63"/>
         <source>%L1 MiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="64"/>
+        <location filename="../downloadwidget.cpp" line="65"/>
         <source>%L1 GiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="86"/>
+        <location filename="../downloadwidget.cpp" line="87"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
         <translation>%p% - %1 / %2 letöltve - %3/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="94"/>
+        <location filename="../downloadwidget.cpp" line="95"/>
         <source>unknown size - %1 downloaded - %2/s</source>
         <translation>ismeretlen méret - %1 letöltve - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="103"/>
+        <location filename="../downloadwidget.cpp" line="104"/>
         <source>completed - %1 downloaded - %2/s</source>
         <translation>befejezve - %1 letöltve - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="111"/>
+        <location filename="../downloadwidget.cpp" line="112"/>
         <source>cancelled - %1 downloaded - %2/s</source>
         <translation>megszakítva - %1 letöltve - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="119"/>
+        <location filename="../downloadwidget.cpp" line="120"/>
         <source>interrupted: %1</source>
         <translation>megszakadt: %1</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="127"/>
+        <location filename="../downloadwidget.cpp" line="128"/>
         <source>Stop downloading</source>
         <translation>Letöltés leállítása</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="131"/>
+        <location filename="../downloadwidget.cpp" line="132"/>
         <source>Remove from list</source>
         <translation>Eltávolítás a listából</translation>
     </message>
@@ -580,468 +921,476 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="128"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1417"/>
+        <location filename="../mainwindow_messages.cpp" line="165"/>
+        <location filename="../mainwindow_messages.cpp" line="280"/>
         <source>No WhatsApp window is open</source>
         <translation>Nincs megnyitott WhatsApp-ablak</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder</source>
         <translation>Emlékeztető</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder: %1</source>
         <translation>Emlékeztető: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Elérhető a Whatly %1. Frissítse a Flathub segítségével vagy a szoftverközpontból.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="282"/>
+        <location filename="../mainwindow.cpp" line="294"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Elérhető a Whatly %1. Frissítse a csomagkezelőjével.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="287"/>
+        <location filename="../mainwindow.cpp" line="299"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Elérhető a Whatly %1. Válassza a Frissítés most lehetőséget, hogy csak a megváltozott részeket töltse le és helyben frissítsen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="290"/>
+        <location filename="../mainwindow.cpp" line="302"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Elérhető a Whatly %1. Ez az AppImage képes helyben frissíteni magát az AppImageUpdate segítségével, csak a megváltozott részeket letöltve.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="309"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Elérhető a Whatly %1. Kattintson a letöltési oldal megnyitásához.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="308"/>
-        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow.cpp" line="324"/>
+        <location filename="../mainwindow.cpp" line="346"/>
         <source>Update available</source>
         <translation>Frissítés érhető el</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="311"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="327"/>
+        <location filename="../mainwindow_notifications.cpp" line="192"/>
         <source>Open</source>
         <translation>Megnyitás</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="314"/>
+        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow_update.cpp" line="192"/>
         <source>Update now</source>
         <translation>Frissítés most</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="948"/>
-        <location filename="../mainwindow.cpp" line="957"/>
+        <location filename="../mainwindow.cpp" line="614"/>
+        <location filename="../mainwindow.cpp" line="623"/>
         <source>Diagnostics</source>
         <translation>Diagnosztika</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1055"/>
-        <location filename="../mainwindow.cpp" line="1061"/>
-        <location filename="../mainwindow_webengine.cpp" line="1052"/>
-        <location filename="../mainwindow_webengine.cpp" line="1055"/>
+        <location filename="../mainwindow.cpp" line="721"/>
+        <location filename="../mainwindow.cpp" line="727"/>
+        <location filename="../mainwindow_webengine.cpp" line="361"/>
+        <location filename="../mainwindow_webengine.cpp" line="364"/>
         <source>| Error</source>
         <translation>| Hiba</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="722"/>
         <source>Unlock to access Settings.</source>
         <translation>Oldja fel a zárolást a Beállítások eléréséhez.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1062"/>
+        <location filename="../mainwindow.cpp" line="728"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1083"/>
+        <location filename="../mainwindow.cpp" line="749"/>
         <source> | Action required</source>
         <translation> | Beavatkozás szükséges</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1084"/>
+        <location filename="../mainwindow.cpp" line="750"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>A folytatáshoz újra kell tölteni az oldalt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1263"/>
-        <location filename="../mainwindow.cpp" line="2003"/>
-        <location filename="../mainwindow_webengine.cpp" line="1806"/>
+        <location filename="../mainwindow_messages.cpp" line="42"/>
+        <location filename="../mainwindow_messages.cpp" line="369"/>
+        <location filename="../mainwindow_notifications.cpp" line="461"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>A Whatly zárolva van. Üzenetküldéshez oldja fel a zárolást.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1274"/>
+        <location filename="../mainwindow_messages.cpp" line="53"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>A Cloud API címzettként telefonszámot igényel.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow_messages.cpp" line="58"/>
         <source>The Cloud API is not configured.</source>
         <translation>A Cloud API nincs konfigurálva.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1288"/>
+        <location filename="../mainwindow_messages.cpp" line="67"/>
         <source>Cloud API send failed: %1</source>
         <translation>A Cloud API-küldés sikertelen: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow_messages.cpp" line="92"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Nem sikerült értelmezni a címzettet: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
-        <location filename="../mainwindow.cpp" line="1423"/>
+        <location filename="../mainwindow_messages.cpp" line="190"/>
+        <location filename="../mainwindow_messages.cpp" line="286"/>
         <source>Could not read the file to send: %1</source>
         <translation>Nem sikerült beolvasni a küldendő fájlt: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1351"/>
-        <location filename="../mainwindow.cpp" line="1433"/>
+        <location filename="../mainwindow_messages.cpp" line="199"/>
+        <location filename="../mainwindow_messages.cpp" line="296"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>A fájl túl nagy a webes háttérrendszeren keresztüli küldéshez.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1376"/>
+        <location filename="../mainwindow_messages.cpp" line="224"/>
         <source>Opening the group and sending…</source>
         <translation>Csoport megnyitása és küldés…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1377"/>
+        <location filename="../mainwindow_messages.cpp" line="225"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>„%1” csevegésének megnyitása és küldés…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1408"/>
+        <location filename="../mainwindow_messages.cpp" line="271"/>
         <source>The local API could not start: %1</source>
         <translation>A helyi API nem tudott elindulni: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1562"/>
-        <location filename="../mainwindow.cpp" line="1570"/>
-        <location filename="../mainwindow.cpp" line="1593"/>
-        <location filename="../mainwindow.cpp" line="1634"/>
-        <location filename="../mainwindow.cpp" line="1661"/>
-        <location filename="../mainwindow.cpp" line="1685"/>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow_update.cpp" line="42"/>
+        <location filename="../mainwindow_update.cpp" line="50"/>
+        <location filename="../mainwindow_update.cpp" line="73"/>
+        <location filename="../mainwindow_update.cpp" line="114"/>
+        <location filename="../mainwindow_update.cpp" line="141"/>
+        <location filename="../mainwindow_update.cpp" line="165"/>
+        <location filename="../mainwindow_update.cpp" line="176"/>
+        <location filename="../mainwindow_update.cpp" line="185"/>
+        <location filename="../mainwindow_update.cpp" line="207"/>
+        <location filename="../mainwindow_update.cpp" line="227"/>
+        <location filename="../mainwindow_update.cpp" line="242"/>
         <source>Software update</source>
         <translation>Szoftverfrissítés</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1563"/>
+        <location filename="../mainwindow_update.cpp" line="43"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>A Whatly naprakész (%1 verzió).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1571"/>
+        <location filename="../mainwindow_update.cpp" line="51"/>
         <source>Could not check for updates: %1</source>
         <translation>Nem sikerült frissítéseket keresni: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Updating Whatly…</source>
         <translation>A Whatly frissítése…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1651"/>
+        <location filename="../mainwindow_chattools.cpp" line="49"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Cancel</source>
         <translation>Mégse</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow_update.cpp" line="115"/>
+        <location filename="../mainwindow_update.cpp" line="230"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>A frissítést nem sikerült befejezni. Helyette letöltheti az új verziót a kiadási oldalról.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1658"/>
+        <location filename="../mainwindow_update.cpp" line="138"/>
         <source>The previous version has been restored.</source>
         <translation>Az előző verzió visszaállításra került.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1662"/>
+        <location filename="../mainwindow_update.cpp" line="142"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>A letöltött frissítés aláírás-ellenőrzése sikertelen volt, ezért nem alkalmaztuk.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1678"/>
+        <location filename="../mainwindow_update.cpp" line="158"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>A Whatly frissült, de az aláírását nem sikerült ellenőrizni. Újraindítja most az új verzió használatához?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow_update.cpp" line="160"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>A Whatly frissült. Újraindítja most az új verzió használatához?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1697"/>
+        <location filename="../mainwindow_update.cpp" line="177"/>
+        <location filename="../mainwindow_update.cpp" line="243"/>
         <source>The update tool could not be started.</source>
         <translation>A frissítőeszközt nem sikerült elindítani.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1723"/>
+        <location filename="../mainwindow_update.cpp" line="280"/>
         <source>Restart</source>
         <translation>Újraindítás</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1724"/>
+        <location filename="../mainwindow_update.cpp" line="281"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>A Whatly nem tudott új példányt indítani, ezért ezt nem zárta be. Kérjük, lépjen ki és nyissa meg újra.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1861"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Expand the chat list</source>
         <translation>Csevegéslista kibontása</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow.cpp" line="881"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Collapse the chat list</source>
         <translation>Csevegéslista összecsukása</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2025"/>
+        <location filename="../mainwindow_messages.cpp" line="391"/>
         <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Új csevegés</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2026"/>
+        <location filename="../mainwindow_messages.cpp" line="392"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Adjon meg egy érvényes WhatsApp-számot országkóddal (pl. +36XXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="925"/>
         <source>Rate Application</source>
         <translation>Alkalmazás értékelése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="323"/>
+        <location filename="../mainwindow_accounts.cpp" line="176"/>
         <source>Connection to WhatsApp Web lost. Reconnecting…</source>
         <translation>A kapcsolat megszakadt a WhatsApp Web felületével. Újracsatlakozás…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="324"/>
+        <location filename="../mainwindow_accounts.cpp" line="177"/>
         <source>Retry now</source>
         <translation>Újrapróbálás most</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="325"/>
+        <location filename="../mainwindow_accounts.cpp" line="178"/>
         <source>Dismiss</source>
         <translation>Elvetés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="448"/>
+        <location filename="../mainwindow_accounts.cpp" line="304"/>
         <source>Switch to account: %1</source>
         <translation>Váltás fiókra: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="451"/>
-        <location filename="../mainwindow_tray.cpp" line="329"/>
+        <location filename="../mainwindow_accounts.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="352"/>
         <source>Add account…</source>
         <translation>Fiók hozzáadása…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="452"/>
+        <location filename="../mainwindow_accounts.cpp" line="308"/>
         <source>Quick message…</source>
         <translation>Gyorsüzenet…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="454"/>
+        <location filename="../mainwindow_accounts.cpp" line="310"/>
         <source>Disable DND on screen lock</source>
         <translation>Ne zavarjanak letiltása képernyőzárkor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="455"/>
+        <location filename="../mainwindow_accounts.cpp" line="311"/>
         <source>Enable DND on screen lock</source>
         <translation>Ne zavarjanak engedélyezése képernyőzárkor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="461"/>
+        <location filename="../mainwindow_accounts.cpp" line="317"/>
         <source>Disable auto-reply on screen lock</source>
         <translation>Automatikus válasz letiltása képernyőzárkor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="462"/>
+        <location filename="../mainwindow_accounts.cpp" line="318"/>
         <source>Enable auto-reply on screen lock</source>
         <translation>Automatikus válasz engedélyezése képernyőzárkor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="468"/>
+        <location filename="../mainwindow_accounts.cpp" line="324"/>
         <source>Disable 30-day cache auto-cleanup</source>
         <translation>30 napos gyorsítótár-automatikus tisztítás letiltása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="469"/>
+        <location filename="../mainwindow_accounts.cpp" line="325"/>
         <source>Enable 30-day cache auto-cleanup</source>
         <translation>30 napos gyorsítótár-automatikus tisztítás engedélyezése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="479"/>
+        <location filename="../mainwindow_accounts.cpp" line="335"/>
         <source>Annotate &amp; paste image…</source>
         <translation>Kép feliratozása és beillesztése…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="485"/>
+        <location filename="../mainwindow_accounts.cpp" line="341"/>
         <source>Choose image to annotate</source>
         <translation>Válassza ki a feliratozandó képet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="486"/>
+        <location filename="../mainwindow_accounts.cpp" line="342"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
         <translation>Képek (*.png *.jpg *.jpeg *.webp *.bmp);;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="504"/>
+        <location filename="../mainwindow_accounts.cpp" line="360"/>
         <source>Insert: %1</source>
         <translation>Beszúrás: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="548"/>
+        <location filename="../mainwindow_accounts.cpp" line="404"/>
         <source>Chat: %1 (%2)</source>
         <translation>Csevegés: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="549"/>
+        <location filename="../mainwindow_accounts.cpp" line="405"/>
         <source>Chat: %1</source>
         <translation>Csevegés: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="850"/>
+        <location filename="../mainwindow_grid.cpp" line="273"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 olvasatlan</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1658"/>
-        <location filename="../mainwindow_accounts.cpp" line="2295"/>
+        <location filename="../mainwindow_detached.cpp" line="586"/>
+        <location filename="../mainwindow_accounts.cpp" line="716"/>
         <source>Add another account</source>
         <translation>Másik fiók hozzáadása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1687"/>
-        <location filename="../mainwindow_accounts.cpp" line="1717"/>
+        <location filename="../mainwindow_unread.cpp" line="302"/>
+        <location filename="../mainwindow_unread.cpp" line="332"/>
         <source>Restore</source>
         <translation>Visszaállítás</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chats</source>
         <translation>csevegés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_chattools.cpp" line="125"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chat</source>
         <translation>csevegés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1763"/>
+        <location filename="../mainwindow_accounts.cpp" line="741"/>
         <source>Add account</source>
         <translation>Fiók hozzáadása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1764"/>
+        <location filename="../mainwindow_accounts.cpp" line="742"/>
         <source>Name for the new account:</source>
         <translation>Az új fiók neve:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1765"/>
-        <location filename="../mainwindow_accounts.cpp" line="2633"/>
-        <location filename="../mainwindow_accounts.cpp" line="2638"/>
+        <location filename="../mainwindow_accounts.cpp" line="743"/>
+        <location filename="../mainwindow_accounts.cpp" line="874"/>
+        <location filename="../mainwindow_accounts.cpp" line="879"/>
         <source>Account %1</source>
         <translation>%1. fiók</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Rename account</source>
         <translation>Fiók átnevezése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Account name:</source>
         <translation>Fióknév:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2314"/>
+        <location filename="../mainwindow_detached.cpp" line="605"/>
         <source>Tip: give an account its own window</source>
         <translation>Tipp: nyisson saját ablakot a fióknak</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2315"/>
+        <location filename="../mainwindow_detached.cpp" line="606"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2627"/>
-        <location filename="../mainwindow_accounts.cpp" line="2631"/>
+        <location filename="../mainwindow_accounts.cpp" line="868"/>
+        <location filename="../mainwindow_accounts.cpp" line="872"/>
         <source>Account 1</source>
         <translation>1. fiók</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2678"/>
+        <location filename="../mainwindow_accounts.cpp" line="919"/>
         <source>Rename…</source>
         <translation>Átnevezés…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2679"/>
+        <location filename="../mainwindow_accounts.cpp" line="920"/>
         <source>Open in own window</source>
         <translation>Megnyitás saját ablakban</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2682"/>
+        <location filename="../mainwindow_accounts.cpp" line="923"/>
         <source>Set accent color…</source>
         <translation>Kiemelőszín beállítása…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2685"/>
+        <location filename="../mainwindow_accounts.cpp" line="926"/>
         <source>Clear accent color</source>
         <translation>Kiemelőszín törlése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2686"/>
+        <location filename="../mainwindow_accounts.cpp" line="938"/>
         <source>Set notification sound…</source>
         <translation>Értesítési hang beállítása…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2689"/>
+        <location filename="../mainwindow_accounts.cpp" line="941"/>
         <source>Clear notification sound</source>
         <translation>Értesítési hang törlése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2691"/>
+        <location filename="../mainwindow_accounts.cpp" line="943"/>
         <source>Remove account</source>
         <translation>Fiók eltávolítása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2708"/>
+        <location filename="../mainwindow_accounts.cpp" line="960"/>
         <source>Choose account accent color</source>
         <translation>Fiók kiemelőszínének kiválasztása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2718"/>
+        <location filename="../mainwindow_accounts.cpp" line="978"/>
         <source>Choose notification sound</source>
         <translation>Értesítési hang kiválasztása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2719"/>
+        <location filename="../mainwindow_accounts.cpp" line="979"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Hangfájlok (*.wav *.ogg *.mp3 *.oga);;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="134"/>
+        <location filename="../mainwindow_lock.cpp" line="145"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1050,7 +1399,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="42"/>
-        <location filename="../mainwindow_tray.cpp" line="381"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Fullscreen</source>
         <translation>Teljes képernyő</translation>
     </message>
@@ -1091,7 +1440,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="124"/>
-        <location filename="../mainwindow_tray.cpp" line="383"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Reset zoom</source>
         <translation>Nagyítás visszaállítása</translation>
     </message>
@@ -1102,7 +1451,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="157"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Spelling: next language</source>
         <translation>Helyesírás: következő nyelv</translation>
     </message>
@@ -1118,13 +1467,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="178"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Translate selection</source>
         <translation>Kijelölés fordítása</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="185"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="415"/>
         <source>Translate message box</source>
         <translation>Üzenetmező fordítása</translation>
     </message>
@@ -1134,581 +1483,617 @@ Open Settings now?</source>
         <translation>Csevegés exportálása…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="203"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="226"/>
+        <location filename="../mainwindow_tray.cpp" line="421"/>
         <source>AI: Summarise chat</source>
         <translation>AI: Csevegés összegzése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="210"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="233"/>
+        <location filename="../mainwindow_tray.cpp" line="422"/>
         <source>AI: Improve message</source>
         <translation>AI: Üzenet javítása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="240"/>
+        <location filename="../mainwindow_tray.cpp" line="423"/>
         <source>AI: Suggest a reply</source>
         <translation>AI: Válasz javaslata</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="225"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="248"/>
+        <location filename="../mainwindow_tray.cpp" line="426"/>
         <source>AI: Make it more formal</source>
         <translation>AI: Legyen hivatalosabb</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="231"/>
-        <location filename="../mainwindow_tray.cpp" line="400"/>
+        <location filename="../mainwindow_tray.cpp" line="254"/>
+        <location filename="../mainwindow_tray.cpp" line="427"/>
         <source>AI: Make it friendlier</source>
         <translation>AI: Legyen barátságosabb</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="237"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="260"/>
+        <location filename="../mainwindow_tray.cpp" line="428"/>
         <source>AI: Make it shorter</source>
         <translation>AI: Legyen rövidebb</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="243"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="266"/>
+        <location filename="../mainwindow_tray.cpp" line="425"/>
         <source>AI: Summarise unread chats</source>
         <translation>AI: Olvasatlan csevegések összegzése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="252"/>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="275"/>
+        <location filename="../mainwindow_tray.cpp" line="429"/>
         <source>Do Not Disturb</source>
         <translation>Ne zavarjanak</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="258"/>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="281"/>
+        <location filename="../mainwindow_tray.cpp" line="430"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Ne zavarjanak: 1 óra</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="263"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="286"/>
+        <location filename="../mainwindow_tray.cpp" line="431"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Ne zavarjanak: 2 óra</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="268"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="432"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Ne zavarjanak: reggelig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="277"/>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="300"/>
+        <location filename="../mainwindow_tray.cpp" line="433"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Emlékeztessen válaszolni: 1 óra múlva</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="284"/>
-        <location filename="../mainwindow_tray.cpp" line="407"/>
+        <location filename="../mainwindow_tray.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="434"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Emlékeztessen válaszolni: 3 óra múlva</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="291"/>
-        <location filename="../mainwindow_tray.cpp" line="409"/>
+        <location filename="../mainwindow_tray.cpp" line="314"/>
+        <location filename="../mainwindow_tray.cpp" line="436"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Emlékeztessen válaszolni: holnap reggel</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="298"/>
+        <location filename="../mainwindow_tray.cpp" line="321"/>
         <source>&amp;Toggle theme</source>
         <translation>&amp;Téma váltása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="309"/>
+        <location filename="../mainwindow_tray.cpp" line="332"/>
         <source>Tabbed view</source>
         <translation>Lapfüles nézet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="316"/>
-        <location filename="../mainwindow_tray.cpp" line="412"/>
+        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="439"/>
         <source>Grid view</source>
         <translation>Rácsnézet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="338"/>
-        <location filename="../mainwindow_tray.cpp" line="413"/>
+        <location filename="../mainwindow_tray.cpp" line="361"/>
+        <location filename="../mainwindow_tray.cpp" line="440"/>
         <source>Command palette</source>
         <translation>Parancspaletta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="347"/>
+        <location filename="../mainwindow_tray.cpp" line="370"/>
         <source>&amp;About</source>
         <translation>&amp;Névjegy</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="359"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>Check for updates</source>
         <translation>Frissítések keresése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="364"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>&amp;Quit</source>
         <translation>&amp;Kilépés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="377"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>Reload</source>
         <translation>Újratöltés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>Minimise to tray</source>
         <translation>Kis méret a tálcára</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Lock</source>
         <translation>Zárolás</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Mute audio</source>
         <translation>Hang némítása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>New chat / open URL</source>
         <translation>Új csevegés / URL megnyitása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <source>Find in chats</source>
         <translation>Keresés a csevegésekben</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
-        <location filename="../mainwindow_webengine.cpp" line="1652"/>
-        <location filename="../mainwindow_webengine.cpp" line="1703"/>
-        <location filename="../mainwindow_webengine.cpp" line="1738"/>
-        <location filename="../mainwindow_webengine.cpp" line="1768"/>
-        <location filename="../mainwindow_webengine.cpp" line="1772"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
+        <location filename="../mainwindow_chattools.cpp" line="50"/>
+        <location filename="../mainwindow_chattools.cpp" line="101"/>
+        <location filename="../mainwindow_chattools.cpp" line="136"/>
+        <location filename="../mainwindow_chattools.cpp" line="166"/>
+        <location filename="../mainwindow_chattools.cpp" line="170"/>
+        <location filename="../mainwindow_tray.cpp" line="416"/>
         <source>Export chat</source>
         <translation>Csevegés exportálása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="331"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_webengine.cpp" line="303"/>
         <source>Settings</source>
         <translation>Beállítások</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="411"/>
+        <location filename="../mainwindow_tray.cpp" line="438"/>
         <source>Toggle theme</source>
         <translation>Téma váltása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="414"/>
+        <location filename="../mainwindow_tray.cpp" line="441"/>
         <source>Quit</source>
         <translation>Kilépés</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_tray.cpp" line="464"/>
         <source>Windows</source>
         <translation>Ablakok</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="442"/>
+        <location filename="../mainwindow_tray.cpp" line="469"/>
         <source>Recent unread</source>
         <translation>Legutóbbi olvasatlan</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="459"/>
+        <location filename="../mainwindow_tray.cpp" line="486"/>
         <source>Spelling</source>
         <translation>Helyesírás</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="683"/>
+        <location filename="../mainwindow_tray.cpp" line="710"/>
         <source>hidden</source>
         <translation>rejtett</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="685"/>
+        <location filename="../mainwindow_tray.cpp" line="712"/>
         <source>minimised</source>
         <translation>kis méretű</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="722"/>
+        <location filename="../mainwindow_tray.cpp" line="749"/>
         <source>All of them</source>
         <translation>Mindegyik</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="737"/>
+        <location filename="../mainwindow_tray.cpp" line="764"/>
         <source>No spell-check language is installed.</source>
         <translation>Nincs telepített helyesírás-ellenőrző nyelv.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="738"/>
+        <location filename="../mainwindow_tray.cpp" line="765"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Csak egy helyesírás-ellenőrző nyelv van kiválasztva. Válasszon ki többet a Beállításokban a váltáshoz.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="761"/>
+        <location filename="../mainwindow_tray.cpp" line="788"/>
         <source>Spelling: every chosen language</source>
         <translation>Helyesírás: minden kiválasztott nyelv</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="762"/>
+        <location filename="../mainwindow_tray.cpp" line="789"/>
         <source>Spelling: %1</source>
         <translation>Helyesírás: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="942"/>
+        <location filename="../mainwindow_notifications.cpp" line="338"/>
         <source>Reply</source>
         <translation>Válasz</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="943"/>
+        <location filename="../mainwindow_notifications.cpp" line="339"/>
         <source>Reply to %1…</source>
         <translation>Válasz %1 részére…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="359"/>
         <source>Unlock to Reload the App.</source>
         <translation>Oldja fel a zárolást az alkalmazás újratöltéséhez.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1093"/>
+        <location filename="../mainwindow_webengine.cpp" line="417"/>
         <source>Waiting for network…</source>
         <translation>Várakozás a hálózatra…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="582"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>A WhatsApp letiltja a hang- és videohívásokat az ezen User-Agent által jelentett Chrome-verzióhoz (%1). A visszakapásukhoz állítson be a Beállításokban egy olyan User-Agent értéket, amely Chrome %2 verziót jelent. (Kattintson az elvetéshez.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1279"/>
+        <location filename="../mainwindow_webengine.cpp" line="606"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Ez a verzió nem tud H.264/MP4 videókat küldeni: a böngészőmotorja a védett kodekek nélkül készült. A fényképek és a WebM/VP9 videók működnek. MP4-hez használja a Flatpakot, amelynek a motorja tartalmazza ezeket. (Kattintson az elvetéshez.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1291"/>
+        <location filename="../mainwindow_webengine.cpp" line="618"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Ez a verzió nem tud H.264/MP4 videókat küldeni: a böngészőmotorja a védett kodekek nélkül készült, és ehhez a platformhoz nem létezik ezeket tartalmazó Whatly verzió. A fényképek és a WebM/VP9 videók működnek; MP4 küldéséhez előbb konvertálja WebM-re, vagy ossza meg dokumentumként. (Kattintson az elvetéshez.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1303"/>
+        <location filename="../mainwindow_webengine.cpp" line="630"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>A hang- és videohívások ugyanazokat a kodekeket igénylik, így ez a verzió ezeket sem tudja indítani.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1592"/>
+        <location filename="../mainwindow_ai.cpp" line="58"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>A beágyazott fordítás ki van kapcsolva (engedélyezze itt: Beállítások → Fordítás).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_ai.cpp" line="62"/>
         <source>The message box is empty.</source>
         <translation>Az üzenetmező üres.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1597"/>
+        <location filename="../mainwindow_ai.cpp" line="63"/>
         <source>Select some text to translate first.</source>
         <translation>Előbb jelöljön ki némi szöveget a fordításhoz.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
         <source>No conversation is open.</source>
         <translation>Nincs megnyitott beszélgetés.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
         <source>An export is already running.</source>
         <translation>Már folyamatban van egy exportálás.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1644"/>
+        <location filename="../mainwindow_chattools.cpp" line="42"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Válasszon mappát az exportált csevegésnek</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_chattools.cpp" line="48"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Üzenetek gyűjtése… görgetés a beszélgetésben.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_chattools.cpp" line="96"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Üzenetek gyűjtése… (eddig %1)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1704"/>
+        <location filename="../mainwindow_chattools.cpp" line="102"/>
         <source>Could not read the conversation: %1</source>
         <translation>Nem sikerült beolvasni a beszélgetést: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1739"/>
+        <location filename="../mainwindow_chattools.cpp" line="137"/>
         <source>Could not create the export folder.</source>
         <translation>Nem sikerült létrehozni az exportálási mappát.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1769"/>
+        <location filename="../mainwindow_chattools.cpp" line="167"/>
         <source>The export could not be fully written.</source>
         <translation>Az exportálást nem sikerült hiánytalanul kiírni.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1773"/>
+        <location filename="../mainwindow_chattools.cpp" line="171"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>%1 üzenet és %2 médiafájl mentve ide: %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1862"/>
+        <location filename="../mainwindow_ai.cpp" line="112"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Az AI-asszisztens ki van kapcsolva (engedélyezze itt: Beállítások → AI-asszisztens).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1867"/>
+        <location filename="../mainwindow_ai.cpp" line="117"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Nincs min dolgoznia az asszisztensnek.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_ai.cpp" line="129"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Kérdés küldése az asszisztensnek… (kevés memória: %1 MB szabad; egy helyi modell hibázhat vagy lelassíthatja az alkalmazást)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1884"/>
+        <location filename="../mainwindow_ai.cpp" line="134"/>
         <source>Asking the assistant…</source>
         <translation>Kérdés küldése az asszisztensnek…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1905"/>
+        <location filename="../mainwindow_ai.cpp" line="155"/>
         <source>AI assistant</source>
         <translation>AI-asszisztens</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1920"/>
+        <location filename="../mainwindow_ai.cpp" line="170"/>
         <source>Close</source>
         <translation>Bezárás</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1930"/>
-        <location filename="../mainwindow_webengine.cpp" line="1944"/>
-        <location filename="../mainwindow_webengine.cpp" line="1967"/>
+        <location filename="../mainwindow_ai.cpp" line="180"/>
+        <location filename="../mainwindow_ai.cpp" line="194"/>
+        <location filename="../mainwindow_ai.cpp" line="217"/>
         <source>AI result</source>
         <translation>AI-eredmény</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1964"/>
+        <location filename="../mainwindow_ai.cpp" line="214"/>
         <source>Message updated.</source>
         <translation>Üzenet frissítve.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1980"/>
+        <location filename="../mainwindow_ai.cpp" line="230"/>
         <source>Chat summary</source>
         <translation>Csevegés összegzése</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb on.</source>
         <translation>Ne zavarjanak bekapcsolva.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb off.</source>
         <translation>Ne zavarjanak kikapcsolva.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
-        <location filename="../mainwindow_webengine.cpp" line="2074"/>
+        <location filename="../mainwindow_chattools.cpp" line="223"/>
+        <location filename="../mainwindow_chattools.cpp" line="239"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Ne zavarjanak bekapcsolva eddig: %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_chattools.cpp" line="254"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Nyisson meg egy csevegést a válasz-emlékeztető beállításához.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2091"/>
+        <location filename="../mainwindow_chattools.cpp" line="265"/>
+        <location filename="../mainwindow_notifications.cpp" line="126"/>
         <source>Time to reply to this chat.</source>
         <translation>Ideje válaszolni erre a csevegésre.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_chattools.cpp" line="268"/>
+        <location filename="../mainwindow_notifications.cpp" line="129"/>
         <source>Reply reminder set for %1.</source>
         <translation>Válasz-emlékeztető beállítva ekkorra: %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2125"/>
-        <location filename="../mainwindow_webengine.cpp" line="2149"/>
+        <location filename="../mainwindow_webengine.cpp" line="738"/>
+        <location filename="../mainwindow_webengine.cpp" line="762"/>
         <source>Low disk space</source>
         <translation>Kevés a lemezterület</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2126"/>
+        <location filename="../mainwindow_webengine.cpp" line="739"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>A Whatly adatmappájában már csak %1 szabad hely van.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2129"/>
+        <location filename="../mainwindow_webengine.cpp" line="742"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Ilyen kevés hellyel a WhatsApp Web helyi adatbázisa megsérülhet egy félbeszakadt írás miatt, ami arra kényszeríti, hogy újra összekapcsolja a telefonját. Helyezze át a Whatly adatmappáját egy nagyobb szabad hellyel rendelkező lemezre, vagy szabadítson fel helyet.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2133"/>
+        <location filename="../mainwindow_webengine.cpp" line="746"/>
         <source>Change folder…</source>
         <translation>Mappa módosítása…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2134"/>
+        <location filename="../mainwindow_update.cpp" line="194"/>
+        <location filename="../mainwindow_webengine.cpp" line="747"/>
         <source>Later</source>
         <translation>Később</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="755"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Válasszon adatmappát a Whatly számára</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2150"/>
+        <location filename="../mainwindow_webengine.cpp" line="763"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Azon a mappán is kevés a hely (%1 szabad). Kérjük, válasszon másikat.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2157"/>
+        <location filename="../mainwindow_webengine.cpp" line="770"/>
         <source>Restart Whatly</source>
         <translation>A Whatly újraindítása</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2158"/>
+        <location filename="../mainwindow_webengine.cpp" line="771"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>A Whatly újraindítás után a(z) „%1” mappát fogja használni adatmappaként. A jelenlegi adatai a helyükön maradnak (saját maga is áthelyezheti őket oda). Újraindítja most?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2178"/>
+        <location filename="../mainwindow_ai.cpp" line="274"/>
         <source>No unread chats to summarise.</source>
         <translation>Nincsenek összegzendő olvasatlan csevegések.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2183"/>
+        <location filename="../mainwindow_ai.cpp" line="279"/>
         <source>Unread digest</source>
         <translation>Olvasatlanok összefoglalója</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="927"/>
         <source>Theme</source>
         <translation>Téma</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="929"/>
         <source>Default (follow app)</source>
         <translation>Alapértelmezett (az alkalmazás szerint)</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="932"/>
         <source>Light</source>
         <translation>Világos</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="935"/>
         <source>Dark</source>
         <translation>Sötét</translation>
     </message>
     <message>
+        <location filename="../mainwindow_messages.cpp" line="153"/>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Az Ön által elfogadott üzenetet nem sikerült elküldeni. Ellenőrizze a csevegést.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="109"/>
         <source>Scheduled message not sent</source>
         <translation>Az ütemezett üzenet nem lett elküldve</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="108"/>
         <source>Check whether this scheduled message was sent</source>
         <translation>Ellenőrizze, hogy ez az ütemezett üzenet el lett-e küldve</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="115"/>
         <source>Mark as read</source>
         <translation>Megjelölés olvasottként</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="116"/>
         <source>Remind me in 1 hour</source>
         <translation>Emlékeztessen 1 óra múlva</translation>
     </message>
     <message>
+        <location filename="../mainwindow_chattools.cpp" line="283"/>
+        <location filename="../mainwindow_chattools.cpp" line="289"/>
+        <location filename="../mainwindow_chattools.cpp" line="305"/>
+        <location filename="../mainwindow_chattools.cpp" line="319"/>
+        <location filename="../mainwindow_notifications.cpp" line="137"/>
         <source>Whatly is locked. Unlock it first.</source>
         <translation>A Whatly zárolva van. Először oldja fel a zárolást.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="141"/>
         <source>The chat could not be marked as read.</source>
         <translation>A csevegést nem sikerült olvasottként megjelölni.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="417"/>
         <source>Export several chats</source>
         <translation>Több csevegés exportálása</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="201"/>
         <source>Export several chats…</source>
         <translation>Több csevegés exportálása…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="419"/>
         <source>Waiting for a reply</source>
         <translation>Válaszra vár</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="214"/>
         <source>Waiting for a reply…</source>
         <translation>Válaszra vár…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="615"/>
         <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
         <translation>Még nem történt mérés. Kapcsolja be a gyűjtést, görgessen egy csevegésben vagy gépeljen néhány másodpercig, majd másolja ki.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="624"/>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Az adatok a vágólapra másolva (és hozzáadva a naplóhoz). Illessze be őket a hibajelentésbe.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="315"/>
         <source>Whatly %1 is available. Click to update.</source>
         <translation>Elérhető a Whatly %1. Kattintson a frissítéshez.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="186"/>
         <source>Update to Whatly %1 now?</source>
         <translation>Frissít most a Whatly %1 verzióra?</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="189"/>
         <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
         <translation>A Whatly letölti a telepítőt, ellenőrzi, hogy valóban a közzétett fájl-e, bezáródik, majd a befejezés után újra megnyílik. A Windows engedélyt fog kérni.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="193"/>
         <source>See what&apos;s new</source>
         <translation>Újdonságok megtekintése</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="228"/>
         <source>The downloaded file is not the one that was published, so it was not installed.</source>
         <translation>A letöltött fájl nem egyezik a közzétett fájllal, ezért nem lett telepítve.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="219"/>
         <source>Unread in all accounts…</source>
         <translation>Olvasatlan az összes fiókban…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="420"/>
         <source>Unread in all accounts</source>
         <translation>Olvasatlan az összes fiókban</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="702"/>
         <source>%1, %2 unread</source>
         <translation>%1, %2 olvasatlan</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="373"/>
         <source>Portable mode</source>
         <translation>Hordozható mód</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="418"/>
         <source>Search exported chats</source>
         <translation>Keresés az exportált csevegésekben</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="208"/>
         <source>Search exported chats…</source>
         <translation>Keresés az exportált csevegésekben…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="374"/>
         <source>Whatly keeps everything in this folder:
 %1
 
@@ -1717,6 +2102,29 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 %1
 
 Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkalmazászár nem titkosítja, ezért tartsa titkosított meghajtón, és ha elveszíti, válassza le az eszközt a telefonjáról.</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Open with the system player</source>
+        <translation>Megnyitás a rendszer lejátszójával</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Opening…</source>
+        <translation>Megnyitás…</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="132"/>
+        <source>This video cannot be played here.</source>
+        <translation>Ez a videó itt nem játszható le.</translation>
     </message>
 </context>
 <context>
@@ -1730,6 +2138,123 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
         <location filename="../mediastuck.cpp" line="44"/>
         <source>This file did not download. WhatsApp keeps a copy on its servers only for a while, and it is usually gone by the time a message is old — there is nothing here that can fetch it back. Ask for it again from the phone that sent it. (Click to dismiss.)</source>
         <translation>Ez a fájl nem töltődött le. A WhatsApp csak egy ideig őriz meg másolatot a szerverein, és mire egy üzenet megöregszik, általában eltűnik — itt semmi sem tudja visszahozni. Kérje el újra arról a telefonról, amelyik küldte. (Kattintson az elvetéshez.)</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <location filename="../mediatest.cpp" line="29"/>
+        <source>Test camera, microphone and screen</source>
+        <translation>Kamera, mikrofon és képernyő tesztelése</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="65"/>
+        <source>Test camera</source>
+        <translation>Kamera tesztelése</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="66"/>
+        <source>Test microphone</source>
+        <translation>Mikrofon tesztelése</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="67"/>
+        <source>Test speakers</source>
+        <translation>Hangszórók tesztelése</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="68"/>
+        <source>Test screen sharing</source>
+        <translation>Képernyőmegosztás tesztelése</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="69"/>
+        <source>Stop</source>
+        <translation>Leállítás</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="70"/>
+        <source>It works.</source>
+        <translation>Működik.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="71"/>
+        <source>Speak: the bar should move.</source>
+        <translation>Beszéljen: a sávnak mozognia kell.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="72"/>
+        <source>You should hear a sound.</source>
+        <translation>Egy hangot kell hallania.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="73"/>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Nem található eszköz. Ellenőrizze, hogy csatlakoztatva van-e.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="74"/>
+        <source>Access was refused.</source>
+        <translation>A hozzáférés megtagadva.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="75"/>
+        <source>Another program may be using it.</source>
+        <translation>Lehet, hogy egy másik program használja.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="76"/>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Be van kapcsolva, de nem érkezik jel. Ellenőrizze, hogy nincs-e elnémítva vagy letakarva.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="78"/>
+        <source>It did not work: %1</source>
+        <translation>Nem sikerült: %1</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="79"/>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>A WhatsApp nem használhatja. Ezt itt módosíthatja: Beállítások, Engedélyek.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="81"/>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Semmit sem rögzítünk vagy küldünk el.</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <location filename="../messageproposal.cpp" line="26"/>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Egy MI-kliens ezt az üzenetet szeretné elküldeni az Ön nevében. Elfogadás előtt ellenőrizze a csevegést és a szöveget.</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="58"/>
+        <location filename="../messageproposal.cpp" line="64"/>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ne küldje el (%1)</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="35"/>
+        <source>From account: %1</source>
+        <translation>Küldő fiók: %1</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="44"/>
+        <source>Send</source>
+        <translation>Küldés</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="15"/>
+        <source>Send this message?</source>
+        <translation>Elküldi ezt az üzenetet?</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="28"/>
+        <source>To: %1</source>
+        <translation>Címzett: %1</translation>
     </message>
 </context>
 <context>
@@ -1748,7 +2273,7 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="54"/>
+        <location filename="../notificationpopup.h" line="56"/>
         <source>Close</source>
         <translation>Bezárás</translation>
     </message>
@@ -1830,13 +2355,13 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../about.cpp" line="94"/>
-        <location filename="../about.cpp" line="172"/>
+        <location filename="../about.cpp" line="101"/>
+        <location filename="../about.cpp" line="179"/>
         <source>Show Debug Info</source>
         <translation>Hibakeresési adatok megjelenítése</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="129"/>
+        <location filename="../about.cpp" line="136"/>
         <source>&lt;!-- What did you do, what did you expect, and what happened instead? --&gt;
 
 
@@ -1844,68 +2369,68 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="177"/>
+        <location filename="../about.cpp" line="184"/>
         <source>Hide Debug Info</source>
         <translation>Hibakeresési adatok elrejtése</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="357"/>
-        <location filename="../utils.cpp" line="391"/>
+        <location filename="../utils.cpp" line="371"/>
+        <location filename="../utils.cpp" line="405"/>
         <source>Install mode</source>
         <translation>Telepítési mód</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="375"/>
+        <location filename="../utils.cpp" line="389"/>
         <source>Version</source>
         <translation>Verzió</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="377"/>
+        <location filename="../utils.cpp" line="391"/>
         <source>Source Branch</source>
         <translation>Forráság</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="379"/>
+        <location filename="../utils.cpp" line="393"/>
         <source>Commit Hash</source>
         <translation>Commit hash</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="381"/>
+        <location filename="../utils.cpp" line="395"/>
         <source>Build Datetime</source>
         <translation>Fordítás ideje</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="383"/>
+        <location filename="../utils.cpp" line="397"/>
         <source>Qt Runtime Version</source>
         <translation>Qt futásidejű verzió</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="385"/>
+        <location filename="../utils.cpp" line="399"/>
         <source>Qt Compiled Version</source>
         <translation>Qt fordítási verzió</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="387"/>
+        <location filename="../utils.cpp" line="401"/>
         <source>System</source>
         <translation>Rendszer</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="389"/>
+        <location filename="../utils.cpp" line="403"/>
         <source>Architecture</source>
         <translation>Architektúra</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="532"/>
+        <location filename="../utils.cpp" line="568"/>
         <source>Exception</source>
         <translation>Kivétel</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="535"/>
+        <location filename="../utils.cpp" line="571"/>
         <source> has encountered a problem.</source>
         <translation> hibába ütközött.</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="538"/>
+        <location filename="../utils.cpp" line="574"/>
         <source> may need to Restart. Please report the error to developer.</source>
         <translation> lehet, hogy újraindítást igényel. Kérjük, jelentse a hibát a fejlesztőnek.</translation>
     </message>
@@ -1971,7 +2496,7 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
     </message>
     <message>
         <location filename="../dictionaryrows.cpp" line="48"/>
-        <location filename="../dictionaryrows.cpp" line="305"/>
+        <location filename="../dictionaryrows.cpp" line="319"/>
         <source>bundled</source>
         <translation>beépített</translation>
     </message>
@@ -2006,42 +2531,43 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
         <translation>A kuka eltávolítja; később újra letölthető.</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="150"/>
-        <location filename="../customcss.cpp" line="88"/>
-        <location filename="../customjs.cpp" line="84"/>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
+        <location filename="../chatwallpaper.cpp" line="151"/>
+        <location filename="../customcss.cpp" line="89"/>
+        <location filename="../customjs.cpp" line="85"/>
+        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="148"/>
         <source>Cannot create %1</source>
         <translation>Nem hozható létre: %1</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="156"/>
+        <location filename="../chatwallpaper.cpp" line="157"/>
         <source>Cannot write %1</source>
         <translation>Nem írható: %1</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="17"/>
+        <location filename="../backup.cpp" line="23"/>
+        <location filename="../backup.cpp" line="50"/>
         <source>Could not run &apos;tar&apos;</source>
         <translation>Nem sikerült futtatni a „tar” parancsot</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="36"/>
+        <location filename="../backup.cpp" line="89"/>
         <source>Nothing to back up</source>
         <translation>Nincs mit biztonsági menteni</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="74"/>
+        <location filename="../backup.cpp" line="156"/>
         <source>Cannot copy %1</source>
         <translation>Nem másolható: %1</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="86"/>
-        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="169"/>
+        <location filename="../backup.cpp" line="208"/>
         <source>Cannot create a temporary directory</source>
         <translation>Nem hozható létre ideiglenes könyvtár</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="119"/>
+        <location filename="../backup.cpp" line="224"/>
         <source>Could not restore the settings file</source>
         <translation>Nem sikerült visszaállítani a beállításfájlt</translation>
     </message>
@@ -2056,37 +2582,37 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
         <translation>Küldés</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="109"/>
+        <location filename="../translator.cpp" line="108"/>
         <source>Unexpected response from the translation service.</source>
         <translation>Váratlan válasz a fordítószolgáltatástól.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="126"/>
+        <location filename="../translator.cpp" line="125"/>
         <source>The translation service returned no text.</source>
         <translation>A fordítószolgáltatás nem adott vissza szöveget.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="246"/>
+        <location filename="../translator.cpp" line="243"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Nincs fordítási végpont beállítva (Beállítások → Fordítás).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="252"/>
+        <location filename="../translator.cpp" line="249"/>
         <source>Nothing to translate.</source>
         <translation>Nincs mit lefordítani.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="278"/>
+        <location filename="../translator.cpp" line="275"/>
         <source>Translation failed.</source>
         <translation>A fordítás sikertelen volt.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="86"/>
+        <location filename="../aiassistant.cpp" line="84"/>
         <source>Unexpected response from the AI service.</source>
         <translation>Váratlan válasz az AI-szolgáltatástól.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="108"/>
+        <location filename="../aiassistant.cpp" line="106"/>
         <source>The AI service returned no text.</source>
         <translation>Az AI-szolgáltatás nem adott vissza szöveget.</translation>
     </message>
@@ -2116,399 +2642,418 @@ Akinél ez a mappa van, meg tudja nyitni az Ön WhatsApp-munkamenetét. Az alkal
         <translation>Microsoft Phi-3, méretéhez képest erős.</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="470"/>
+        <location filename="../webtweaks.cpp" line="575"/>
         <source>Switch to light theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="471"/>
+        <location filename="../webtweaks.cpp" line="576"/>
         <source>Switch to dark theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="472"/>
+        <location filename="../webtweaks.cpp" line="577"/>
         <source>Show the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="473"/>
+        <location filename="../webtweaks.cpp" line="578"/>
         <source>Blur the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="474"/>
+        <location filename="../webtweaks.cpp" line="579"/>
         <source>Zoom in</source>
         <comment>WebTweaks</comment>
         <translation>Nagyítás</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="475"/>
+        <location filename="../webtweaks.cpp" line="580"/>
         <source>Zoom out</source>
         <comment>WebTweaks</comment>
         <translation>Kicsinyítés</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="476"/>
+        <location filename="../webtweaks.cpp" line="581"/>
         <source>Reset zoom</source>
         <comment>WebTweaks</comment>
         <translation>Nagyítás visszaállítása</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="477"/>
+        <location filename="../webtweaks.cpp" line="582"/>
         <source>Collapse the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Csevegéslista összecsukása</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="478"/>
+        <location filename="../webtweaks.cpp" line="583"/>
         <source>Show the chat list</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1047"/>
+        <location filename="../mainwindow_webengine.cpp" line="356"/>
         <source>Reloading...</source>
         <translation>Újratöltés...</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="207"/>
+        <location filename="../main.cpp" line="215"/>
         <source>Nothing to migrate from &quot;%1&quot; — already migrated, or no data found there.</source>
         <translation>Nincs mit áttelepíteni innen: „%1” — már át lett telepítve, vagy nem található ott adat.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Would copy:</source>
         <translation>Másolásra kerülne:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Copied:</source>
         <translation>Másolva:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="216"/>
+        <location filename="../main.cpp" line="224"/>
         <source>Run again without --dry-run to perform the copy.</source>
         <translation>Futtassa újra --dry-run nélkül a másolás végrehajtásához.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="684"/>
+        <location filename="../main.cpp" line="740"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Funkciógazdag, Qt WebEngine alapú WhatsApp webkliens</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="691"/>
+        <location filename="../main.cpp" line="747"/>
         <source>Displays help on commandline options</source>
         <translation>Megjeleníti a parancssori kapcsolók súgóját</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="696"/>
+        <location filename="../main.cpp" line="752"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Megnyitja a Beállítások ablakot a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="701"/>
+        <location filename="../main.cpp" line="757"/>
         <source>Locks a running instance of </source>
         <translation>Zárolja a futó példányt: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="707"/>
+        <location filename="../main.cpp" line="763"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Megnyitja a Névjegy ablakot a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="712"/>
+        <location filename="../main.cpp" line="768"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Megnyitja az ütemezett üzenetek ablakot a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="719"/>
+        <location filename="../main.cpp" line="775"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Sötét és világos téma közötti váltás a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="726"/>
+        <location filename="../main.cpp" line="782"/>
         <source>Reload the app in a running instance of </source>
         <translation>Újratölti az alkalmazást a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="732"/>
+        <location filename="../main.cpp" line="788"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Megnyitja az új csevegés ablakot a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="745"/>
+        <location filename="../main.cpp" line="801"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>Futtatás különálló fiókként saját munkamenettel és beállításokkal, saját ablakban</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="755"/>
+        <location filename="../main.cpp" line="811"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Belső: várakozás a megadott azonosítójú folyamat kilépésére indítás előtt, az „Újraindítás most” használja</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="762"/>
+        <location filename="../main.cpp" line="818"/>
         <source>Show main window of running instance of </source>
         <translation>Megjeleníti a főablakot a futó példányban: </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="769"/>
+        <location filename="../main.cpp" line="825"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Beállítások és bejelentkezett munkamenet átmásolása egy korábbi telepítésből (pl. a régebbi „whatsie” verzióból) ebbe, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="776"/>
+        <location filename="../main.cpp" line="832"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>A --migrate-from kapcsolóval együtt csak azt jelenti, mi kerülne átmásolásra</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="794"/>
+        <location filename="../main.cpp" line="850"/>
         <source>Print the current unread message count and exit</source>
         <translation>Az aktuális olvasatlan üzenetek számának kiírása és kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="856"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Üzenet küldése a futó példányon keresztül, majd kilépés (szükséges a --to és a --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="804"/>
+        <location filename="../main.cpp" line="860"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Címzett a --send számára: telefonszám (nemzetközi), csoportazonosító vagy névjegynév</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="809"/>
+        <location filename="../main.cpp" line="865"/>
         <source>Message text for --send</source>
         <translation>Üzenetszöveg a --send számára</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="812"/>
+        <location filename="../main.cpp" line="868"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Fájl csatolása a --send számára (a --message, ha meg van adva, képaláírás lesz)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="873"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Képaláírás a --file melléklethez (a --message álneve)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="821"/>
+        <location filename="../main.cpp" line="877"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>Hogyan kézbesít a --send: &apos;web&apos; (a futó WhatsApp Web-munkamenet) vagy &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="827"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Az ilyen nevű mentett sablon használata --send üzenetként (a {{fields}} kitöltése a --var kapcsolóval)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="888"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Sablonmező kitöltése: kulcs=érték (ismételhető)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="836"/>
+        <location filename="../main.cpp" line="892"/>
         <source>List the saved message templates and exit</source>
         <translation>A mentett üzenetsablonok listázása és kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Üzenetsablon mentése (vagy cseréje), majd kilépés: név=szövegtörzs</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="843"/>
+        <location filename="../main.cpp" line="899"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Az ilyen nevű mentett üzenetsablon törlése, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="848"/>
+        <location filename="../main.cpp" line="904"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Bejövő üzenetekre adott automatikus válasz bekapcsolása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="851"/>
+        <location filename="../main.cpp" line="907"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Automatikus válasz kikapcsolása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="854"/>
+        <location filename="../main.cpp" line="910"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>Az aktív automatikus válasz szabályok listázása (állapottal együtt) és kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="857"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Ezen JSON-fájl használata az automatikus válasz szabályok forrásaként, majd kilépés (üres a törléshez)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="919"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>A Cloud API telefonszám-azonosítójának beállítása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="867"/>
+        <location filename="../main.cpp" line="923"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>A Cloud API hozzáférési token beállítása, majd kilépés (a fiók konfigurációjában tárolva)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="928"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>A Cloud API Graph-verziójának (pl. v21.0) beállítása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="876"/>
+        <location filename="../main.cpp" line="932"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Annak megjelenítése, hogy a Cloud API be van-e állítva, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="935"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>A --send --backend cloud kapcsolókhoz: e Meta által jóváhagyott sablon küldése</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="939"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Nyelvkód a --cloud-template számára (pl. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="887"/>
+        <location filename="../main.cpp" line="943"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>Pozicionális szövegtörzs-paraméter a --cloud-template számára (ismételhető)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="892"/>
+        <location filename="../main.cpp" line="948"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>A helyi HTTP API engedélyezése, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="895"/>
+        <location filename="../main.cpp" line="951"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>A helyi HTTP API letiltása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="954"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>A helyi HTTP API portjának beállítása (alapértelmezett: 8590), majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="958"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>A helyi HTTP API Bearer-tokenjének beállítása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="962"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>A helyi HTTP API konfigurációjának megjelenítése, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="910"/>
+        <location filename="../main.cpp" line="988"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Cloud API webhookok fogadásának engedélyezése, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="913"/>
+        <location filename="../main.cpp" line="991"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Cloud API webhookok fogadásának letiltása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="994"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>A Cloud API webhook ellenőrző tokenjének beállítása, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="998"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>A Meta alkalmazástitok beállítása a webhook-aláírások ellenőrzéséhez, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="924"/>
+        <location filename="../main.cpp" line="1002"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>A Cloud API webhook konfigurációjának megjelenítése, majd kilépés</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1328"/>
+        <location filename="../main.cpp" line="1466"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1430"/>
+        <location filename="../main.cpp" line="1563"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Indítási összeomlásból helyreállítva biztonságos megjelenítésre váltással. Ezt módosíthatja itt: Beállítások → Teljesítmény.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="966"/>
         <source>Run as an MCP server on stdin/stdout, for AI clients</source>
         <translation>Futtatás MCP-kiszolgálóként a stdin/stdout csatornán, MI-kliensek számára</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="969"/>
         <source>Allow AI clients to read chats, then exit</source>
         <translation>A csevegések olvasásának engedélyezése MI-kliensek számára, majd kilépés</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="972"/>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>A csevegések olvasásának letiltása MI-kliensek számára, majd kilépés</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="976"/>
         <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
         <translation>Üzenetek javaslásának engedélyezése MI-kliensek számára (küldés előtt mindegyik megjelenik Önnek), majd kilépés</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1247"/>
         <source>Export profile</source>
         <translation>Profil exportálása</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1269"/>
         <source>If you forget the password, the archive cannot be recovered.</source>
         <translation>Ha elfelejti a jelszót, az archívum nem állítható helyre.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="985"/>
         <source>Load WhatsApp Web, report whether it worked, and exit</source>
         <translation>A WhatsApp Web betöltése, az eredmény jelentése és kilépés</translation>
     </message>
     <message>
+        <location filename="../sealedfile.cpp" line="112"/>
+        <location filename="../sealedfile.cpp" line="166"/>
         <source>Not enough memory</source>
         <translation>Nincs elég memória</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1262"/>
         <source>Password (at least %1 characters)</source>
         <translation>Jelszó (legalább %1 karakter)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1256"/>
         <source>Protect it with a password</source>
         <translation>Védelem jelszóval</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1263"/>
         <source>Repeat the password</source>
         <translation>Jelszó megismétlése</translation>
     </message>
     <message>
+        <location filename="../appprofile.cpp" line="58"/>
         <source>Safe mode</source>
         <translation>Csökkentett mód</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="980"/>
         <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
         <translation>Indítás GPU, egyéni CSS, bővítmények, témák és helyesírás-ellenőrzés nélkül, egy probléma okának megkereséséhez</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1250"/>
         <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
         <translation>Az archívum tartalmazni fogja a bejelentkezett WhatsApp-munkamenetét: aki megnyitja, használhatja a fiókját.</translation>
     </message>
     <message>
+        <location filename="../backup.cpp" line="124"/>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Hibás a jelszó, vagy a fájl sérült.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="491"/>
         <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
         <translation>Már közel %1 ember használja nap mint nap a Whatlyt, és a számuk folyamatosan nő. Eddig több mint %2 alkalommal töltötték le.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="500"/>
         <source>Give Whatly a star on GitHub</source>
         <translation>Csillagozza a Whatlyt a GitHubon</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="496"/>
         <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
         <translation>Ha tetszik Önnek, sokat segít, ha mesél róla a barátainak, vagy csillagot ad neki a GitHubon. Köszönjük!</translation>
     </message>
@@ -2593,50 +3138,52 @@ Please setup the password in the Settings first.</source>
 <context>
     <name>ScheduledMessages</name>
     <message>
-        <location filename="../scheduledmessages.cpp" line="245"/>
+        <location filename="../scheduledmessages.cpp" line="308"/>
         <source>Timed out waiting for the message to send</source>
         <translation>Időtúllépés történt az üzenet küldésére várva</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="325"/>
+        <location filename="../scheduledmessages.cpp" line="391"/>
         <source>Daily</source>
         <translation>Naponta</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="327"/>
+        <location filename="../scheduledmessages.cpp" line="393"/>
         <source>Weekdays</source>
         <translation>Hétköznapokon</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="329"/>
+        <location filename="../scheduledmessages.cpp" line="395"/>
         <source>Weekly</source>
         <translation>Hetente</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="333"/>
+        <location filename="../scheduledmessages.cpp" line="399"/>
         <source>Once</source>
         <translation>Egyszer</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="339"/>
+        <location filename="../scheduledmessages.cpp" line="405"/>
         <source>Sent</source>
         <translation>Elküldve</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="341"/>
+        <location filename="../scheduledmessages.cpp" line="407"/>
         <source>Failed</source>
         <translation>Sikertelen</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="345"/>
+        <location filename="../scheduledmessages.cpp" line="411"/>
         <source>Pending</source>
         <translation>Függőben</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="255"/>
         <source>The chat did not open. Check the number and your connection.</source>
         <translation>A csevegés nem nyílt meg. Ellenőrizze a számot és a kapcsolatot.</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="256"/>
         <source>No WhatsApp window is open</source>
         <translation>Nincs megnyitott WhatsApp-ablak</translation>
     </message>
@@ -2645,8 +3192,9 @@ Please setup the password in the Settings first.</source>
     <name>ScheduledMessagesDialog</name>
     <message>
         <location filename="../scheduledmessagesdialog.cpp" line="22"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="114"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="120"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="131"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="137"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="172"/>
         <source>Scheduled messages</source>
         <translation>Ütemezett üzenetek</translation>
     </message>
@@ -2734,35 +3282,37 @@ Please setup the password in the Settings first.</source>
         <translation>Ütemezés</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="89"/>
         <source>Remove selected</source>
         <translation>Kijelölt eltávolítása</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="87"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="90"/>
         <source>Clear sent/failed</source>
         <translation>Elküldött/sikertelen törlése</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="88"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="91"/>
         <source>Close</source>
         <translation>Bezárás</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="115"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="132"/>
         <source>Enter a phone number and a message.</source>
         <translation>Adjon meg egy telefonszámot és egy üzenetet.</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="121"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="138"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Az időpont a múltban van — elküldi ezt az üzenetet most?</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
         <source>Try again</source>
         <translation>Újra</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="173"/>
         <source>This message may already have been sent. Check the chat first. Send it again?</source>
         <translation>Lehet, hogy ez az üzenet már el lett küldve. Először ellenőrizze a csevegést. Elküldi újra?</translation>
     </message>
@@ -2801,11 +3351,11 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="198"/>
-        <location filename="../settingswidget.ui" line="2041"/>
-        <location filename="../settingswidget.ui" line="2085"/>
-        <location filename="../settingswidget.ui" line="2252"/>
-        <location filename="../settingswidget.cpp" line="1735"/>
-        <location filename="../settingswidget.cpp" line="2036"/>
+        <location filename="../settingswidget.ui" line="2098"/>
+        <location filename="../settingswidget.ui" line="2142"/>
+        <location filename="../settingswidget.ui" line="2309"/>
+        <location filename="../settingswidget_connections.cpp" line="69"/>
+        <location filename="../settingswidget_performance.cpp" line="31"/>
         <source>Automatic</source>
         <translation>Automatikus</translation>
     </message>
@@ -2861,7 +3411,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="326"/>
-        <location filename="../settingswidget.ui" line="1350"/>
+        <location filename="../settingswidget.ui" line="1364"/>
         <source> Secs</source>
         <translation> mp</translation>
     </message>
@@ -3143,7 +3693,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="701"/>
-        <location filename="../settingswidget.cpp" line="1647"/>
+        <location filename="../settingswidget_appearance.cpp" line="181"/>
         <source>Custom CSS</source>
         <translation>Egyéni CSS</translation>
     </message>
@@ -3200,7 +3750,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="766"/>
-        <location filename="../settingswidget.cpp" line="2642"/>
+        <location filename="../settingswidget_spelling.cpp" line="31"/>
         <source>Check spelling as I type</source>
         <translation>Helyesírás ellenőrzése gépelés közben</translation>
     </message>
@@ -3256,7 +3806,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="841"/>
-        <location filename="../settingswidget.cpp" line="1623"/>
+        <location filename="../settingswidget_appearance.cpp" line="157"/>
         <source>Chat wallpaper</source>
         <translation>Csevegési háttérkép</translation>
     </message>
@@ -3379,1145 +3929,1165 @@ Please setup the password in the Settings first.</source>
         <translation>  Engedélyek megjelenítése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1292"/>
+        <location filename="../settingswidget.ui" line="1306"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable lock screen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Zárolási képernyő engedélyezése.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1295"/>
+        <location filename="../settingswidget.ui" line="1309"/>
         <source>Enable App lock on start</source>
         <translation>Alkalmazászár engedélyezése indításkor</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1302"/>
+        <location filename="../settingswidget.ui" line="1316"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When the window hides to the system tray, lock it behind the passcode. Requires a password to be set.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Amikor az ablak a rendszertálcára rejtőzik, zárolja a jelkód mögé. Ehhez jelszó beállítása szükséges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1305"/>
+        <location filename="../settingswidget.ui" line="1319"/>
         <source>Lock when hidden to tray</source>
         <translation>Zárolás tálcára rejtéskor</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1312"/>
+        <location filename="../settingswidget.ui" line="1326"/>
         <source>Also lock Whatly when the desktop session locks. Requires a password to be set. (Linux)</source>
         <translation>A Whatly zárolása akkor is, amikor az asztali munkamenet zárolódik. Ehhez jelszó beállítása szükséges. (Linux)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1315"/>
+        <location filename="../settingswidget.ui" line="1329"/>
         <source>Lock when the screen locks</source>
         <translation>Zárolás képernyőzárkor</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1322"/>
+        <location filename="../settingswidget.ui" line="1336"/>
         <source>Current Password</source>
         <translation>Jelenlegi jelszó</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1329"/>
-        <location filename="../settingswidget.ui" line="1363"/>
+        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1377"/>
         <source>Change password</source>
         <translation>Jelszó módosítása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1332"/>
-        <location filename="../settingswidget.ui" line="1441"/>
+        <location filename="../settingswidget.ui" line="1346"/>
+        <location filename="../settingswidget.ui" line="1455"/>
         <source>Change</source>
         <translation>Módosítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1357"/>
         <source>Enable auto locking after</source>
         <translation>Automatikus zárolás engedélyezése ennyi idő után:</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1366"/>
+        <location filename="../settingswidget.ui" line="1380"/>
         <source>Reset</source>
         <translation>Alaphelyzet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1398"/>
+        <location filename="../settingswidget.ui" line="1412"/>
         <source>View password</source>
         <translation>Jelszó megtekintése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1425"/>
+        <location filename="../settingswidget.ui" line="1439"/>
         <source>Default Download location</source>
         <translation>Alapértelmezett letöltési hely</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1438"/>
+        <location filename="../settingswidget.ui" line="1452"/>
         <source>Change Download Location</source>
         <translation>Letöltési hely módosítása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1457"/>
+        <location filename="../settingswidget.ui" line="1497"/>
         <source>Storage </source>
         <translation>Tárhely </translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1477"/>
+        <location filename="../settingswidget.ui" line="1517"/>
         <source>Property</source>
         <translation>Tulajdonság</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1484"/>
+        <location filename="../settingswidget.ui" line="1524"/>
         <source>  Clear (requires restart)</source>
         <translation>  Törlés (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1495"/>
+        <location filename="../settingswidget.ui" line="1535"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Persistent data includes persistent cookies, HTML5 local storage, and visited links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az állandó adatok tartalmazzák az állandó sütiket, a HTML5 helyi tárhelyet és a meglátogatott hivatkozásokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1498"/>
+        <location filename="../settingswidget.ui" line="1538"/>
         <source>Persistent data</source>
         <translation>Állandó adatok</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1505"/>
-        <location filename="../settingswidget.ui" line="1525"/>
+        <location filename="../settingswidget.ui" line="1545"/>
+        <location filename="../settingswidget.ui" line="1565"/>
         <source>-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1515"/>
+        <location filename="../settingswidget.ui" line="1555"/>
         <source>The HTTP/media cache. Clearing it is safe — it is re-downloaded as needed.</source>
         <translation>A HTTP/média gyorsítótár. A törlése biztonságos — szükség szerint újra letöltődik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1518"/>
+        <location filename="../settingswidget.ui" line="1558"/>
         <source>Cache</source>
         <translation>Gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1535"/>
+        <location filename="../settingswidget.ui" line="1575"/>
         <source>  Clear cache</source>
         <translation>  Gyorsítótár törlése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1558"/>
+        <location filename="../settingswidget.ui" line="1598"/>
         <source>Size</source>
         <translation>Méret</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1580"/>
+        <location filename="../settingswidget.ui" line="1620"/>
         <source>Action</source>
         <translation>Művelet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1594"/>
+        <location filename="../settingswidget.ui" line="1634"/>
         <source>Backup</source>
         <translation>Biztonsági mentés</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1601"/>
+        <location filename="../settingswidget.ui" line="1641"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
         <translation>Mentse ezt a fiókot (beállítások, munkamenet és bővítmények) egy .tar.gz archívumba. Az archívum tartalmazza a bejelentkezett munkamenetét — tartsa bizalmasan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1604"/>
+        <location filename="../settingswidget.ui" line="1644"/>
         <source>Export profile…</source>
         <translation>Profil exportálása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1611"/>
+        <location filename="../settingswidget.ui" line="1651"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
         <translation>Fiók visszaállítása egy .tar.gz archívumból. Ez felülírja a jelenlegi adatokat, és újraindítást igényel.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1614"/>
+        <location filename="../settingswidget.ui" line="1654"/>
         <source>Import profile…</source>
         <translation>Profil importálása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1639"/>
+        <location filename="../settingswidget.ui" line="1679"/>
         <source>Performance (requires restart)</source>
         <translation>Teljesítmény (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1645"/>
+        <location filename="../settingswidget.ui" line="1685"/>
         <source>Fine-tune the rendering engine. The defaults are safe on most systems; if the window is blank or the app crashes on start, or if it stutters, try changing these. Changes apply after a restart.</source>
         <translation>Finomhangolja a megjelenítő motort. Az alapértelmezések a legtöbb rendszeren biztonságosak; ha az ablak üres vagy az alkalmazás indításkor összeomlik, esetleg szaggat, próbálja meg módosítani ezeket. A módosítások újraindítás után lépnek életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1655"/>
+        <location filename="../settingswidget.ui" line="1695"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
         <translation>Megjelenítés teljes egészében a CPU-n (--disable-gpu). Megoldja az üres ablakokat és az indítási összeomlásokat egyes GPU/illesztőprogram-konfigurációkon. Linuxon alapértelmezett.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1658"/>
+        <location filename="../settingswidget.ui" line="1698"/>
         <source>Disable GPU acceleration</source>
         <translation>GPU-gyorsítás letiltása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1665"/>
+        <location filename="../settingswidget.ui" line="1705"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
         <translation>Az oldal összeállítása a CPU-n (--disable-gpu-compositing). Elkerüli az elavult képkockák miatti villogást egyes illesztőprogramokon.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1668"/>
+        <location filename="../settingswidget.ui" line="1708"/>
         <source>Disable GPU compositing</source>
         <translation>GPU-kompozitálás letiltása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1675"/>
+        <location filename="../settingswidget.ui" line="1715"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
         <translation>GPU VSync letiltása (--disable-gpu-vsync). Csökkentheti a bemeneti késleltetést a képszakadás árán.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1678"/>
+        <location filename="../settingswidget.ui" line="1718"/>
         <source>Disable GPU VSync</source>
         <translation>GPU VSync letiltása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1685"/>
+        <location filename="../settingswidget.ui" line="1725"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
         <translation>A GPU-folyamat futtatása a fő folyamaton belül (--in-process-gpu). Kerülőmegoldás egyes homokozóban futó konfigurációkhoz.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1688"/>
+        <location filename="../settingswidget.ui" line="1728"/>
         <source>Run GPU in-process</source>
         <translation>GPU futtatása folyamaton belül</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1695"/>
+        <location filename="../settingswidget.ui" line="1735"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
         <translation>Gyorsítás kényszerítése még akkor is, ha az illesztőprogram tiltólistán van (--ignore-gpu-blocklist). Próbálja ezt a GPU visszakapcsolásához.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1698"/>
+        <location filename="../settingswidget.ui" line="1738"/>
         <source>Ignore GPU blocklist</source>
         <translation>GPU-tiltólista figyelmen kívül hagyása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1705"/>
+        <location filename="../settingswidget.ui" line="1745"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
         <translation>Minden futtatása egyetlen folyamatban (--single-process). Kevesebb memóriát használ, de kevésbé stabil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1708"/>
+        <location filename="../settingswidget.ui" line="1748"/>
         <source>Single-process mode (lower memory)</source>
         <translation>Egyfolyamatos mód (kevesebb memória)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1715"/>
+        <location filename="../settingswidget.ui" line="1755"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
         <translation>Egy megjelenítő folyamat megosztása webhelyenként (--process-per-site). Csökkenti a memóriahasználatot.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1718"/>
+        <location filename="../settingswidget.ui" line="1758"/>
         <source>One process per site (lower memory)</source>
         <translation>Egy folyamat webhelyenként (kevesebb memória)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1725"/>
+        <location filename="../settingswidget.ui" line="1765"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
         <translation>A JavaScript-motor megkérése kevesebb memória használatára a sebesség kismértékű csökkenése árán (V8 --optimize-for-size). Ajánlott a tálcán maradó alkalmazáshoz. Figyelmen kívül marad, ha alább JavaScript-memóriakorlát van beállítva.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1728"/>
+        <location filename="../settingswidget.ui" line="1768"/>
         <source>Optimize memory over speed (lower memory)</source>
         <translation>Memória optimalizálása a sebesség helyett (kevesebb memória)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1735"/>
+        <location filename="../settingswidget.ui" line="1775"/>
         <source>Hide contact names and message previews in the chat list (hover to reveal one). Useful when sharing your screen. The open conversation is untouched.</source>
         <translation>Névjegyek neveinek és üzenet-előnézeteinek elrejtése a csevegéslistában (rámutatással felfedhető egy). Hasznos képernyőmegosztáskor. A megnyitott beszélgetés érintetlen marad.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1738"/>
+        <location filename="../settingswidget.ui" line="1778"/>
         <source>Focus mode (hide chat-list previews)</source>
         <translation>Fókusz mód (csevegéslista előnézeteinek elrejtése)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1745"/>
+        <location filename="../settingswidget.ui" line="1785"/>
         <source>Default photos and videos to HD quality in the media editor. Depends on WhatsApp Web&apos;s layout; if a WhatsApp update breaks it, turn it off.</source>
         <translation>Fényképek és videók alapértelmezett HD minősége a médiaszerkesztőben. A WhatsApp Web elrendezésétől függ; ha egy WhatsApp-frissítés elrontja, kapcsolja ki.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1748"/>
+        <location filename="../settingswidget.ui" line="1788"/>
         <source>Send photos and videos in HD by default</source>
         <translation>Fényképek és videók küldése alapértelmezés szerint HD-ban</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1757"/>
+        <location filename="../settingswidget.ui" line="1797"/>
         <source>Hold a message for a few seconds after you press Enter, showing an &quot;Undo&quot; button before it is actually sent. Press Enter again to send at once.</source>
         <translation>Üzenet visszatartása néhány másodpercig az Enter lenyomása után, egy „Visszavonás” gomb megjelenítésével a tényleges küldés előtt. Nyomja meg újra az Entert az azonnali küldéshez.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1760"/>
+        <location filename="../settingswidget.ui" line="1800"/>
         <source>Undo send (hold Enter-sent messages briefly)</source>
         <translation>Küldés visszavonása (Enterrel küldött üzenetek rövid visszatartása)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1767"/>
+        <location filename="../settingswidget.ui" line="1807"/>
         <source>How long to hold a message before it is sent.</source>
         <translation>Mennyi ideig tartsa vissza az üzenetet a küldés előtt.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1770"/>
+        <location filename="../settingswidget.ui" line="1810"/>
         <source> s</source>
         <translation> mp</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1785"/>
+        <location filename="../settingswidget.ui" line="1825"/>
         <source>Inline translation</source>
         <translation>Beágyazott fordítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1791"/>
+        <location filename="../settingswidget.ui" line="1831"/>
         <source>Translate selected text or your message box through a LibreTranslate-compatible service. The request is made by the app, so the endpoint and key never reach WhatsApp Web. Bind keys to &quot;Translate selection&quot; / &quot;Translate message box&quot; in Shortcuts, or use the command palette.</source>
         <translation>Kijelölt szöveg vagy az üzenetmező lefordítása egy LibreTranslate-kompatibilis szolgáltatáson keresztül. A kérést az alkalmazás indítja, így a végpont és a kulcs sosem jut el a WhatsApp Web felületére. Rendeljen billentyűket a „Kijelölés fordítása” / „Üzenetmező fordítása” műveletekhez a Gyorsbillentyűknél, vagy használja a parancspalettát.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1794"/>
+        <location filename="../settingswidget.ui" line="1834"/>
         <source>Enable inline translation</source>
         <translation>Beágyazott fordítás engedélyezése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1801"/>
-        <location filename="../settingswidget.ui" line="1871"/>
+        <location filename="../settingswidget.ui" line="1841"/>
+        <location filename="../settingswidget.ui" line="1911"/>
         <source>Endpoint</source>
         <translation>Végpont</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1808"/>
+        <location filename="../settingswidget.ui" line="1848"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
         <translation>Egy LibreTranslate-kompatibilis „/translate” URL, pl. http://localhost:5000/translate saját kiszolgáló esetén.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1811"/>
+        <location filename="../settingswidget.ui" line="1851"/>
         <source>https://your-libretranslate/translate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1818"/>
-        <location filename="../settingswidget.ui" line="1905"/>
+        <location filename="../settingswidget.ui" line="1858"/>
+        <location filename="../settingswidget.ui" line="1945"/>
         <source>API key (optional)</source>
         <translation>API-kulcs (opcionális)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1825"/>
+        <location filename="../settingswidget.ui" line="1865"/>
         <source>Only needed by endpoints that require one. Stored locally.</source>
         <translation>Csak az ezt igénylő végpontokhoz szükséges. Helyben tárolódik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1835"/>
+        <location filename="../settingswidget.ui" line="1875"/>
         <source>Target language</source>
         <translation>Célnyelv</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1842"/>
+        <location filename="../settingswidget.ui" line="1882"/>
         <source>Two-letter code to translate into (e.g. en, es, fr). Leave empty to use the app&apos;s language. The source language is detected automatically.</source>
         <translation>Kétbetűs nyelvkód, amelyre fordítani kell (pl. hu, en, es). Hagyja üresen az alkalmazás nyelvének használatához. A forrásnyelv felismerése automatikus.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1845"/>
+        <location filename="../settingswidget.ui" line="1885"/>
         <source>app language</source>
         <translation>alkalmazás nyelve</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1855"/>
+        <location filename="../settingswidget.ui" line="1895"/>
         <source>AI assistant</source>
         <translation>AI-asszisztens</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1861"/>
+        <location filename="../settingswidget.ui" line="1901"/>
         <source>Summarise a chat, improve your draft or suggest a reply through an OpenAI-compatible service. The chat text is sent to that service, so use one you trust (a local runner keeps it on your machine). The request is made by the app, so the endpoint and key never reach WhatsApp Web. Actions live in the command palette and Shortcuts.</source>
         <translation>Csevegés összegzése, piszkozat javítása vagy válasz javaslata egy OpenAI-kompatibilis szolgáltatáson keresztül. A csevegés szövege elküldésre kerül annak a szolgáltatásnak, ezért olyat használjon, amelyben megbízik (egy helyi futtató a gépén tartja). A kérést az alkalmazás indítja, így a végpont és a kulcs sosem jut el a WhatsApp Web felületére. A műveletek a parancspalettán és a Gyorsbillentyűknél találhatók.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1864"/>
+        <location filename="../settingswidget.ui" line="1904"/>
         <source>Enable AI assistant</source>
         <translation>AI-asszisztens engedélyezése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1878"/>
+        <location filename="../settingswidget.ui" line="1918"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
         <translation>Egy OpenAI-kompatibilis /chat/completions URL, pl. https://api.openai.com/v1/chat/completions vagy http://localhost:11434/v1/chat/completions helyi Ollama esetén.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1881"/>
+        <location filename="../settingswidget.ui" line="1921"/>
         <source>https://api.openai.com/v1/chat/completions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1888"/>
+        <location filename="../settingswidget.ui" line="1928"/>
         <source>Model</source>
         <translation>Modell</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1895"/>
+        <location filename="../settingswidget.ui" line="1935"/>
         <source>The model name the endpoint expects, e.g. gpt-4o-mini or llama3.</source>
         <translation>A végpont által várt modellnév, pl. gpt-4o-mini vagy llama3.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1898"/>
+        <location filename="../settingswidget.ui" line="1938"/>
         <source>e.g. gpt-4o-mini</source>
         <translation>pl. gpt-4o-mini</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1912"/>
+        <location filename="../settingswidget.ui" line="1952"/>
         <source>Sent as a Bearer token. Not needed by most local runners. Stored locally.</source>
         <translation>Bearer-tokenként kerül elküldésre. A legtöbb helyi futtatónál nem szükséges. Helyben tárolódik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1929"/>
+        <location filename="../settingswidget.ui" line="1969"/>
         <source>Local models (Ollama)</source>
         <translation>Helyi modellek (Ollama)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1938"/>
+        <location filename="../settingswidget.ui" line="1978"/>
         <source>Check for a local Ollama and list its installed models.</source>
         <translation>Helyi Ollama keresése és a telepített modelljeinek listázása.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1941"/>
+        <location filename="../settingswidget.ui" line="1981"/>
         <source>Detect Ollama</source>
         <translation>Ollama észlelése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1957"/>
+        <location filename="../settingswidget.ui" line="1997"/>
         <source>Installed model</source>
         <translation>Telepített modell</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1964"/>
+        <location filename="../settingswidget.ui" line="2004"/>
         <source>Pick one of the models already installed in Ollama; it becomes the model above.</source>
         <translation>Válassza ki az Ollamában már telepített modellek egyikét; ez lesz a fenti modell.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1971"/>
+        <location filename="../settingswidget.ui" line="2011"/>
         <source>Download a light model</source>
         <translation>Könnyű modell letöltése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1980"/>
+        <location filename="../settingswidget.ui" line="2020"/>
         <source>Light, fast models that run well on modest hardware.</source>
         <translation>Könnyű, gyors modellek, amelyek jól futnak szerényebb hardveren is.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1987"/>
+        <location filename="../settingswidget.ui" line="2027"/>
         <source>Download</source>
         <translation>Letöltés</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2019"/>
+        <location filename="../settingswidget.ui" line="2059"/>
         <source>Stop WebRTC from revealing your local IP address over non-proxied connections.</source>
         <translation>A WebRTC megakadályozása abban, hogy felfedje a helyi IP-címét a proxyn kívüli kapcsolatokon.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2022"/>
+        <location filename="../settingswidget.ui" line="2062"/>
         <source>Prevent WebRTC IP leak</source>
         <translation>WebRTC IP-szivárgás megakadályozása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2031"/>
+        <location filename="../settingswidget.ui" line="2088"/>
         <source>JavaScript memory limit</source>
         <translation>JavaScript-memóriakorlát</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2038"/>
+        <location filename="../settingswidget.ui" line="2095"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
         <translation>A JavaScript heap korlátozása (V8 --max-old-space-size). 0 = automatikus. Csökkentse, ha az alkalmazás túl sok RAM-ot használ.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2044"/>
-        <location filename="../settingswidget.ui" line="2088"/>
+        <location filename="../settingswidget.ui" line="2101"/>
+        <location filename="../settingswidget.ui" line="2145"/>
         <source> MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2061"/>
+        <location filename="../settingswidget.ui" line="2118"/>
         <source>HTTP cache</source>
         <translation>HTTP-gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2068"/>
+        <location filename="../settingswidget.ui" line="2125"/>
         <source>Where to keep the HTTP cache. Memory clears on exit; None disables caching.</source>
         <translation>Hol tárolja a HTTP-gyorsítótárat. A Memória kilépéskor törlődik; a Nincs letiltja a gyorsítótárazást.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2075"/>
+        <location filename="../settingswidget.ui" line="2132"/>
         <source>Max size</source>
         <translation>Maximális méret</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2082"/>
+        <location filename="../settingswidget.ui" line="2139"/>
         <source>Maximum on-disk cache size. 0 = automatic.</source>
         <translation>Lemezes gyorsítótár maximális mérete. 0 = automatikus.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2105"/>
+        <location filename="../settingswidget.ui" line="2162"/>
         <source>Font hinting</source>
         <translation>Betűtipp-igazítás (hinting)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2112"/>
+        <location filename="../settingswidget.ui" line="2169"/>
         <source>How glyph edges are snapped to pixels. Automatic follows your system; a lighter level can fix heavy or uneven text.</source>
         <translation>Hogyan illeszkednek a karakterek szélei a képpontokhoz. Az Automatikus a rendszert követi; egy enyhébb szint kijavíthatja a túl vastag vagy egyenetlen szöveget.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2123"/>
+        <location filename="../settingswidget.ui" line="2180"/>
         <source>Free memory by unloading accounts you are not viewing. An unloaded account does not receive messages, and reloads to where it was when you switch back to it. Single-account setups are unaffected.</source>
         <translation>Memória felszabadítása a jelenleg nem nézett fiókok memóriából való eltávolításával. A kiürített fiók nem kap üzeneteket, és visszaváltáskor újratöltődik oda, ahol volt. Az egyfiókos elrendezésekre nincs hatással.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2126"/>
+        <location filename="../settingswidget.ui" line="2183"/>
         <source>Unload inactive accounts from memory</source>
         <translation>Inaktív fiókok kiürítése a memóriából</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2133"/>
+        <location filename="../settingswidget.ui" line="2190"/>
         <source>after</source>
         <translation>ennyi idő után:</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2140"/>
+        <location filename="../settingswidget.ui" line="2197"/>
         <source> min</source>
         <translation> perc</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2155"/>
+        <location filename="../settingswidget.ui" line="2212"/>
         <source>Also unload the account a window was showing, once that window has been minimised or put away to the tray for the same length of time as above. Nothing reaches an unloaded account: while Whatly is away there are no notifications from it and its counts stand still, and it takes a few seconds to come back when you return to the window. Needs the setting above.</source>
         <translation>Az ablak által mutatott fiók kiürítése is, miután az az ablak a fentivel azonos ideig kis méretben volt vagy a tálcára volt rejtve. Semmi sem ér el egy kiürített fiókot: amíg a Whatly távol van, nincsenek belőle értesítések és a számlálói állnak, visszatéréskor pedig néhány másodpercbe telik, míg visszatér. Szükséges hozzá a fenti beállítás.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2158"/>
+        <location filename="../settingswidget.ui" line="2215"/>
         <source>Unload also minimised and hidden accounts</source>
         <translation>Kis méretű és rejtett fiókok kiürítése is</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2168"/>
+        <location filename="../settingswidget.ui" line="2225"/>
         <source>Network &amp; Startup</source>
         <translation>Hálózat és indítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2174"/>
+        <location filename="../settingswidget.ui" line="2231"/>
         <source>Launch Whatly automatically when you log in to your desktop session.</source>
         <translation>A Whatly automatikus indítása, amikor bejelentkezik az asztali munkamenetébe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2177"/>
+        <location filename="../settingswidget.ui" line="2234"/>
         <source>Start Whatly when I log in</source>
         <translation>A Whatly indítása bejelentkezéskor</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2184"/>
+        <location filename="../settingswidget.ui" line="2241"/>
         <source>Let Whatly draw the window&apos;s border and title bar instead of the system, so they follow Whatly&apos;s own theme. On its own this only changes their appearance; tick &quot;Hide the title bar&quot; as well to get rid of the title row altogether. Applies after a restart.</source>
         <translation>A Whatly rajzolja meg az ablak szegélyét és címsorát a rendszer helyett, hogy kövessék a Whatly saját témáját. Önmagában ez csak a megjelenésüket változtatja meg; pipálja be a „Címsor elrejtése” opciót is a címsor teljes eltüntetéséhez. Újraindítás után lép életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2187"/>
+        <location filename="../settingswidget.ui" line="2244"/>
         <source>Use a custom window frame (requires restart)</source>
         <translation>Egyéni ablakkeret használata (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2200"/>
+        <location filename="../settingswidget.ui" line="2257"/>
         <source>Restart Whatly now so the settings above take effect. The windows, and this page with it, come back exactly as they are.</source>
         <translation>Indítsa újra a Whatlyt most, hogy a fenti beállítások életbe lépjenek. Az ablakok, és velük ez az oldal, pontosan úgy térnek vissza, ahogy most vannak.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2203"/>
+        <location filename="../settingswidget.ui" line="2260"/>
         <source>Restart now</source>
         <translation>Újraindítás most</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2210"/>
+        <location filename="../settingswidget.ui" line="2267"/>
         <source>Keep the account tab strip up even when there is only one account, so its &quot;+&quot; is always at hand. With it off, the strip appears once a second account exists; you can still add one with Ctrl+K.</source>
         <translation>Tartsa láthatóan a fióklapok sávját még akkor is, ha csak egy fiók van, hogy a „+” mindig kéznél legyen. Kikapcsolva a sáv akkor jelenik meg, ha már létezik második fiók; ettől még hozzáadhat egyet a Ctrl+K billentyűvel.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2213"/>
+        <location filename="../settingswidget.ui" line="2270"/>
         <source>Show the account tabs even with a single account</source>
         <translation>Fióklapok megjelenítése egyetlen fióknál is</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2220"/>
+        <location filename="../settingswidget.ui" line="2277"/>
         <source>Drop the title bar and put its buttons at the end of the account tab strip, the way a browser does, instead of giving them a row of their own. Switches on the custom window frame, which it needs. Applies after a restart.</source>
         <translation>Hagyja el a címsort, és tegye a gombjait a fióklapok sávjának végére, mint egy böngészőben, ahelyett hogy saját sort adna nekik. Bekapcsolja az egyéni ablakkeretet, amelyre szüksége van. Újraindítás után lép életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2223"/>
+        <location filename="../settingswidget.ui" line="2280"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Címsor elrejtése (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2230"/>
+        <location filename="../settingswidget.ui" line="2287"/>
         <source>Check GitHub once a day for a newer release and let you know. Whatly never downloads or installs anything on its own.</source>
         <translation>Naponta egyszer újabb kiadás keresése a GitHubon és értesítés küldése. A Whatly sosem tölt le vagy telepít semmit magától.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2233"/>
+        <location filename="../settingswidget.ui" line="2290"/>
         <source>Check for updates automatically</source>
         <translation>Frissítések automatikus keresése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2242"/>
+        <location filename="../settingswidget.ui" line="2299"/>
         <source>Interface scale (requires restart)</source>
         <translation>Felület méretezése (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2249"/>
+        <location filename="../settingswidget.ui" line="2306"/>
         <source>Scale the whole window and the page (QT_SCALE_FACTOR). Automatic follows the desktop. A QT_SCALE_FACTOR environment variable, if set, overrides this. Applies after a restart.</source>
         <translation>A teljes ablak és az oldal méretezése (QT_SCALE_FACTOR). Az Automatikus követi az asztalt. Egy beállított QT_SCALE_FACTOR környezeti változó felülbírálja ezt. Újraindítás után lép életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2285"/>
+        <location filename="../settingswidget.ui" line="2342"/>
         <source>Proxy</source>
         <translation>Proxy</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2292"/>
+        <location filename="../settingswidget.ui" line="2349"/>
         <source>How Whatly connects to the network. System follows the operating system; None connects directly.</source>
         <translation>Hogyan csatlakozik a Whatly a hálózathoz. A Rendszer az operációs rendszert követi; a Nincs közvetlenül csatlakozik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2317"/>
+        <location filename="../settingswidget.ui" line="2374"/>
         <source>Host</source>
         <translation>Kiszolgáló</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2324"/>
+        <location filename="../settingswidget.ui" line="2381"/>
         <source>127.0.0.1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2331"/>
-        <location filename="../settingswidget.ui" line="2611"/>
+        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2668"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2345"/>
+        <location filename="../settingswidget.ui" line="2402"/>
         <source>Username</source>
         <translation>Felhasználónév</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2352"/>
-        <location filename="../settingswidget.ui" line="2369"/>
+        <location filename="../settingswidget.ui" line="2409"/>
+        <location filename="../settingswidget.ui" line="2426"/>
         <source>Optional</source>
         <translation>Opcionális</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2359"/>
+        <location filename="../settingswidget.ui" line="2416"/>
         <source>Password</source>
         <translation>Jelszó</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2382"/>
+        <location filename="../settingswidget.ui" line="2439"/>
         <source>Custom JavaScript addons (requires restart)</source>
         <translation>Egyéni JavaScript-bővítmények (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2445"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
         <translation>Töltsön be .js fájlokat a WhatsApp Web felületén való futtatáshoz. Minden bővítmény saját homokozóban fut, így egy hibás bővítmény nem tudja összeomlasztani a többit vagy az oldalt. Vegye ki a pipát egy bővítményből a letiltásához eltávolítás nélkül. A módosítások újraindítás után lépnek életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2410"/>
+        <location filename="../settingswidget.ui" line="2467"/>
         <source>Add addon…</source>
         <translation>Bővítmény hozzáadása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2417"/>
-        <location filename="../settingswidget.ui" line="2477"/>
+        <location filename="../settingswidget.ui" line="2474"/>
+        <location filename="../settingswidget.ui" line="2534"/>
         <source>Remove</source>
         <translation>Eltávolítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2442"/>
+        <location filename="../settingswidget.ui" line="2499"/>
         <source>Saved replies</source>
         <translation>Mentett válaszok</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2448"/>
+        <location filename="../settingswidget.ui" line="2505"/>
         <source>Short texts you send often. Insert one from the command palette (Ctrl+K) — type &quot;Insert&quot; and pick it; the text is typed into the message box.</source>
         <translation>Gyakran küldött rövid szövegek. Szúrjon be egyet a parancspalettáról (Ctrl+K) — írja be, hogy „Beszúrás”, és válassza ki; a szöveg az üzenetmezőbe kerül.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2470"/>
+        <location filename="../settingswidget.ui" line="2527"/>
         <source>Add reply…</source>
         <translation>Válasz hozzáadása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2502"/>
+        <location filename="../settingswidget.ui" line="2559"/>
         <source>Keyboard shortcuts (requires restart)</source>
         <translation>Billentyűparancsok (újraindítást igényel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2508"/>
+        <location filename="../settingswidget.ui" line="2565"/>
         <source>Click a field and press the key combination. Clear a field to remove the shortcut. Changes apply after a restart.</source>
         <translation>Kattintson egy mezőbe és nyomja le a billentyűkombinációt. Törölje a mezőt a parancsikon eltávolításához. A módosítások újraindítás után lépnek életbe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2524"/>
+        <location filename="../settingswidget.ui" line="2581"/>
         <source>Cloud API (send without a browser session)</source>
         <translation>Cloud API (küldés böngésző-munkamenet nélkül)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2530"/>
+        <location filename="../settingswidget.ui" line="2587"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
         <translation>Küldés a `--send --backend cloud` segítségével a Meta WhatsApp Business Cloud API-n keresztül — nincs szükség futó WhatsApp Web-munkamenetre. A hozzáférési tokent Ön adja meg a Metától; ennek a fióknak a konfigurációjában tárolódik, és a Whatly sosem szerzi be magától.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2540"/>
+        <location filename="../settingswidget.ui" line="2597"/>
         <source>Phone-number ID</source>
         <translation>Telefonszám-azonosító</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2554"/>
+        <location filename="../settingswidget.ui" line="2611"/>
         <source>Access token</source>
         <translation>Hozzáférési token</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2564"/>
+        <location filename="../settingswidget.ui" line="2621"/>
         <source>your Meta access token</source>
         <translation>az Ön Meta hozzáférési tokenje</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2571"/>
+        <location filename="../settingswidget.ui" line="2628"/>
         <source>Graph API version</source>
         <translation>Graph API verzió</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2588"/>
+        <location filename="../settingswidget.ui" line="2645"/>
         <source>Local API &amp; Cloud webhooks</source>
         <translation>Helyi API és Cloud webhookok</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2594"/>
+        <location filename="../settingswidget.ui" line="2651"/>
         <source>A small HTTP endpoint on the loopback interface (127.0.0.1) lets other programs on this machine send through Whatly, and lets Meta deliver Cloud API webhooks (incoming messages) so auto-reply works without a browser. It is never exposed to the network; to receive webhooks from Meta, forward the port with a tunnel or reverse proxy (e.g. cloudflared or ngrok).</source>
         <translation>Egy kis HTTP-végpont a visszacsatoló interfészen (127.0.0.1) lehetővé teszi, hogy ezen a gépen más programok a Whatlyn keresztül küldjenek, és lehetővé teszi a Meta számára Cloud API webhookok (bejövő üzenetek) kézbesítését, így az automatikus válasz böngésző nélkül működik. Sosem látható a hálózat felé; a Metától érkező webhookok fogadásához továbbítsa a portot alagúttal vagy fordított proxyval (pl. cloudflared vagy ngrok).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2604"/>
+        <location filename="../settingswidget.ui" line="2661"/>
         <source>Enable the local HTTP API (send over HTTP)</source>
         <translation>A helyi HTTP API engedélyezése (küldés HTTP-n keresztül)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2628"/>
+        <location filename="../settingswidget.ui" line="2685"/>
         <source>Bearer token</source>
         <translation>Bearer-token</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2638"/>
+        <location filename="../settingswidget.ui" line="2695"/>
         <source>required to authorise requests</source>
         <translation>a kérések hitelesítéséhez szükséges</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2645"/>
+        <location filename="../settingswidget.ui" line="2723"/>
         <source>Receive Cloud API webhooks (incoming messages)</source>
         <translation>Cloud API webhookok fogadása (bejövő üzenetek)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2652"/>
+        <location filename="../settingswidget.ui" line="2730"/>
         <source>Webhook verify token</source>
         <translation>Webhook ellenőrző token</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2662"/>
+        <location filename="../settingswidget.ui" line="2740"/>
         <source>echoed to Meta during setup</source>
         <translation>visszaigazolva a Meta felé a beállítás során</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2669"/>
+        <location filename="../settingswidget.ui" line="2747"/>
         <source>Meta app secret</source>
         <translation>Meta alkalmazástitok</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2679"/>
+        <location filename="../settingswidget.ui" line="2757"/>
         <source>verifies the webhook signature</source>
         <translation>ellenőrzi a webhook aláírását</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="543"/>
+        <location filename="../settingswidget.cpp" line="564"/>
         <source>Basics</source>
         <translation>Alapok</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="552"/>
+        <location filename="../settingswidget.cpp" line="581"/>
         <source>Appearance</source>
         <translation>Megjelenés</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="572"/>
+        <location filename="../settingswidget.cpp" line="609"/>
+        <source>Hide Status in sidebar</source>
+        <translation>Állapot elrejtése az oldalsávon</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="611"/>
+        <source>Hide Channels in sidebar</source>
+        <translation>Csatornák elrejtése az oldalsávon</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="613"/>
+        <source>Hide Communities in sidebar</source>
+        <translation>Közösségek elrejtése az oldalsávon</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="615"/>
+        <source>Hide Meta AI in sidebar</source>
+        <translation>Meta AI elrejtése az oldalsávon</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="624"/>
         <source>Notifications</source>
         <translation>Értesítések</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="576"/>
+        <location filename="../settingswidget.cpp" line="628"/>
         <source>Chatting</source>
         <translation>Csevegés</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="683"/>
+        <location filename="../settingswidget.cpp" line="735"/>
         <source>Privacy &amp; Lock</source>
         <translation>Adatvédelem és zárolás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="697"/>
+        <location filename="../settingswidget.cpp" line="752"/>
         <source>Window &amp;&amp; zoom</source>
         <translation>Ablak &amp;&amp; nagyítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="726"/>
+        <location filename="../settingswidget.cpp" line="781"/>
         <source>AI &amp;&amp; translation</source>
         <translation>AI &amp;&amp; fordítás</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="733"/>
+        <location filename="../settingswidget.cpp" line="793"/>
         <source>Advanced</source>
         <translation>Haladó</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="871"/>
+        <location filename="../settingswidget.cpp" line="936"/>
         <source>Copy diagnostics</source>
         <translation>Diagnosztika másolása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="974"/>
+        <location filename="../settingswidget.cpp" line="1041"/>
         <source>Fetching the list of languages…</source>
         <translation>Nyelvek listájának lekérése…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1197"/>
+        <location filename="../settingswidget.cpp" line="1220"/>
         <source>Shortcut in use</source>
         <translation>A gyorsbillentyű használatban van</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1198"/>
+        <location filename="../settingswidget.cpp" line="1221"/>
         <source>That shortcut is already used by another action.</source>
         <translation>Ezt a gyorsbillentyűt már egy másik művelet használja.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1210"/>
+        <location filename="../settingswidget.cpp" line="1233"/>
         <source>Clear cache</source>
         <translation>Gyorsítótár törlése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1211"/>
+        <location filename="../settingswidget.cpp" line="1234"/>
         <source>Clear the cache now? It will be re-downloaded as needed.</source>
         <translation>Törli most a gyorsítótárat? Szükség szerint újra letöltődik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1221"/>
-        <location filename="../settingswidget.cpp" line="1227"/>
-        <location filename="../settingswidget.cpp" line="1236"/>
-        <location filename="../settingswidget.cpp" line="1239"/>
+        <location filename="../settingswidget.cpp" line="1305"/>
+        <location filename="../settingswidget.cpp" line="1316"/>
+        <location filename="../settingswidget.cpp" line="1319"/>
         <source>Export profile</source>
         <translation>Profil exportálása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1237"/>
+        <location filename="../settingswidget.cpp" line="1317"/>
         <source>Profile exported.</source>
         <translation>Profil exportálva.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <location filename="../settingswidget.cpp" line="1248"/>
-        <location filename="../settingswidget.cpp" line="1256"/>
-        <location filename="../settingswidget.cpp" line="1259"/>
+        <location filename="../settingswidget.cpp" line="1324"/>
+        <location filename="../settingswidget.cpp" line="1329"/>
+        <location filename="../settingswidget.cpp" line="1337"/>
+        <location filename="../settingswidget.cpp" line="1349"/>
+        <location filename="../settingswidget.cpp" line="1352"/>
         <source>Import profile</source>
         <translation>Profil importálása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1249"/>
+        <location filename="../settingswidget.cpp" line="1330"/>
         <source>This overwrites the current account&apos;s data with the archive, then Whatly must be restarted. Continue?</source>
         <translation>Ez felülírja a jelenlegi fiók adatait az archívummal, majd a Whatlyt újra kell indítani. Folytatja?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1257"/>
+        <location filename="../settingswidget.cpp" line="1350"/>
         <source>Profile imported. Please restart Whatly.</source>
         <translation>Profil importálva. Kérjük, indítsa újra a Whatlyt.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1280"/>
+        <location filename="../settingswidget.cpp" line="1373"/>
         <source>This will delete Persistent Data ! Persistent data includes persistent cookies and Cache, and Quit the application.</source>
         <translation>Ez törli az állandó adatokat! Az állandó adatok közé tartoznak az állandó sütik és a gyorsítótár, valamint kilép az alkalmazásból.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1285"/>
+        <location filename="../settingswidget.cpp" line="1378"/>
         <source>Delete Cookies and Quit Application?</source>
         <translation>Törli a sütiket és kilép az alkalmazásból?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1391"/>
+        <location filename="../settingswidget.cpp" line="1450"/>
         <source>| Error</source>
         <translation>| Hiba</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1392"/>
+        <location filename="../settingswidget.cpp" line="1451"/>
         <source>Cannot set an empty UserAgent String.</source>
         <translation>Nem állítható be üres User-Agent karakterlánc.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1443"/>
+        <location filename="../settingswidget_appearance.cpp" line="110"/>
         <source>Automatic theme switching was disabled due to manual theme toggle.</source>
         <translation>Az automatikus témaváltás letiltásra került a kézi témaváltás miatt.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1460"/>
+        <location filename="../settingswidget.cpp" line="1502"/>
         <source>Require setup</source>
         <translation>Beállítás szükséges</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1489"/>
+        <location filename="../settingswidget.cpp" line="1531"/>
         <source>App lock is not configured.</source>
         <translation>Az alkalmazászár nincs beállítva.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1493"/>
+        <location filename="../settingswidget.cpp" line="1535"/>
         <source>Do you want to setup App lock now?</source>
         <translation>Szeretné most beállítani az alkalmazászárat?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1535"/>
+        <location filename="../settingswidget.cpp" line="1577"/>
         <source>Feature permissions</source>
         <translation>Funkcióengedélyek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1614"/>
+        <location filename="../settingswidget_appearance.cpp" line="148"/>
         <source>Choose a chat wallpaper</source>
         <translation>Válasszon csevegési háttérképet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1616"/>
+        <location filename="../settingswidget_appearance.cpp" line="150"/>
         <source>Images (%1)</source>
         <translation>Képek (%1)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1624"/>
+        <location filename="../settingswidget_appearance.cpp" line="158"/>
         <source>Could not use that image: %1</source>
         <translation>Nem sikerült használni ezt a képet: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1639"/>
+        <location filename="../settingswidget_appearance.cpp" line="173"/>
         <source>Choose a CSS file</source>
         <translation>Válasszon egy CSS-fájlt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1641"/>
+        <location filename="../settingswidget_appearance.cpp" line="175"/>
         <source>Stylesheets (*.css);;All files (*)</source>
         <translation>Stíluslapok (*.css);;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1648"/>
+        <location filename="../settingswidget_appearance.cpp" line="182"/>
         <source>Could not read that file: %1</source>
         <translation>Nem sikerült beolvasni ezt a fájlt: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1726"/>
+        <location filename="../settingswidget_performance.cpp" line="22"/>
         <source>Disk</source>
         <translation>Lemez</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1727"/>
+        <location filename="../settingswidget_performance.cpp" line="23"/>
         <source>Memory</source>
         <translation>Memória</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1728"/>
-        <location filename="../settingswidget.cpp" line="1736"/>
+        <location filename="../settingswidget_performance.cpp" line="24"/>
+        <location filename="../settingswidget_performance.cpp" line="32"/>
         <source>None</source>
         <translation>Nincs</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1737"/>
+        <location filename="../settingswidget_performance.cpp" line="33"/>
         <source>Slight</source>
         <translation>Enyhe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1738"/>
+        <location filename="../settingswidget_performance.cpp" line="34"/>
         <source>Medium</source>
         <translation>Közepes</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1739"/>
+        <location filename="../settingswidget_performance.cpp" line="35"/>
         <source>Full</source>
         <translation>Teljes</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1885"/>
+        <location filename="../settingswidget_ai.cpp" line="45"/>
         <source>Ollama not found at this address.</source>
         <translation>Az Ollama nem található ezen a címen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1890"/>
+        <location filename="../settingswidget_ai.cpp" line="50"/>
         <source>Ollama found (%1 models installed).</source>
         <translation>Ollama észlelve (%1 telepített modell).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1915"/>
+        <location filename="../settingswidget_ai.cpp" line="75"/>
         <source>Download complete.</source>
         <translation>Letöltés kész.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1918"/>
+        <location filename="../settingswidget_ai.cpp" line="78"/>
         <source>Download failed: %1</source>
         <translation>A letöltés sikertelen: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1929"/>
+        <location filename="../settingswidget_ai.cpp" line="89"/>
         <source>Checking…</source>
         <translation>Ellenőrzés…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1954"/>
+        <location filename="../settingswidget_ai.cpp" line="114"/>
         <source>Starting download of %1…</source>
         <translation>%1 letöltésének indítása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2009"/>
+        <location filename="../settingswidget_connections.cpp" line="42"/>
         <source>System</source>
         <translation>Rendszer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2010"/>
+        <location filename="../settingswidget_connections.cpp" line="43"/>
         <source>None (direct)</source>
         <translation>Nincs (közvetlen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget_connections.cpp" line="44"/>
         <source>SOCKS5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2012"/>
+        <location filename="../settingswidget_connections.cpp" line="45"/>
         <source>HTTP</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2038"/>
+        <location filename="../settingswidget_connections.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Asztali portál (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2040"/>
+        <location filename="../settingswidget_connections.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Rendszerszolgáltatás (libnotify)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Add reply</source>
         <translation>Válasz hozzáadása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
         <source>Name</source>
         <translation>Név</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Text to insert</source>
         <translation>Beszúrandó szöveg</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2246"/>
+        <location filename="../settingswidget.cpp" line="1794"/>
         <source>Choose a JavaScript file</source>
         <translation>Válasszon egy JavaScript-fájlt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2247"/>
+        <location filename="../settingswidget.cpp" line="1795"/>
         <source>JavaScript (*.js);;All files (*)</source>
         <translation>JavaScript (*.js);;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2252"/>
+        <location filename="../settingswidget.cpp" line="1800"/>
         <source>Could not add addon</source>
         <translation>Nem sikerült hozzáadni a bővítményt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2265"/>
+        <location filename="../settingswidget.cpp" line="1813"/>
         <source>Remove addon</source>
         <translation>Bővítmény eltávolítása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2266"/>
+        <location filename="../settingswidget.cpp" line="1814"/>
         <source>Remove the addon &quot;%1&quot;? This deletes its file.</source>
         <translation>Eltávolítja a(z) „%1” bővítményt? Ez törli a fájlját.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2376"/>
+        <location filename="../settingswidget_search.cpp" line="60"/>
         <source>Search settings</source>
         <translation>Beállítások keresése</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2378"/>
+        <location filename="../settingswidget_search.cpp" line="62"/>
         <source>Show only the settings that match. What you find is the setting itself, working where it stands — not a list to click through. Tooltips are searched as well as labels, and so are the English names of the settings when Whatly is running in another language.</source>
         <translation>Csak az egyező beállítások megjelenítése. Amit talál, az maga a beállítás, ott működik, ahol van — nem egy végigkattintgatandó lista. A keresés az eszköztippekben és a címkékben is keres, valamint a beállítások angol neveiben is, amikor a Whatly más nyelven fut.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2500"/>
+        <location filename="../settingswidget_search.cpp" line="184"/>
         <source>No setting matches “%1”. Tooltips are searched too, so a plainer word usually finds it.</source>
         <translation>Egyik beállítás sem egyezik ezzel: „%1”. Az eszköztippekben is keresünk, így egy egyszerűbb szó általában megtalálja.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2641"/>
+        <location filename="../settingswidget_spelling.cpp" line="30"/>
         <source>Spell checker (no dictionaries installed)</source>
         <translation>Helyesírás-ellenőrző (nincs telepített szótár)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2747"/>
+        <location filename="../settingswidget_spelling.cpp" line="136"/>
         <source>Downloadable languages unavailable — click to try again</source>
         <translation>A letölthető nyelvek nem érhetők el — kattintson az újrapróbáláshoz</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2761"/>
+        <location filename="../settingswidget_spelling.cpp" line="150"/>
         <source>Tick the languages to check spelling against. Each row downloads or deletes its dictionary.</source>
         <translation>Pipálja ki a nyelveket, amelyekre ellenőrizni kell a helyesírást. Minden sor letölti vagy törli a saját szótárát.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2863"/>
+        <location filename="../settingswidget_spelling.cpp" line="252"/>
         <source>Choose languages…</source>
         <translation>Nyelvek kiválasztása…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2869"/>
+        <location filename="../settingswidget_spelling.cpp" line="258"/>
         <source>%1 of %2 chosen</source>
         <translation>%1 / %2 kiválasztva</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2871"/>
+        <location filename="../settingswidget_spelling.cpp" line="260"/>
         <source>%1 languages</source>
         <translation>%1 nyelv</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2996"/>
+        <location filename="../settingswidget_appearance.cpp" line="240"/>
         <source>WhatsApp default</source>
         <translation>WhatsApp alapértelmezett</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3035"/>
+        <location filename="../settingswidget_appearance.cpp" line="298"/>
         <source>System default</source>
         <translation>Rendszer alapértelmezett</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3092"/>
+        <location filename="../settingswidget_appearance.cpp" line="356"/>
         <source>The interface language will change when you restart %1.</source>
         <translation>A felület nyelve a(z) %1 újraindításakor változik meg.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3117"/>
+        <location filename="../settingswidget.cpp" line="1965"/>
         <source>App Lock Setup</source>
         <translation>Alkalmazászár beállítása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3118"/>
+        <location filename="../settingswidget.cpp" line="1966"/>
         <source>Please setup the App lock password first.</source>
         <translation>Kérjük, először állítsa be az alkalmazászár jelszavát.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3234"/>
-        <location filename="../settingswidget.cpp" line="3245"/>
+        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget.cpp" line="2022"/>
         <source>Select download directory</source>
         <translation>Letöltési könyvtár kiválasztása</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3285"/>
+        <location filename="../settingswidget.cpp" line="2062"/>
         <source>You are about to change your current app lock password!
 
 This will LogOut your current session.
@@ -4525,19 +5095,22 @@ You may also require a complete restart of Application!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3291"/>
+        <location filename="../settingswidget.cpp" line="2068"/>
         <source>Do you want to proceed?</source>
         <translation>Szeretné folytatni?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2702"/>
         <source>Let AI clients read your chats (MCP)</source>
         <translation>MI-kliensek olvashatják a csevegéseit (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="189"/>
         <source>Let AI clients read your chats?</source>
         <translation>Engedélyezi, hogy MI-kliensek olvassák a csevegéseit?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="190"/>
         <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
 
 • What they read is sent to the AI service they use, including what other people wrote to you.
@@ -4558,6 +5131,7 @@ Ezt a funkciót saját felelősségére használja. Előbb olvassa el a korláto
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="145"/>
         <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
 
 • The message goes out as yours: read it before you accept.
@@ -4576,82 +5150,103 @@ Ezt a funkciót saját felelősségére használja. Előbb olvassa el a korláto
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1306"/>
+        <location filename="../settingswidget.cpp" line="1325"/>
         <source>Archives (%1)</source>
         <translation>Archívumok (%1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2709"/>
         <source>Let AI clients propose messages; you accept each one (MCP)</source>
         <translation>MI-kliensek javasolhatnak üzeneteket; mindegyiket Ön fogadja el (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="144"/>
         <source>Let AI clients propose messages?</source>
         <translation>Engedélyezi, hogy MI-kliensek üzeneteket javasoljanak?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1338"/>
         <source>Password of the archive:</source>
         <translation>Az archívum jelszava:</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1288"/>
         <source>Calls</source>
         <translation>Hívások</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1295"/>
         <source>Test camera, microphone and screen</source>
         <translation>Kamera, mikrofon és képernyő tesztelése</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2072"/>
         <source>Remove trackers from links</source>
         <translation>Nyomkövetők eltávolítása a hivatkozásokból</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2069"/>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>A hivatkozásokat azon részek nélkül nyitja meg, amelyek csak az Ön követésére szolgálnak, például utm_source vagy fbclid.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1484"/>
         <source>By type: images, videos, audio, documents</source>
         <translation>Típus szerint: képek, videók, hang, dokumentumok</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="65"/>
         <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
         <translation>Nem található rendszerszintű kulcstartó, ezért a hozzáférési kulcsai és a proxy jelszava a Whatly beállításfájljában tárolódnak.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1474"/>
         <source>No, all together</source>
         <translation>Nem, minden együtt</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1479"/>
         <source>One folder per chat</source>
         <translation>Csevegésenként egy mappa</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1466"/>
         <source>Sort downloads into folders</source>
         <translation>Letöltések mappákba rendezése</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="63"/>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>A hozzáférési kulcsai és a proxy jelszava a rendszer kulcstartójában tárolódnak.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="924"/>
         <source>Collect performance diagnostics</source>
         <translation>Teljesítménydiagnosztika gyűjtése</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="938"/>
         <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
         <translation>Az összegyűjtött adatok másolása a vágólapra (és a naplóba), hogy be lehessen illeszteni őket egy hibajelentésbe.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="926"/>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Méri, mennyire simán görgethetők a csevegések, és mennyi idő alatt jelennek meg a leütött billentyűk, hogy hibajelentéshez lehessen csatolni. Csak időket rögzít, azt soha, hogy mit ír. Alapértelmezés szerint ki van kapcsolva.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2716"/>
         <source>Tell other programs about new messages (GET /events)</source>
         <translation>Más programok értesítése az új üzenetekről (GET /events)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="169"/>
         <source>Tell other programs about new messages?</source>
         <translation>Értesít más programokat az új üzenetekről?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="170"/>
         <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
 
 Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
@@ -4660,14 +5255,17 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 Semmi sem kerül elküldésre, amíg a Whatly zárolva van, és egyetlen csevegés sem nyílik meg vagy lesz olvasottként megjelölve. Csak megbízható programoknak adja meg a tokent.</translation>
     </message>
     <message>
+        <location filename="../settingswidget_search.cpp" line="260"/>
         <source>Notification style</source>
         <translation>Értesítési stílus</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="286"/>
         <source>Help to improve it</source>
         <translation>Segítsen javítani</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="285"/>
         <source>No native speaker has reviewed this translation yet.</source>
         <translation>Ezt a fordítást még nem ellenőrizte anyanyelvi beszélő.</translation>
     </message>
@@ -4675,190 +5273,386 @@ Semmi sem kerül elküldésre, amíg a Whatly zárolva van, és egyetlen cseveg�
 <context>
     <name>SetupWizard</name>
     <message>
-        <location filename="../setupwizard.cpp" line="24"/>
-        <location filename="../setupwizard.cpp" line="30"/>
+        <location filename="../setupwizard.cpp" line="25"/>
+        <location filename="../setupwizard.cpp" line="31"/>
         <source>Welcome to Whatly</source>
         <translation>Üdvözli a Whatly</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="31"/>
+        <location filename="../setupwizard.cpp" line="32"/>
         <source>A fast, native WhatsApp Web client for the desktop. Let&apos;s set a few things up — you can change all of this later in Settings.</source>
         <translation>Egy gyors, natív WhatsApp Web kliens az asztalra. Állítsunk be néhány dolgot — mindezt később módosíthatja a Beállításokban.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="36"/>
+        <location filename="../setupwizard.cpp" line="37"/>
         <source>Whatly keeps your chats in a proper desktop window, with a tray icon, notifications, themes, and multiple accounts.</source>
         <translation>A Whatly egy rendes asztali ablakban tartja a csevegéseit, tálcaikonnal, értesítésekkel, témákkal és több fiókkal.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="46"/>
+        <location filename="../setupwizard.cpp" line="52"/>
         <source>A few preferences</source>
         <translation>Néhány beállítás</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="47"/>
+        <location filename="../setupwizard.cpp" line="53"/>
         <source>Sensible defaults; tweak to taste.</source>
         <translation>Ésszerű alapértelmezések; igazítsa ízlése szerint.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="50"/>
+        <location filename="../setupwizard.cpp" line="56"/>
         <source>Match the system light/dark theme</source>
         <translation>A rendszer világos/sötét témájának követése</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="55"/>
+        <location filename="../setupwizard.cpp" line="61"/>
         <source>Start Whatly when I log in</source>
         <translation>A Whatly indítása bejelentkezéskor</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="61"/>
+        <location filename="../setupwizard.cpp" line="67"/>
         <source>Notification delivery:</source>
         <translation>Értesítések kézbesítése:</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="64"/>
+        <location filename="../setupwizard.cpp" line="70"/>
         <source>Automatic</source>
         <translation>Automatikus</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="65"/>
+        <location filename="../setupwizard.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Asztali portál (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="67"/>
+        <location filename="../setupwizard.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Rendszerszolgáltatás (libnotify)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="77"/>
+        <location filename="../setupwizard.cpp" line="83"/>
         <source>All set</source>
         <translation>Minden kész</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="78"/>
+        <location filename="../setupwizard.cpp" line="84"/>
         <source>You&apos;re ready to go. Scan the QR code with your phone to sign in.</source>
         <translation>Készen áll. Olvassa be a QR-kódot a telefonjával a bejelentkezéshez.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="82"/>
+        <location filename="../setupwizard.cpp" line="88"/>
         <source>Everything here lives in Settings if you change your mind.</source>
         <translation>Minden itteni dolog megtalálható a Beállításokban, ha meggondolná magát.</translation>
     </message>
 </context>
 <context>
+    <name>Speech</name>
+    <message>
+        <location filename="../transcriber.cpp" line="45"/>
+        <source>Balanced (190 MB)</source>
+        <translation>Kiegyensúlyozott (190 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="40"/>
+        <source>Fast (60 MB)</source>
+        <translation>Gyors (60 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="50"/>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Legpontosabb, lassú (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <location filename="../speechsettings.cpp" line="24"/>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Minden hangüzenethez hozzáad egy gombot. A hang soha nem hagyja el ezt a számítógépet, és a másik fél nem kap értesítést arról, hogy meghallgatta. Csak a modell töltődik le, egyetlen alkalommal, a huggingface.co oldalról. A szöveg hibákat tartalmazhat.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="51"/>
+        <source>Cancel</source>
+        <translation>Mégse</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="41"/>
+        <source>Delete</source>
+        <translation>Törlés</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="39"/>
+        <source>Download</source>
+        <translation>Letöltés</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="30"/>
+        <source>Model</source>
+        <translation>Modell</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="128"/>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>A letöltött fájl sérült. Próbálja újra.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="129"/>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>A modellt nem sikerült letölteni. Próbálja újra.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="113"/>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Nincs elég szabad hely a lemezen.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="101"/>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ez a processzor vagy a Whatly ezen verziója erre nem képes.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="20"/>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Hangüzenetek átírása ezen a számítógépen</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="18"/>
+        <source>Voice notes to text</source>
+        <translation>Hangüzenetek szöveggé alakítása</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <location filename="../unreadinbox.cpp" line="52"/>
+        <source>Unread in all accounts</source>
+        <translation>Olvasatlan az összes fiókban</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="57"/>
+        <location filename="../unreadinbox.cpp" line="58"/>
+        <source>Search by name…</source>
+        <translation>Keresés név alapján…</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="61"/>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Account</source>
+        <translation>Fiók</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="62"/>
+        <location filename="../unreadinbox.cpp" line="152"/>
+        <source>All accounts</source>
+        <translation>Összes fiók</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Chat</source>
+        <translation>Csevegés</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Unread</source>
+        <translation>Olvasatlan</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Last message</source>
+        <translation>Utolsó üzenet</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="81"/>
+        <source>Open chat</source>
+        <translation>Csevegés megnyitása</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="84"/>
+        <source>Mark as read</source>
+        <translation>Megjelölés olvasottként</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="86"/>
+        <source>Remind me tomorrow</source>
+        <translation>Emlékeztessen holnap</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="88"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="209"/>
+        <source>%1 (muted)</source>
+        <translation>%1 (némítva)</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Unread chats: %1</source>
+        <translation>Olvasatlan csevegések: %1</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Nothing unread.</source>
+        <translation>Nincs olvasatlan.</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="233"/>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>A be nem töltött fiókok a legutóbb jelentett állapotukat mutatják: %1</translation>
+    </message>
+</context>
+<context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="145"/>
+        <location filename="../updatechecker.cpp" line="147"/>
         <source>Could not read the latest release</source>
         <translation>Nem sikerült beolvasni a legújabb kiadást</translation>
     </message>
 </context>
 <context>
+    <name>VoiceNotes</name>
+    <message>
+        <location filename="../voicenotes.cpp" line="215"/>
+        <source>It could not be downloaded.</source>
+        <translation>Nem sikerült letölteni.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="169"/>
+        <source>It could not be transcribed.</source>
+        <translation>Nem sikerült átírni.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="213"/>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Hosszabb, mint %1 perc.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="172"/>
+        <source>No speech was recognised.</source>
+        <translation>Nem sikerült beszédet felismerni.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="106"/>
+        <source>Transcribe</source>
+        <translation>Átírás</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="191"/>
+        <source>Transcribing…</source>
+        <translation>Átírás folyamatban…</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="164"/>
+        <source>Transcribing… %1%</source>
+        <translation>Átírás folyamatban… %1%</translation>
+    </message>
+</context>
+<context>
     <name>WebEnginePage</name>
     <message>
-        <location filename="../webenginepage.cpp" line="63"/>
+        <location filename="../webenginepage.cpp" line="73"/>
         <source>Share your screen</source>
         <translation>Képernyő megosztása</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="65"/>
+        <location filename="../webenginepage.cpp" line="75"/>
         <source>Choose what to share:</source>
         <translation>Válassza ki, mit oszt meg:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="77"/>
+        <location filename="../webenginepage.cpp" line="87"/>
         <source>Untitled</source>
         <translation>Névtelen</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="81"/>
+        <location filename="../webenginepage.cpp" line="91"/>
         <source>Screen: </source>
         <translation>Képernyő: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="82"/>
+        <location filename="../webenginepage.cpp" line="92"/>
         <source>Window: </source>
         <translation>Ablak: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="189"/>
+        <location filename="../webenginepage.cpp" line="204"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Engedélyezi a(z) %1 számára a helyadatai elérését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="191"/>
+        <location filename="../webenginepage.cpp" line="206"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Engedélyezi a(z) %1 számára a mikrofonja elérését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="193"/>
+        <location filename="../webenginepage.cpp" line="208"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Engedélyezi a(z) %1 számára a webkamerája elérését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="195"/>
+        <location filename="../webenginepage.cpp" line="210"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Engedélyezi a(z) %1 számára a mikrofonja és a webkamerája elérését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="197"/>
+        <location filename="../webenginepage.cpp" line="212"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Engedélyezi a(z) %1 számára az egérkurzor zárolását?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="199"/>
+        <location filename="../webenginepage.cpp" line="214"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Engedélyezi a(z) %1 számára az asztala videórögzítését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="201"/>
+        <location filename="../webenginepage.cpp" line="216"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Engedélyezi a(z) %1 számára az asztala hang- és videórögzítését?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="204"/>
+        <location filename="../webenginepage.cpp" line="219"/>
         <source>Allow %1 to show notification on your desktop?</source>
         <translation>Engedélyezi a(z) %1 számára, hogy értesítéseket jelenítsen meg az asztalán?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="206"/>
+        <location filename="../webenginepage.cpp" line="221"/>
         <source>Allow %1 to read your clipboard? This is needed to paste images into a chat.</source>
         <translation>Engedélyezi a(z) %1 számára a vágólapja olvasását? Ez szükséges ahhoz, hogy képeket illesszen be egy csevegésbe.</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="209"/>
+        <location filename="../webenginepage.cpp" line="224"/>
         <source>Allow %1 to see the fonts installed on your system?</source>
         <translation>Engedélyezi a(z) %1 számára, hogy lássa a rendszerére telepített betűtípusokat?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="229"/>
-        <location filename="../webenginepage.cpp" line="443"/>
+        <location filename="../webenginepage.cpp" line="244"/>
+        <location filename="../webenginepage.cpp" line="489"/>
         <source>Permission Request</source>
         <translation>Engedélykérés</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="366"/>
-        <location filename="../webenginepage.cpp" line="375"/>
+        <location filename="../webenginepage.cpp" line="412"/>
+        <location filename="../webenginepage.cpp" line="421"/>
         <source>Certificate Error</source>
         <translation>Tanúsítványhiba</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="395"/>
+        <location filename="../webenginepage.cpp" line="441"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Adja meg a felhasználónevet és a jelszót a(z) „%1” számára itt: %2</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="425"/>
+        <location filename="../webenginepage.cpp" line="471"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Csatlakozás a(z) „%1” proxyhoz a következővel:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="444"/>
+        <location filename="../webenginepage.cpp" line="490"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Engedélyezi a(z) %1 számára, hogy megnyissa az összes %2 hivatkozást?</translation>
     </message>
     <message>
+        <location filename="../webenginepage.cpp" line="322"/>
         <source>The video could not be downloaded. (Click to dismiss.)</source>
         <translation>A videót nem sikerült letölteni. (Kattintson az elvetéshez.)</translation>
     </message>
@@ -4907,546 +5701,6 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Túl nagy a csatoláshoz (korlát: %1 MB): %2</translation>
-    </message>
-</context>
-<context>
-    <name>MessageProposalDialog</name>
-    <message>
-        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
-        <translation>Egy MI-kliens ezt az üzenetet szeretné elküldeni az Ön nevében. Elfogadás előtt ellenőrizze a csevegést és a szöveget.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t send (%1)</source>
-        <translation>Ne küldje el (%1)</translation>
-    </message>
-    <message>
-        <source>From account: %1</source>
-        <translation>Küldő fiók: %1</translation>
-    </message>
-    <message>
-        <source>Send</source>
-        <translation>Küldés</translation>
-    </message>
-    <message>
-        <source>Send this message?</source>
-        <translation>Elküldi ezt az üzenetet?</translation>
-    </message>
-    <message>
-        <source>To: %1</source>
-        <translation>Címzett: %1</translation>
-    </message>
-</context>
-<context>
-    <name>MediaTestDialog</name>
-    <message>
-        <source>Test camera, microphone and screen</source>
-        <translation>Kamera, mikrofon és képernyő tesztelése</translation>
-    </message>
-    <message>
-        <source>Test camera</source>
-        <translation>Kamera tesztelése</translation>
-    </message>
-    <message>
-        <source>Test microphone</source>
-        <translation>Mikrofon tesztelése</translation>
-    </message>
-    <message>
-        <source>Test speakers</source>
-        <translation>Hangszórók tesztelése</translation>
-    </message>
-    <message>
-        <source>Test screen sharing</source>
-        <translation>Képernyőmegosztás tesztelése</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Leállítás</translation>
-    </message>
-    <message>
-        <source>It works.</source>
-        <translation>Működik.</translation>
-    </message>
-    <message>
-        <source>Speak: the bar should move.</source>
-        <translation>Beszéljen: a sávnak mozognia kell.</translation>
-    </message>
-    <message>
-        <source>You should hear a sound.</source>
-        <translation>Egy hangot kell hallania.</translation>
-    </message>
-    <message>
-        <source>Nothing was found. Check that it is connected.</source>
-        <translation>Nem található eszköz. Ellenőrizze, hogy csatlakoztatva van-e.</translation>
-    </message>
-    <message>
-        <source>Access was refused.</source>
-        <translation>A hozzáférés megtagadva.</translation>
-    </message>
-    <message>
-        <source>Another program may be using it.</source>
-        <translation>Lehet, hogy egy másik program használja.</translation>
-    </message>
-    <message>
-        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
-        <translation>Be van kapcsolva, de nem érkezik jel. Ellenőrizze, hogy nincs-e elnémítva vagy letakarva.</translation>
-    </message>
-    <message>
-        <source>It did not work: %1</source>
-        <translation>Nem sikerült: %1</translation>
-    </message>
-    <message>
-        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
-        <translation>A WhatsApp nem használhatja. Ezt itt módosíthatja: Beállítások, Engedélyek.</translation>
-    </message>
-    <message>
-        <source>Nothing is recorded or sent.</source>
-        <translation>Semmit sem rögzítünk vagy küldünk el.</translation>
-    </message>
-</context>
-<context>
-    <name>AwaitingReplyDialog</name>
-    <message>
-        <source>Chat</source>
-        <translation>Csevegés</translation>
-    </message>
-    <message>
-        <source>Chats waiting: %1</source>
-        <translation>Várakozó csevegések: %1</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Bezárás</translation>
-    </message>
-    <message>
-        <source>Days without an answer:</source>
-        <translation>Válasz nélküli napok:</translation>
-    </message>
-    <message>
-        <source>Include groups</source>
-        <translation>Csoportokkal együtt</translation>
-    </message>
-    <message>
-        <source>Nobody owes you a reply.</source>
-        <translation>Senki sem tartozik Önnek válasszal.</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Csevegés megnyitása</translation>
-    </message>
-    <message>
-        <source>Reading your chats…</source>
-        <translation>Csevegések beolvasása…</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Emlékeztessen holnap</translation>
-    </message>
-    <message>
-        <source>Waiting for a reply</source>
-        <translation>Válaszra vár</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
-    </message>
-    <message>
-        <source>Your last message</source>
-        <translation>Az Ön utolsó üzenete</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExportDialog</name>
-    <message>
-        <source>%1: %2 messages</source>
-        <translation>%1: %2 üzenet</translation>
-    </message>
-    <message>
-        <source>Change…</source>
-        <translation>Módosítás…</translation>
-    </message>
-    <message>
-        <source>Chats</source>
-        <translation>Csevegések</translation>
-    </message>
-    <message>
-        <source>Chats exported: %1. New messages: %2.</source>
-        <translation>Exportált csevegések: %1. Új üzenetek: %2.</translation>
-    </message>
-    <message>
-        <source>Choose a folder for the exported chats</source>
-        <translation>Válasszon mappát az exportált csevegéseknek</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Bezárás</translation>
-    </message>
-    <message>
-        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
-        <translation>Minden csevegés a saját mappájába kerül. A csevegések nem nyílnak meg, és nem lesznek olvasottnak jelölve. Azok az üzenetek, amelyeket a WhatsApp csak a telefonján tárol, kimaradnak.</translation>
-    </message>
-    <message>
-        <source>Export</source>
-        <translation>Exportálás</translation>
-    </message>
-    <message>
-        <source>Export several chats</source>
-        <translation>Több csevegés exportálása</translation>
-    </message>
-    <message>
-        <source>Filter chats</source>
-        <translation>Csevegések szűrése</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation>Mappa</translation>
-    </message>
-    <message>
-        <source>Include photos, videos, audio and documents</source>
-        <translation>Fényképekkel, videókkal, hangfájlokkal és dokumentumokkal együtt</translation>
-    </message>
-    <message>
-        <source>Not exported:</source>
-        <translation>Nem exportált:</translation>
-    </message>
-    <message>
-        <source>Only what is new since the last export</source>
-        <translation>Csak az utolsó exportálás óta érkezett újdonságok</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Mappa megnyitása</translation>
-    </message>
-    <message>
-        <source>Select all</source>
-        <translation>Összes kijelölése</translation>
-    </message>
-    <message>
-        <source>Select none</source>
-        <translation>Kijelölés törlése</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Leállítás</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>A WhatsApp nem adta meg a csevegések listáját. Várjon, amíg betöltődik.</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExporter</name>
-    <message>
-        <source>The account was closed.</source>
-        <translation>A fiókot bezárták.</translation>
-    </message>
-    <message>
-        <source>The files could not be written.</source>
-        <translation>Nem sikerült írni a fájlokat.</translation>
-    </message>
-    <message>
-        <source>The folder could not be created.</source>
-        <translation>Nem sikerült létrehozni a mappát.</translation>
-    </message>
-    <message>
-        <source>The previous export could not be read, so it was left alone.</source>
-        <translation>Az előző exportálást nem sikerült beolvasni, ezért változatlan maradt.</translation>
-    </message>
-    <message>
-        <source>WhatsApp was reloaded.</source>
-        <translation>A WhatsApp újratöltődött.</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadFolders</name>
-    <message>
-        <source>Audio</source>
-        <translation>Hang</translation>
-    </message>
-    <message>
-        <source>Documents</source>
-        <translation>Dokumentumok</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Képek</translation>
-    </message>
-    <message>
-        <source>Videos</source>
-        <translation>Videók</translation>
-    </message>
-</context>
-<context>
-    <name>MediaFetch</name>
-    <message>
-        <source>Close</source>
-        <translation>Bezárás</translation>
-    </message>
-    <message>
-        <source>Open with the system player</source>
-        <translation>Megnyitás a rendszer lejátszójával</translation>
-    </message>
-    <message>
-        <source>Opening…</source>
-        <translation>Megnyitás…</translation>
-    </message>
-    <message>
-        <source>This video cannot be played here.</source>
-        <translation>Ez a videó itt nem játszható le.</translation>
-    </message>
-</context>
-<context>
-    <name>UnreadInboxDialog</name>
-    <message>
-        <source>Unread in all accounts</source>
-        <translation>Olvasatlan az összes fiókban</translation>
-    </message>
-    <message>
-        <source>Search by name…</source>
-        <translation>Keresés név alapján…</translation>
-    </message>
-    <message>
-        <source>Account</source>
-        <translation>Fiók</translation>
-    </message>
-    <message>
-        <source>All accounts</source>
-        <translation>Összes fiók</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Csevegés</translation>
-    </message>
-    <message>
-        <source>Unread</source>
-        <translation>Olvasatlan</translation>
-    </message>
-    <message>
-        <source>Last message</source>
-        <translation>Utolsó üzenet</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Csevegés megnyitása</translation>
-    </message>
-    <message>
-        <source>Mark as read</source>
-        <translation>Megjelölés olvasottként</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Emlékeztessen holnap</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Bezárás</translation>
-    </message>
-    <message>
-        <source>%1 (muted)</source>
-        <translation>%1 (némítva)</translation>
-    </message>
-    <message>
-        <source>Unread chats: %1</source>
-        <translation>Olvasatlan csevegések: %1</translation>
-    </message>
-    <message>
-        <source>Nothing unread.</source>
-        <translation>Nincs olvasatlan.</translation>
-    </message>
-    <message>
-        <source>Accounts not loaded show what they last reported: %1</source>
-        <translation>A be nem töltött fiókok a legutóbb jelentett állapotukat mutatják: %1</translation>
-    </message>
-</context>
-<context>
-    <name>Speech</name>
-    <message>
-        <source>Balanced (190 MB)</source>
-        <translation>Kiegyensúlyozott (190 MB)</translation>
-    </message>
-    <message>
-        <source>Fast (60 MB)</source>
-        <translation>Gyors (60 MB)</translation>
-    </message>
-    <message>
-        <source>Most accurate, slow (575 MB)</source>
-        <translation>Legpontosabb, lassú (575 MB)</translation>
-    </message>
-</context>
-<context>
-    <name>SpeechSettings</name>
-    <message>
-        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
-        <translation>Minden hangüzenethez hozzáad egy gombot. A hang soha nem hagyja el ezt a számítógépet, és a másik fél nem kap értesítést arról, hogy meghallgatta. Csak a modell töltődik le, egyetlen alkalommal, a huggingface.co oldalról. A szöveg hibákat tartalmazhat.</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation>Mégse</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation>Törlés</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation>Letöltés</translation>
-    </message>
-    <message>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <source>The downloaded file is damaged. Try again.</source>
-        <translation>A letöltött fájl sérült. Próbálja újra.</translation>
-    </message>
-    <message>
-        <source>The model could not be downloaded. Try again.</source>
-        <translation>A modellt nem sikerült letölteni. Próbálja újra.</translation>
-    </message>
-    <message>
-        <source>There is not enough free space on the disk.</source>
-        <translation>Nincs elég szabad hely a lemezen.</translation>
-    </message>
-    <message>
-        <source>This processor or this build of Whatly cannot do it.</source>
-        <translation>Ez a processzor vagy a Whatly ezen verziója erre nem képes.</translation>
-    </message>
-    <message>
-        <source>Transcribe voice notes on this computer</source>
-        <translation>Hangüzenetek átírása ezen a számítógépen</translation>
-    </message>
-    <message>
-        <source>Voice notes to text</source>
-        <translation>Hangüzenetek szöveggé alakítása</translation>
-    </message>
-</context>
-<context>
-    <name>VoiceNotes</name>
-    <message>
-        <source>It could not be downloaded.</source>
-        <translation>Nem sikerült letölteni.</translation>
-    </message>
-    <message>
-        <source>It could not be transcribed.</source>
-        <translation>Nem sikerült átírni.</translation>
-    </message>
-    <message>
-        <source>It is longer than %1 minutes.</source>
-        <translation>Hosszabb, mint %1 perc.</translation>
-    </message>
-    <message>
-        <source>No speech was recognised.</source>
-        <translation>Nem sikerült beszédet felismerni.</translation>
-    </message>
-    <message>
-        <source>Transcribe</source>
-        <translation>Átírás</translation>
-    </message>
-    <message>
-        <source>Transcribing…</source>
-        <translation>Átírás folyamatban…</translation>
-    </message>
-    <message>
-        <source>Transcribing… %1%</source>
-        <translation>Átírás folyamatban… %1%</translation>
-    </message>
-</context>
-<context>
-    <name>ChatSearchDialog</name>
-    <message>
-        <source>All chats</source>
-        <translation>Minden csevegés</translation>
-    </message>
-    <message>
-        <source>Any date</source>
-        <translation>Bármilyen dátum</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Csevegés</translation>
-    </message>
-    <message>
-        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
-        <translation>Csevegések: %1. Üzenetek: %2. A keresés csak az exportált tartalomra terjed ki.</translation>
-    </message>
-    <message>
-        <source>Choose the folder with the exported chats</source>
-        <translation>Válassza ki az exportált csevegések mappáját</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Bezárás</translation>
-    </message>
-    <message>
-        <source>Date</source>
-        <translation>Dátum</translation>
-    </message>
-    <message>
-        <source>Found: %1.</source>
-        <translation>Találatok: %1.</translation>
-    </message>
-    <message>
-        <source>Found: %1. The newest %2 are shown.</source>
-        <translation>Találatok: %1. Megjelenítve a legújabb %2.</translation>
-    </message>
-    <message>
-        <source>From</source>
-        <translation>Ettől</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>Utolsó 12 hónap</translation>
-    </message>
-    <message>
-        <source>Last 30 days</source>
-        <translation>Utolsó 30 nap</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>Utolsó 7 nap</translation>
-    </message>
-    <message>
-        <source>Message</source>
-        <translation>Üzenet</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Csevegés megnyitása</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Mappa megnyitása</translation>
-    </message>
-    <message>
-        <source>Reading the exported chats…</source>
-        <translation>Exportált csevegések beolvasása…</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation>Találatok</translation>
-    </message>
-    <message>
-        <source>Search exported chats</source>
-        <translation>Keresés az exportált csevegésekben</translation>
-    </message>
-    <message>
-        <source>Search in all chats</source>
-        <translation>Keresés minden csevegésben</translation>
-    </message>
-    <message>
-        <source>Search in another folder…</source>
-        <translation>Keresés másik mappában…</translation>
-    </message>
-    <message>
-        <source>The message and those around it</source>
-        <translation>Az üzenet és a körülötte lévők</translation>
-    </message>
-    <message>
-        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
-        <translation>Nincsenek exportált csevegések itt: %1. Először használja a „Több csevegés exportálása” funkciót.</translation>
-    </message>
-    <message>
-        <source>You</source>
-        <translation>Ön</translation>
     </message>
 </context>
 </TS>

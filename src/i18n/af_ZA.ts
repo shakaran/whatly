@@ -4,23 +4,23 @@
 <context>
     <name>About</name>
     <message>
-        <location filename="../about.cpp" line="88"/>
+        <location filename="../about.cpp" line="95"/>
         <source>Version: </source>
         <translation>Weergawe: </translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="144"/>
+        <location filename="../about.cpp" line="151"/>
         <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Rapporteer &apos;n fout</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="145"/>
+        <location filename="../about.cpp" line="152"/>
         <source>The debug information was too long for the browser to carry, so it has been copied to your clipboard instead. Paste it into the issue.</source>
         <translation>Die ontfoutingsinligting was te lank vir die blaaier om oor te dra, daarom is dit eerder na jou knipbord gekopieer. Plak dit in die foutverslag.</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="152"/>
+        <location filename="../about.cpp" line="159"/>
         <source> | About</source>
         <translation> | Oor</translation>
     </message>
@@ -93,27 +93,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AiClient</name>
     <message>
-        <location filename="../aiassistant.cpp" line="241"/>
+        <location filename="../aiassistant.cpp" line="239"/>
         <source>No AI endpoint is configured (Settings → AI assistant).</source>
         <translation>Geen KI-eindpunt is opgestel nie (Instellings → KI-assistent).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="245"/>
+        <location filename="../aiassistant.cpp" line="243"/>
         <source>No AI model is configured (Settings → AI assistant).</source>
         <translation>Geen KI-model is opgestel nie (Instellings → KI-assistent).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="249"/>
+        <location filename="../aiassistant.cpp" line="247"/>
         <source>There is nothing to send to the assistant.</source>
         <translation>Daar is niks om aan die assistent te stuur nie.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="289"/>
+        <location filename="../aiassistant.cpp" line="287"/>
         <source>The assistant took too long and was cancelled.</source>
         <translation>Die assistent het te lank geneem en is gekanselleer.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="292"/>
+        <location filename="../aiassistant.cpp" line="290"/>
         <source>The assistant request failed.</source>
         <translation>Die assistentversoek het misluk.</translation>
     </message>
@@ -176,6 +176,199 @@ Please try again.</source>
     </message>
 </context>
 <context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="184"/>
+        <source>Chats waiting: %1</source>
+        <translation>Kletse wat wag: %1</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="99"/>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="70"/>
+        <source>Days without an answer:</source>
+        <translation>Dae sonder antwoord:</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="75"/>
+        <source>Include groups</source>
+        <translation>Sluit groepe in</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="185"/>
+        <source>Nobody owes you a reply.</source>
+        <translation>Niemand skuld jou &apos;n antwoord nie.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="95"/>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="91"/>
+        <source>Reading your chats…</source>
+        <translation>Lees tans jou kletse…</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="97"/>
+        <source>Remind me tomorrow</source>
+        <translation>Herinner my môre</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="65"/>
+        <source>Waiting for a reply</source>
+        <translation>Wag vir &apos;n antwoord</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="158"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Your last message</source>
+        <translation>Jou laaste boodskap</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="502"/>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 boodskappe</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="444"/>
+        <source>Change…</source>
+        <translation>Verander…</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="430"/>
+        <source>Chats</source>
+        <translation>Kletse</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="514"/>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Kletse uitgevoer: %1. Nuwe boodskappe: %2.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="481"/>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Kies &apos;n gids vir die uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="458"/>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="413"/>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Elke klets gaan na sy eie gids. Die kletse word nie oopgemaak of as gelees gemerk nie. Boodskappe wat WhatsApp slegs op jou foon hou, word weggelaat.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="454"/>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Export</source>
+        <translation>Voer uit</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="408"/>
+        <source>Export several chats</source>
+        <translation>Voer verskeie kletse uit</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="419"/>
+        <source>Filter chats</source>
+        <translation>Filtreer kletse</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="443"/>
+        <source>Folder</source>
+        <translation>Gids</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="435"/>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Sluit foto&apos;s, video&apos;s, oudio en dokumente in</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="516"/>
+        <source>Not exported:</source>
+        <translation>Nie uitgevoer nie:</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="433"/>
+        <source>Only what is new since the last export</source>
+        <translation>Slegs wat nuut is sedert die laaste uitvoer</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="457"/>
+        <source>Open folder</source>
+        <translation>Maak gids oop</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="421"/>
+        <source>Select all</source>
+        <translation>Kies alles</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="422"/>
+        <source>Select none</source>
+        <translation>Kies niks</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="541"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="192"/>
+        <source>The account was closed.</source>
+        <translation>Die rekening is gesluit.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="355"/>
+        <location filename="../bulkexport.cpp" line="383"/>
+        <source>The files could not be written.</source>
+        <translation>Die lêers kon nie geskryf word nie.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="262"/>
+        <location filename="../bulkexport.cpp" line="278"/>
+        <source>The folder could not be created.</source>
+        <translation>Die gids kon nie geskep word nie.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="273"/>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Die vorige uitvoer kon nie gelees word nie, daarom is dit onveranderd gelaat.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="292"/>
+        <location filename="../bulkexport.cpp" line="300"/>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp is herlaai.</translation>
+    </message>
+</context>
+<context>
     <name>CertificateErrorDialog</name>
     <message>
         <location filename="../certificateerrordialog.ui" line="14"/>
@@ -221,6 +414,131 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Maak toe</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <location filename="../chatsearch.cpp" line="258"/>
+        <source>All chats</source>
+        <translation>Alle kletse</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="152"/>
+        <source>Any date</source>
+        <translation>Enige datum</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="147"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="296"/>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Kletse: %1. Boodskappe: %2. Slegs wat jy uitgevoer het, word deursoek.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="224"/>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Kies die gids met die uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="188"/>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="151"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="302"/>
+        <source>Found: %1.</source>
+        <translation>Gevind: %1.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="299"/>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Gevind: %1. Die nuutste %2 word gewys.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>From</source>
+        <translation>Van</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="155"/>
+        <source>Last 12 months</source>
+        <translation>Laaste 12 maande</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="154"/>
+        <source>Last 30 days</source>
+        <translation>Laaste 30 dae</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="153"/>
+        <source>Last 7 days</source>
+        <translation>Laaste 7 dae</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Message</source>
+        <translation>Boodskap</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="185"/>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="186"/>
+        <source>Open folder</source>
+        <translation>Maak gids oop</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="245"/>
+        <source>Reading the exported chats…</source>
+        <translation>Lees tans die uitgevoerde kletse…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="164"/>
+        <source>Results</source>
+        <translation>Resultate</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="138"/>
+        <source>Search exported chats</source>
+        <translation>Deursoek uitgevoerde kletse</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="143"/>
+        <source>Search in all chats</source>
+        <translation>Soek in alle kletse</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="187"/>
+        <source>Search in another folder…</source>
+        <translation>Soek in &apos;n ander gids…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="172"/>
+        <source>The message and those around it</source>
+        <translation>Die boodskap en dié daaromheen</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="273"/>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Daar is geen uitgevoerde kletse in %1 nie. Gebruik eers “Voer verskeie kletse uit”.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="54"/>
+        <source>You</source>
+        <translation>Jy</translation>
     </message>
 </context>
 <context>
@@ -356,6 +674,29 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>DownloadFolders</name>
+    <message>
+        <location filename="../downloadfolders.cpp" line="30"/>
+        <source>Audio</source>
+        <translation>Oudio</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="31"/>
+        <source>Documents</source>
+        <translation>Dokumente</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="26"/>
+        <source>Images</source>
+        <translation>Beelde</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="28"/>
+        <source>Videos</source>
+        <translation>Video&apos;s</translation>
+    </message>
+</context>
+<context>
     <name>DownloadManagerWidget</name>
     <message>
         <location filename="../downloadmanagerwidget.ui" line="20"/>
@@ -388,12 +729,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Maak aflaaigids oop</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="43"/>
+        <location filename="../downloadmanagerwidget.cpp" line="78"/>
         <source>File with same name already exist!</source>
         <translation>Lêer met dieselfde naam bestaan reeds!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="44"/>
+        <location filename="../downloadmanagerwidget.cpp" line="79"/>
         <source>Save file with a new name?</source>
         <translation>Stoor lêer onder &apos;n nuwe naam?</translation>
     </message>
@@ -412,57 +753,57 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Maak lêer oop met stelseltoepassing</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="58"/>
+        <location filename="../downloadwidget.cpp" line="59"/>
         <source>%L1 B</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="60"/>
+        <location filename="../downloadwidget.cpp" line="61"/>
         <source>%L1 KiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="62"/>
+        <location filename="../downloadwidget.cpp" line="63"/>
         <source>%L1 MiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="64"/>
+        <location filename="../downloadwidget.cpp" line="65"/>
         <source>%L1 GiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="86"/>
+        <location filename="../downloadwidget.cpp" line="87"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
         <translation>%p% - %1 van %2 afgelaai - %3/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="94"/>
+        <location filename="../downloadwidget.cpp" line="95"/>
         <source>unknown size - %1 downloaded - %2/s</source>
         <translation>onbekende grootte - %1 afgelaai - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="103"/>
+        <location filename="../downloadwidget.cpp" line="104"/>
         <source>completed - %1 downloaded - %2/s</source>
         <translation>voltooi - %1 afgelaai - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="111"/>
+        <location filename="../downloadwidget.cpp" line="112"/>
         <source>cancelled - %1 downloaded - %2/s</source>
         <translation>gekanselleer - %1 afgelaai - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="119"/>
+        <location filename="../downloadwidget.cpp" line="120"/>
         <source>interrupted: %1</source>
         <translation>onderbreek: %1</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="127"/>
+        <location filename="../downloadwidget.cpp" line="128"/>
         <source>Stop downloading</source>
         <translation>Stop aflaai</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="131"/>
+        <location filename="../downloadwidget.cpp" line="132"/>
         <source>Remove from list</source>
         <translation>Verwyder uit lys</translation>
     </message>
@@ -580,468 +921,476 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="128"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1417"/>
+        <location filename="../mainwindow_messages.cpp" line="165"/>
+        <location filename="../mainwindow_messages.cpp" line="280"/>
         <source>No WhatsApp window is open</source>
         <translation>Geen WhatsApp-venster is oop nie</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder</source>
         <translation>Herinnering</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder: %1</source>
         <translation>Herinnering: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Whatly %1 is beskikbaar. Dateer dit op deur Flathub of jou sagteware-sentrum.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="282"/>
+        <location filename="../mainwindow.cpp" line="294"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Whatly %1 is beskikbaar. Dateer dit op met jou pakketbestuurder.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="287"/>
+        <location filename="../mainwindow.cpp" line="299"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Whatly %1 is beskikbaar. Kies Dateer nou op om slegs die dele wat verander het af te laai en in plek op te dateer.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="290"/>
+        <location filename="../mainwindow.cpp" line="302"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Whatly %1 is beskikbaar. Hierdie AppImage kan homself in plek opdateer met AppImageUpdate en laai slegs die dele af wat verander het.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="309"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Whatly %1 is beskikbaar. Klik om die aflaaibladsy oop te maak.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="308"/>
-        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow.cpp" line="324"/>
+        <location filename="../mainwindow.cpp" line="346"/>
         <source>Update available</source>
         <translation>Opdatering beskikbaar</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="311"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="327"/>
+        <location filename="../mainwindow_notifications.cpp" line="192"/>
         <source>Open</source>
         <translation>Maak oop</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="314"/>
+        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow_update.cpp" line="192"/>
         <source>Update now</source>
         <translation>Dateer nou op</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="948"/>
-        <location filename="../mainwindow.cpp" line="957"/>
+        <location filename="../mainwindow.cpp" line="614"/>
+        <location filename="../mainwindow.cpp" line="623"/>
         <source>Diagnostics</source>
         <translation>Diagnostiek</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1055"/>
-        <location filename="../mainwindow.cpp" line="1061"/>
-        <location filename="../mainwindow_webengine.cpp" line="1052"/>
-        <location filename="../mainwindow_webengine.cpp" line="1055"/>
+        <location filename="../mainwindow.cpp" line="721"/>
+        <location filename="../mainwindow.cpp" line="727"/>
+        <location filename="../mainwindow_webengine.cpp" line="361"/>
+        <location filename="../mainwindow_webengine.cpp" line="364"/>
         <source>| Error</source>
         <translation>| Fout</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="722"/>
         <source>Unlock to access Settings.</source>
         <translation>Ontsluit om toegang tot Instellings te kry.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1062"/>
+        <location filename="../mainwindow.cpp" line="728"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1083"/>
+        <location filename="../mainwindow.cpp" line="749"/>
         <source> | Action required</source>
         <translation> | Aksie vereis</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1084"/>
+        <location filename="../mainwindow.cpp" line="750"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>Bladsy moet herlaai word om voort te gaan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1263"/>
-        <location filename="../mainwindow.cpp" line="2003"/>
-        <location filename="../mainwindow_webengine.cpp" line="1806"/>
+        <location filename="../mainwindow_messages.cpp" line="42"/>
+        <location filename="../mainwindow_messages.cpp" line="369"/>
+        <location filename="../mainwindow_notifications.cpp" line="461"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly is gesluit. Ontsluit dit om boodskappe te stuur.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1274"/>
+        <location filename="../mainwindow_messages.cpp" line="53"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Die Wolk-API vereis &apos;n telefoonnommer as die ontvanger.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow_messages.cpp" line="58"/>
         <source>The Cloud API is not configured.</source>
         <translation>Die Wolk-API is nie opgestel nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1288"/>
+        <location filename="../mainwindow_messages.cpp" line="67"/>
         <source>Cloud API send failed: %1</source>
         <translation>Wolk-API-versending het misluk: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow_messages.cpp" line="92"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Kon nie die ontvanger verstaan nie: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
-        <location filename="../mainwindow.cpp" line="1423"/>
+        <location filename="../mainwindow_messages.cpp" line="190"/>
+        <location filename="../mainwindow_messages.cpp" line="286"/>
         <source>Could not read the file to send: %1</source>
         <translation>Kon nie die lêer lees om te stuur nie: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1351"/>
-        <location filename="../mainwindow.cpp" line="1433"/>
+        <location filename="../mainwindow_messages.cpp" line="199"/>
+        <location filename="../mainwindow_messages.cpp" line="296"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>Die lêer is te groot om oor die web-agterkant te stuur.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1376"/>
+        <location filename="../mainwindow_messages.cpp" line="224"/>
         <source>Opening the group and sending…</source>
         <translation>Maak die groep oop en stuur…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1377"/>
+        <location filename="../mainwindow_messages.cpp" line="225"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>Maak die klets met &quot;%1&quot; oop en stuur…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1408"/>
+        <location filename="../mainwindow_messages.cpp" line="271"/>
         <source>The local API could not start: %1</source>
         <translation>Die plaaslike API kon nie begin nie: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1562"/>
-        <location filename="../mainwindow.cpp" line="1570"/>
-        <location filename="../mainwindow.cpp" line="1593"/>
-        <location filename="../mainwindow.cpp" line="1634"/>
-        <location filename="../mainwindow.cpp" line="1661"/>
-        <location filename="../mainwindow.cpp" line="1685"/>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow_update.cpp" line="42"/>
+        <location filename="../mainwindow_update.cpp" line="50"/>
+        <location filename="../mainwindow_update.cpp" line="73"/>
+        <location filename="../mainwindow_update.cpp" line="114"/>
+        <location filename="../mainwindow_update.cpp" line="141"/>
+        <location filename="../mainwindow_update.cpp" line="165"/>
+        <location filename="../mainwindow_update.cpp" line="176"/>
+        <location filename="../mainwindow_update.cpp" line="185"/>
+        <location filename="../mainwindow_update.cpp" line="207"/>
+        <location filename="../mainwindow_update.cpp" line="227"/>
+        <location filename="../mainwindow_update.cpp" line="242"/>
         <source>Software update</source>
         <translation>Sagteware-opdatering</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1563"/>
+        <location filename="../mainwindow_update.cpp" line="43"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Whatly is op datum (weergawe %1).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1571"/>
+        <location filename="../mainwindow_update.cpp" line="51"/>
         <source>Could not check for updates: %1</source>
         <translation>Kon nie vir opdaterings kyk nie: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Updating Whatly…</source>
         <translation>Dateer Whatly op…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1651"/>
+        <location filename="../mainwindow_chattools.cpp" line="49"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Cancel</source>
         <translation>Kanselleer</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow_update.cpp" line="115"/>
+        <location filename="../mainwindow_update.cpp" line="230"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>Die opdatering kon nie voltooi word nie. Jy kan die nuwe weergawe eerder van die vrystellingsbladsy aflaai.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1658"/>
+        <location filename="../mainwindow_update.cpp" line="138"/>
         <source>The previous version has been restored.</source>
         <translation>Die vorige weergawe is herstel.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1662"/>
+        <location filename="../mainwindow_update.cpp" line="142"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>Die afgelaaide opdatering het handtekeningverifikasie misluk en is nie toegepas nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1678"/>
+        <location filename="../mainwindow_update.cpp" line="158"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Whatly is opgedateer, maar die handtekening kon nie geverifieer word nie. Herbegin nou om die nuwe weergawe te gebruik?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow_update.cpp" line="160"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Whatly is opgedateer. Herbegin nou om die nuwe weergawe te gebruik?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1697"/>
+        <location filename="../mainwindow_update.cpp" line="177"/>
+        <location filename="../mainwindow_update.cpp" line="243"/>
         <source>The update tool could not be started.</source>
         <translation>Die opdateringshulpmiddel kon nie begin word nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1723"/>
+        <location filename="../mainwindow_update.cpp" line="280"/>
         <source>Restart</source>
         <translation>Herbegin</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1724"/>
+        <location filename="../mainwindow_update.cpp" line="281"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Whatly kon nie &apos;n nuwe instansie begin nie, daarom is hierdie een nie gesluit nie. Sluit asseblief af en maak dit weer oop.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1861"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Expand the chat list</source>
         <translation>Vou die kletslys oop</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow.cpp" line="881"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Collapse the chat list</source>
         <translation>Vou die kletslys in</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2025"/>
+        <location filename="../mainwindow_messages.cpp" line="391"/>
         <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Nuwe klets</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2026"/>
+        <location filename="../mainwindow_messages.cpp" line="392"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Voer &apos;n geldige WhatsApp-nommer met landkode in (bv. +27XXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="925"/>
         <source>Rate Application</source>
         <translation>Gradeer toepassing</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="323"/>
+        <location filename="../mainwindow_accounts.cpp" line="176"/>
         <source>Connection to WhatsApp Web lost. Reconnecting…</source>
         <translation>Verbinding met WhatsApp Web verloor. Herkoppel…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="324"/>
+        <location filename="../mainwindow_accounts.cpp" line="177"/>
         <source>Retry now</source>
         <translation>Probeer nou weer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="325"/>
+        <location filename="../mainwindow_accounts.cpp" line="178"/>
         <source>Dismiss</source>
         <translation>Maak toe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="448"/>
+        <location filename="../mainwindow_accounts.cpp" line="304"/>
         <source>Switch to account: %1</source>
         <translation>Skakel oor na rekening: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="451"/>
-        <location filename="../mainwindow_tray.cpp" line="329"/>
+        <location filename="../mainwindow_accounts.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="352"/>
         <source>Add account…</source>
         <translation>Voeg rekening by…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="452"/>
+        <location filename="../mainwindow_accounts.cpp" line="308"/>
         <source>Quick message…</source>
         <translation>Vinnige boodskap…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="454"/>
+        <location filename="../mainwindow_accounts.cpp" line="310"/>
         <source>Disable DND on screen lock</source>
         <translation>Deaktiveer Moenie Steur Nie by skermslot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="455"/>
+        <location filename="../mainwindow_accounts.cpp" line="311"/>
         <source>Enable DND on screen lock</source>
         <translation>Aktiveer Moenie Steur Nie by skermslot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="461"/>
+        <location filename="../mainwindow_accounts.cpp" line="317"/>
         <source>Disable auto-reply on screen lock</source>
         <translation>Deaktiveer outo-antwoord by skermslot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="462"/>
+        <location filename="../mainwindow_accounts.cpp" line="318"/>
         <source>Enable auto-reply on screen lock</source>
         <translation>Aktiveer outo-antwoord by skermslot</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="468"/>
+        <location filename="../mainwindow_accounts.cpp" line="324"/>
         <source>Disable 30-day cache auto-cleanup</source>
         <translation>Deaktiveer 30-dae outomatiese kas-skoonmaak</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="469"/>
+        <location filename="../mainwindow_accounts.cpp" line="325"/>
         <source>Enable 30-day cache auto-cleanup</source>
         <translation>Aktiveer 30-dae outomatiese kas-skoonmaak</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="479"/>
+        <location filename="../mainwindow_accounts.cpp" line="335"/>
         <source>Annotate &amp; paste image…</source>
         <translation>Annoteer &amp; plak prent…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="485"/>
+        <location filename="../mainwindow_accounts.cpp" line="341"/>
         <source>Choose image to annotate</source>
         <translation>Kies prent om te annoteer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="486"/>
+        <location filename="../mainwindow_accounts.cpp" line="342"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
         <translation>Prente (*.png *.jpg *.jpeg *.webp *.bmp);;Alle lêers (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="504"/>
+        <location filename="../mainwindow_accounts.cpp" line="360"/>
         <source>Insert: %1</source>
         <translation>Voeg in: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="548"/>
+        <location filename="../mainwindow_accounts.cpp" line="404"/>
         <source>Chat: %1 (%2)</source>
         <translation>Klets: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="549"/>
+        <location filename="../mainwindow_accounts.cpp" line="405"/>
         <source>Chat: %1</source>
         <translation>Klets: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="850"/>
+        <location filename="../mainwindow_grid.cpp" line="273"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 ongelees</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1658"/>
-        <location filename="../mainwindow_accounts.cpp" line="2295"/>
+        <location filename="../mainwindow_detached.cpp" line="586"/>
+        <location filename="../mainwindow_accounts.cpp" line="716"/>
         <source>Add another account</source>
         <translation>Voeg nog &apos;n rekening by</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1687"/>
-        <location filename="../mainwindow_accounts.cpp" line="1717"/>
+        <location filename="../mainwindow_unread.cpp" line="302"/>
+        <location filename="../mainwindow_unread.cpp" line="332"/>
         <source>Restore</source>
         <translation>Herstel</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chats</source>
         <translation>kletse</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_chattools.cpp" line="125"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chat</source>
         <translation>klets</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1763"/>
+        <location filename="../mainwindow_accounts.cpp" line="741"/>
         <source>Add account</source>
         <translation>Voeg rekening by</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1764"/>
+        <location filename="../mainwindow_accounts.cpp" line="742"/>
         <source>Name for the new account:</source>
         <translation>Naam vir die nuwe rekening:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1765"/>
-        <location filename="../mainwindow_accounts.cpp" line="2633"/>
-        <location filename="../mainwindow_accounts.cpp" line="2638"/>
+        <location filename="../mainwindow_accounts.cpp" line="743"/>
+        <location filename="../mainwindow_accounts.cpp" line="874"/>
+        <location filename="../mainwindow_accounts.cpp" line="879"/>
         <source>Account %1</source>
         <translation>Rekening %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Rename account</source>
         <translation>Hernoem rekening</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Account name:</source>
         <translation>Rekeningnaam:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2314"/>
+        <location filename="../mainwindow_detached.cpp" line="605"/>
         <source>Tip: give an account its own window</source>
         <translation>Wenk: gee &apos;n rekening sy eie venster</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2315"/>
+        <location filename="../mainwindow_detached.cpp" line="606"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2627"/>
-        <location filename="../mainwindow_accounts.cpp" line="2631"/>
+        <location filename="../mainwindow_accounts.cpp" line="868"/>
+        <location filename="../mainwindow_accounts.cpp" line="872"/>
         <source>Account 1</source>
         <translation>Rekening 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2678"/>
+        <location filename="../mainwindow_accounts.cpp" line="919"/>
         <source>Rename…</source>
         <translation>Hernoem…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2679"/>
+        <location filename="../mainwindow_accounts.cpp" line="920"/>
         <source>Open in own window</source>
         <translation>Maak in eie venster oop</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2682"/>
+        <location filename="../mainwindow_accounts.cpp" line="923"/>
         <source>Set accent color…</source>
         <translation>Stel aksentkleur…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2685"/>
+        <location filename="../mainwindow_accounts.cpp" line="926"/>
         <source>Clear accent color</source>
         <translation>Maak aksentkleur skoon</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2686"/>
+        <location filename="../mainwindow_accounts.cpp" line="938"/>
         <source>Set notification sound…</source>
         <translation>Stel kennisgewingklank…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2689"/>
+        <location filename="../mainwindow_accounts.cpp" line="941"/>
         <source>Clear notification sound</source>
         <translation>Maak kennisgewingklank skoon</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2691"/>
+        <location filename="../mainwindow_accounts.cpp" line="943"/>
         <source>Remove account</source>
         <translation>Verwyder rekening</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2708"/>
+        <location filename="../mainwindow_accounts.cpp" line="960"/>
         <source>Choose account accent color</source>
         <translation>Kies rekening-aksentkleur</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2718"/>
+        <location filename="../mainwindow_accounts.cpp" line="978"/>
         <source>Choose notification sound</source>
         <translation>Kies kennisgewingklank</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2719"/>
+        <location filename="../mainwindow_accounts.cpp" line="979"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Oudiolêers (*.wav *.ogg *.mp3 *.oga);;Alle lêers (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="134"/>
+        <location filename="../mainwindow_lock.cpp" line="145"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1050,7 +1399,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="42"/>
-        <location filename="../mainwindow_tray.cpp" line="381"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Fullscreen</source>
         <translation>Volskerm</translation>
     </message>
@@ -1091,7 +1440,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="124"/>
-        <location filename="../mainwindow_tray.cpp" line="383"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Reset zoom</source>
         <translation>Stel zoem terug</translation>
     </message>
@@ -1102,7 +1451,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="157"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Spelling: next language</source>
         <translation>Spelling: volgende taal</translation>
     </message>
@@ -1118,13 +1467,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="178"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Translate selection</source>
         <translation>Vertaal seleksie</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="185"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="415"/>
         <source>Translate message box</source>
         <translation>Vertaal boodskapboks</translation>
     </message>
@@ -1134,581 +1483,617 @@ Open Settings now?</source>
         <translation>Voer klets uit…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="203"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="226"/>
+        <location filename="../mainwindow_tray.cpp" line="421"/>
         <source>AI: Summarise chat</source>
         <translation>KI: Som klets op</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="210"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="233"/>
+        <location filename="../mainwindow_tray.cpp" line="422"/>
         <source>AI: Improve message</source>
         <translation>KI: Verbeter boodskap</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="240"/>
+        <location filename="../mainwindow_tray.cpp" line="423"/>
         <source>AI: Suggest a reply</source>
         <translation>KI: Stel &apos;n antwoord voor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="225"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="248"/>
+        <location filename="../mainwindow_tray.cpp" line="426"/>
         <source>AI: Make it more formal</source>
         <translation>KI: Maak dit meer formeel</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="231"/>
-        <location filename="../mainwindow_tray.cpp" line="400"/>
+        <location filename="../mainwindow_tray.cpp" line="254"/>
+        <location filename="../mainwindow_tray.cpp" line="427"/>
         <source>AI: Make it friendlier</source>
         <translation>KI: Maak dit vriendeliker</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="237"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="260"/>
+        <location filename="../mainwindow_tray.cpp" line="428"/>
         <source>AI: Make it shorter</source>
         <translation>KI: Maak dit korter</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="243"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="266"/>
+        <location filename="../mainwindow_tray.cpp" line="425"/>
         <source>AI: Summarise unread chats</source>
         <translation>KI: Som ongeleesde kletse op</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="252"/>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="275"/>
+        <location filename="../mainwindow_tray.cpp" line="429"/>
         <source>Do Not Disturb</source>
         <translation>Moenie Steur Nie</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="258"/>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="281"/>
+        <location filename="../mainwindow_tray.cpp" line="430"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Moenie Steur Nie: 1 uur</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="263"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="286"/>
+        <location filename="../mainwindow_tray.cpp" line="431"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Moenie Steur Nie: 2 uur</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="268"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="432"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Moenie Steur Nie: tot môreoggend</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="277"/>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="300"/>
+        <location filename="../mainwindow_tray.cpp" line="433"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Herinner my om te antwoord: oor 1 uur</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="284"/>
-        <location filename="../mainwindow_tray.cpp" line="407"/>
+        <location filename="../mainwindow_tray.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="434"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Herinner my om te antwoord: oor 3 uur</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="291"/>
-        <location filename="../mainwindow_tray.cpp" line="409"/>
+        <location filename="../mainwindow_tray.cpp" line="314"/>
+        <location filename="../mainwindow_tray.cpp" line="436"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Herinner my om te antwoord: môreoggend</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="298"/>
+        <location filename="../mainwindow_tray.cpp" line="321"/>
         <source>&amp;Toggle theme</source>
         <translation>&amp;Wissel tema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="309"/>
+        <location filename="../mainwindow_tray.cpp" line="332"/>
         <source>Tabbed view</source>
         <translation>Oortjie-aansig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="316"/>
-        <location filename="../mainwindow_tray.cpp" line="412"/>
+        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="439"/>
         <source>Grid view</source>
         <translation>Rooster-aansig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="338"/>
-        <location filename="../mainwindow_tray.cpp" line="413"/>
+        <location filename="../mainwindow_tray.cpp" line="361"/>
+        <location filename="../mainwindow_tray.cpp" line="440"/>
         <source>Command palette</source>
         <translation>Bevelpalet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="347"/>
+        <location filename="../mainwindow_tray.cpp" line="370"/>
         <source>&amp;About</source>
         <translation>&amp;Oor</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="359"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>Check for updates</source>
         <translation>Kyk vir opdaterings</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="364"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>&amp;Quit</source>
         <translation>&amp;Sluit af</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="377"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>Reload</source>
         <translation>Herlaai</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>Minimise to tray</source>
         <translation>Minimeer na skinkbord</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Lock</source>
         <translation>Sluit</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Mute audio</source>
         <translation>Demp klank</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>New chat / open URL</source>
         <translation>Nuwe klets / maak URL oop</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <source>Find in chats</source>
         <translation>Soek in kletse</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
-        <location filename="../mainwindow_webengine.cpp" line="1652"/>
-        <location filename="../mainwindow_webengine.cpp" line="1703"/>
-        <location filename="../mainwindow_webengine.cpp" line="1738"/>
-        <location filename="../mainwindow_webengine.cpp" line="1768"/>
-        <location filename="../mainwindow_webengine.cpp" line="1772"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
+        <location filename="../mainwindow_chattools.cpp" line="50"/>
+        <location filename="../mainwindow_chattools.cpp" line="101"/>
+        <location filename="../mainwindow_chattools.cpp" line="136"/>
+        <location filename="../mainwindow_chattools.cpp" line="166"/>
+        <location filename="../mainwindow_chattools.cpp" line="170"/>
+        <location filename="../mainwindow_tray.cpp" line="416"/>
         <source>Export chat</source>
         <translation>Voer klets uit</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="331"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_webengine.cpp" line="303"/>
         <source>Settings</source>
         <translation>Instellings</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="411"/>
+        <location filename="../mainwindow_tray.cpp" line="438"/>
         <source>Toggle theme</source>
         <translation>Wissel tema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="414"/>
+        <location filename="../mainwindow_tray.cpp" line="441"/>
         <source>Quit</source>
         <translation>Sluit af</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_tray.cpp" line="464"/>
         <source>Windows</source>
         <translation>Vensters</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="442"/>
+        <location filename="../mainwindow_tray.cpp" line="469"/>
         <source>Recent unread</source>
         <translation>Onlangs ongelees</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="459"/>
+        <location filename="../mainwindow_tray.cpp" line="486"/>
         <source>Spelling</source>
         <translation>Spelling</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="683"/>
+        <location filename="../mainwindow_tray.cpp" line="710"/>
         <source>hidden</source>
         <translation>versteek</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="685"/>
+        <location filename="../mainwindow_tray.cpp" line="712"/>
         <source>minimised</source>
         <translation>geminimeer</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="722"/>
+        <location filename="../mainwindow_tray.cpp" line="749"/>
         <source>All of them</source>
         <translation>Almal van hulle</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="737"/>
+        <location filename="../mainwindow_tray.cpp" line="764"/>
         <source>No spell-check language is installed.</source>
         <translation>Geen speltoetstaal is geïnstalleer nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="738"/>
+        <location filename="../mainwindow_tray.cpp" line="765"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Slegs een speltoetstaal is gekies. Kies meer in Instellings om tussen hulle te wissel.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="761"/>
+        <location filename="../mainwindow_tray.cpp" line="788"/>
         <source>Spelling: every chosen language</source>
         <translation>Spelling: elke gekose taal</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="762"/>
+        <location filename="../mainwindow_tray.cpp" line="789"/>
         <source>Spelling: %1</source>
         <translation>Spelling: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="942"/>
+        <location filename="../mainwindow_notifications.cpp" line="338"/>
         <source>Reply</source>
         <translation>Antwoord</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="943"/>
+        <location filename="../mainwindow_notifications.cpp" line="339"/>
         <source>Reply to %1…</source>
         <translation>Antwoord aan %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="359"/>
         <source>Unlock to Reload the App.</source>
         <translation>Ontsluit om die toepassing te herlaai.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1093"/>
+        <location filename="../mainwindow_webengine.cpp" line="417"/>
         <source>Waiting for network…</source>
         <translation>Wag vir netwerk…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="582"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp maak stem- en video-oproepe grys vir die Chrome-weergawe wat hierdie gebruikersagent rapporteer (%1). Om dit terug te kry, stel die gebruikersagent in Instellings na een wat Chrome %2 rapporteer. (Klik om toe te maak.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1279"/>
+        <location filename="../mainwindow_webengine.cpp" line="606"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Hierdie weergawe kan nie H.264/MP4-video&apos;s stuur nie: sy blaaier-enjin is gebou sonder die eiendomskodeks. Foto&apos;s en WebM/VP9-video&apos;s werk wel. Gebruik vir MP4 die Flatpak, waarvan die enjin daarmee gebou is. (Klik om toe te maak.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1291"/>
+        <location filename="../mainwindow_webengine.cpp" line="618"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Hierdie weergawe kan nie H.264/MP4-video&apos;s stuur nie: sy blaaier-enjin is gebou sonder die eiendomskodeks, en geen weergawe van Whatly daarmee bestaan vir hierdie platform nie. Foto&apos;s en WebM/VP9-video&apos;s werk wel; om &apos;n MP4 te stuur, skakel dit eers na WebM om of deel dit as &apos;n dokument. (Klik om toe te maak.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1303"/>
+        <location filename="../mainwindow_webengine.cpp" line="630"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Stem- en video-oproepe benodig dieselfde kodeks, dus kan hierdie weergawe hulle ook nie maak nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1592"/>
+        <location filename="../mainwindow_ai.cpp" line="58"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Inlynvertaling is af (aktiveer dit in Instellings → Vertaling).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_ai.cpp" line="62"/>
         <source>The message box is empty.</source>
         <translation>Die boodskapboks is leeg.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1597"/>
+        <location filename="../mainwindow_ai.cpp" line="63"/>
         <source>Select some text to translate first.</source>
         <translation>Kies eers teks om te vertaal.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
         <source>No conversation is open.</source>
         <translation>Geen gesprek is oop nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
         <source>An export is already running.</source>
         <translation>&apos;n Uitvoer loop reeds.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1644"/>
+        <location filename="../mainwindow_chattools.cpp" line="42"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Kies &apos;n gids vir die uitgevoerde klets</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_chattools.cpp" line="48"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Versamel boodskappe… rol deur die gesprek.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_chattools.cpp" line="96"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Versamel boodskappe… (%1 tot dusver)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1704"/>
+        <location filename="../mainwindow_chattools.cpp" line="102"/>
         <source>Could not read the conversation: %1</source>
         <translation>Kon nie die gesprek lees nie: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1739"/>
+        <location filename="../mainwindow_chattools.cpp" line="137"/>
         <source>Could not create the export folder.</source>
         <translation>Kon nie die uitvoergids skep nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1769"/>
+        <location filename="../mainwindow_chattools.cpp" line="167"/>
         <source>The export could not be fully written.</source>
         <translation>Die uitvoer kon nie volledig geskryf word nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1773"/>
+        <location filename="../mainwindow_chattools.cpp" line="171"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>%1 boodskappe en %2 medialêers gestoor na %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1862"/>
+        <location filename="../mainwindow_ai.cpp" line="112"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Die KI-assistent is af (aktiveer dit in Instellings → KI-assistent).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1867"/>
+        <location filename="../mainwindow_ai.cpp" line="117"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Daar is niks vir die assistent om aan te werk nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_ai.cpp" line="129"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Vra die assistent… (lae geheue: %1 MB vry; &apos;n plaaslike model kan misluk of die toepassing vertraag)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1884"/>
+        <location filename="../mainwindow_ai.cpp" line="134"/>
         <source>Asking the assistant…</source>
         <translation>Vra die assistent…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1905"/>
+        <location filename="../mainwindow_ai.cpp" line="155"/>
         <source>AI assistant</source>
         <translation>KI-assistent</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1920"/>
+        <location filename="../mainwindow_ai.cpp" line="170"/>
         <source>Close</source>
         <translation>Sluit</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1930"/>
-        <location filename="../mainwindow_webengine.cpp" line="1944"/>
-        <location filename="../mainwindow_webengine.cpp" line="1967"/>
+        <location filename="../mainwindow_ai.cpp" line="180"/>
+        <location filename="../mainwindow_ai.cpp" line="194"/>
+        <location filename="../mainwindow_ai.cpp" line="217"/>
         <source>AI result</source>
         <translation>KI-resultaat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1964"/>
+        <location filename="../mainwindow_ai.cpp" line="214"/>
         <source>Message updated.</source>
         <translation>Boodskap opgedateer.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1980"/>
+        <location filename="../mainwindow_ai.cpp" line="230"/>
         <source>Chat summary</source>
         <translation>Kletsopsomming</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb on.</source>
         <translation>Moenie Steur Nie is aan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb off.</source>
         <translation>Moenie Steur Nie is af.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
-        <location filename="../mainwindow_webengine.cpp" line="2074"/>
+        <location filename="../mainwindow_chattools.cpp" line="223"/>
+        <location filename="../mainwindow_chattools.cpp" line="239"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Moenie Steur Nie is aan tot %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_chattools.cpp" line="254"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Maak &apos;n klets oop om &apos;n antwoordherinnering te stel.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2091"/>
+        <location filename="../mainwindow_chattools.cpp" line="265"/>
+        <location filename="../mainwindow_notifications.cpp" line="126"/>
         <source>Time to reply to this chat.</source>
         <translation>Tyd om op hierdie klets te antwoord.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_chattools.cpp" line="268"/>
+        <location filename="../mainwindow_notifications.cpp" line="129"/>
         <source>Reply reminder set for %1.</source>
         <translation>Antwoordherinnering gestel vir %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2125"/>
-        <location filename="../mainwindow_webengine.cpp" line="2149"/>
+        <location filename="../mainwindow_webengine.cpp" line="738"/>
+        <location filename="../mainwindow_webengine.cpp" line="762"/>
         <source>Low disk space</source>
         <translation>Lae skyfspasie</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2126"/>
+        <location filename="../mainwindow_webengine.cpp" line="739"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatly se datagids het slegs %1 vry.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2129"/>
+        <location filename="../mainwindow_webengine.cpp" line="742"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Met so min spasie kan WhatsApp Web se plaaslike databasis beskadig word deur &apos;n afgeknotte skryfbewerking, wat jou dwing om jou foon weer te koppel. Skuif Whatly se datagids na &apos;n skyf met meer plek, of maak spasie vry.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2133"/>
+        <location filename="../mainwindow_webengine.cpp" line="746"/>
         <source>Change folder…</source>
         <translation>Verander gids…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2134"/>
+        <location filename="../mainwindow_update.cpp" line="194"/>
+        <location filename="../mainwindow_webengine.cpp" line="747"/>
         <source>Later</source>
         <translation>Later</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="755"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Kies &apos;n datagids vir Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2150"/>
+        <location filename="../mainwindow_webengine.cpp" line="763"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Daardie gids het ook min spasie (%1 vry). Kies asseblief &apos;n ander een.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2157"/>
+        <location filename="../mainwindow_webengine.cpp" line="770"/>
         <source>Restart Whatly</source>
         <translation>Herbegin Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2158"/>
+        <location filename="../mainwindow_webengine.cpp" line="771"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Whatly sal &quot;%1&quot; as sy datagids gebruik ná &apos;n herbegin. Jou huidige data bly waar dit is (jy kan dit self soontoe skuif). Herbegin nou?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2178"/>
+        <location filename="../mainwindow_ai.cpp" line="274"/>
         <source>No unread chats to summarise.</source>
         <translation>Geen ongeleesde kletse om op te som nie.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2183"/>
+        <location filename="../mainwindow_ai.cpp" line="279"/>
         <source>Unread digest</source>
         <translation>Ongeleesde oorsig</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="927"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="929"/>
         <source>Default (follow app)</source>
         <translation>Verstek (volg toepassing)</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="932"/>
         <source>Light</source>
         <translation>Lig</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="935"/>
         <source>Dark</source>
         <translation>Donker</translation>
     </message>
     <message>
+        <location filename="../mainwindow_messages.cpp" line="153"/>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Die boodskap wat jy aanvaar het, kon nie gestuur word nie. Gaan die klets na.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="109"/>
         <source>Scheduled message not sent</source>
         <translation>Geskeduleerde boodskap nie gestuur nie</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="108"/>
         <source>Check whether this scheduled message was sent</source>
         <translation>Kyk of hierdie geskeduleerde boodskap gestuur is</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="115"/>
         <source>Mark as read</source>
         <translation>Merk as gelees</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="116"/>
         <source>Remind me in 1 hour</source>
         <translation>Herinner my oor 1 uur</translation>
     </message>
     <message>
+        <location filename="../mainwindow_chattools.cpp" line="283"/>
+        <location filename="../mainwindow_chattools.cpp" line="289"/>
+        <location filename="../mainwindow_chattools.cpp" line="305"/>
+        <location filename="../mainwindow_chattools.cpp" line="319"/>
+        <location filename="../mainwindow_notifications.cpp" line="137"/>
         <source>Whatly is locked. Unlock it first.</source>
         <translation>Whatly is gesluit. Ontsluit dit eers.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="141"/>
         <source>The chat could not be marked as read.</source>
         <translation>Die klets kon nie as gelees gemerk word nie.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="417"/>
         <source>Export several chats</source>
         <translation>Voer verskeie kletse uit</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="201"/>
         <source>Export several chats…</source>
         <translation>Voer verskeie kletse uit…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="419"/>
         <source>Waiting for a reply</source>
         <translation>Wag vir &apos;n antwoord</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="214"/>
         <source>Waiting for a reply…</source>
         <translation>Wag vir &apos;n antwoord…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="615"/>
         <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
         <translation>Niks is nog gemeet nie. Skakel versameling aan, rol deur &apos;n klets of tik vir &apos;n paar sekondes, en kopieer dan.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="624"/>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Die syfers is na die knipbord gekopieer (en by die logboek gevoeg). Plak dit in jou foutverslag.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="315"/>
         <source>Whatly %1 is available. Click to update.</source>
         <translation>Whatly %1 is beskikbaar. Klik om op te dateer.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="186"/>
         <source>Update to Whatly %1 now?</source>
         <translation>Dateer nou op na Whatly %1?</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="189"/>
         <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
         <translation>Whatly laai die installeerder af, kontroleer dat dit die gepubliseerde lêer is, maak toe en maak weer oop wanneer dit klaar is. Windows sal toestemming vra.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="193"/>
         <source>See what&apos;s new</source>
         <translation>Kyk wat nuut is</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="228"/>
         <source>The downloaded file is not the one that was published, so it was not installed.</source>
         <translation>Die afgelaaide lêer is nie die een wat gepubliseer is nie, daarom is dit nie geïnstalleer nie.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="219"/>
         <source>Unread in all accounts…</source>
         <translation>Ongelees in alle rekeninge…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="420"/>
         <source>Unread in all accounts</source>
         <translation>Ongelees in alle rekeninge</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="702"/>
         <source>%1, %2 unread</source>
         <translation>%1, %2 ongelees</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="373"/>
         <source>Portable mode</source>
         <translation>Draagbare modus</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="418"/>
         <source>Search exported chats</source>
         <translation>Deursoek uitgevoerde kletse</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="208"/>
         <source>Search exported chats…</source>
         <translation>Deursoek uitgevoerde kletse…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="374"/>
         <source>Whatly keeps everything in this folder:
 %1
 
@@ -1717,6 +2102,29 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 %1
 
 Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot enkripteer dit nie, so hou dit op &apos;n geënkripteerde skyf, en ontkoppel die toestel vanaf jou foon as jy dit verloor.</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Open with the system player</source>
+        <translation>Maak oop met die stelselspeler</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Opening…</source>
+        <translation>Maak tans oop…</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="132"/>
+        <source>This video cannot be played here.</source>
+        <translation>Hierdie video kan nie hier gespeel word nie.</translation>
     </message>
 </context>
 <context>
@@ -1730,6 +2138,123 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
         <location filename="../mediastuck.cpp" line="44"/>
         <source>This file did not download. WhatsApp keeps a copy on its servers only for a while, and it is usually gone by the time a message is old — there is nothing here that can fetch it back. Ask for it again from the phone that sent it. (Click to dismiss.)</source>
         <translation>Hierdie lêer het nie afgelaai nie. WhatsApp hou slegs vir &apos;n rukkie &apos;n kopie op sy bedieners, en dit is gewoonlik weg teen die tyd dat &apos;n boodskap oud is — hier is niks wat dit kan terughaal nie. Vra weer daarvoor vanaf die foon wat dit gestuur het. (Klik om toe te maak.)</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <location filename="../mediatest.cpp" line="29"/>
+        <source>Test camera, microphone and screen</source>
+        <translation>Toets kamera, mikrofoon en skerm</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="65"/>
+        <source>Test camera</source>
+        <translation>Toets kamera</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="66"/>
+        <source>Test microphone</source>
+        <translation>Toets mikrofoon</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="67"/>
+        <source>Test speakers</source>
+        <translation>Toets luidsprekers</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="68"/>
+        <source>Test screen sharing</source>
+        <translation>Toets skermdeling</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="69"/>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="70"/>
+        <source>It works.</source>
+        <translation>Dit werk.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="71"/>
+        <source>Speak: the bar should move.</source>
+        <translation>Praat: die balk behoort te beweeg.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="72"/>
+        <source>You should hear a sound.</source>
+        <translation>U behoort &apos;n klank te hoor.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="73"/>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Niks is gevind nie. Kontroleer dat dit gekoppel is.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="74"/>
+        <source>Access was refused.</source>
+        <translation>Toegang is geweier.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="75"/>
+        <source>Another program may be using it.</source>
+        <translation>&apos;n Ander program gebruik dit dalk.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="76"/>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Dit is aan, maar niks kom deur nie. Kontroleer dat dit nie gedemp of bedek is nie.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="78"/>
+        <source>It did not work: %1</source>
+        <translation>Dit het nie gewerk nie: %1</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="79"/>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsApp mag dit nie gebruik nie. Verander dit in Instellings, Toestemmings.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="81"/>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Niks word opgeneem of gestuur nie.</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <location filename="../messageproposal.cpp" line="26"/>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>&apos;n KI-kliënt wil hierdie boodskap namens jou stuur. Gaan die klets en die teks na voordat jy aanvaar.</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="58"/>
+        <location filename="../messageproposal.cpp" line="64"/>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Moenie stuur nie (%1)</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="35"/>
+        <source>From account: %1</source>
+        <translation>Van rekening: %1</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="44"/>
+        <source>Send</source>
+        <translation>Stuur</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="15"/>
+        <source>Send this message?</source>
+        <translation>Stuur hierdie boodskap?</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="28"/>
+        <source>To: %1</source>
+        <translation>Aan: %1</translation>
     </message>
 </context>
 <context>
@@ -1748,7 +2273,7 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="54"/>
+        <location filename="../notificationpopup.h" line="56"/>
         <source>Close</source>
         <translation>Sluit</translation>
     </message>
@@ -1830,13 +2355,13 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../about.cpp" line="94"/>
-        <location filename="../about.cpp" line="172"/>
+        <location filename="../about.cpp" line="101"/>
+        <location filename="../about.cpp" line="179"/>
         <source>Show Debug Info</source>
         <translation>Wys ontfoutingsinligting</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="129"/>
+        <location filename="../about.cpp" line="136"/>
         <source>&lt;!-- What did you do, what did you expect, and what happened instead? --&gt;
 
 
@@ -1844,68 +2369,68 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="177"/>
+        <location filename="../about.cpp" line="184"/>
         <source>Hide Debug Info</source>
         <translation>Versteek ontfoutingsinligting</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="357"/>
-        <location filename="../utils.cpp" line="391"/>
+        <location filename="../utils.cpp" line="371"/>
+        <location filename="../utils.cpp" line="405"/>
         <source>Install mode</source>
         <translation>Installasiemodus</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="375"/>
+        <location filename="../utils.cpp" line="389"/>
         <source>Version</source>
         <translation>Weergawe</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="377"/>
+        <location filename="../utils.cpp" line="391"/>
         <source>Source Branch</source>
         <translation>Brontak</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="379"/>
+        <location filename="../utils.cpp" line="393"/>
         <source>Commit Hash</source>
         <translation>Commit-hash</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="381"/>
+        <location filename="../utils.cpp" line="395"/>
         <source>Build Datetime</source>
         <translation>Boudatum en -tyd</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="383"/>
+        <location filename="../utils.cpp" line="397"/>
         <source>Qt Runtime Version</source>
         <translation>Qt-looptydweergawe</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="385"/>
+        <location filename="../utils.cpp" line="399"/>
         <source>Qt Compiled Version</source>
         <translation>Qt-saamgestelde weergawe</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="387"/>
+        <location filename="../utils.cpp" line="401"/>
         <source>System</source>
         <translation>Stelsel</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="389"/>
+        <location filename="../utils.cpp" line="403"/>
         <source>Architecture</source>
         <translation>Argitektuur</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="532"/>
+        <location filename="../utils.cpp" line="568"/>
         <source>Exception</source>
         <translation>Uitsondering</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="535"/>
+        <location filename="../utils.cpp" line="571"/>
         <source> has encountered a problem.</source>
         <translation> het &apos;n probleem ondervind.</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="538"/>
+        <location filename="../utils.cpp" line="574"/>
         <source> may need to Restart. Please report the error to developer.</source>
         <translation> moet dalk herbegin word. Rapporteer asseblief die fout aan die ontwikkelaar.</translation>
     </message>
@@ -1971,7 +2496,7 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
     </message>
     <message>
         <location filename="../dictionaryrows.cpp" line="48"/>
-        <location filename="../dictionaryrows.cpp" line="305"/>
+        <location filename="../dictionaryrows.cpp" line="319"/>
         <source>bundled</source>
         <translation>ingebondel</translation>
     </message>
@@ -2006,42 +2531,43 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
         <translation>Die asblik verwyder dit; dit kan weer afgelaai word.</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="150"/>
-        <location filename="../customcss.cpp" line="88"/>
-        <location filename="../customjs.cpp" line="84"/>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
+        <location filename="../chatwallpaper.cpp" line="151"/>
+        <location filename="../customcss.cpp" line="89"/>
+        <location filename="../customjs.cpp" line="85"/>
+        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="148"/>
         <source>Cannot create %1</source>
         <translation>Kan nie %1 skep nie</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="156"/>
+        <location filename="../chatwallpaper.cpp" line="157"/>
         <source>Cannot write %1</source>
         <translation>Kan nie %1 skryf nie</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="17"/>
+        <location filename="../backup.cpp" line="23"/>
+        <location filename="../backup.cpp" line="50"/>
         <source>Could not run &apos;tar&apos;</source>
         <translation>Kon nie &apos;tar&apos; laat loop nie</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="36"/>
+        <location filename="../backup.cpp" line="89"/>
         <source>Nothing to back up</source>
         <translation>Niks om te rugsteun nie</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="74"/>
+        <location filename="../backup.cpp" line="156"/>
         <source>Cannot copy %1</source>
         <translation>Kan nie %1 kopieer nie</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="86"/>
-        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="169"/>
+        <location filename="../backup.cpp" line="208"/>
         <source>Cannot create a temporary directory</source>
         <translation>Kan nie &apos;n tydelike gids skep nie</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="119"/>
+        <location filename="../backup.cpp" line="224"/>
         <source>Could not restore the settings file</source>
         <translation>Kon nie die instellingslêer herstel nie</translation>
     </message>
@@ -2056,37 +2582,37 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
         <translation>Stuur oor</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="109"/>
+        <location filename="../translator.cpp" line="108"/>
         <source>Unexpected response from the translation service.</source>
         <translation>Onverwagte reaksie vanaf die vertaaldiens.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="126"/>
+        <location filename="../translator.cpp" line="125"/>
         <source>The translation service returned no text.</source>
         <translation>Die vertaaldiens het geen teks teruggestuur nie.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="246"/>
+        <location filename="../translator.cpp" line="243"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Geen vertaaleindpunt is opgestel nie (Instellings → Vertaling).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="252"/>
+        <location filename="../translator.cpp" line="249"/>
         <source>Nothing to translate.</source>
         <translation>Niks om te vertaal nie.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="278"/>
+        <location filename="../translator.cpp" line="275"/>
         <source>Translation failed.</source>
         <translation>Vertaling het misluk.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="86"/>
+        <location filename="../aiassistant.cpp" line="84"/>
         <source>Unexpected response from the AI service.</source>
         <translation>Onverwagte reaksie vanaf die KI-diens.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="108"/>
+        <location filename="../aiassistant.cpp" line="106"/>
         <source>The AI service returned no text.</source>
         <translation>Die KI-diens het geen teks teruggestuur nie.</translation>
     </message>
@@ -2116,399 +2642,418 @@ Enigiemand wat die gids het, kan jou WhatsApp-sessie oopmaak. Die toepassingslot
         <translation>Microsoft Phi-3, sterk vir sy grootte.</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="470"/>
+        <location filename="../webtweaks.cpp" line="575"/>
         <source>Switch to light theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="471"/>
+        <location filename="../webtweaks.cpp" line="576"/>
         <source>Switch to dark theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="472"/>
+        <location filename="../webtweaks.cpp" line="577"/>
         <source>Show the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="473"/>
+        <location filename="../webtweaks.cpp" line="578"/>
         <source>Blur the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="474"/>
+        <location filename="../webtweaks.cpp" line="579"/>
         <source>Zoom in</source>
         <comment>WebTweaks</comment>
         <translation>Zoem in</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="475"/>
+        <location filename="../webtweaks.cpp" line="580"/>
         <source>Zoom out</source>
         <comment>WebTweaks</comment>
         <translation>Zoem uit</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="476"/>
+        <location filename="../webtweaks.cpp" line="581"/>
         <source>Reset zoom</source>
         <comment>WebTweaks</comment>
         <translation>Stel zoem terug</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="477"/>
+        <location filename="../webtweaks.cpp" line="582"/>
         <source>Collapse the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Vou die kletslys in</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="478"/>
+        <location filename="../webtweaks.cpp" line="583"/>
         <source>Show the chat list</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1047"/>
+        <location filename="../mainwindow_webengine.cpp" line="356"/>
         <source>Reloading...</source>
         <translation>Herlaai tans...</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="207"/>
+        <location filename="../main.cpp" line="215"/>
         <source>Nothing to migrate from &quot;%1&quot; — already migrated, or no data found there.</source>
         <translation>Niks om van &quot;%1&quot; af te migreer nie — reeds gemigreer, of geen data daar gevind nie.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Would copy:</source>
         <translation>Sou kopieer:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Copied:</source>
         <translation>Gekopieer:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="216"/>
+        <location filename="../main.cpp" line="224"/>
         <source>Run again without --dry-run to perform the copy.</source>
         <translation>Laat weer loop sonder --dry-run om die kopiëring uit te voer.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="684"/>
+        <location filename="../main.cpp" line="740"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Funksie-ryke WhatsApp Web-kliënt gebaseer op Qt WebEngine</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="691"/>
+        <location filename="../main.cpp" line="747"/>
         <source>Displays help on commandline options</source>
         <translation>Wys hulp oor opdragreël-opsies</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="696"/>
+        <location filename="../main.cpp" line="752"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Maak die Instellings-dialoog oop in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="701"/>
+        <location filename="../main.cpp" line="757"/>
         <source>Locks a running instance of </source>
         <translation>Sluit &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="707"/>
+        <location filename="../main.cpp" line="763"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Maak die Oor-dialoog oop in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="712"/>
+        <location filename="../main.cpp" line="768"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Maak die geskeduleerde boodskappe-dialoog oop in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="719"/>
+        <location filename="../main.cpp" line="775"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Wissel tussen donker en ligte tema in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="726"/>
+        <location filename="../main.cpp" line="782"/>
         <source>Reload the app in a running instance of </source>
         <translation>Herlaai die toepassing in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="732"/>
+        <location filename="../main.cpp" line="788"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Maak nuwe klets-por oop in &apos;n lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="745"/>
+        <location filename="../main.cpp" line="801"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>Loop as &apos;n aparte rekening met sy eie sessie en instellings, in sy eie venster</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="755"/>
+        <location filename="../main.cpp" line="811"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Intern: wag dat die proses met hierdie ID afsluit voor begin word, gebruik deur &quot;Herbegin nou&quot;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="762"/>
+        <location filename="../main.cpp" line="818"/>
         <source>Show main window of running instance of </source>
         <translation>Wys hoofvenster van lopende instansie van </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="769"/>
+        <location filename="../main.cpp" line="825"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Kopieer instellings en die aangemelde sessie vanaf &apos;n vorige installasie (bv. die ouer &quot;whatsie&quot;-bou) na hierdie een, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="776"/>
+        <location filename="../main.cpp" line="832"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>Met --migrate-from, rapporteer slegs wat gekopieer sou word</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="794"/>
+        <location filename="../main.cpp" line="850"/>
         <source>Print the current unread message count and exit</source>
         <translation>Druk die huidige getal ongeleesde boodskappe en sluit af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="856"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Stuur &apos;n boodskap via die lopende instansie en sluit dan af (benodig --to en --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="804"/>
+        <location filename="../main.cpp" line="860"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Ontvanger vir --send: &apos;n telefoonnommer (internasionaal), &apos;n groep-ID, of &apos;n kontaknaam</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="809"/>
+        <location filename="../main.cpp" line="865"/>
         <source>Message text for --send</source>
         <translation>Boodskapteks vir --send</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="812"/>
+        <location filename="../main.cpp" line="868"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Heg &apos;n lêer aan vir --send (sy --message, indien enige, word die byskrif)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="873"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Byskrif vir die aanhangsel van --file (alias van --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="821"/>
+        <location filename="../main.cpp" line="877"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>Hoe --send aflewer: &apos;web&apos; (die lopende WhatsApp Web-sessie) of &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="827"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Gebruik die gestoorde sjabloon met hierdie naam as die boodskap vir --send (vul sy {{fields}} in met --var)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="888"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Vul &apos;n sjabloonveld in: sleutel=waarde (herhaalbaar)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="836"/>
+        <location filename="../main.cpp" line="892"/>
         <source>List the saved message templates and exit</source>
         <translation>Lys die gestoorde boodskapsjablone en sluit af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Stoor (of vervang) &apos;n boodskapsjabloon, en sluit dan af: naam=inhoud</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="843"/>
+        <location filename="../main.cpp" line="899"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Skrap die gestoorde boodskapsjabloon met hierdie naam, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="848"/>
+        <location filename="../main.cpp" line="904"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Skakel outo-antwoord op inkomende boodskappe aan, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="851"/>
+        <location filename="../main.cpp" line="907"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Skakel outo-antwoord af, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="854"/>
+        <location filename="../main.cpp" line="910"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>Lys die aktiewe outo-antwoordreëls (status ingesluit) en sluit af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="857"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Gebruik hierdie JSON-lêer as &apos;n bron van outo-antwoordreëls, en sluit dan af (leeg om skoon te maak)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="919"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Stel die Wolk-API telefoonnommer-ID, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="867"/>
+        <location filename="../main.cpp" line="923"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Stel die Wolk-API toegangsteken, en sluit dan af (gestoor in die rekeningopstelling)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="928"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Stel die Wolk-API Graph-weergawe (bv. v21.0), en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="876"/>
+        <location filename="../main.cpp" line="932"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Wys of die Wolk-API opgestel is, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="935"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>Vir --send --backend cloud: stuur hierdie Meta-goedgekeurde sjabloon</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="939"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Taalkode vir --cloud-template (bv. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="887"/>
+        <location filename="../main.cpp" line="943"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>&apos;n Posisie-liggaamsparameter vir --cloud-template (herhaalbaar)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="892"/>
+        <location filename="../main.cpp" line="948"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>Aktiveer die plaaslike HTTP-API, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="895"/>
+        <location filename="../main.cpp" line="951"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>Deaktiveer die plaaslike HTTP-API, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="954"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>Stel die plaaslike HTTP-API-poort (verstek 8590), en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="958"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>Stel die plaaslike HTTP-API draerteken, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="962"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>Wys die plaaslike HTTP-API-opstelling, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="910"/>
+        <location filename="../main.cpp" line="988"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Aktiveer ontvangs van Wolk-API-webhooks, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="913"/>
+        <location filename="../main.cpp" line="991"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Deaktiveer ontvangs van Wolk-API-webhooks, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="994"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Stel die Wolk-API webhook-verifiëringsteken, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="998"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>Stel die Meta-toepgeheim vir webhook-handtekeningkontroles, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="924"/>
+        <location filename="../main.cpp" line="1002"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Wys die Wolk-API webhook-opstelling, en sluit dan af</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1328"/>
+        <location filename="../main.cpp" line="1466"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1430"/>
+        <location filename="../main.cpp" line="1563"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Herstel vanaf &apos;n opstart-ineenstorting deur na veilige weergawe oor te skakel. Jy kan dit aanpas in Instellings → Werkverrigting.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="966"/>
         <source>Run as an MCP server on stdin/stdout, for AI clients</source>
         <translation>Loop as &apos;n MCP-bediener op stdin/stdout, vir KI-kliënte</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="969"/>
         <source>Allow AI clients to read chats, then exit</source>
         <translation>Laat KI-kliënte toe om kletse te lees, en sluit dan af</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="972"/>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Keer dat KI-kliënte kletse lees, en sluit dan af</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="976"/>
         <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
         <translation>Laat KI-kliënte toe om boodskappe voor te stel, elk waarvan aan jou gewys word voordat dit gestuur word, en sluit dan af</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1247"/>
         <source>Export profile</source>
         <translation>Voer profiel uit</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1269"/>
         <source>If you forget the password, the archive cannot be recovered.</source>
         <translation>As jy die wagwoord vergeet, kan die argief nie herwin word nie.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="985"/>
         <source>Load WhatsApp Web, report whether it worked, and exit</source>
         <translation>Laai WhatsApp Web, meld of dit gewerk het, en sluit af</translation>
     </message>
     <message>
+        <location filename="../sealedfile.cpp" line="112"/>
+        <location filename="../sealedfile.cpp" line="166"/>
         <source>Not enough memory</source>
         <translation>Nie genoeg geheue nie</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1262"/>
         <source>Password (at least %1 characters)</source>
         <translation>Wagwoord (minstens %1 karakters)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1256"/>
         <source>Protect it with a password</source>
         <translation>Beskerm dit met &apos;n wagwoord</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1263"/>
         <source>Repeat the password</source>
         <translation>Herhaal die wagwoord</translation>
     </message>
     <message>
+        <location filename="../appprofile.cpp" line="58"/>
         <source>Safe mode</source>
         <translation>Veilige modus</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="980"/>
         <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
         <translation>Begin sonder GPU, pasgemaakte CSS, byvoegsels, temas of speltoetsing, om die oorsaak van &apos;n probleem te vind</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1250"/>
         <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
         <translation>Die argief sal jou aangemelde WhatsApp-sessie bevat: enigiemand wat dit oopmaak, kan jou rekening gebruik.</translation>
     </message>
     <message>
+        <location filename="../backup.cpp" line="124"/>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Verkeerde wagwoord, of die lêer is beskadig.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="491"/>
         <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
         <translation>Byna %1 mense gebruik Whatly reeds elke dag, en die getal groei steeds. Dit is al meer as %2 keer afgelaai.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="500"/>
         <source>Give Whatly a star on GitHub</source>
         <translation>Gee Whatly &apos;n ster op GitHub</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="496"/>
         <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
         <translation>As jy daarvan hou, help dit baie as jy jou vriende daarvan vertel of dit &apos;n ster op GitHub gee. Baie dankie!</translation>
     </message>
@@ -2593,50 +3138,52 @@ Please setup the password in the Settings first.</source>
 <context>
     <name>ScheduledMessages</name>
     <message>
-        <location filename="../scheduledmessages.cpp" line="245"/>
+        <location filename="../scheduledmessages.cpp" line="308"/>
         <source>Timed out waiting for the message to send</source>
         <translation>Tyd uitgetel terwyl daar gewag is dat die boodskap gestuur word</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="325"/>
+        <location filename="../scheduledmessages.cpp" line="391"/>
         <source>Daily</source>
         <translation>Daagliks</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="327"/>
+        <location filename="../scheduledmessages.cpp" line="393"/>
         <source>Weekdays</source>
         <translation>Weeksdae</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="329"/>
+        <location filename="../scheduledmessages.cpp" line="395"/>
         <source>Weekly</source>
         <translation>Weekliks</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="333"/>
+        <location filename="../scheduledmessages.cpp" line="399"/>
         <source>Once</source>
         <translation>Eenmalig</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="339"/>
+        <location filename="../scheduledmessages.cpp" line="405"/>
         <source>Sent</source>
         <translation>Gestuur</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="341"/>
+        <location filename="../scheduledmessages.cpp" line="407"/>
         <source>Failed</source>
         <translation>Misluk</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="345"/>
+        <location filename="../scheduledmessages.cpp" line="411"/>
         <source>Pending</source>
         <translation>Hangende</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="255"/>
         <source>The chat did not open. Check the number and your connection.</source>
         <translation>Die klets het nie oopgemaak nie. Kontroleer die nommer en u verbinding.</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="256"/>
         <source>No WhatsApp window is open</source>
         <translation>Geen WhatsApp-venster is oop nie</translation>
     </message>
@@ -2645,8 +3192,9 @@ Please setup the password in the Settings first.</source>
     <name>ScheduledMessagesDialog</name>
     <message>
         <location filename="../scheduledmessagesdialog.cpp" line="22"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="114"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="120"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="131"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="137"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="172"/>
         <source>Scheduled messages</source>
         <translation>Geskeduleerde boodskappe</translation>
     </message>
@@ -2734,35 +3282,37 @@ Please setup the password in the Settings first.</source>
         <translation>Skeduleer</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="89"/>
         <source>Remove selected</source>
         <translation>Verwyder gekose</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="87"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="90"/>
         <source>Clear sent/failed</source>
         <translation>Maak gestuur/misluk skoon</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="88"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="91"/>
         <source>Close</source>
         <translation>Sluit</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="115"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="132"/>
         <source>Enter a phone number and a message.</source>
         <translation>Voer &apos;n telefoonnommer en &apos;n boodskap in.</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="121"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="138"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Die tyd is in die verlede — stuur hierdie boodskap nou?</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
         <source>Try again</source>
         <translation>Probeer weer</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="173"/>
         <source>This message may already have been sent. Check the chat first. Send it again?</source>
         <translation>Hierdie boodskap is dalk reeds gestuur. Kyk eers in die klets. Stuur dit weer?</translation>
     </message>
@@ -2801,11 +3351,11 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="198"/>
-        <location filename="../settingswidget.ui" line="2041"/>
-        <location filename="../settingswidget.ui" line="2085"/>
-        <location filename="../settingswidget.ui" line="2252"/>
-        <location filename="../settingswidget.cpp" line="1735"/>
-        <location filename="../settingswidget.cpp" line="2036"/>
+        <location filename="../settingswidget.ui" line="2098"/>
+        <location filename="../settingswidget.ui" line="2142"/>
+        <location filename="../settingswidget.ui" line="2309"/>
+        <location filename="../settingswidget_connections.cpp" line="69"/>
+        <location filename="../settingswidget_performance.cpp" line="31"/>
         <source>Automatic</source>
         <translation>Outomaties</translation>
     </message>
@@ -2861,7 +3411,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="326"/>
-        <location filename="../settingswidget.ui" line="1350"/>
+        <location filename="../settingswidget.ui" line="1364"/>
         <source> Secs</source>
         <translation> Sek.</translation>
     </message>
@@ -3143,7 +3693,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="701"/>
-        <location filename="../settingswidget.cpp" line="1647"/>
+        <location filename="../settingswidget_appearance.cpp" line="181"/>
         <source>Custom CSS</source>
         <translation>Pasgemaakte CSS</translation>
     </message>
@@ -3200,7 +3750,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="766"/>
-        <location filename="../settingswidget.cpp" line="2642"/>
+        <location filename="../settingswidget_spelling.cpp" line="31"/>
         <source>Check spelling as I type</source>
         <translation>Toets spelling soos ek tik</translation>
     </message>
@@ -3256,7 +3806,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="841"/>
-        <location filename="../settingswidget.cpp" line="1623"/>
+        <location filename="../settingswidget_appearance.cpp" line="157"/>
         <source>Chat wallpaper</source>
         <translation>Klets-muurpapier</translation>
     </message>
@@ -3379,1145 +3929,1165 @@ Please setup the password in the Settings first.</source>
         <translation>  Wys toestemmings</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1292"/>
+        <location filename="../settingswidget.ui" line="1306"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable lock screen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktiveer sluitskerm.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1295"/>
+        <location filename="../settingswidget.ui" line="1309"/>
         <source>Enable App lock on start</source>
         <translation>Aktiveer toepassingslot by opstart</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1302"/>
+        <location filename="../settingswidget.ui" line="1316"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When the window hides to the system tray, lock it behind the passcode. Requires a password to be set.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wanneer die venster na die stelselskinkbord versteek word, sluit dit agter die wagkode. Vereis dat &apos;n wagwoord gestel is.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1305"/>
+        <location filename="../settingswidget.ui" line="1319"/>
         <source>Lock when hidden to tray</source>
         <translation>Sluit wanneer na skinkbord versteek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1312"/>
+        <location filename="../settingswidget.ui" line="1326"/>
         <source>Also lock Whatly when the desktop session locks. Requires a password to be set. (Linux)</source>
         <translation>Sluit Whatly ook wanneer die werkskermsessie sluit. Vereis dat &apos;n wagwoord gestel is. (Linux)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1315"/>
+        <location filename="../settingswidget.ui" line="1329"/>
         <source>Lock when the screen locks</source>
         <translation>Sluit wanneer die skerm sluit</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1322"/>
+        <location filename="../settingswidget.ui" line="1336"/>
         <source>Current Password</source>
         <translation>Huidige wagwoord</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1329"/>
-        <location filename="../settingswidget.ui" line="1363"/>
+        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1377"/>
         <source>Change password</source>
         <translation>Verander wagwoord</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1332"/>
-        <location filename="../settingswidget.ui" line="1441"/>
+        <location filename="../settingswidget.ui" line="1346"/>
+        <location filename="../settingswidget.ui" line="1455"/>
         <source>Change</source>
         <translation>Verander</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1357"/>
         <source>Enable auto locking after</source>
         <translation>Aktiveer outomatiese sluiting ná</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1366"/>
+        <location filename="../settingswidget.ui" line="1380"/>
         <source>Reset</source>
         <translation>Stel terug</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1398"/>
+        <location filename="../settingswidget.ui" line="1412"/>
         <source>View password</source>
         <translation>Bekyk wagwoord</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1425"/>
+        <location filename="../settingswidget.ui" line="1439"/>
         <source>Default Download location</source>
         <translation>Verstek aflaaiplek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1438"/>
+        <location filename="../settingswidget.ui" line="1452"/>
         <source>Change Download Location</source>
         <translation>Verander aflaaiplek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1457"/>
+        <location filename="../settingswidget.ui" line="1497"/>
         <source>Storage </source>
         <translation>Berging </translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1477"/>
+        <location filename="../settingswidget.ui" line="1517"/>
         <source>Property</source>
         <translation>Eienskap</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1484"/>
+        <location filename="../settingswidget.ui" line="1524"/>
         <source>  Clear (requires restart)</source>
         <translation>  Maak skoon (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1495"/>
+        <location filename="../settingswidget.ui" line="1535"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Persistent data includes persistent cookies, HTML5 local storage, and visited links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Volhardende data sluit volhardende koekies, HTML5-plaaslike berging en besoekte skakels in.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1498"/>
+        <location filename="../settingswidget.ui" line="1538"/>
         <source>Persistent data</source>
         <translation>Volhardende data</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1505"/>
-        <location filename="../settingswidget.ui" line="1525"/>
+        <location filename="../settingswidget.ui" line="1545"/>
+        <location filename="../settingswidget.ui" line="1565"/>
         <source>-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1515"/>
+        <location filename="../settingswidget.ui" line="1555"/>
         <source>The HTTP/media cache. Clearing it is safe — it is re-downloaded as needed.</source>
         <translation>Die HTTP-/mediakas. Dit is veilig om dit skoon te maak — dit word weer afgelaai soos nodig.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1518"/>
+        <location filename="../settingswidget.ui" line="1558"/>
         <source>Cache</source>
         <translation>Kas</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1535"/>
+        <location filename="../settingswidget.ui" line="1575"/>
         <source>  Clear cache</source>
         <translation>  Maak kas skoon</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1558"/>
+        <location filename="../settingswidget.ui" line="1598"/>
         <source>Size</source>
         <translation>Grootte</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1580"/>
+        <location filename="../settingswidget.ui" line="1620"/>
         <source>Action</source>
         <translation>Aksie</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1594"/>
+        <location filename="../settingswidget.ui" line="1634"/>
         <source>Backup</source>
         <translation>Rugsteun</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1601"/>
+        <location filename="../settingswidget.ui" line="1641"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
         <translation>Stoor hierdie rekening (instellings, sessie en byvoegsels) in &apos;n .tar.gz-argief. Die argief bevat jou aangemelde sessie — hou dit privaat.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1604"/>
+        <location filename="../settingswidget.ui" line="1644"/>
         <source>Export profile…</source>
         <translation>Voer profiel uit…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1611"/>
+        <location filename="../settingswidget.ui" line="1651"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
         <translation>Herstel &apos;n rekening vanaf &apos;n .tar.gz-argief. Dit oorskryf die huidige data en vereis &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1614"/>
+        <location filename="../settingswidget.ui" line="1654"/>
         <source>Import profile…</source>
         <translation>Voer profiel in…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1639"/>
+        <location filename="../settingswidget.ui" line="1679"/>
         <source>Performance (requires restart)</source>
         <translation>Werkverrigting (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1645"/>
+        <location filename="../settingswidget.ui" line="1685"/>
         <source>Fine-tune the rendering engine. The defaults are safe on most systems; if the window is blank or the app crashes on start, or if it stutters, try changing these. Changes apply after a restart.</source>
         <translation>Verfyn die weergawe-enjin. Die verstekke is veilig op die meeste stelsels; as die venster leeg is of die toepassing by opstart ineenstort, of as dit hakkel, probeer dit verander. Veranderings tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1655"/>
+        <location filename="../settingswidget.ui" line="1695"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
         <translation>Vertoon heeltemal op die SVE (--disable-gpu). Los leë vensters en opstart-ineenstortings op sommige GPU-/dryweropstellings op. Verstek op Linux.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1658"/>
+        <location filename="../settingswidget.ui" line="1698"/>
         <source>Disable GPU acceleration</source>
         <translation>Deaktiveer GPU-versnelling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1665"/>
+        <location filename="../settingswidget.ui" line="1705"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
         <translation>Stel die bladsy op die SVE saam (--disable-gpu-compositing). Vermy verouderde-raam-flikkering op sommige drywers.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1668"/>
+        <location filename="../settingswidget.ui" line="1708"/>
         <source>Disable GPU compositing</source>
         <translation>Deaktiveer GPU-samestelling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1675"/>
+        <location filename="../settingswidget.ui" line="1715"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
         <translation>Deaktiveer GPU VSync (--disable-gpu-vsync). Kan invoervertraging verminder ten koste van skermskeuring.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1678"/>
+        <location filename="../settingswidget.ui" line="1718"/>
         <source>Disable GPU VSync</source>
         <translation>Deaktiveer GPU VSync</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1685"/>
+        <location filename="../settingswidget.ui" line="1725"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
         <translation>Laat die GPU-proses binne die hoofproses loop (--in-process-gpu). &apos;n Oplossing vir sommige sandput-opstellings.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1688"/>
+        <location filename="../settingswidget.ui" line="1728"/>
         <source>Run GPU in-process</source>
         <translation>Laat GPU in-proses loop</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1695"/>
+        <location filename="../settingswidget.ui" line="1735"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
         <translation>Dwing versnelling af selfs wanneer die drywer op die bloklys is (--ignore-gpu-blocklist). Probeer dit om die GPU weer aan te skakel.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1698"/>
+        <location filename="../settingswidget.ui" line="1738"/>
         <source>Ignore GPU blocklist</source>
         <translation>Ignoreer GPU-bloklys</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1705"/>
+        <location filename="../settingswidget.ui" line="1745"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
         <translation>Laat alles in &apos;n enkele proses loop (--single-process). Gebruik minder geheue, maar is minder stabiel.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1708"/>
+        <location filename="../settingswidget.ui" line="1748"/>
         <source>Single-process mode (lower memory)</source>
         <translation>Enkelproses-modus (laer geheue)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1715"/>
+        <location filename="../settingswidget.ui" line="1755"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
         <translation>Deel een weergawe-proses per werf (--process-per-site). Verminder geheuegebruik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1718"/>
+        <location filename="../settingswidget.ui" line="1758"/>
         <source>One process per site (lower memory)</source>
         <translation>Een proses per werf (laer geheue)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1725"/>
+        <location filename="../settingswidget.ui" line="1765"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
         <translation>Vra die JavaScript-enjin om minder geheue te gebruik teen &apos;n klein koste aan spoed (V8 --optimize-for-size). Aanbeveel vir &apos;n toepassing wat in die skinkbord bly. Word geïgnoreer wanneer &apos;n JavaScript-geheuelimiet hieronder gestel is.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1728"/>
+        <location filename="../settingswidget.ui" line="1768"/>
         <source>Optimize memory over speed (lower memory)</source>
         <translation>Optimeer geheue bo spoed (laer geheue)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1735"/>
+        <location filename="../settingswidget.ui" line="1775"/>
         <source>Hide contact names and message previews in the chat list (hover to reveal one). Useful when sharing your screen. The open conversation is untouched.</source>
         <translation>Versteek kontakname en boodskapvoorskoue in die kletslys (sweef om een te onthul). Nuttig wanneer jy jou skerm deel. Die oop gesprek bly onaangeraak.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1738"/>
+        <location filename="../settingswidget.ui" line="1778"/>
         <source>Focus mode (hide chat-list previews)</source>
         <translation>Fokusmodus (versteek kletslys-voorskoue)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1745"/>
+        <location filename="../settingswidget.ui" line="1785"/>
         <source>Default photos and videos to HD quality in the media editor. Depends on WhatsApp Web&apos;s layout; if a WhatsApp update breaks it, turn it off.</source>
         <translation>Stel foto&apos;s en video&apos;s standaard na HD-gehalte in die mediaredigeerder. Hang af van WhatsApp Web se uitleg; as &apos;n WhatsApp-opdatering dit breek, skakel dit af.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1748"/>
+        <location filename="../settingswidget.ui" line="1788"/>
         <source>Send photos and videos in HD by default</source>
         <translation>Stuur foto&apos;s en video&apos;s standaard in HD</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1757"/>
+        <location filename="../settingswidget.ui" line="1797"/>
         <source>Hold a message for a few seconds after you press Enter, showing an &quot;Undo&quot; button before it is actually sent. Press Enter again to send at once.</source>
         <translation>Hou &apos;n boodskap vir &apos;n paar sekondes terug nadat jy Enter druk, en wys &apos;n &quot;Ontdoen&quot;-knoppie voordat dit werklik gestuur word. Druk weer Enter om dadelik te stuur.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1760"/>
+        <location filename="../settingswidget.ui" line="1800"/>
         <source>Undo send (hold Enter-sent messages briefly)</source>
         <translation>Ontdoen versending (hou Enter-gestuurde boodskappe kortliks terug)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1767"/>
+        <location filename="../settingswidget.ui" line="1807"/>
         <source>How long to hold a message before it is sent.</source>
         <translation>Hoe lank &apos;n boodskap teruggehou word voordat dit gestuur word.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1770"/>
+        <location filename="../settingswidget.ui" line="1810"/>
         <source> s</source>
         <translation> s</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1785"/>
+        <location filename="../settingswidget.ui" line="1825"/>
         <source>Inline translation</source>
         <translation>Inlynvertaling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1791"/>
+        <location filename="../settingswidget.ui" line="1831"/>
         <source>Translate selected text or your message box through a LibreTranslate-compatible service. The request is made by the app, so the endpoint and key never reach WhatsApp Web. Bind keys to &quot;Translate selection&quot; / &quot;Translate message box&quot; in Shortcuts, or use the command palette.</source>
         <translation>Vertaal gekose teks of jou boodskapboks deur &apos;n LibreTranslate-versoenbare diens. Die versoek word deur die toepassing gemaak, sodat die eindpunt en sleutel nooit WhatsApp Web bereik nie. Koppel sleutels aan &quot;Vertaal seleksie&quot; / &quot;Vertaal boodskapboks&quot; in Kortpaaie, of gebruik die bevelpalet.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1794"/>
+        <location filename="../settingswidget.ui" line="1834"/>
         <source>Enable inline translation</source>
         <translation>Aktiveer inlynvertaling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1801"/>
-        <location filename="../settingswidget.ui" line="1871"/>
+        <location filename="../settingswidget.ui" line="1841"/>
+        <location filename="../settingswidget.ui" line="1911"/>
         <source>Endpoint</source>
         <translation>Eindpunt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1808"/>
+        <location filename="../settingswidget.ui" line="1848"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
         <translation>&apos;n LibreTranslate-versoenbare &quot;/translate&quot;-URL, bv. http://localhost:5000/translate vir &apos;n selfgehuisveste instansie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1811"/>
+        <location filename="../settingswidget.ui" line="1851"/>
         <source>https://your-libretranslate/translate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1818"/>
-        <location filename="../settingswidget.ui" line="1905"/>
+        <location filename="../settingswidget.ui" line="1858"/>
+        <location filename="../settingswidget.ui" line="1945"/>
         <source>API key (optional)</source>
         <translation>API-sleutel (opsioneel)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1825"/>
+        <location filename="../settingswidget.ui" line="1865"/>
         <source>Only needed by endpoints that require one. Stored locally.</source>
         <translation>Slegs nodig vir eindpunte wat een vereis. Plaaslik gestoor.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1835"/>
+        <location filename="../settingswidget.ui" line="1875"/>
         <source>Target language</source>
         <translation>Teikentaal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1842"/>
+        <location filename="../settingswidget.ui" line="1882"/>
         <source>Two-letter code to translate into (e.g. en, es, fr). Leave empty to use the app&apos;s language. The source language is detected automatically.</source>
         <translation>Tweeletterkode om na te vertaal (bv. en, es, fr). Laat leeg om die toepassing se taal te gebruik. Die brontaal word outomaties bespeur.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1845"/>
+        <location filename="../settingswidget.ui" line="1885"/>
         <source>app language</source>
         <translation>toepassingstaal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1855"/>
+        <location filename="../settingswidget.ui" line="1895"/>
         <source>AI assistant</source>
         <translation>KI-assistent</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1861"/>
+        <location filename="../settingswidget.ui" line="1901"/>
         <source>Summarise a chat, improve your draft or suggest a reply through an OpenAI-compatible service. The chat text is sent to that service, so use one you trust (a local runner keeps it on your machine). The request is made by the app, so the endpoint and key never reach WhatsApp Web. Actions live in the command palette and Shortcuts.</source>
         <translation>Som &apos;n klets op, verbeter jou konsep of stel &apos;n antwoord voor deur &apos;n OpenAI-versoenbare diens. Die kletsteks word na daardie diens gestuur, so gebruik een wat jy vertrou (&apos;n plaaslike uitvoerder hou dit op jou masjien). Die versoek word deur die toepassing gemaak, sodat die eindpunt en sleutel nooit WhatsApp Web bereik nie. Aksies woon in die bevelpalet en Kortpaaie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1864"/>
+        <location filename="../settingswidget.ui" line="1904"/>
         <source>Enable AI assistant</source>
         <translation>Aktiveer KI-assistent</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1878"/>
+        <location filename="../settingswidget.ui" line="1918"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
         <translation>&apos;n OpenAI-versoenbare /chat/completions-URL, bv. https://api.openai.com/v1/chat/completions of http://localhost:11434/v1/chat/completions vir &apos;n plaaslike Ollama.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1881"/>
+        <location filename="../settingswidget.ui" line="1921"/>
         <source>https://api.openai.com/v1/chat/completions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1888"/>
+        <location filename="../settingswidget.ui" line="1928"/>
         <source>Model</source>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1895"/>
+        <location filename="../settingswidget.ui" line="1935"/>
         <source>The model name the endpoint expects, e.g. gpt-4o-mini or llama3.</source>
         <translation>Die modelnaam wat die eindpunt verwag, bv. gpt-4o-mini of llama3.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1898"/>
+        <location filename="../settingswidget.ui" line="1938"/>
         <source>e.g. gpt-4o-mini</source>
         <translation>bv. gpt-4o-mini</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1912"/>
+        <location filename="../settingswidget.ui" line="1952"/>
         <source>Sent as a Bearer token. Not needed by most local runners. Stored locally.</source>
         <translation>Gestuur as &apos;n Bearer-teken. Nie nodig vir die meeste plaaslike uitvoerders nie. Plaaslik gestoor.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1929"/>
+        <location filename="../settingswidget.ui" line="1969"/>
         <source>Local models (Ollama)</source>
         <translation>Plaaslike modelle (Ollama)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1938"/>
+        <location filename="../settingswidget.ui" line="1978"/>
         <source>Check for a local Ollama and list its installed models.</source>
         <translation>Kyk vir &apos;n plaaslike Ollama en lys sy geïnstalleerde modelle.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1941"/>
+        <location filename="../settingswidget.ui" line="1981"/>
         <source>Detect Ollama</source>
         <translation>Bespeur Ollama</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1957"/>
+        <location filename="../settingswidget.ui" line="1997"/>
         <source>Installed model</source>
         <translation>Geïnstalleerde model</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1964"/>
+        <location filename="../settingswidget.ui" line="2004"/>
         <source>Pick one of the models already installed in Ollama; it becomes the model above.</source>
         <translation>Kies een van die modelle wat reeds in Ollama geïnstalleer is; dit word die model hierbo.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1971"/>
+        <location filename="../settingswidget.ui" line="2011"/>
         <source>Download a light model</source>
         <translation>Laai &apos;n ligte model af</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1980"/>
+        <location filename="../settingswidget.ui" line="2020"/>
         <source>Light, fast models that run well on modest hardware.</source>
         <translation>Ligte, vinnige modelle wat goed op beskeie hardeware loop.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1987"/>
+        <location filename="../settingswidget.ui" line="2027"/>
         <source>Download</source>
         <translation>Laai af</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2019"/>
+        <location filename="../settingswidget.ui" line="2059"/>
         <source>Stop WebRTC from revealing your local IP address over non-proxied connections.</source>
         <translation>Verhoed dat WebRTC jou plaaslike IP-adres oor nie-instaanbediende verbindings verklap.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2022"/>
+        <location filename="../settingswidget.ui" line="2062"/>
         <source>Prevent WebRTC IP leak</source>
         <translation>Voorkom WebRTC IP-lek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2031"/>
+        <location filename="../settingswidget.ui" line="2088"/>
         <source>JavaScript memory limit</source>
         <translation>JavaScript-geheuelimiet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2038"/>
+        <location filename="../settingswidget.ui" line="2095"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
         <translation>Beperk die JavaScript-hoop (V8 --max-old-space-size). 0 = outomaties. Verlaag dit as die toepassing te veel RAM gebruik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2044"/>
-        <location filename="../settingswidget.ui" line="2088"/>
+        <location filename="../settingswidget.ui" line="2101"/>
+        <location filename="../settingswidget.ui" line="2145"/>
         <source> MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2061"/>
+        <location filename="../settingswidget.ui" line="2118"/>
         <source>HTTP cache</source>
         <translation>HTTP-kas</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2068"/>
+        <location filename="../settingswidget.ui" line="2125"/>
         <source>Where to keep the HTTP cache. Memory clears on exit; None disables caching.</source>
         <translation>Waar om die HTTP-kas te hou. Geheue maak skoon by afsluiting; Geen deaktiveer kasing.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2075"/>
+        <location filename="../settingswidget.ui" line="2132"/>
         <source>Max size</source>
         <translation>Maksimum grootte</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2082"/>
+        <location filename="../settingswidget.ui" line="2139"/>
         <source>Maximum on-disk cache size. 0 = automatic.</source>
         <translation>Maksimum kasgrootte op skyf. 0 = outomaties.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2105"/>
+        <location filename="../settingswidget.ui" line="2162"/>
         <source>Font hinting</source>
         <translation>Lettertipe-hinting</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2112"/>
+        <location filename="../settingswidget.ui" line="2169"/>
         <source>How glyph edges are snapped to pixels. Automatic follows your system; a lighter level can fix heavy or uneven text.</source>
         <translation>Hoe glief-rande aan pixels geknip word. Outomaties volg jou stelsel; &apos;n ligter vlak kan swaar of ongelyke teks regmaak.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2123"/>
+        <location filename="../settingswidget.ui" line="2180"/>
         <source>Free memory by unloading accounts you are not viewing. An unloaded account does not receive messages, and reloads to where it was when you switch back to it. Single-account setups are unaffected.</source>
         <translation>Maak geheue vry deur rekeninge wat jy nie bekyk nie uit die geheue te laai. &apos;n Uitgelaaide rekening ontvang nie boodskappe nie, en herlaai na waar dit was wanneer jy terugskakel daarna. Enkelrekening-opstellings word nie geraak nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2126"/>
+        <location filename="../settingswidget.ui" line="2183"/>
         <source>Unload inactive accounts from memory</source>
         <translation>Laai onaktiewe rekeninge uit geheue</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2133"/>
+        <location filename="../settingswidget.ui" line="2190"/>
         <source>after</source>
         <translation>ná</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2140"/>
+        <location filename="../settingswidget.ui" line="2197"/>
         <source> min</source>
         <translation> min</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2155"/>
+        <location filename="../settingswidget.ui" line="2212"/>
         <source>Also unload the account a window was showing, once that window has been minimised or put away to the tray for the same length of time as above. Nothing reaches an unloaded account: while Whatly is away there are no notifications from it and its counts stand still, and it takes a few seconds to come back when you return to the window. Needs the setting above.</source>
         <translation>Laai ook die rekening uit wat &apos;n venster gewys het, sodra daardie venster vir dieselfde tydsduur as hierbo geminimeer of in die skinkbord weggesit is. Niks bereik &apos;n uitgelaaide rekening nie: terwyl Whatly weg is, is daar geen kennisgewings daarvan nie en sy tellings staan stil, en dit neem &apos;n paar sekondes om terug te kom wanneer jy na die venster terugkeer. Benodig die instelling hierbo.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2158"/>
+        <location filename="../settingswidget.ui" line="2215"/>
         <source>Unload also minimised and hidden accounts</source>
         <translation>Laai ook geminimeerde en versteekte rekeninge uit</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2168"/>
+        <location filename="../settingswidget.ui" line="2225"/>
         <source>Network &amp; Startup</source>
         <translation>Netwerk &amp; Opstart</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2174"/>
+        <location filename="../settingswidget.ui" line="2231"/>
         <source>Launch Whatly automatically when you log in to your desktop session.</source>
         <translation>Begin Whatly outomaties wanneer jy by jou werkskermsessie aanmeld.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2177"/>
+        <location filename="../settingswidget.ui" line="2234"/>
         <source>Start Whatly when I log in</source>
         <translation>Begin Whatly wanneer ek aanmeld</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2184"/>
+        <location filename="../settingswidget.ui" line="2241"/>
         <source>Let Whatly draw the window&apos;s border and title bar instead of the system, so they follow Whatly&apos;s own theme. On its own this only changes their appearance; tick &quot;Hide the title bar&quot; as well to get rid of the title row altogether. Applies after a restart.</source>
         <translation>Laat Whatly die venster se rand en titelbalk teken in plaas van die stelsel, sodat dit Whatly se eie tema volg. Op sy eie verander dit net hul voorkoms; merk ook &quot;Versteek die titelbalk&quot; om heeltemal van die titelry ontslae te raak. Tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2187"/>
+        <location filename="../settingswidget.ui" line="2244"/>
         <source>Use a custom window frame (requires restart)</source>
         <translation>Gebruik &apos;n pasgemaakte vensterraam (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2200"/>
+        <location filename="../settingswidget.ui" line="2257"/>
         <source>Restart Whatly now so the settings above take effect. The windows, and this page with it, come back exactly as they are.</source>
         <translation>Herbegin Whatly nou sodat die instellings hierbo in werking tree. Die vensters, en hierdie bladsy daarmee saam, kom presies terug soos dit is.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2203"/>
+        <location filename="../settingswidget.ui" line="2260"/>
         <source>Restart now</source>
         <translation>Herbegin nou</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2210"/>
+        <location filename="../settingswidget.ui" line="2267"/>
         <source>Keep the account tab strip up even when there is only one account, so its &quot;+&quot; is always at hand. With it off, the strip appears once a second account exists; you can still add one with Ctrl+K.</source>
         <translation>Hou die rekening-oortjiestrook sigbaar selfs wanneer daar net een rekening is, sodat sy &quot;+&quot; altyd byderhand is. Met dit af, verskyn die strook sodra &apos;n tweede rekening bestaan; jy kan steeds een byvoeg met Ctrl+K.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2213"/>
+        <location filename="../settingswidget.ui" line="2270"/>
         <source>Show the account tabs even with a single account</source>
         <translation>Wys die rekening-oortjies selfs met &apos;n enkele rekening</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2220"/>
+        <location filename="../settingswidget.ui" line="2277"/>
         <source>Drop the title bar and put its buttons at the end of the account tab strip, the way a browser does, instead of giving them a row of their own. Switches on the custom window frame, which it needs. Applies after a restart.</source>
         <translation>Laat die titelbalk weg en plaas sy knoppies aan die einde van die rekening-oortjiestrook, soos &apos;n blaaier doen, in plaas daarvan om vir hulle &apos;n eie ry te gee. Skakel die pasgemaakte vensterraam aan, wat dit benodig. Tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2223"/>
+        <location filename="../settingswidget.ui" line="2280"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Versteek die titelbalk (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2230"/>
+        <location filename="../settingswidget.ui" line="2287"/>
         <source>Check GitHub once a day for a newer release and let you know. Whatly never downloads or installs anything on its own.</source>
         <translation>Kyk een keer per dag op GitHub vir &apos;n nuwer vrystelling en laat weet jou. Whatly laai nooit enigiets vanself af of installeer dit nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2233"/>
+        <location filename="../settingswidget.ui" line="2290"/>
         <source>Check for updates automatically</source>
         <translation>Kyk outomaties vir opdaterings</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2242"/>
+        <location filename="../settingswidget.ui" line="2299"/>
         <source>Interface scale (requires restart)</source>
         <translation>Koppelvlakskaal (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2249"/>
+        <location filename="../settingswidget.ui" line="2306"/>
         <source>Scale the whole window and the page (QT_SCALE_FACTOR). Automatic follows the desktop. A QT_SCALE_FACTOR environment variable, if set, overrides this. Applies after a restart.</source>
         <translation>Skaal die hele venster en die bladsy (QT_SCALE_FACTOR). Outomaties volg die werkskerm. &apos;n QT_SCALE_FACTOR-omgewingsveranderlike, indien gestel, oorskryf dit. Tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2285"/>
+        <location filename="../settingswidget.ui" line="2342"/>
         <source>Proxy</source>
         <translation>Instaanbediener</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2292"/>
+        <location filename="../settingswidget.ui" line="2349"/>
         <source>How Whatly connects to the network. System follows the operating system; None connects directly.</source>
         <translation>Hoe Whatly met die netwerk verbind. Stelsel volg die bedryfstelsel; Geen verbind direk.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2317"/>
+        <location filename="../settingswidget.ui" line="2374"/>
         <source>Host</source>
         <translation>Gasheer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2324"/>
+        <location filename="../settingswidget.ui" line="2381"/>
         <source>127.0.0.1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2331"/>
-        <location filename="../settingswidget.ui" line="2611"/>
+        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2668"/>
         <source>Port</source>
         <translation>Poort</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2345"/>
+        <location filename="../settingswidget.ui" line="2402"/>
         <source>Username</source>
         <translation>Gebruikernaam</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2352"/>
-        <location filename="../settingswidget.ui" line="2369"/>
+        <location filename="../settingswidget.ui" line="2409"/>
+        <location filename="../settingswidget.ui" line="2426"/>
         <source>Optional</source>
         <translation>Opsioneel</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2359"/>
+        <location filename="../settingswidget.ui" line="2416"/>
         <source>Password</source>
         <translation>Wagwoord</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2382"/>
+        <location filename="../settingswidget.ui" line="2439"/>
         <source>Custom JavaScript addons (requires restart)</source>
         <translation>Pasgemaakte JavaScript-byvoegsels (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2445"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
         <translation>Laai .js-lêers om op WhatsApp Web te loop. Elke byvoegsel loop in sy eie sandput, sodat &apos;n stukkende een nie die ander of die bladsy kan laat val nie. Ontmerk &apos;n byvoegsel om dit te deaktiveer sonder om dit te verwyder. Veranderings tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2410"/>
+        <location filename="../settingswidget.ui" line="2467"/>
         <source>Add addon…</source>
         <translation>Voeg byvoegsel by…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2417"/>
-        <location filename="../settingswidget.ui" line="2477"/>
+        <location filename="../settingswidget.ui" line="2474"/>
+        <location filename="../settingswidget.ui" line="2534"/>
         <source>Remove</source>
         <translation>Verwyder</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2442"/>
+        <location filename="../settingswidget.ui" line="2499"/>
         <source>Saved replies</source>
         <translation>Gestoorde antwoorde</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2448"/>
+        <location filename="../settingswidget.ui" line="2505"/>
         <source>Short texts you send often. Insert one from the command palette (Ctrl+K) — type &quot;Insert&quot; and pick it; the text is typed into the message box.</source>
         <translation>Kort tekste wat jy gereeld stuur. Voeg een in vanaf die bevelpalet (Ctrl+K) — tik &quot;Voeg in&quot; en kies dit; die teks word in die boodskapboks getik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2470"/>
+        <location filename="../settingswidget.ui" line="2527"/>
         <source>Add reply…</source>
         <translation>Voeg antwoord by…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2502"/>
+        <location filename="../settingswidget.ui" line="2559"/>
         <source>Keyboard shortcuts (requires restart)</source>
         <translation>Sleutelbordkortpaaie (vereis herbegin)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2508"/>
+        <location filename="../settingswidget.ui" line="2565"/>
         <source>Click a field and press the key combination. Clear a field to remove the shortcut. Changes apply after a restart.</source>
         <translation>Klik &apos;n veld en druk die sleutelkombinasie. Maak &apos;n veld skoon om die kortpad te verwyder. Veranderings tree in werking ná &apos;n herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2524"/>
+        <location filename="../settingswidget.ui" line="2581"/>
         <source>Cloud API (send without a browser session)</source>
         <translation>Wolk-API (stuur sonder &apos;n blaaiersessie)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2530"/>
+        <location filename="../settingswidget.ui" line="2587"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
         <translation>Stuur met `--send --backend cloud` deur die Meta WhatsApp Business Cloud API — geen lopende WhatsApp Web-sessie nodig nie. Die toegangsteken is een wat jy vanaf Meta verskaf; dit word in hierdie rekening se opstelling gestoor en Whatly verkry dit nooit self nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2540"/>
+        <location filename="../settingswidget.ui" line="2597"/>
         <source>Phone-number ID</source>
         <translation>Telefoonnommer-ID</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2554"/>
+        <location filename="../settingswidget.ui" line="2611"/>
         <source>Access token</source>
         <translation>Toegangsteken</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2564"/>
+        <location filename="../settingswidget.ui" line="2621"/>
         <source>your Meta access token</source>
         <translation>jou Meta-toegangsteken</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2571"/>
+        <location filename="../settingswidget.ui" line="2628"/>
         <source>Graph API version</source>
         <translation>Graph API-weergawe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2588"/>
+        <location filename="../settingswidget.ui" line="2645"/>
         <source>Local API &amp; Cloud webhooks</source>
         <translation>Plaaslike API &amp; Wolk-webhooks</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2594"/>
+        <location filename="../settingswidget.ui" line="2651"/>
         <source>A small HTTP endpoint on the loopback interface (127.0.0.1) lets other programs on this machine send through Whatly, and lets Meta deliver Cloud API webhooks (incoming messages) so auto-reply works without a browser. It is never exposed to the network; to receive webhooks from Meta, forward the port with a tunnel or reverse proxy (e.g. cloudflared or ngrok).</source>
         <translation>&apos;n Klein HTTP-eindpunt op die terugluskoppelvlak (127.0.0.1) laat ander programme op hierdie masjien deur Whatly stuur, en laat Meta Wolk-API-webhooks (inkomende boodskappe) aflewer sodat outo-antwoord sonder &apos;n blaaier werk. Dit word nooit aan die netwerk blootgestel nie; om webhooks vanaf Meta te ontvang, stuur die poort aan met &apos;n tonnel of omgekeerde instaanbediener (bv. cloudflared of ngrok).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2604"/>
+        <location filename="../settingswidget.ui" line="2661"/>
         <source>Enable the local HTTP API (send over HTTP)</source>
         <translation>Aktiveer die plaaslike HTTP-API (stuur oor HTTP)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2628"/>
+        <location filename="../settingswidget.ui" line="2685"/>
         <source>Bearer token</source>
         <translation>Draerteken</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2638"/>
+        <location filename="../settingswidget.ui" line="2695"/>
         <source>required to authorise requests</source>
         <translation>vereis om versoeke te magtig</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2645"/>
+        <location filename="../settingswidget.ui" line="2723"/>
         <source>Receive Cloud API webhooks (incoming messages)</source>
         <translation>Ontvang Wolk-API-webhooks (inkomende boodskappe)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2652"/>
+        <location filename="../settingswidget.ui" line="2730"/>
         <source>Webhook verify token</source>
         <translation>Webhook-verifiëringsteken</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2662"/>
+        <location filename="../settingswidget.ui" line="2740"/>
         <source>echoed to Meta during setup</source>
         <translation>teruggestuur na Meta tydens opstelling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2669"/>
+        <location filename="../settingswidget.ui" line="2747"/>
         <source>Meta app secret</source>
         <translation>Meta-toepgeheim</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2679"/>
+        <location filename="../settingswidget.ui" line="2757"/>
         <source>verifies the webhook signature</source>
         <translation>verifieer die webhook-handtekening</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="543"/>
+        <location filename="../settingswidget.cpp" line="564"/>
         <source>Basics</source>
         <translation>Basies</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="552"/>
+        <location filename="../settingswidget.cpp" line="581"/>
         <source>Appearance</source>
         <translation>Voorkoms</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="572"/>
+        <location filename="../settingswidget.cpp" line="609"/>
+        <source>Hide Status in sidebar</source>
+        <translation>Versteek Status in sybalk</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="611"/>
+        <source>Hide Channels in sidebar</source>
+        <translation>Versteek Kanale in sybalk</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="613"/>
+        <source>Hide Communities in sidebar</source>
+        <translation>Versteek Gemeenskappe in sybalk</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="615"/>
+        <source>Hide Meta AI in sidebar</source>
+        <translation>Versteek Meta AI in sybalk</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="624"/>
         <source>Notifications</source>
         <translation>Kennisgewings</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="576"/>
+        <location filename="../settingswidget.cpp" line="628"/>
         <source>Chatting</source>
         <translation>Klets</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="683"/>
+        <location filename="../settingswidget.cpp" line="735"/>
         <source>Privacy &amp; Lock</source>
         <translation>Privaatheid &amp; Slot</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="697"/>
+        <location filename="../settingswidget.cpp" line="752"/>
         <source>Window &amp;&amp; zoom</source>
         <translation>Venster &amp;&amp; zoem</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="726"/>
+        <location filename="../settingswidget.cpp" line="781"/>
         <source>AI &amp;&amp; translation</source>
         <translation>KI &amp;&amp; vertaling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="733"/>
+        <location filename="../settingswidget.cpp" line="793"/>
         <source>Advanced</source>
         <translation>Gevorderd</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="871"/>
+        <location filename="../settingswidget.cpp" line="936"/>
         <source>Copy diagnostics</source>
         <translation>Kopieer diagnostiek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="974"/>
+        <location filename="../settingswidget.cpp" line="1041"/>
         <source>Fetching the list of languages…</source>
         <translation>Haal tans die lys van tale…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1197"/>
+        <location filename="../settingswidget.cpp" line="1220"/>
         <source>Shortcut in use</source>
         <translation>Kortpad in gebruik</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1198"/>
+        <location filename="../settingswidget.cpp" line="1221"/>
         <source>That shortcut is already used by another action.</source>
         <translation>Daardie kortpad word reeds deur &apos;n ander aksie gebruik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1210"/>
+        <location filename="../settingswidget.cpp" line="1233"/>
         <source>Clear cache</source>
         <translation>Maak kas skoon</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1211"/>
+        <location filename="../settingswidget.cpp" line="1234"/>
         <source>Clear the cache now? It will be re-downloaded as needed.</source>
         <translation>Maak die kas nou skoon? Dit sal weer afgelaai word soos nodig.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1221"/>
-        <location filename="../settingswidget.cpp" line="1227"/>
-        <location filename="../settingswidget.cpp" line="1236"/>
-        <location filename="../settingswidget.cpp" line="1239"/>
+        <location filename="../settingswidget.cpp" line="1305"/>
+        <location filename="../settingswidget.cpp" line="1316"/>
+        <location filename="../settingswidget.cpp" line="1319"/>
         <source>Export profile</source>
         <translation>Voer profiel uit</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1237"/>
+        <location filename="../settingswidget.cpp" line="1317"/>
         <source>Profile exported.</source>
         <translation>Profiel uitgevoer.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <location filename="../settingswidget.cpp" line="1248"/>
-        <location filename="../settingswidget.cpp" line="1256"/>
-        <location filename="../settingswidget.cpp" line="1259"/>
+        <location filename="../settingswidget.cpp" line="1324"/>
+        <location filename="../settingswidget.cpp" line="1329"/>
+        <location filename="../settingswidget.cpp" line="1337"/>
+        <location filename="../settingswidget.cpp" line="1349"/>
+        <location filename="../settingswidget.cpp" line="1352"/>
         <source>Import profile</source>
         <translation>Voer profiel in</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1249"/>
+        <location filename="../settingswidget.cpp" line="1330"/>
         <source>This overwrites the current account&apos;s data with the archive, then Whatly must be restarted. Continue?</source>
         <translation>Dit oorskryf die huidige rekening se data met die argief, en dan moet Whatly herbegin word. Gaan voort?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1257"/>
+        <location filename="../settingswidget.cpp" line="1350"/>
         <source>Profile imported. Please restart Whatly.</source>
         <translation>Profiel ingevoer. Herbegin asseblief Whatly.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1280"/>
+        <location filename="../settingswidget.cpp" line="1373"/>
         <source>This will delete Persistent Data ! Persistent data includes persistent cookies and Cache, and Quit the application.</source>
         <translation>Dit sal Volhardende Data skrap! Volhardende data sluit volhardende koekies en Kas in, en die toepassing sal afsluit.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1285"/>
+        <location filename="../settingswidget.cpp" line="1378"/>
         <source>Delete Cookies and Quit Application?</source>
         <translation>Skrap koekies en sluit toepassing af?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1391"/>
+        <location filename="../settingswidget.cpp" line="1450"/>
         <source>| Error</source>
         <translation>| Fout</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1392"/>
+        <location filename="../settingswidget.cpp" line="1451"/>
         <source>Cannot set an empty UserAgent String.</source>
         <translation>Kan nie &apos;n leë Gebruikersagent-string stel nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1443"/>
+        <location filename="../settingswidget_appearance.cpp" line="110"/>
         <source>Automatic theme switching was disabled due to manual theme toggle.</source>
         <translation>Outomatiese temaskakeling is gedeaktiveer weens handmatige temawisseling.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1460"/>
+        <location filename="../settingswidget.cpp" line="1502"/>
         <source>Require setup</source>
         <translation>Opstelling vereis</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1489"/>
+        <location filename="../settingswidget.cpp" line="1531"/>
         <source>App lock is not configured.</source>
         <translation>Toepassingslot is nie opgestel nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1493"/>
+        <location filename="../settingswidget.cpp" line="1535"/>
         <source>Do you want to setup App lock now?</source>
         <translation>Wil jy Toepassingslot nou opstel?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1535"/>
+        <location filename="../settingswidget.cpp" line="1577"/>
         <source>Feature permissions</source>
         <translation>Funksietoestemmings</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1614"/>
+        <location filename="../settingswidget_appearance.cpp" line="148"/>
         <source>Choose a chat wallpaper</source>
         <translation>Kies &apos;n klets-muurpapier</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1616"/>
+        <location filename="../settingswidget_appearance.cpp" line="150"/>
         <source>Images (%1)</source>
         <translation>Prente (%1)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1624"/>
+        <location filename="../settingswidget_appearance.cpp" line="158"/>
         <source>Could not use that image: %1</source>
         <translation>Kon nie daardie prent gebruik nie: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1639"/>
+        <location filename="../settingswidget_appearance.cpp" line="173"/>
         <source>Choose a CSS file</source>
         <translation>Kies &apos;n CSS-lêer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1641"/>
+        <location filename="../settingswidget_appearance.cpp" line="175"/>
         <source>Stylesheets (*.css);;All files (*)</source>
         <translation>Stylblaaie (*.css);;Alle lêers (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1648"/>
+        <location filename="../settingswidget_appearance.cpp" line="182"/>
         <source>Could not read that file: %1</source>
         <translation>Kon nie daardie lêer lees nie: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1726"/>
+        <location filename="../settingswidget_performance.cpp" line="22"/>
         <source>Disk</source>
         <translation>Skyf</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1727"/>
+        <location filename="../settingswidget_performance.cpp" line="23"/>
         <source>Memory</source>
         <translation>Geheue</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1728"/>
-        <location filename="../settingswidget.cpp" line="1736"/>
+        <location filename="../settingswidget_performance.cpp" line="24"/>
+        <location filename="../settingswidget_performance.cpp" line="32"/>
         <source>None</source>
         <translation>Geen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1737"/>
+        <location filename="../settingswidget_performance.cpp" line="33"/>
         <source>Slight</source>
         <translation>Ligte</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1738"/>
+        <location filename="../settingswidget_performance.cpp" line="34"/>
         <source>Medium</source>
         <translation>Medium</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1739"/>
+        <location filename="../settingswidget_performance.cpp" line="35"/>
         <source>Full</source>
         <translation>Vol</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1885"/>
+        <location filename="../settingswidget_ai.cpp" line="45"/>
         <source>Ollama not found at this address.</source>
         <translation>Ollama nie by hierdie adres gevind nie.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1890"/>
+        <location filename="../settingswidget_ai.cpp" line="50"/>
         <source>Ollama found (%1 models installed).</source>
         <translation>Ollama gevind (%1 modelle geïnstalleer).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1915"/>
+        <location filename="../settingswidget_ai.cpp" line="75"/>
         <source>Download complete.</source>
         <translation>Aflaai voltooi.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1918"/>
+        <location filename="../settingswidget_ai.cpp" line="78"/>
         <source>Download failed: %1</source>
         <translation>Aflaai het misluk: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1929"/>
+        <location filename="../settingswidget_ai.cpp" line="89"/>
         <source>Checking…</source>
         <translation>Kontroleer tans…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1954"/>
+        <location filename="../settingswidget_ai.cpp" line="114"/>
         <source>Starting download of %1…</source>
         <translation>Begin aflaai van %1…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2009"/>
+        <location filename="../settingswidget_connections.cpp" line="42"/>
         <source>System</source>
         <translation>Stelsel</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2010"/>
+        <location filename="../settingswidget_connections.cpp" line="43"/>
         <source>None (direct)</source>
         <translation>Geen (direk)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget_connections.cpp" line="44"/>
         <source>SOCKS5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2012"/>
+        <location filename="../settingswidget_connections.cpp" line="45"/>
         <source>HTTP</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2038"/>
+        <location filename="../settingswidget_connections.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Werkskermportaal (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2040"/>
+        <location filename="../settingswidget_connections.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Stelseldiens (libnotify)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Add reply</source>
         <translation>Voeg antwoord by</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Text to insert</source>
         <translation>Teks om in te voeg</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2246"/>
+        <location filename="../settingswidget.cpp" line="1794"/>
         <source>Choose a JavaScript file</source>
         <translation>Kies &apos;n JavaScript-lêer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2247"/>
+        <location filename="../settingswidget.cpp" line="1795"/>
         <source>JavaScript (*.js);;All files (*)</source>
         <translation>JavaScript (*.js);;Alle lêers (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2252"/>
+        <location filename="../settingswidget.cpp" line="1800"/>
         <source>Could not add addon</source>
         <translation>Kon nie byvoegsel byvoeg nie</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2265"/>
+        <location filename="../settingswidget.cpp" line="1813"/>
         <source>Remove addon</source>
         <translation>Verwyder byvoegsel</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2266"/>
+        <location filename="../settingswidget.cpp" line="1814"/>
         <source>Remove the addon &quot;%1&quot;? This deletes its file.</source>
         <translation>Verwyder die byvoegsel &quot;%1&quot;? Dit skrap sy lêer.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2376"/>
+        <location filename="../settingswidget_search.cpp" line="60"/>
         <source>Search settings</source>
         <translation>Deursoek instellings</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2378"/>
+        <location filename="../settingswidget_search.cpp" line="62"/>
         <source>Show only the settings that match. What you find is the setting itself, working where it stands — not a list to click through. Tooltips are searched as well as labels, and so are the English names of the settings when Whatly is running in another language.</source>
         <translation>Wys slegs die instellings wat pas. Wat jy vind, is die instelling self, werkend net waar dit staan — nie &apos;n lys om deur te klik nie. Nutsdingwenke word sowel as etikette deursoek, en so ook die Engelse name van die instellings wanneer Whatly in &apos;n ander taal loop.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2500"/>
+        <location filename="../settingswidget_search.cpp" line="184"/>
         <source>No setting matches “%1”. Tooltips are searched too, so a plainer word usually finds it.</source>
         <translation>Geen instelling pas by “%1” nie. Nutsdingwenke word ook deursoek, so &apos;n eenvoudiger woord vind dit gewoonlik.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2641"/>
+        <location filename="../settingswidget_spelling.cpp" line="30"/>
         <source>Spell checker (no dictionaries installed)</source>
         <translation>Speltoetser (geen woordeboeke geïnstalleer nie)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2747"/>
+        <location filename="../settingswidget_spelling.cpp" line="136"/>
         <source>Downloadable languages unavailable — click to try again</source>
         <translation>Aflaaibare tale onbeskikbaar — klik om weer te probeer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2761"/>
+        <location filename="../settingswidget_spelling.cpp" line="150"/>
         <source>Tick the languages to check spelling against. Each row downloads or deletes its dictionary.</source>
         <translation>Merk die tale waarteen spelling getoets moet word. Elke ry laai sy woordeboek af of skrap dit.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2863"/>
+        <location filename="../settingswidget_spelling.cpp" line="252"/>
         <source>Choose languages…</source>
         <translation>Kies tale…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2869"/>
+        <location filename="../settingswidget_spelling.cpp" line="258"/>
         <source>%1 of %2 chosen</source>
         <translation>%1 van %2 gekies</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2871"/>
+        <location filename="../settingswidget_spelling.cpp" line="260"/>
         <source>%1 languages</source>
         <translation>%1 tale</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2996"/>
+        <location filename="../settingswidget_appearance.cpp" line="240"/>
         <source>WhatsApp default</source>
         <translation>WhatsApp-verstek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3035"/>
+        <location filename="../settingswidget_appearance.cpp" line="298"/>
         <source>System default</source>
         <translation>Stelselverstek</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3092"/>
+        <location filename="../settingswidget_appearance.cpp" line="356"/>
         <source>The interface language will change when you restart %1.</source>
         <translation>Die koppelvlaktaal sal verander wanneer jy %1 herbegin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3117"/>
+        <location filename="../settingswidget.cpp" line="1965"/>
         <source>App Lock Setup</source>
         <translation>Toepassingslot-opstelling</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3118"/>
+        <location filename="../settingswidget.cpp" line="1966"/>
         <source>Please setup the App lock password first.</source>
         <translation>Stel asseblief eers die Toepassingslot-wagwoord op.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3234"/>
-        <location filename="../settingswidget.cpp" line="3245"/>
+        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget.cpp" line="2022"/>
         <source>Select download directory</source>
         <translation>Kies aflaaigids</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3285"/>
+        <location filename="../settingswidget.cpp" line="2062"/>
         <source>You are about to change your current app lock password!
 
 This will LogOut your current session.
@@ -4525,19 +5095,22 @@ You may also require a complete restart of Application!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3291"/>
+        <location filename="../settingswidget.cpp" line="2068"/>
         <source>Do you want to proceed?</source>
         <translation>Wil jy voortgaan?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2702"/>
         <source>Let AI clients read your chats (MCP)</source>
         <translation>Laat KI-kliënte toe om jou kletse te lees (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="189"/>
         <source>Let AI clients read your chats?</source>
         <translation>Laat KI-kliënte toe om jou kletse te lees?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="190"/>
         <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
 
 • What they read is sent to the AI service they use, including what other people wrote to you.
@@ -4558,6 +5131,7 @@ Jy gebruik hierdie funksie op eie risiko. Lees eers die beperkings, die risiko&a
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="145"/>
         <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
 
 • The message goes out as yours: read it before you accept.
@@ -4576,82 +5150,103 @@ Jy gebruik hierdie funksie op eie risiko. Lees eers die beperkings, die risiko&a
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1306"/>
+        <location filename="../settingswidget.cpp" line="1325"/>
         <source>Archives (%1)</source>
         <translation>Argiewe (%1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2709"/>
         <source>Let AI clients propose messages; you accept each one (MCP)</source>
         <translation>Laat KI-kliënte toe om boodskappe voor te stel; jy aanvaar elkeen (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="144"/>
         <source>Let AI clients propose messages?</source>
         <translation>Laat KI-kliënte toe om boodskappe voor te stel?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1338"/>
         <source>Password of the archive:</source>
         <translation>Wagwoord van die argief:</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1288"/>
         <source>Calls</source>
         <translation>Oproepe</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1295"/>
         <source>Test camera, microphone and screen</source>
         <translation>Toets kamera, mikrofoon en skerm</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2072"/>
         <source>Remove trackers from links</source>
         <translation>Verwyder spoorsnyers uit skakels</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2069"/>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Maak skakels oop sonder die dele wat net dien om u te volg, soos utm_source of fbclid.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1484"/>
         <source>By type: images, videos, audio, documents</source>
         <translation>Volgens tipe: beelde, video&apos;s, oudio, dokumente</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="65"/>
         <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
         <translation>Geen stelselsleutelring is gevind nie, daarom word jou toegangsleutels en die instaanbedienerwagwoord in Whatly se instellingslêer gehou.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1474"/>
         <source>No, all together</source>
         <translation>Nee, alles saam</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1479"/>
         <source>One folder per chat</source>
         <translation>Een gids per klets</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1466"/>
         <source>Sort downloads into folders</source>
         <translation>Sorteer aflaaie in gidse</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="63"/>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Jou toegangsleutels en die instaanbedienerwagwoord word in die stelselsleutelring gehou.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="924"/>
         <source>Collect performance diagnostics</source>
         <translation>Versamel werkverrigtingdiagnostiek</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="938"/>
         <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
         <translation>Kopieer die versamelde syfers na die knipbord (en die logboek) sodat dit in &apos;n foutverslag geplak kan word.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="926"/>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Meet hoe glad kletse rol en hoe lank dit neem voordat toetsaanslae verskyn, om by &apos;n foutverslag aan te heg. Slegs tye word aangeteken, nooit wat jy tik nie. Standaard af.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2716"/>
         <source>Tell other programs about new messages (GET /events)</source>
         <translation>Stel ander programme in kennis van nuwe boodskappe (GET /events)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="169"/>
         <source>Tell other programs about new messages?</source>
         <translation>Stel ander programme in kennis van nuwe boodskappe?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="170"/>
         <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
 
 Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
@@ -4660,14 +5255,17 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 Niks word gestuur terwyl Whatly gesluit is nie, en geen klets word oopgemaak of as gelees gemerk nie. Gee die teken slegs aan programme wat jy vertrou.</translation>
     </message>
     <message>
+        <location filename="../settingswidget_search.cpp" line="260"/>
         <source>Notification style</source>
         <translation>Kennisgewingstyl</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="286"/>
         <source>Help to improve it</source>
         <translation>Help om dit te verbeter</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="285"/>
         <source>No native speaker has reviewed this translation yet.</source>
         <translation>Geen moedertaalspreker het hierdie vertaling al nagegaan nie.</translation>
     </message>
@@ -4675,190 +5273,386 @@ Niks word gestuur terwyl Whatly gesluit is nie, en geen klets word oopgemaak of 
 <context>
     <name>SetupWizard</name>
     <message>
-        <location filename="../setupwizard.cpp" line="24"/>
-        <location filename="../setupwizard.cpp" line="30"/>
+        <location filename="../setupwizard.cpp" line="25"/>
+        <location filename="../setupwizard.cpp" line="31"/>
         <source>Welcome to Whatly</source>
         <translation>Welkom by Whatly</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="31"/>
+        <location filename="../setupwizard.cpp" line="32"/>
         <source>A fast, native WhatsApp Web client for the desktop. Let&apos;s set a few things up — you can change all of this later in Settings.</source>
         <translation>&apos;n Vinnige, inheemse WhatsApp Web-kliënt vir die werkskerm. Kom ons stel &apos;n paar dinge op — jy kan dit alles later in Instellings verander.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="36"/>
+        <location filename="../setupwizard.cpp" line="37"/>
         <source>Whatly keeps your chats in a proper desktop window, with a tray icon, notifications, themes, and multiple accounts.</source>
         <translation>Whatly hou jou kletse in &apos;n ordentlike werkskermvenster, met &apos;n skinkbordikoon, kennisgewings, temas en veelvuldige rekeninge.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="46"/>
+        <location filename="../setupwizard.cpp" line="52"/>
         <source>A few preferences</source>
         <translation>&apos;n Paar voorkeure</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="47"/>
+        <location filename="../setupwizard.cpp" line="53"/>
         <source>Sensible defaults; tweak to taste.</source>
         <translation>Sinvolle verstekke; pas aan na smaak.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="50"/>
+        <location filename="../setupwizard.cpp" line="56"/>
         <source>Match the system light/dark theme</source>
         <translation>Pas by die stelsel se lig/donker-tema</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="55"/>
+        <location filename="../setupwizard.cpp" line="61"/>
         <source>Start Whatly when I log in</source>
         <translation>Begin Whatly wanneer ek aanmeld</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="61"/>
+        <location filename="../setupwizard.cpp" line="67"/>
         <source>Notification delivery:</source>
         <translation>Kennisgewing-aflewering:</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="64"/>
+        <location filename="../setupwizard.cpp" line="70"/>
         <source>Automatic</source>
         <translation>Outomaties</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="65"/>
+        <location filename="../setupwizard.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Werkskermportaal (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="67"/>
+        <location filename="../setupwizard.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Stelseldiens (libnotify)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="77"/>
+        <location filename="../setupwizard.cpp" line="83"/>
         <source>All set</source>
         <translation>Alles gereed</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="78"/>
+        <location filename="../setupwizard.cpp" line="84"/>
         <source>You&apos;re ready to go. Scan the QR code with your phone to sign in.</source>
         <translation>Jy is reg om te gaan. Skandeer die QR-kode met jou foon om aan te meld.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="82"/>
+        <location filename="../setupwizard.cpp" line="88"/>
         <source>Everything here lives in Settings if you change your mind.</source>
         <translation>Alles hier woon in Instellings as jy van plan verander.</translation>
     </message>
 </context>
 <context>
+    <name>Speech</name>
+    <message>
+        <location filename="../transcriber.cpp" line="45"/>
+        <source>Balanced (190 MB)</source>
+        <translation>Gebalanseerd (190 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="40"/>
+        <source>Fast (60 MB)</source>
+        <translation>Vinnig (60 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="50"/>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Akkuraatste, stadig (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <location filename="../speechsettings.cpp" line="24"/>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Voeg &apos;n knoppie by elke stemboodskap. Die klank verlaat nooit hierdie rekenaar nie, en die ander persoon word nie laat weet dat jy daarna geluister het nie. Net die model word afgelaai, een keer, van huggingface.co af. Die teks kan foute bevat.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="51"/>
+        <source>Cancel</source>
+        <translation>Kanselleer</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="41"/>
+        <source>Delete</source>
+        <translation>Skrap</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="39"/>
+        <source>Download</source>
+        <translation>Laai af</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="30"/>
+        <source>Model</source>
+        <translation>Model</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="128"/>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Die afgelaaide lêer is beskadig. Probeer weer.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="129"/>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Die model kon nie afgelaai word nie. Probeer weer.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="113"/>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Daar is nie genoeg vrye spasie op die skyf nie.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="101"/>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Hierdie verwerker of hierdie weergawe van Whatly kan dit nie doen nie.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="20"/>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Transkribeer stemboodskappe op hierdie rekenaar</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="18"/>
+        <source>Voice notes to text</source>
+        <translation>Stemboodskappe na teks</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <location filename="../unreadinbox.cpp" line="52"/>
+        <source>Unread in all accounts</source>
+        <translation>Ongelees in alle rekeninge</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="57"/>
+        <location filename="../unreadinbox.cpp" line="58"/>
+        <source>Search by name…</source>
+        <translation>Soek op naam…</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="61"/>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Account</source>
+        <translation>Rekening</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="62"/>
+        <location filename="../unreadinbox.cpp" line="152"/>
+        <source>All accounts</source>
+        <translation>Alle rekeninge</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Chat</source>
+        <translation>Klets</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Unread</source>
+        <translation>Ongelees</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Last message</source>
+        <translation>Laaste boodskap</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="81"/>
+        <source>Open chat</source>
+        <translation>Maak klets oop</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="84"/>
+        <source>Mark as read</source>
+        <translation>Merk as gelees</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="86"/>
+        <source>Remind me tomorrow</source>
+        <translation>Herinner my môre</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="88"/>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="209"/>
+        <source>%1 (muted)</source>
+        <translation>%1 (gedemp)</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Unread chats: %1</source>
+        <translation>Ongeleesde kletse: %1</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Nothing unread.</source>
+        <translation>Niks ongelees nie.</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="233"/>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Rekeninge wat nie gelaai is nie, wys wat hulle laas gerapporteer het: %1</translation>
+    </message>
+</context>
+<context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="145"/>
+        <location filename="../updatechecker.cpp" line="147"/>
         <source>Could not read the latest release</source>
         <translation>Kon nie die nuutste vrystelling lees nie</translation>
     </message>
 </context>
 <context>
+    <name>VoiceNotes</name>
+    <message>
+        <location filename="../voicenotes.cpp" line="215"/>
+        <source>It could not be downloaded.</source>
+        <translation>Dit kon nie afgelaai word nie.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="169"/>
+        <source>It could not be transcribed.</source>
+        <translation>Dit kon nie getranskribeer word nie.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="213"/>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Dit is langer as %1 minute.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="172"/>
+        <source>No speech was recognised.</source>
+        <translation>Geen spraak is herken nie.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="106"/>
+        <source>Transcribe</source>
+        <translation>Transkribeer</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="191"/>
+        <source>Transcribing…</source>
+        <translation>Transkribeer tans…</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="164"/>
+        <source>Transcribing… %1%</source>
+        <translation>Transkribeer tans… %1%</translation>
+    </message>
+</context>
+<context>
     <name>WebEnginePage</name>
     <message>
-        <location filename="../webenginepage.cpp" line="63"/>
+        <location filename="../webenginepage.cpp" line="73"/>
         <source>Share your screen</source>
         <translation>Deel jou skerm</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="65"/>
+        <location filename="../webenginepage.cpp" line="75"/>
         <source>Choose what to share:</source>
         <translation>Kies wat om te deel:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="77"/>
+        <location filename="../webenginepage.cpp" line="87"/>
         <source>Untitled</source>
         <translation>Titelloos</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="81"/>
+        <location filename="../webenginepage.cpp" line="91"/>
         <source>Screen: </source>
         <translation>Skerm: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="82"/>
+        <location filename="../webenginepage.cpp" line="92"/>
         <source>Window: </source>
         <translation>Venster: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="189"/>
+        <location filename="../webenginepage.cpp" line="204"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Laat %1 toe om toegang tot jou ligginginligting te kry?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="191"/>
+        <location filename="../webenginepage.cpp" line="206"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Laat %1 toe om toegang tot jou mikrofoon te kry?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="193"/>
+        <location filename="../webenginepage.cpp" line="208"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Laat %1 toe om toegang tot jou webkamera te kry?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="195"/>
+        <location filename="../webenginepage.cpp" line="210"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Laat %1 toe om toegang tot jou mikrofoon en webkamera te kry?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="197"/>
+        <location filename="../webenginepage.cpp" line="212"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Laat %1 toe om jou muiswyser te sluit?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="199"/>
+        <location filename="../webenginepage.cpp" line="214"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Laat %1 toe om video van jou werkskerm vas te lê?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="201"/>
+        <location filename="../webenginepage.cpp" line="216"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Laat %1 toe om oudio en video van jou werkskerm vas te lê?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="204"/>
+        <location filename="../webenginepage.cpp" line="219"/>
         <source>Allow %1 to show notification on your desktop?</source>
         <translation>Laat %1 toe om kennisgewings op jou werkskerm te wys?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="206"/>
+        <location filename="../webenginepage.cpp" line="221"/>
         <source>Allow %1 to read your clipboard? This is needed to paste images into a chat.</source>
         <translation>Laat %1 toe om jou knipbord te lees? Dit is nodig om prente in &apos;n klets te plak.</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="209"/>
+        <location filename="../webenginepage.cpp" line="224"/>
         <source>Allow %1 to see the fonts installed on your system?</source>
         <translation>Laat %1 toe om die lettertipes te sien wat op jou stelsel geïnstalleer is?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="229"/>
-        <location filename="../webenginepage.cpp" line="443"/>
+        <location filename="../webenginepage.cpp" line="244"/>
+        <location filename="../webenginepage.cpp" line="489"/>
         <source>Permission Request</source>
         <translation>Toestemmingsversoek</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="366"/>
-        <location filename="../webenginepage.cpp" line="375"/>
+        <location filename="../webenginepage.cpp" line="412"/>
+        <location filename="../webenginepage.cpp" line="421"/>
         <source>Certificate Error</source>
         <translation>Sertifikaatfout</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="395"/>
+        <location filename="../webenginepage.cpp" line="441"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Voer gebruikernaam en wagwoord vir &quot;%1&quot; by %2 in</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="425"/>
+        <location filename="../webenginepage.cpp" line="471"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Verbind aan instaanbediener &quot;%1&quot; met:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="444"/>
+        <location filename="../webenginepage.cpp" line="490"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Laat %1 toe om alle %2-skakels oop te maak?</translation>
     </message>
     <message>
+        <location filename="../webenginepage.cpp" line="322"/>
         <source>The video could not be downloaded. (Click to dismiss.)</source>
         <translation>Die video kon nie afgelaai word nie. (Klik om toe te maak.)</translation>
     </message>
@@ -4907,546 +5701,6 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Te groot om aan te heg (limiet %1 MB): %2</translation>
-    </message>
-</context>
-<context>
-    <name>MessageProposalDialog</name>
-    <message>
-        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
-        <translation>&apos;n KI-kliënt wil hierdie boodskap namens jou stuur. Gaan die klets en die teks na voordat jy aanvaar.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t send (%1)</source>
-        <translation>Moenie stuur nie (%1)</translation>
-    </message>
-    <message>
-        <source>From account: %1</source>
-        <translation>Van rekening: %1</translation>
-    </message>
-    <message>
-        <source>Send</source>
-        <translation>Stuur</translation>
-    </message>
-    <message>
-        <source>Send this message?</source>
-        <translation>Stuur hierdie boodskap?</translation>
-    </message>
-    <message>
-        <source>To: %1</source>
-        <translation>Aan: %1</translation>
-    </message>
-</context>
-<context>
-    <name>MediaTestDialog</name>
-    <message>
-        <source>Test camera, microphone and screen</source>
-        <translation>Toets kamera, mikrofoon en skerm</translation>
-    </message>
-    <message>
-        <source>Test camera</source>
-        <translation>Toets kamera</translation>
-    </message>
-    <message>
-        <source>Test microphone</source>
-        <translation>Toets mikrofoon</translation>
-    </message>
-    <message>
-        <source>Test speakers</source>
-        <translation>Toets luidsprekers</translation>
-    </message>
-    <message>
-        <source>Test screen sharing</source>
-        <translation>Toets skermdeling</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Stop</translation>
-    </message>
-    <message>
-        <source>It works.</source>
-        <translation>Dit werk.</translation>
-    </message>
-    <message>
-        <source>Speak: the bar should move.</source>
-        <translation>Praat: die balk behoort te beweeg.</translation>
-    </message>
-    <message>
-        <source>You should hear a sound.</source>
-        <translation>U behoort &apos;n klank te hoor.</translation>
-    </message>
-    <message>
-        <source>Nothing was found. Check that it is connected.</source>
-        <translation>Niks is gevind nie. Kontroleer dat dit gekoppel is.</translation>
-    </message>
-    <message>
-        <source>Access was refused.</source>
-        <translation>Toegang is geweier.</translation>
-    </message>
-    <message>
-        <source>Another program may be using it.</source>
-        <translation>&apos;n Ander program gebruik dit dalk.</translation>
-    </message>
-    <message>
-        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
-        <translation>Dit is aan, maar niks kom deur nie. Kontroleer dat dit nie gedemp of bedek is nie.</translation>
-    </message>
-    <message>
-        <source>It did not work: %1</source>
-        <translation>Dit het nie gewerk nie: %1</translation>
-    </message>
-    <message>
-        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
-        <translation>WhatsApp mag dit nie gebruik nie. Verander dit in Instellings, Toestemmings.</translation>
-    </message>
-    <message>
-        <source>Nothing is recorded or sent.</source>
-        <translation>Niks word opgeneem of gestuur nie.</translation>
-    </message>
-</context>
-<context>
-    <name>AwaitingReplyDialog</name>
-    <message>
-        <source>Chat</source>
-        <translation>Klets</translation>
-    </message>
-    <message>
-        <source>Chats waiting: %1</source>
-        <translation>Kletse wat wag: %1</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sluit</translation>
-    </message>
-    <message>
-        <source>Days without an answer:</source>
-        <translation>Dae sonder antwoord:</translation>
-    </message>
-    <message>
-        <source>Include groups</source>
-        <translation>Sluit groepe in</translation>
-    </message>
-    <message>
-        <source>Nobody owes you a reply.</source>
-        <translation>Niemand skuld jou &apos;n antwoord nie.</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Maak klets oop</translation>
-    </message>
-    <message>
-        <source>Reading your chats…</source>
-        <translation>Lees tans jou kletse…</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Herinner my môre</translation>
-    </message>
-    <message>
-        <source>Waiting for a reply</source>
-        <translation>Wag vir &apos;n antwoord</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
-    </message>
-    <message>
-        <source>Your last message</source>
-        <translation>Jou laaste boodskap</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExportDialog</name>
-    <message>
-        <source>%1: %2 messages</source>
-        <translation>%1: %2 boodskappe</translation>
-    </message>
-    <message>
-        <source>Change…</source>
-        <translation>Verander…</translation>
-    </message>
-    <message>
-        <source>Chats</source>
-        <translation>Kletse</translation>
-    </message>
-    <message>
-        <source>Chats exported: %1. New messages: %2.</source>
-        <translation>Kletse uitgevoer: %1. Nuwe boodskappe: %2.</translation>
-    </message>
-    <message>
-        <source>Choose a folder for the exported chats</source>
-        <translation>Kies &apos;n gids vir die uitgevoerde kletse</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sluit</translation>
-    </message>
-    <message>
-        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
-        <translation>Elke klets gaan na sy eie gids. Die kletse word nie oopgemaak of as gelees gemerk nie. Boodskappe wat WhatsApp slegs op jou foon hou, word weggelaat.</translation>
-    </message>
-    <message>
-        <source>Export</source>
-        <translation>Voer uit</translation>
-    </message>
-    <message>
-        <source>Export several chats</source>
-        <translation>Voer verskeie kletse uit</translation>
-    </message>
-    <message>
-        <source>Filter chats</source>
-        <translation>Filtreer kletse</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation>Gids</translation>
-    </message>
-    <message>
-        <source>Include photos, videos, audio and documents</source>
-        <translation>Sluit foto&apos;s, video&apos;s, oudio en dokumente in</translation>
-    </message>
-    <message>
-        <source>Not exported:</source>
-        <translation>Nie uitgevoer nie:</translation>
-    </message>
-    <message>
-        <source>Only what is new since the last export</source>
-        <translation>Slegs wat nuut is sedert die laaste uitvoer</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Maak gids oop</translation>
-    </message>
-    <message>
-        <source>Select all</source>
-        <translation>Kies alles</translation>
-    </message>
-    <message>
-        <source>Select none</source>
-        <translation>Kies niks</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Stop</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp het nie die lys kletse gegee nie. Wag totdat dit gelaai het.</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExporter</name>
-    <message>
-        <source>The account was closed.</source>
-        <translation>Die rekening is gesluit.</translation>
-    </message>
-    <message>
-        <source>The files could not be written.</source>
-        <translation>Die lêers kon nie geskryf word nie.</translation>
-    </message>
-    <message>
-        <source>The folder could not be created.</source>
-        <translation>Die gids kon nie geskep word nie.</translation>
-    </message>
-    <message>
-        <source>The previous export could not be read, so it was left alone.</source>
-        <translation>Die vorige uitvoer kon nie gelees word nie, daarom is dit onveranderd gelaat.</translation>
-    </message>
-    <message>
-        <source>WhatsApp was reloaded.</source>
-        <translation>WhatsApp is herlaai.</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadFolders</name>
-    <message>
-        <source>Audio</source>
-        <translation>Oudio</translation>
-    </message>
-    <message>
-        <source>Documents</source>
-        <translation>Dokumente</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Beelde</translation>
-    </message>
-    <message>
-        <source>Videos</source>
-        <translation>Video&apos;s</translation>
-    </message>
-</context>
-<context>
-    <name>MediaFetch</name>
-    <message>
-        <source>Close</source>
-        <translation>Sluit</translation>
-    </message>
-    <message>
-        <source>Open with the system player</source>
-        <translation>Maak oop met die stelselspeler</translation>
-    </message>
-    <message>
-        <source>Opening…</source>
-        <translation>Maak tans oop…</translation>
-    </message>
-    <message>
-        <source>This video cannot be played here.</source>
-        <translation>Hierdie video kan nie hier gespeel word nie.</translation>
-    </message>
-</context>
-<context>
-    <name>UnreadInboxDialog</name>
-    <message>
-        <source>Unread in all accounts</source>
-        <translation>Ongelees in alle rekeninge</translation>
-    </message>
-    <message>
-        <source>Search by name…</source>
-        <translation>Soek op naam…</translation>
-    </message>
-    <message>
-        <source>Account</source>
-        <translation>Rekening</translation>
-    </message>
-    <message>
-        <source>All accounts</source>
-        <translation>Alle rekeninge</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Klets</translation>
-    </message>
-    <message>
-        <source>Unread</source>
-        <translation>Ongelees</translation>
-    </message>
-    <message>
-        <source>Last message</source>
-        <translation>Laaste boodskap</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Maak klets oop</translation>
-    </message>
-    <message>
-        <source>Mark as read</source>
-        <translation>Merk as gelees</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Herinner my môre</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sluit</translation>
-    </message>
-    <message>
-        <source>%1 (muted)</source>
-        <translation>%1 (gedemp)</translation>
-    </message>
-    <message>
-        <source>Unread chats: %1</source>
-        <translation>Ongeleesde kletse: %1</translation>
-    </message>
-    <message>
-        <source>Nothing unread.</source>
-        <translation>Niks ongelees nie.</translation>
-    </message>
-    <message>
-        <source>Accounts not loaded show what they last reported: %1</source>
-        <translation>Rekeninge wat nie gelaai is nie, wys wat hulle laas gerapporteer het: %1</translation>
-    </message>
-</context>
-<context>
-    <name>Speech</name>
-    <message>
-        <source>Balanced (190 MB)</source>
-        <translation>Gebalanseerd (190 MB)</translation>
-    </message>
-    <message>
-        <source>Fast (60 MB)</source>
-        <translation>Vinnig (60 MB)</translation>
-    </message>
-    <message>
-        <source>Most accurate, slow (575 MB)</source>
-        <translation>Akkuraatste, stadig (575 MB)</translation>
-    </message>
-</context>
-<context>
-    <name>SpeechSettings</name>
-    <message>
-        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
-        <translation>Voeg &apos;n knoppie by elke stemboodskap. Die klank verlaat nooit hierdie rekenaar nie, en die ander persoon word nie laat weet dat jy daarna geluister het nie. Net die model word afgelaai, een keer, van huggingface.co af. Die teks kan foute bevat.</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation>Kanselleer</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation>Skrap</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation>Laai af</translation>
-    </message>
-    <message>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <source>The downloaded file is damaged. Try again.</source>
-        <translation>Die afgelaaide lêer is beskadig. Probeer weer.</translation>
-    </message>
-    <message>
-        <source>The model could not be downloaded. Try again.</source>
-        <translation>Die model kon nie afgelaai word nie. Probeer weer.</translation>
-    </message>
-    <message>
-        <source>There is not enough free space on the disk.</source>
-        <translation>Daar is nie genoeg vrye spasie op die skyf nie.</translation>
-    </message>
-    <message>
-        <source>This processor or this build of Whatly cannot do it.</source>
-        <translation>Hierdie verwerker of hierdie weergawe van Whatly kan dit nie doen nie.</translation>
-    </message>
-    <message>
-        <source>Transcribe voice notes on this computer</source>
-        <translation>Transkribeer stemboodskappe op hierdie rekenaar</translation>
-    </message>
-    <message>
-        <source>Voice notes to text</source>
-        <translation>Stemboodskappe na teks</translation>
-    </message>
-</context>
-<context>
-    <name>VoiceNotes</name>
-    <message>
-        <source>It could not be downloaded.</source>
-        <translation>Dit kon nie afgelaai word nie.</translation>
-    </message>
-    <message>
-        <source>It could not be transcribed.</source>
-        <translation>Dit kon nie getranskribeer word nie.</translation>
-    </message>
-    <message>
-        <source>It is longer than %1 minutes.</source>
-        <translation>Dit is langer as %1 minute.</translation>
-    </message>
-    <message>
-        <source>No speech was recognised.</source>
-        <translation>Geen spraak is herken nie.</translation>
-    </message>
-    <message>
-        <source>Transcribe</source>
-        <translation>Transkribeer</translation>
-    </message>
-    <message>
-        <source>Transcribing…</source>
-        <translation>Transkribeer tans…</translation>
-    </message>
-    <message>
-        <source>Transcribing… %1%</source>
-        <translation>Transkribeer tans… %1%</translation>
-    </message>
-</context>
-<context>
-    <name>ChatSearchDialog</name>
-    <message>
-        <source>All chats</source>
-        <translation>Alle kletse</translation>
-    </message>
-    <message>
-        <source>Any date</source>
-        <translation>Enige datum</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Klets</translation>
-    </message>
-    <message>
-        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
-        <translation>Kletse: %1. Boodskappe: %2. Slegs wat jy uitgevoer het, word deursoek.</translation>
-    </message>
-    <message>
-        <source>Choose the folder with the exported chats</source>
-        <translation>Kies die gids met die uitgevoerde kletse</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sluit</translation>
-    </message>
-    <message>
-        <source>Date</source>
-        <translation>Datum</translation>
-    </message>
-    <message>
-        <source>Found: %1.</source>
-        <translation>Gevind: %1.</translation>
-    </message>
-    <message>
-        <source>Found: %1. The newest %2 are shown.</source>
-        <translation>Gevind: %1. Die nuutste %2 word gewys.</translation>
-    </message>
-    <message>
-        <source>From</source>
-        <translation>Van</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>Laaste 12 maande</translation>
-    </message>
-    <message>
-        <source>Last 30 days</source>
-        <translation>Laaste 30 dae</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>Laaste 7 dae</translation>
-    </message>
-    <message>
-        <source>Message</source>
-        <translation>Boodskap</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Maak klets oop</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Maak gids oop</translation>
-    </message>
-    <message>
-        <source>Reading the exported chats…</source>
-        <translation>Lees tans die uitgevoerde kletse…</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation>Resultate</translation>
-    </message>
-    <message>
-        <source>Search exported chats</source>
-        <translation>Deursoek uitgevoerde kletse</translation>
-    </message>
-    <message>
-        <source>Search in all chats</source>
-        <translation>Soek in alle kletse</translation>
-    </message>
-    <message>
-        <source>Search in another folder…</source>
-        <translation>Soek in &apos;n ander gids…</translation>
-    </message>
-    <message>
-        <source>The message and those around it</source>
-        <translation>Die boodskap en dié daaromheen</translation>
-    </message>
-    <message>
-        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
-        <translation>Daar is geen uitgevoerde kletse in %1 nie. Gebruik eers “Voer verskeie kletse uit”.</translation>
-    </message>
-    <message>
-        <source>You</source>
-        <translation>Jy</translation>
     </message>
 </context>
 </TS>

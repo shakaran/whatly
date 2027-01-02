@@ -4,23 +4,23 @@
 <context>
     <name>About</name>
     <message>
-        <location filename="../about.cpp" line="88"/>
+        <location filename="../about.cpp" line="95"/>
         <source>Version: </source>
         <translation>Versio: </translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="144"/>
+        <location filename="../about.cpp" line="151"/>
         <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Ilmoita virheestä</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="145"/>
+        <location filename="../about.cpp" line="152"/>
         <source>The debug information was too long for the browser to carry, so it has been copied to your clipboard instead. Paste it into the issue.</source>
         <translation>Vianmääritystiedot olivat liian pitkät selaimelle välitettäväksi, joten ne kopioitiin leikepöydällesi. Liitä ne vikailmoitukseen.</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="152"/>
+        <location filename="../about.cpp" line="159"/>
         <source> | About</source>
         <translation> | Tietoja</translation>
     </message>
@@ -93,27 +93,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AiClient</name>
     <message>
-        <location filename="../aiassistant.cpp" line="241"/>
+        <location filename="../aiassistant.cpp" line="239"/>
         <source>No AI endpoint is configured (Settings → AI assistant).</source>
         <translation>Tekoälyn päätepistettä ei ole määritetty (Asetukset → Tekoälyavustaja).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="245"/>
+        <location filename="../aiassistant.cpp" line="243"/>
         <source>No AI model is configured (Settings → AI assistant).</source>
         <translation>Tekoälymallia ei ole määritetty (Asetukset → Tekoälyavustaja).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="249"/>
+        <location filename="../aiassistant.cpp" line="247"/>
         <source>There is nothing to send to the assistant.</source>
         <translation>Avustajalle ei ole mitään lähetettävää.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="289"/>
+        <location filename="../aiassistant.cpp" line="287"/>
         <source>The assistant took too long and was cancelled.</source>
         <translation>Avustajan vastaus kesti liian kauan ja peruttiin.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="292"/>
+        <location filename="../aiassistant.cpp" line="290"/>
         <source>The assistant request failed.</source>
         <translation>Avustajapyyntö epäonnistui.</translation>
     </message>
@@ -176,6 +176,199 @@ Please try again.</source>
     </message>
 </context>
 <context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="184"/>
+        <source>Chats waiting: %1</source>
+        <translation>Odottavat keskustelut: %1</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="99"/>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="70"/>
+        <source>Days without an answer:</source>
+        <translation>Päiviä ilman vastausta:</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="75"/>
+        <source>Include groups</source>
+        <translation>Sisällytä ryhmät</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="185"/>
+        <source>Nobody owes you a reply.</source>
+        <translation>Kukaan ei ole sinulle vastausta velkaa.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="95"/>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="91"/>
+        <source>Reading your chats…</source>
+        <translation>Luetaan keskustelujasi…</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="97"/>
+        <source>Remind me tomorrow</source>
+        <translation>Muistuta huomenna</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="65"/>
+        <source>Waiting for a reply</source>
+        <translation>Odottaa vastausta</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="158"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Your last message</source>
+        <translation>Viimeisin viestisi</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="502"/>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 viestiä</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="444"/>
+        <source>Change…</source>
+        <translation>Vaihda…</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="430"/>
+        <source>Chats</source>
+        <translation>Keskustelut</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="514"/>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Vietyjä keskusteluja: %1. Uusia viestejä: %2.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="481"/>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Valitse kansio viedyille keskusteluille</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="458"/>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="413"/>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Jokainen keskustelu tallennetaan omaan kansioonsa. Keskusteluja ei avata eikä merkitä luetuiksi. Viestit, jotka WhatsApp säilyttää vain puhelimessasi, jätetään pois.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="454"/>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Export</source>
+        <translation>Vie</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="408"/>
+        <source>Export several chats</source>
+        <translation>Vie useita keskusteluja</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="419"/>
+        <source>Filter chats</source>
+        <translation>Suodata keskusteluja</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="443"/>
+        <source>Folder</source>
+        <translation>Kansio</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="435"/>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Sisällytä kuvat, videot, äänet ja asiakirjat</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="516"/>
+        <source>Not exported:</source>
+        <translation>Ei viety:</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="433"/>
+        <source>Only what is new since the last export</source>
+        <translation>Vain edellisen viennin jälkeen tulleet uudet</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="457"/>
+        <source>Open folder</source>
+        <translation>Avaa kansio</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="421"/>
+        <source>Select all</source>
+        <translation>Valitse kaikki</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="422"/>
+        <source>Select none</source>
+        <translation>Poista valinnat</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Stop</source>
+        <translation>Pysäytä</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="541"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="192"/>
+        <source>The account was closed.</source>
+        <translation>Tili suljettiin.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="355"/>
+        <location filename="../bulkexport.cpp" line="383"/>
+        <source>The files could not be written.</source>
+        <translation>Tiedostoja ei voitu kirjoittaa.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="262"/>
+        <location filename="../bulkexport.cpp" line="278"/>
+        <source>The folder could not be created.</source>
+        <translation>Kansiota ei voitu luoda.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="273"/>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Edellistä vientiä ei voitu lukea, joten se jätettiin ennalleen.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="292"/>
+        <location filename="../bulkexport.cpp" line="300"/>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp ladattiin uudelleen.</translation>
+    </message>
+</context>
+<context>
     <name>CertificateErrorDialog</name>
     <message>
         <location filename="../certificateerrordialog.ui" line="14"/>
@@ -221,6 +414,131 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Hylkää</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <location filename="../chatsearch.cpp" line="258"/>
+        <source>All chats</source>
+        <translation>Kaikki keskustelut</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="152"/>
+        <source>Any date</source>
+        <translation>Mikä tahansa päivä</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="147"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="296"/>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Keskusteluja: %1. Viestejä: %2. Haku kattaa vain viemäsi keskustelut.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="224"/>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Valitse kansio, jossa viedyt keskustelut ovat</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="188"/>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="151"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Date</source>
+        <translation>Päivämäärä</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="302"/>
+        <source>Found: %1.</source>
+        <translation>Löytyi: %1.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="299"/>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Löytyi: %1. Näytetään uusimmat %2.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>From</source>
+        <translation>Alkaen</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="155"/>
+        <source>Last 12 months</source>
+        <translation>Viimeiset 12 kuukautta</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="154"/>
+        <source>Last 30 days</source>
+        <translation>Viimeiset 30 päivää</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="153"/>
+        <source>Last 7 days</source>
+        <translation>Viimeiset 7 päivää</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Message</source>
+        <translation>Viesti</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="185"/>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="186"/>
+        <source>Open folder</source>
+        <translation>Avaa kansio</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="245"/>
+        <source>Reading the exported chats…</source>
+        <translation>Luetaan vietyjä keskusteluja…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="164"/>
+        <source>Results</source>
+        <translation>Tulokset</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="138"/>
+        <source>Search exported chats</source>
+        <translation>Hae viedyistä keskusteluista</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="143"/>
+        <source>Search in all chats</source>
+        <translation>Hae kaikista keskusteluista</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="187"/>
+        <source>Search in another folder…</source>
+        <translation>Hae toisesta kansiosta…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="172"/>
+        <source>The message and those around it</source>
+        <translation>Viesti ja sitä ympäröivät viestit</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="273"/>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Kansiossa %1 ei ole vietyjä keskusteluja. Käytä ensin toimintoa ”Vie useita keskusteluja”.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="54"/>
+        <source>You</source>
+        <translation>Sinä</translation>
     </message>
 </context>
 <context>
@@ -356,6 +674,29 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>DownloadFolders</name>
+    <message>
+        <location filename="../downloadfolders.cpp" line="30"/>
+        <source>Audio</source>
+        <translation>Äänet</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="31"/>
+        <source>Documents</source>
+        <translation>Asiakirjat</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="26"/>
+        <source>Images</source>
+        <translation>Kuvat</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="28"/>
+        <source>Videos</source>
+        <translation>Videot</translation>
+    </message>
+</context>
+<context>
     <name>DownloadManagerWidget</name>
     <message>
         <location filename="../downloadmanagerwidget.ui" line="20"/>
@@ -388,12 +729,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Avaa latauskansio</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="43"/>
+        <location filename="../downloadmanagerwidget.cpp" line="78"/>
         <source>File with same name already exist!</source>
         <translation>Samanniminen tiedosto on jo olemassa!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="44"/>
+        <location filename="../downloadmanagerwidget.cpp" line="79"/>
         <source>Save file with a new name?</source>
         <translation>Tallennetaanko tiedosto uudella nimellä?</translation>
     </message>
@@ -412,57 +753,57 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Avaa tiedosto järjestelmän sovelluksella</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="58"/>
+        <location filename="../downloadwidget.cpp" line="59"/>
         <source>%L1 B</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="60"/>
+        <location filename="../downloadwidget.cpp" line="61"/>
         <source>%L1 KiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="62"/>
+        <location filename="../downloadwidget.cpp" line="63"/>
         <source>%L1 MiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="64"/>
+        <location filename="../downloadwidget.cpp" line="65"/>
         <source>%L1 GiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="86"/>
+        <location filename="../downloadwidget.cpp" line="87"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
         <translation>%p% - %1 / %2 ladattu - %3/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="94"/>
+        <location filename="../downloadwidget.cpp" line="95"/>
         <source>unknown size - %1 downloaded - %2/s</source>
         <translation>tuntematon koko - %1 ladattu - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="103"/>
+        <location filename="../downloadwidget.cpp" line="104"/>
         <source>completed - %1 downloaded - %2/s</source>
         <translation>valmis - %1 ladattu - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="111"/>
+        <location filename="../downloadwidget.cpp" line="112"/>
         <source>cancelled - %1 downloaded - %2/s</source>
         <translation>peruttu - %1 ladattu - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="119"/>
+        <location filename="../downloadwidget.cpp" line="120"/>
         <source>interrupted: %1</source>
         <translation>keskeytetty: %1</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="127"/>
+        <location filename="../downloadwidget.cpp" line="128"/>
         <source>Stop downloading</source>
         <translation>Lopeta lataus</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="131"/>
+        <location filename="../downloadwidget.cpp" line="132"/>
         <source>Remove from list</source>
         <translation>Poista luettelosta</translation>
     </message>
@@ -580,468 +921,476 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="128"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1417"/>
+        <location filename="../mainwindow_messages.cpp" line="165"/>
+        <location filename="../mainwindow_messages.cpp" line="280"/>
         <source>No WhatsApp window is open</source>
         <translation>Yhtään WhatsApp-ikkunaa ei ole auki</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder</source>
         <translation>Muistutus</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder: %1</source>
         <translation>Muistutus: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Whatly %1 on saatavilla. Päivitä se Flathubin tai ohjelmistokeskuksen kautta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="282"/>
+        <location filename="../mainwindow.cpp" line="294"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Whatly %1 on saatavilla. Päivitä se paketinhallinnalla.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="287"/>
+        <location filename="../mainwindow.cpp" line="299"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Whatly %1 on saatavilla. Valitse Päivitä nyt ladataksesi vain muuttuneet osat ja päivittääksesi suoraan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="290"/>
+        <location filename="../mainwindow.cpp" line="302"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Whatly %1 on saatavilla. Tämä AppImage voi päivittää itsensä suoraan AppImageUpdatella hakien vain muuttuneet osat.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="309"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Whatly %1 on saatavilla. Avaa lataussivu napsauttamalla.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="308"/>
-        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow.cpp" line="324"/>
+        <location filename="../mainwindow.cpp" line="346"/>
         <source>Update available</source>
         <translation>Päivitys saatavilla</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="311"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="327"/>
+        <location filename="../mainwindow_notifications.cpp" line="192"/>
         <source>Open</source>
         <translation>Avaa</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="314"/>
+        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow_update.cpp" line="192"/>
         <source>Update now</source>
         <translation>Päivitä nyt</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="948"/>
-        <location filename="../mainwindow.cpp" line="957"/>
+        <location filename="../mainwindow.cpp" line="614"/>
+        <location filename="../mainwindow.cpp" line="623"/>
         <source>Diagnostics</source>
         <translation>Vianmääritys</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1055"/>
-        <location filename="../mainwindow.cpp" line="1061"/>
-        <location filename="../mainwindow_webengine.cpp" line="1052"/>
-        <location filename="../mainwindow_webengine.cpp" line="1055"/>
+        <location filename="../mainwindow.cpp" line="721"/>
+        <location filename="../mainwindow.cpp" line="727"/>
+        <location filename="../mainwindow_webengine.cpp" line="361"/>
+        <location filename="../mainwindow_webengine.cpp" line="364"/>
         <source>| Error</source>
         <translation>| Virhe</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="722"/>
         <source>Unlock to access Settings.</source>
         <translation>Avaa lukitus päästäksesi asetuksiin.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1062"/>
+        <location filename="../mainwindow.cpp" line="728"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1083"/>
+        <location filename="../mainwindow.cpp" line="749"/>
         <source> | Action required</source>
         <translation> | Toimia vaaditaan</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1084"/>
+        <location filename="../mainwindow.cpp" line="750"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>Sivu on ladattava uudelleen jatkaaksesi.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1263"/>
-        <location filename="../mainwindow.cpp" line="2003"/>
-        <location filename="../mainwindow_webengine.cpp" line="1806"/>
+        <location filename="../mainwindow_messages.cpp" line="42"/>
+        <location filename="../mainwindow_messages.cpp" line="369"/>
+        <location filename="../mainwindow_notifications.cpp" line="461"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly on lukittu. Avaa lukitus lähettääksesi viestejä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1274"/>
+        <location filename="../mainwindow_messages.cpp" line="53"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Cloud API vaatii vastaanottajaksi puhelinnumeron.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow_messages.cpp" line="58"/>
         <source>The Cloud API is not configured.</source>
         <translation>Cloud API:ta ei ole määritetty.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1288"/>
+        <location filename="../mainwindow_messages.cpp" line="67"/>
         <source>Cloud API send failed: %1</source>
         <translation>Cloud API -lähetys epäonnistui: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow_messages.cpp" line="92"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Vastaanottajaa ei ymmärretty: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
-        <location filename="../mainwindow.cpp" line="1423"/>
+        <location filename="../mainwindow_messages.cpp" line="190"/>
+        <location filename="../mainwindow_messages.cpp" line="286"/>
         <source>Could not read the file to send: %1</source>
         <translation>Lähetettävää tiedostoa ei voitu lukea: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1351"/>
-        <location filename="../mainwindow.cpp" line="1433"/>
+        <location filename="../mainwindow_messages.cpp" line="199"/>
+        <location filename="../mainwindow_messages.cpp" line="296"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>Tiedosto on liian suuri lähetettäväksi verkkotaustajärjestelmän kautta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1376"/>
+        <location filename="../mainwindow_messages.cpp" line="224"/>
         <source>Opening the group and sending…</source>
         <translation>Avataan ryhmä ja lähetetään…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1377"/>
+        <location filename="../mainwindow_messages.cpp" line="225"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>Avataan keskustelu kohteen &quot;%1&quot; kanssa ja lähetetään…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1408"/>
+        <location filename="../mainwindow_messages.cpp" line="271"/>
         <source>The local API could not start: %1</source>
         <translation>Paikallista API:a ei voitu käynnistää: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1562"/>
-        <location filename="../mainwindow.cpp" line="1570"/>
-        <location filename="../mainwindow.cpp" line="1593"/>
-        <location filename="../mainwindow.cpp" line="1634"/>
-        <location filename="../mainwindow.cpp" line="1661"/>
-        <location filename="../mainwindow.cpp" line="1685"/>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow_update.cpp" line="42"/>
+        <location filename="../mainwindow_update.cpp" line="50"/>
+        <location filename="../mainwindow_update.cpp" line="73"/>
+        <location filename="../mainwindow_update.cpp" line="114"/>
+        <location filename="../mainwindow_update.cpp" line="141"/>
+        <location filename="../mainwindow_update.cpp" line="165"/>
+        <location filename="../mainwindow_update.cpp" line="176"/>
+        <location filename="../mainwindow_update.cpp" line="185"/>
+        <location filename="../mainwindow_update.cpp" line="207"/>
+        <location filename="../mainwindow_update.cpp" line="227"/>
+        <location filename="../mainwindow_update.cpp" line="242"/>
         <source>Software update</source>
         <translation>Ohjelmistopäivitys</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1563"/>
+        <location filename="../mainwindow_update.cpp" line="43"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Whatly on ajan tasalla (versio %1).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1571"/>
+        <location filename="../mainwindow_update.cpp" line="51"/>
         <source>Could not check for updates: %1</source>
         <translation>Päivityksiä ei voitu tarkistaa: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Updating Whatly…</source>
         <translation>Päivitetään Whatly…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1651"/>
+        <location filename="../mainwindow_chattools.cpp" line="49"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Cancel</source>
         <translation>Peruuta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow_update.cpp" line="115"/>
+        <location filename="../mainwindow_update.cpp" line="230"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>Päivitystä ei voitu viimeistellä. Voit ladata uuden version julkaisusivulta.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1658"/>
+        <location filename="../mainwindow_update.cpp" line="138"/>
         <source>The previous version has been restored.</source>
         <translation>Edellinen versio on palautettu.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1662"/>
+        <location filename="../mainwindow_update.cpp" line="142"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>Ladatun päivityksen allekirjoituksen tarkistus epäonnistui, eikä päivitystä otettu käyttöön.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1678"/>
+        <location filename="../mainwindow_update.cpp" line="158"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Whatly päivitettiin, mutta sen allekirjoitusta ei voitu vahvistaa. Käynnistetäänkö uudelleen nyt uuden version käyttämiseksi?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow_update.cpp" line="160"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Whatly päivitettiin. Käynnistetäänkö uudelleen nyt uuden version käyttämiseksi?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1697"/>
+        <location filename="../mainwindow_update.cpp" line="177"/>
+        <location filename="../mainwindow_update.cpp" line="243"/>
         <source>The update tool could not be started.</source>
         <translation>Päivitystyökalua ei voitu käynnistää.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1723"/>
+        <location filename="../mainwindow_update.cpp" line="280"/>
         <source>Restart</source>
         <translation>Käynnistä uudelleen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1724"/>
+        <location filename="../mainwindow_update.cpp" line="281"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Whatly ei voinut käynnistää uutta istuntoa, joten tätä ei suljettu. Sulje sovellus ja avaa se uudelleen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1861"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Expand the chat list</source>
         <translation>Laajenna keskusteluluettelo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow.cpp" line="881"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Collapse the chat list</source>
         <translation>Supista keskusteluluettelo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2025"/>
+        <location filename="../mainwindow_messages.cpp" line="391"/>
         <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Uusi keskustelu</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2026"/>
+        <location filename="../mainwindow_messages.cpp" line="392"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Syötä kelvollinen WhatsApp-numero maakoodeineen (esim. +91XXXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="925"/>
         <source>Rate Application</source>
         <translation>Arvostele sovellus</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="323"/>
+        <location filename="../mainwindow_accounts.cpp" line="176"/>
         <source>Connection to WhatsApp Web lost. Reconnecting…</source>
         <translation>Yhteys palveluun WhatsApp Web katkesi. Yhdistetään uudelleen…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="324"/>
+        <location filename="../mainwindow_accounts.cpp" line="177"/>
         <source>Retry now</source>
         <translation>Yritä nyt uudelleen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="325"/>
+        <location filename="../mainwindow_accounts.cpp" line="178"/>
         <source>Dismiss</source>
         <translation>Hylkää</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="448"/>
+        <location filename="../mainwindow_accounts.cpp" line="304"/>
         <source>Switch to account: %1</source>
         <translation>Vaihda tiliin: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="451"/>
-        <location filename="../mainwindow_tray.cpp" line="329"/>
+        <location filename="../mainwindow_accounts.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="352"/>
         <source>Add account…</source>
         <translation>Lisää tili…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="452"/>
+        <location filename="../mainwindow_accounts.cpp" line="308"/>
         <source>Quick message…</source>
         <translation>Pikaviesti…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="454"/>
+        <location filename="../mainwindow_accounts.cpp" line="310"/>
         <source>Disable DND on screen lock</source>
         <translation>Poista Älä häiritse käytöstä näytön lukittuessa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="455"/>
+        <location filename="../mainwindow_accounts.cpp" line="311"/>
         <source>Enable DND on screen lock</source>
         <translation>Ota Älä häiritse käyttöön näytön lukittuessa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="461"/>
+        <location filename="../mainwindow_accounts.cpp" line="317"/>
         <source>Disable auto-reply on screen lock</source>
         <translation>Poista automaattinen vastaus käytöstä näytön lukittuessa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="462"/>
+        <location filename="../mainwindow_accounts.cpp" line="318"/>
         <source>Enable auto-reply on screen lock</source>
         <translation>Ota automaattinen vastaus käyttöön näytön lukittuessa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="468"/>
+        <location filename="../mainwindow_accounts.cpp" line="324"/>
         <source>Disable 30-day cache auto-cleanup</source>
         <translation>Poista 30 päivän välimuistin automaattinen tyhjennys käytöstä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="469"/>
+        <location filename="../mainwindow_accounts.cpp" line="325"/>
         <source>Enable 30-day cache auto-cleanup</source>
         <translation>Ota 30 päivän välimuistin automaattinen tyhjennys käyttöön</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="479"/>
+        <location filename="../mainwindow_accounts.cpp" line="335"/>
         <source>Annotate &amp; paste image…</source>
         <translation>Merkitse ja liitä kuva…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="485"/>
+        <location filename="../mainwindow_accounts.cpp" line="341"/>
         <source>Choose image to annotate</source>
         <translation>Valitse merkittävä kuva</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="486"/>
+        <location filename="../mainwindow_accounts.cpp" line="342"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
         <translation>Kuvat (*.png *.jpg *.jpeg *.webp *.bmp);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="504"/>
+        <location filename="../mainwindow_accounts.cpp" line="360"/>
         <source>Insert: %1</source>
         <translation>Lisää: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="548"/>
+        <location filename="../mainwindow_accounts.cpp" line="404"/>
         <source>Chat: %1 (%2)</source>
         <translation>Keskustelu: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="549"/>
+        <location filename="../mainwindow_accounts.cpp" line="405"/>
         <source>Chat: %1</source>
         <translation>Keskustelu: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="850"/>
+        <location filename="../mainwindow_grid.cpp" line="273"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 lukematta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1658"/>
-        <location filename="../mainwindow_accounts.cpp" line="2295"/>
+        <location filename="../mainwindow_detached.cpp" line="586"/>
+        <location filename="../mainwindow_accounts.cpp" line="716"/>
         <source>Add another account</source>
         <translation>Lisää toinen tili</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1687"/>
-        <location filename="../mainwindow_accounts.cpp" line="1717"/>
+        <location filename="../mainwindow_unread.cpp" line="302"/>
+        <location filename="../mainwindow_unread.cpp" line="332"/>
         <source>Restore</source>
         <translation>Palauta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chats</source>
         <translation>keskustelua</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_chattools.cpp" line="125"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chat</source>
         <translation>keskustelu</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1763"/>
+        <location filename="../mainwindow_accounts.cpp" line="741"/>
         <source>Add account</source>
         <translation>Lisää tili</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1764"/>
+        <location filename="../mainwindow_accounts.cpp" line="742"/>
         <source>Name for the new account:</source>
         <translation>Uuden tilin nimi:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1765"/>
-        <location filename="../mainwindow_accounts.cpp" line="2633"/>
-        <location filename="../mainwindow_accounts.cpp" line="2638"/>
+        <location filename="../mainwindow_accounts.cpp" line="743"/>
+        <location filename="../mainwindow_accounts.cpp" line="874"/>
+        <location filename="../mainwindow_accounts.cpp" line="879"/>
         <source>Account %1</source>
         <translation>Tili %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Rename account</source>
         <translation>Nimeä tili uudelleen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Account name:</source>
         <translation>Tilin nimi:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2314"/>
+        <location filename="../mainwindow_detached.cpp" line="605"/>
         <source>Tip: give an account its own window</source>
         <translation>Vinkki: anna tilille oma ikkuna</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2315"/>
+        <location filename="../mainwindow_detached.cpp" line="606"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2627"/>
-        <location filename="../mainwindow_accounts.cpp" line="2631"/>
+        <location filename="../mainwindow_accounts.cpp" line="868"/>
+        <location filename="../mainwindow_accounts.cpp" line="872"/>
         <source>Account 1</source>
         <translation>Tili 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2678"/>
+        <location filename="../mainwindow_accounts.cpp" line="919"/>
         <source>Rename…</source>
         <translation>Nimeä uudelleen…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2679"/>
+        <location filename="../mainwindow_accounts.cpp" line="920"/>
         <source>Open in own window</source>
         <translation>Avaa omassa ikkunassa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2682"/>
+        <location filename="../mainwindow_accounts.cpp" line="923"/>
         <source>Set accent color…</source>
         <translation>Aseta korostusväri…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2685"/>
+        <location filename="../mainwindow_accounts.cpp" line="926"/>
         <source>Clear accent color</source>
         <translation>Tyhjennä korostusväri</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2686"/>
+        <location filename="../mainwindow_accounts.cpp" line="938"/>
         <source>Set notification sound…</source>
         <translation>Aseta ilmoitusääni…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2689"/>
+        <location filename="../mainwindow_accounts.cpp" line="941"/>
         <source>Clear notification sound</source>
         <translation>Tyhjennä ilmoitusääni</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2691"/>
+        <location filename="../mainwindow_accounts.cpp" line="943"/>
         <source>Remove account</source>
         <translation>Poista tili</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2708"/>
+        <location filename="../mainwindow_accounts.cpp" line="960"/>
         <source>Choose account accent color</source>
         <translation>Valitse tilin korostusväri</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2718"/>
+        <location filename="../mainwindow_accounts.cpp" line="978"/>
         <source>Choose notification sound</source>
         <translation>Valitse ilmoitusääni</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2719"/>
+        <location filename="../mainwindow_accounts.cpp" line="979"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Äänitiedostot (*.wav *.ogg *.mp3 *.oga);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="134"/>
+        <location filename="../mainwindow_lock.cpp" line="145"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1050,7 +1399,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="42"/>
-        <location filename="../mainwindow_tray.cpp" line="381"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Fullscreen</source>
         <translation>Koko näyttö</translation>
     </message>
@@ -1091,7 +1440,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="124"/>
-        <location filename="../mainwindow_tray.cpp" line="383"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Reset zoom</source>
         <translation>Nollaa zoomaus</translation>
     </message>
@@ -1102,7 +1451,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="157"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Spelling: next language</source>
         <translation>Oikoluku: seuraava kieli</translation>
     </message>
@@ -1118,13 +1467,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="178"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Translate selection</source>
         <translation>Käännä valinta</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="185"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="415"/>
         <source>Translate message box</source>
         <translation>Käännä viestikenttä</translation>
     </message>
@@ -1134,581 +1483,617 @@ Open Settings now?</source>
         <translation>Vie keskustelu…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="203"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="226"/>
+        <location filename="../mainwindow_tray.cpp" line="421"/>
         <source>AI: Summarise chat</source>
         <translation>Tekoäly: Tee yhteenveto keskustelusta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="210"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="233"/>
+        <location filename="../mainwindow_tray.cpp" line="422"/>
         <source>AI: Improve message</source>
         <translation>Tekoäly: Paranna viestiä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="240"/>
+        <location filename="../mainwindow_tray.cpp" line="423"/>
         <source>AI: Suggest a reply</source>
         <translation>Tekoäly: Ehdota vastausta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="225"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="248"/>
+        <location filename="../mainwindow_tray.cpp" line="426"/>
         <source>AI: Make it more formal</source>
         <translation>Tekoäly: Tee viestistä muodollisempi</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="231"/>
-        <location filename="../mainwindow_tray.cpp" line="400"/>
+        <location filename="../mainwindow_tray.cpp" line="254"/>
+        <location filename="../mainwindow_tray.cpp" line="427"/>
         <source>AI: Make it friendlier</source>
         <translation>Tekoäly: Tee viestistä ystävällisempi</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="237"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="260"/>
+        <location filename="../mainwindow_tray.cpp" line="428"/>
         <source>AI: Make it shorter</source>
         <translation>Tekoäly: Lyhennä viestiä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="243"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="266"/>
+        <location filename="../mainwindow_tray.cpp" line="425"/>
         <source>AI: Summarise unread chats</source>
         <translation>Tekoäly: Tee yhteenveto lukemattomista keskusteluista</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="252"/>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="275"/>
+        <location filename="../mainwindow_tray.cpp" line="429"/>
         <source>Do Not Disturb</source>
         <translation>Älä häiritse</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="258"/>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="281"/>
+        <location filename="../mainwindow_tray.cpp" line="430"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Älä häiritse: 1 tunti</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="263"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="286"/>
+        <location filename="../mainwindow_tray.cpp" line="431"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Älä häiritse: 2 tuntia</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="268"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="432"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Älä häiritse: aamuun asti</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="277"/>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="300"/>
+        <location filename="../mainwindow_tray.cpp" line="433"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Muistuta vastaamisesta: 1 tunnin päästä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="284"/>
-        <location filename="../mainwindow_tray.cpp" line="407"/>
+        <location filename="../mainwindow_tray.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="434"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Muistuta vastaamisesta: 3 tunnin päästä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="291"/>
-        <location filename="../mainwindow_tray.cpp" line="409"/>
+        <location filename="../mainwindow_tray.cpp" line="314"/>
+        <location filename="../mainwindow_tray.cpp" line="436"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Muistuta vastaamisesta: huomenaamulla</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="298"/>
+        <location filename="../mainwindow_tray.cpp" line="321"/>
         <source>&amp;Toggle theme</source>
         <translation>&amp;Vaihda teema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="309"/>
+        <location filename="../mainwindow_tray.cpp" line="332"/>
         <source>Tabbed view</source>
         <translation>Välilehtinäkymä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="316"/>
-        <location filename="../mainwindow_tray.cpp" line="412"/>
+        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="439"/>
         <source>Grid view</source>
         <translation>Ruudukkonäkymä</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="338"/>
-        <location filename="../mainwindow_tray.cpp" line="413"/>
+        <location filename="../mainwindow_tray.cpp" line="361"/>
+        <location filename="../mainwindow_tray.cpp" line="440"/>
         <source>Command palette</source>
         <translation>Komentovalikko</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="347"/>
+        <location filename="../mainwindow_tray.cpp" line="370"/>
         <source>&amp;About</source>
         <translation>&amp;Tietoja</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="359"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>Check for updates</source>
         <translation>Tarkista päivitykset</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="364"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>&amp;Quit</source>
         <translation>&amp;Lopeta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="377"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>Reload</source>
         <translation>Lataa uudelleen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>Minimise to tray</source>
         <translation>Pienennä ilmoitusalueelle</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Lock</source>
         <translation>Lukitse</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Mute audio</source>
         <translation>Mykistä ääni</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>New chat / open URL</source>
         <translation>Uusi keskustelu / avaa verkko-osoite</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <source>Find in chats</source>
         <translation>Etsi keskusteluista</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
-        <location filename="../mainwindow_webengine.cpp" line="1652"/>
-        <location filename="../mainwindow_webengine.cpp" line="1703"/>
-        <location filename="../mainwindow_webengine.cpp" line="1738"/>
-        <location filename="../mainwindow_webengine.cpp" line="1768"/>
-        <location filename="../mainwindow_webengine.cpp" line="1772"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
+        <location filename="../mainwindow_chattools.cpp" line="50"/>
+        <location filename="../mainwindow_chattools.cpp" line="101"/>
+        <location filename="../mainwindow_chattools.cpp" line="136"/>
+        <location filename="../mainwindow_chattools.cpp" line="166"/>
+        <location filename="../mainwindow_chattools.cpp" line="170"/>
+        <location filename="../mainwindow_tray.cpp" line="416"/>
         <source>Export chat</source>
         <translation>Vie keskustelu</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="331"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_webengine.cpp" line="303"/>
         <source>Settings</source>
         <translation>Asetukset</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="411"/>
+        <location filename="../mainwindow_tray.cpp" line="438"/>
         <source>Toggle theme</source>
         <translation>Vaihda teema</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="414"/>
+        <location filename="../mainwindow_tray.cpp" line="441"/>
         <source>Quit</source>
         <translation>Lopeta</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_tray.cpp" line="464"/>
         <source>Windows</source>
         <translation>Ikkunat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="442"/>
+        <location filename="../mainwindow_tray.cpp" line="469"/>
         <source>Recent unread</source>
         <translation>Viimeisimmät lukemattomat</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="459"/>
+        <location filename="../mainwindow_tray.cpp" line="486"/>
         <source>Spelling</source>
         <translation>Oikoluku</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="683"/>
+        <location filename="../mainwindow_tray.cpp" line="710"/>
         <source>hidden</source>
         <translation>piilotettu</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="685"/>
+        <location filename="../mainwindow_tray.cpp" line="712"/>
         <source>minimised</source>
         <translation>pienennetty</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="722"/>
+        <location filename="../mainwindow_tray.cpp" line="749"/>
         <source>All of them</source>
         <translation>Kaikki</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="737"/>
+        <location filename="../mainwindow_tray.cpp" line="764"/>
         <source>No spell-check language is installed.</source>
         <translation>Oikolukukieltä ei ole asennettuna.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="738"/>
+        <location filename="../mainwindow_tray.cpp" line="765"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Vain yksi oikolukukieli on valittu. Valitse lisää asetuksista vaihtaaksesi niiden välillä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="761"/>
+        <location filename="../mainwindow_tray.cpp" line="788"/>
         <source>Spelling: every chosen language</source>
         <translation>Oikoluku: kaikki valitut kielet</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="762"/>
+        <location filename="../mainwindow_tray.cpp" line="789"/>
         <source>Spelling: %1</source>
         <translation>Oikoluku: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="942"/>
+        <location filename="../mainwindow_notifications.cpp" line="338"/>
         <source>Reply</source>
         <translation>Vastaa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="943"/>
+        <location filename="../mainwindow_notifications.cpp" line="339"/>
         <source>Reply to %1…</source>
         <translation>Vastaa käyttäjälle %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="359"/>
         <source>Unlock to Reload the App.</source>
         <translation>Avaa lukitus ladataksesi sovelluksen uudelleen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1093"/>
+        <location filename="../mainwindow_webengine.cpp" line="417"/>
         <source>Waiting for network…</source>
         <translation>Odotetaan verkkoa…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="582"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp poistaa ääni- ja videopuhelut käytöstä tämän käyttäjäagentin ilmoittamassa Chrome-versiossa (%1). Saat ne takaisin asettamalla asetuksissa käyttäjäagentin, joka ilmoittaa version Chrome %2. (Sulje napsauttamalla.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1279"/>
+        <location filename="../mainwindow_webengine.cpp" line="606"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Tämä koontiversio ei voi lähettää H.264/MP4-videoita: sen selainmoottori on käännetty ilman suljettuja koodekkeja. Kuvat ja WebM/VP9-videot toimivat. Käytä MP4-videoille Flatpak-versiota, jonka moottori sisältää ne. (Sulje napsauttamalla.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1291"/>
+        <location filename="../mainwindow_webengine.cpp" line="618"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Tämä koontiversio ei voi lähettää H.264/MP4-videoita: sen selainmoottori on käännetty ilman suljettuja koodekkeja, eikä Whatlysta ole niillä varustettua versiota tälle alustalle. Kuvat ja WebM/VP9-videot toimivat; lähettääksesi MP4-videon muunna se ensin WebM-muotoon tai jaa se asiakirjana. (Sulje napsauttamalla.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1303"/>
+        <location filename="../mainwindow_webengine.cpp" line="630"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Ääni- ja videopuhelut tarvitsevat samat koodekit, joten niitäkään ei voi soittaa tällä koontiversiolla.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1592"/>
+        <location filename="../mainwindow_ai.cpp" line="58"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Tekstin käännös ei ole käytössä (ota se käyttöön kohdassa Asetukset → Käännös).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_ai.cpp" line="62"/>
         <source>The message box is empty.</source>
         <translation>Viestikenttä on tyhjä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1597"/>
+        <location filename="../mainwindow_ai.cpp" line="63"/>
         <source>Select some text to translate first.</source>
         <translation>Valitse ensin käännettävä teksti.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
         <source>No conversation is open.</source>
         <translation>Yhtään keskustelua ei ole auki.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
         <source>An export is already running.</source>
         <translation>Vienti on jo käynnissä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1644"/>
+        <location filename="../mainwindow_chattools.cpp" line="42"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Valitse kansio viedylle keskustelulle</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_chattools.cpp" line="48"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Kerätään viestejä… vieritetään keskustelua.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_chattools.cpp" line="96"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Kerätään viestejä… (%1 tähän mennessä)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1704"/>
+        <location filename="../mainwindow_chattools.cpp" line="102"/>
         <source>Could not read the conversation: %1</source>
         <translation>Keskustelua ei voitu lukea: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1739"/>
+        <location filename="../mainwindow_chattools.cpp" line="137"/>
         <source>Could not create the export folder.</source>
         <translation>Vientikansiota ei voitu luoda.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1769"/>
+        <location filename="../mainwindow_chattools.cpp" line="167"/>
         <source>The export could not be fully written.</source>
         <translation>Vientiä ei voitu kirjoittaa kokonaan.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1773"/>
+        <location filename="../mainwindow_chattools.cpp" line="171"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Tallennettiin %1 viestiä ja %2 mediatiedostoa kohteeseen %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1862"/>
+        <location filename="../mainwindow_ai.cpp" line="112"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Tekoälyavustaja ei ole käytössä (ota se käyttöön kohdassa Asetukset → Tekoälyavustaja).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1867"/>
+        <location filename="../mainwindow_ai.cpp" line="117"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Avustajalla ei ole mitään käsiteltävää.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_ai.cpp" line="129"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Kysytään avustajalta… (vähän muistia: %1 Mt vapaana; paikallinen malli voi epäonnistua tai hidastaa sovellusta)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1884"/>
+        <location filename="../mainwindow_ai.cpp" line="134"/>
         <source>Asking the assistant…</source>
         <translation>Kysytään avustajalta…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1905"/>
+        <location filename="../mainwindow_ai.cpp" line="155"/>
         <source>AI assistant</source>
         <translation>Tekoälyavustaja</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1920"/>
+        <location filename="../mainwindow_ai.cpp" line="170"/>
         <source>Close</source>
         <translation>Sulje</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1930"/>
-        <location filename="../mainwindow_webengine.cpp" line="1944"/>
-        <location filename="../mainwindow_webengine.cpp" line="1967"/>
+        <location filename="../mainwindow_ai.cpp" line="180"/>
+        <location filename="../mainwindow_ai.cpp" line="194"/>
+        <location filename="../mainwindow_ai.cpp" line="217"/>
         <source>AI result</source>
         <translation>Tekoälyn tulos</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1964"/>
+        <location filename="../mainwindow_ai.cpp" line="214"/>
         <source>Message updated.</source>
         <translation>Viesti päivitetty.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1980"/>
+        <location filename="../mainwindow_ai.cpp" line="230"/>
         <source>Chat summary</source>
         <translation>Keskustelun yhteenveto</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb on.</source>
         <translation>Älä häiritse on päällä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb off.</source>
         <translation>Älä häiritse on pois päältä.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
-        <location filename="../mainwindow_webengine.cpp" line="2074"/>
+        <location filename="../mainwindow_chattools.cpp" line="223"/>
+        <location filename="../mainwindow_chattools.cpp" line="239"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Älä häiritse on päällä klo %1 asti.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_chattools.cpp" line="254"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Avaa keskustelu asettaaksesi vastausmuistutuksen.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2091"/>
+        <location filename="../mainwindow_chattools.cpp" line="265"/>
+        <location filename="../mainwindow_notifications.cpp" line="126"/>
         <source>Time to reply to this chat.</source>
         <translation>Aika vastata tähän keskusteluun.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_chattools.cpp" line="268"/>
+        <location filename="../mainwindow_notifications.cpp" line="129"/>
         <source>Reply reminder set for %1.</source>
         <translation>Vastausmuistutus asetettu ajalle %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2125"/>
-        <location filename="../mainwindow_webengine.cpp" line="2149"/>
+        <location filename="../mainwindow_webengine.cpp" line="738"/>
+        <location filename="../mainwindow_webengine.cpp" line="762"/>
         <source>Low disk space</source>
         <translation>Vähän levytilaa</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2126"/>
+        <location filename="../mainwindow_webengine.cpp" line="739"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Whatlyn tietokansiossa on vain %1 vapaata tilaa.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2129"/>
+        <location filename="../mainwindow_webengine.cpp" line="742"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Näin vähäisellä tilalla WhatsApp Webin paikallinen tietokanta voi vioittua keskeytyneen kirjoituksen vuoksi, mikä pakottaa linkittämään puhelimesi uudelleen. Siirrä Whatlyn tietokansio levylle, jossa on enemmän tilaa, tai vapauta levytilaa.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2133"/>
+        <location filename="../mainwindow_webengine.cpp" line="746"/>
         <source>Change folder…</source>
         <translation>Vaihda kansio…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2134"/>
+        <location filename="../mainwindow_update.cpp" line="194"/>
+        <location filename="../mainwindow_webengine.cpp" line="747"/>
         <source>Later</source>
         <translation>Myöhemmin</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="755"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Valitse tietokansio sovellukselle Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2150"/>
+        <location filename="../mainwindow_webengine.cpp" line="763"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Myös kyseisessä kansiossa on vähän tilaa (%1 vapaana). Valitse toinen kansio.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2157"/>
+        <location filename="../mainwindow_webengine.cpp" line="770"/>
         <source>Restart Whatly</source>
         <translation>Käynnistä Whatly uudelleen</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2158"/>
+        <location filename="../mainwindow_webengine.cpp" line="771"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Whatly käyttää kansiota &quot;%1&quot; tietokansionaan uudelleenkäynnistyksen jälkeen. Nykyiset tietosi pysyvät paikoillaan (voit siirtää ne sinne itse). Käynnistetäänkö uudelleen nyt?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2178"/>
+        <location filename="../mainwindow_ai.cpp" line="274"/>
         <source>No unread chats to summarise.</source>
         <translation>Ei lukemattomia keskusteluja tiivistettäväksi.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2183"/>
+        <location filename="../mainwindow_ai.cpp" line="279"/>
         <source>Unread digest</source>
         <translation>Lukemattomien kooste</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="927"/>
         <source>Theme</source>
         <translation>Teema</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="929"/>
         <source>Default (follow app)</source>
         <translation>Oletus (sama kuin sovelluksessa)</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="932"/>
         <source>Light</source>
         <translation>Vaalea</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="935"/>
         <source>Dark</source>
         <translation>Tumma</translation>
     </message>
     <message>
+        <location filename="../mainwindow_messages.cpp" line="153"/>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Hyväksymääsi viestiä ei voitu lähettää. Tarkista keskustelu.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="109"/>
         <source>Scheduled message not sent</source>
         <translation>Ajastettua viestiä ei lähetetty</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="108"/>
         <source>Check whether this scheduled message was sent</source>
         <translation>Tarkista, lähetettiinkö tämä ajastettu viesti</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="115"/>
         <source>Mark as read</source>
         <translation>Merkitse luetuksi</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="116"/>
         <source>Remind me in 1 hour</source>
         <translation>Muistuta 1 tunnin kuluttua</translation>
     </message>
     <message>
+        <location filename="../mainwindow_chattools.cpp" line="283"/>
+        <location filename="../mainwindow_chattools.cpp" line="289"/>
+        <location filename="../mainwindow_chattools.cpp" line="305"/>
+        <location filename="../mainwindow_chattools.cpp" line="319"/>
+        <location filename="../mainwindow_notifications.cpp" line="137"/>
         <source>Whatly is locked. Unlock it first.</source>
         <translation>Whatly on lukittu. Avaa lukitus ensin.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="141"/>
         <source>The chat could not be marked as read.</source>
         <translation>Keskustelua ei voitu merkitä luetuksi.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="417"/>
         <source>Export several chats</source>
         <translation>Vie useita keskusteluja</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="201"/>
         <source>Export several chats…</source>
         <translation>Vie useita keskusteluja…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="419"/>
         <source>Waiting for a reply</source>
         <translation>Odottaa vastausta</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="214"/>
         <source>Waiting for a reply…</source>
         <translation>Odottaa vastausta…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="615"/>
         <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
         <translation>Mitään ei ole vielä mitattu. Ota kerääminen käyttöön, vieritä keskustelua tai kirjoita muutaman sekunnin ajan ja kopioi sitten.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="624"/>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Luvut kopioitiin leikepöydälle (ja lisättiin lokiin). Liitä ne vikailmoitukseesi.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="315"/>
         <source>Whatly %1 is available. Click to update.</source>
         <translation>Whatly %1 on saatavilla. Päivitä napsauttamalla.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="186"/>
         <source>Update to Whatly %1 now?</source>
         <translation>Päivitetäänkö versioon Whatly %1 nyt?</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="189"/>
         <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
         <translation>Whatly lataa asennusohjelman, tarkistaa, että se on julkaistu tiedosto, sulkeutuu ja avautuu uudelleen, kun asennus on valmis. Windows pyytää lupaa.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="193"/>
         <source>See what&apos;s new</source>
         <translation>Katso uudet ominaisuudet</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="228"/>
         <source>The downloaded file is not the one that was published, so it was not installed.</source>
         <translation>Ladattu tiedosto ei ole se, joka julkaistiin, joten sitä ei asennettu.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="219"/>
         <source>Unread in all accounts…</source>
         <translation>Lukemattomat kaikilla tileillä…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="420"/>
         <source>Unread in all accounts</source>
         <translation>Lukemattomat kaikilla tileillä</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="702"/>
         <source>%1, %2 unread</source>
         <translation>%1, %2 lukematonta</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="373"/>
         <source>Portable mode</source>
         <translation>Kannettava tila</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="418"/>
         <source>Search exported chats</source>
         <translation>Hae viedyistä keskusteluista</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="208"/>
         <source>Search exported chats…</source>
         <translation>Hae viedyistä keskusteluista…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="374"/>
         <source>Whatly keeps everything in this folder:
 %1
 
@@ -1717,6 +2102,29 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 %1
 
 Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus ei salaa sitä, joten säilytä se salatulla asemalla ja poista laitteen linkitys puhelimestasi, jos kadotat sen.</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Open with the system player</source>
+        <translation>Avaa järjestelmän soittimella</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Opening…</source>
+        <translation>Avataan…</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="132"/>
+        <source>This video cannot be played here.</source>
+        <translation>Tätä videota ei voi toistaa täällä.</translation>
     </message>
 </context>
 <context>
@@ -1730,6 +2138,123 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
         <location filename="../mediastuck.cpp" line="44"/>
         <source>This file did not download. WhatsApp keeps a copy on its servers only for a while, and it is usually gone by the time a message is old — there is nothing here that can fetch it back. Ask for it again from the phone that sent it. (Click to dismiss.)</source>
         <translation>Tätä tiedostoa ei ladattu. WhatsApp säilyttää kopiota palvelimillaan vain hetken, ja vanhojen viestien kohdalla se on yleensä jo kadonnut — mikään täällä ei voi noutaa sitä takaisin. Pyydä se uudelleen lähettäneestä puhelimesta. (Sulje napsauttamalla.)</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <location filename="../mediatest.cpp" line="29"/>
+        <source>Test camera, microphone and screen</source>
+        <translation>Testaa kamera, mikrofoni ja näyttö</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="65"/>
+        <source>Test camera</source>
+        <translation>Testaa kamera</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="66"/>
+        <source>Test microphone</source>
+        <translation>Testaa mikrofoni</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="67"/>
+        <source>Test speakers</source>
+        <translation>Testaa kaiuttimet</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="68"/>
+        <source>Test screen sharing</source>
+        <translation>Testaa näytön jakaminen</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="69"/>
+        <source>Stop</source>
+        <translation>Pysäytä</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="70"/>
+        <source>It works.</source>
+        <translation>Se toimii.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="71"/>
+        <source>Speak: the bar should move.</source>
+        <translation>Puhu: palkin pitäisi liikkua.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="72"/>
+        <source>You should hear a sound.</source>
+        <translation>Sinun pitäisi kuulla ääni.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="73"/>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Mitään ei löytynyt. Tarkista, että laite on yhdistetty.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="74"/>
+        <source>Access was refused.</source>
+        <translation>Käyttö estettiin.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="75"/>
+        <source>Another program may be using it.</source>
+        <translation>Toinen ohjelma saattaa käyttää sitä.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="76"/>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Se on päällä, mutta mitään ei tule läpi. Tarkista, ettei sitä ole mykistetty tai peitetty.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="78"/>
+        <source>It did not work: %1</source>
+        <translation>Se ei toiminut: %1</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="79"/>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>WhatsAppilla ei ole lupaa käyttää sitä. Muuta tämä kohdassa Asetukset, Käyttöoikeudet.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="81"/>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Mitään ei tallenneta eikä lähetetä.</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <location filename="../messageproposal.cpp" line="26"/>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Tekoälyasiakas haluaa lähettää tämän viestin nimissäsi. Tarkista keskustelu ja teksti ennen hyväksymistä.</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="58"/>
+        <location filename="../messageproposal.cpp" line="64"/>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Älä lähetä (%1)</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="35"/>
+        <source>From account: %1</source>
+        <translation>Tililtä: %1</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="44"/>
+        <source>Send</source>
+        <translation>Lähetä</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="15"/>
+        <source>Send this message?</source>
+        <translation>Lähetetäänkö tämä viesti?</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="28"/>
+        <source>To: %1</source>
+        <translation>Vastaanottaja: %1</translation>
     </message>
 </context>
 <context>
@@ -1748,7 +2273,7 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="54"/>
+        <location filename="../notificationpopup.h" line="56"/>
         <source>Close</source>
         <translation>Sulje</translation>
     </message>
@@ -1830,13 +2355,13 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../about.cpp" line="94"/>
-        <location filename="../about.cpp" line="172"/>
+        <location filename="../about.cpp" line="101"/>
+        <location filename="../about.cpp" line="179"/>
         <source>Show Debug Info</source>
         <translation>Näytä vianmääritystiedot</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="129"/>
+        <location filename="../about.cpp" line="136"/>
         <source>&lt;!-- What did you do, what did you expect, and what happened instead? --&gt;
 
 
@@ -1844,68 +2369,68 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="177"/>
+        <location filename="../about.cpp" line="184"/>
         <source>Hide Debug Info</source>
         <translation>Piilota vianmääritystiedot</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="357"/>
-        <location filename="../utils.cpp" line="391"/>
+        <location filename="../utils.cpp" line="371"/>
+        <location filename="../utils.cpp" line="405"/>
         <source>Install mode</source>
         <translation>Asennustapa</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="375"/>
+        <location filename="../utils.cpp" line="389"/>
         <source>Version</source>
         <translation>Versio</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="377"/>
+        <location filename="../utils.cpp" line="391"/>
         <source>Source Branch</source>
         <translation>Lähdehaara</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="379"/>
+        <location filename="../utils.cpp" line="393"/>
         <source>Commit Hash</source>
         <translation>Commit-tiiviste</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="381"/>
+        <location filename="../utils.cpp" line="395"/>
         <source>Build Datetime</source>
         <translation>Koontiaika</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="383"/>
+        <location filename="../utils.cpp" line="397"/>
         <source>Qt Runtime Version</source>
         <translation>Qt-ajonaikainen versio</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="385"/>
+        <location filename="../utils.cpp" line="399"/>
         <source>Qt Compiled Version</source>
         <translation>Käännetty Qt-versio</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="387"/>
+        <location filename="../utils.cpp" line="401"/>
         <source>System</source>
         <translation>Järjestelmä</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="389"/>
+        <location filename="../utils.cpp" line="403"/>
         <source>Architecture</source>
         <translation>Arkkitehtuuri</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="532"/>
+        <location filename="../utils.cpp" line="568"/>
         <source>Exception</source>
         <translation>Poikkeus</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="535"/>
+        <location filename="../utils.cpp" line="571"/>
         <source> has encountered a problem.</source>
         <translation> kohtasi ongelman.</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="538"/>
+        <location filename="../utils.cpp" line="574"/>
         <source> may need to Restart. Please report the error to developer.</source>
         <translation> saattaa vaatia uudelleenkäynnistyksen. Ilmoita virheestä kehittäjälle.</translation>
     </message>
@@ -1971,7 +2496,7 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
     </message>
     <message>
         <location filename="../dictionaryrows.cpp" line="48"/>
-        <location filename="../dictionaryrows.cpp" line="305"/>
+        <location filename="../dictionaryrows.cpp" line="319"/>
         <source>bundled</source>
         <translation>mukana toimitettu</translation>
     </message>
@@ -2006,42 +2531,43 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
         <translation>Roskakori poistaa sen; sen voi ladata uudelleen.</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="150"/>
-        <location filename="../customcss.cpp" line="88"/>
-        <location filename="../customjs.cpp" line="84"/>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
+        <location filename="../chatwallpaper.cpp" line="151"/>
+        <location filename="../customcss.cpp" line="89"/>
+        <location filename="../customjs.cpp" line="85"/>
+        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="148"/>
         <source>Cannot create %1</source>
         <translation>Kohdetta %1 ei voi luoda</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="156"/>
+        <location filename="../chatwallpaper.cpp" line="157"/>
         <source>Cannot write %1</source>
         <translation>Kohteeseen %1 ei voi kirjoittaa</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="17"/>
+        <location filename="../backup.cpp" line="23"/>
+        <location filename="../backup.cpp" line="50"/>
         <source>Could not run &apos;tar&apos;</source>
         <translation>Komentoa &apos;tar&apos; ei voitu suorittaa</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="36"/>
+        <location filename="../backup.cpp" line="89"/>
         <source>Nothing to back up</source>
         <translation>Ei mitään varmuuskopioitavaa</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="74"/>
+        <location filename="../backup.cpp" line="156"/>
         <source>Cannot copy %1</source>
         <translation>Kohdetta %1 ei voi kopioida</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="86"/>
-        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="169"/>
+        <location filename="../backup.cpp" line="208"/>
         <source>Cannot create a temporary directory</source>
         <translation>Väliaikaishakemistoa ei voi luoda</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="119"/>
+        <location filename="../backup.cpp" line="224"/>
         <source>Could not restore the settings file</source>
         <translation>Asetustiedostoa ei voitu palauttaa</translation>
     </message>
@@ -2056,37 +2582,37 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
         <translation>Lähetetään ajassa</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="109"/>
+        <location filename="../translator.cpp" line="108"/>
         <source>Unexpected response from the translation service.</source>
         <translation>Odottamaton vastaus käännöspalvelulta.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="126"/>
+        <location filename="../translator.cpp" line="125"/>
         <source>The translation service returned no text.</source>
         <translation>Käännöspalvelu ei palauttanut tekstiä.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="246"/>
+        <location filename="../translator.cpp" line="243"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Käännöspäätepistettä ei ole määritetty (Asetukset → Käännös).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="252"/>
+        <location filename="../translator.cpp" line="249"/>
         <source>Nothing to translate.</source>
         <translation>Ei mitään käännettävää.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="278"/>
+        <location filename="../translator.cpp" line="275"/>
         <source>Translation failed.</source>
         <translation>Käännös epäonnistui.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="86"/>
+        <location filename="../aiassistant.cpp" line="84"/>
         <source>Unexpected response from the AI service.</source>
         <translation>Odottamaton vastaus tekoälypalvelulta.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="108"/>
+        <location filename="../aiassistant.cpp" line="106"/>
         <source>The AI service returned no text.</source>
         <translation>Tekoälypalvelu ei palauttanut tekstiä.</translation>
     </message>
@@ -2116,399 +2642,418 @@ Kuka tahansa, jolla on kansio, voi avata WhatsApp-istuntosi. Sovelluksen lukitus
         <translation>Microsoft Phi-3, vahva kokoonsa nähden.</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="470"/>
+        <location filename="../webtweaks.cpp" line="575"/>
         <source>Switch to light theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="471"/>
+        <location filename="../webtweaks.cpp" line="576"/>
         <source>Switch to dark theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="472"/>
+        <location filename="../webtweaks.cpp" line="577"/>
         <source>Show the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="473"/>
+        <location filename="../webtweaks.cpp" line="578"/>
         <source>Blur the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="474"/>
+        <location filename="../webtweaks.cpp" line="579"/>
         <source>Zoom in</source>
         <comment>WebTweaks</comment>
         <translation>Lähennä</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="475"/>
+        <location filename="../webtweaks.cpp" line="580"/>
         <source>Zoom out</source>
         <comment>WebTweaks</comment>
         <translation>Loitonna</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="476"/>
+        <location filename="../webtweaks.cpp" line="581"/>
         <source>Reset zoom</source>
         <comment>WebTweaks</comment>
         <translation>Nollaa zoomaus</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="477"/>
+        <location filename="../webtweaks.cpp" line="582"/>
         <source>Collapse the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Supista keskusteluluettelo</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="478"/>
+        <location filename="../webtweaks.cpp" line="583"/>
         <source>Show the chat list</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1047"/>
+        <location filename="../mainwindow_webengine.cpp" line="356"/>
         <source>Reloading...</source>
         <translation>Ladataan uudelleen...</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="207"/>
+        <location filename="../main.cpp" line="215"/>
         <source>Nothing to migrate from &quot;%1&quot; — already migrated, or no data found there.</source>
         <translation>Kohteesta &quot;%1&quot; ei ole mitään siirrettävää — tiedot on jo siirretty tai niitä ei löytynyt.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Would copy:</source>
         <translation>Kopioitaisiin:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Copied:</source>
         <translation>Kopioitu:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="216"/>
+        <location filename="../main.cpp" line="224"/>
         <source>Run again without --dry-run to perform the copy.</source>
         <translation>Suorita uudelleen ilman valitsinta --dry-run kopioinnin tekemiseksi.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="684"/>
+        <location filename="../main.cpp" line="740"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Monipuolinen Qt WebEngine -pohjainen WhatsApp Web -työpöytäasiakas</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="691"/>
+        <location filename="../main.cpp" line="747"/>
         <source>Displays help on commandline options</source>
         <translation>Näyttää komentorivivalitsinten ohjeen</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="696"/>
+        <location filename="../main.cpp" line="752"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Avaa Asetukset-ikkunan käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="701"/>
+        <location filename="../main.cpp" line="757"/>
         <source>Locks a running instance of </source>
         <translation>Lukitsee käynnissä olevan sovelluksen </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="707"/>
+        <location filename="../main.cpp" line="763"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Avaa Tietoja-ikkunan käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="712"/>
+        <location filename="../main.cpp" line="768"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Avaa ajastettujen viestien ikkunan käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="719"/>
+        <location filename="../main.cpp" line="775"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Vaihtaa tumman ja vaalean teeman välillä käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="726"/>
+        <location filename="../main.cpp" line="782"/>
         <source>Reload the app in a running instance of </source>
         <translation>Lataa sovelluksen uudelleen käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="732"/>
+        <location filename="../main.cpp" line="788"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Avaa uuden keskustelun kehotteen käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="745"/>
+        <location filename="../main.cpp" line="801"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>Suorita erillisenä tilinä omalla istunnollaan ja asetuksillaan, omassa ikkunassaan</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="755"/>
+        <location filename="../main.cpp" line="811"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Sisäinen: odottaa tämän tunnuksen prosessin päättymistä ennen käynnistystä, käytetään toiminnossa &quot;Käynnistä uudelleen nyt&quot;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="762"/>
+        <location filename="../main.cpp" line="818"/>
         <source>Show main window of running instance of </source>
         <translation>Näyttää pääikkunan käynnissä olevassa sovelluksessa </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="769"/>
+        <location filename="../main.cpp" line="825"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Kopioi asetukset ja kirjautuneen istunnon aiemmasta asennuksesta (esim. vanhemmasta &quot;whatsie&quot;-versiosta) tähän ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="776"/>
+        <location filename="../main.cpp" line="832"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>Valitsimen --migrate-from kanssa näyttää vain mitä kopioitaisiin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="794"/>
+        <location filename="../main.cpp" line="850"/>
         <source>Print the current unread message count and exit</source>
         <translation>Tulosta lukemattomien viestien nykyinen määrä ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="856"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Lähetä viesti käynnissä olevan istunnon kautta ja poistu (vaatii valitsimet --to ja --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="804"/>
+        <location filename="../main.cpp" line="860"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Vastaanottaja valitsimelle --send: puhelinnumero (kansainvälinen), ryhmän tunnus tai yhteystiedon nimi</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="809"/>
+        <location filename="../main.cpp" line="865"/>
         <source>Message text for --send</source>
         <translation>Viestin teksti valitsimelle --send</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="812"/>
+        <location filename="../main.cpp" line="868"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Liitä tiedosto valitsimelle --send (mahdollinen --message toimii kuvatekstinä)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="873"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Kuvateksti liitteelle --file (valitsimen --message alias)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="821"/>
+        <location filename="../main.cpp" line="877"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>Miten --send toimittaa viestin: &apos;web&apos; (käynnissä oleva WhatsApp Web -istunto) tai &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="827"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Käytä tämännimistä tallennettua mallia viestinä valitsimelle --send (täytä sen {{fields}} valitsimella --var)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="888"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Täytä mallikenttä: avain=arvo (toistettava)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="836"/>
+        <location filename="../main.cpp" line="892"/>
         <source>List the saved message templates and exit</source>
         <translation>Listaa tallennetut viestimallit ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Tallenna (tai korvaa) viestimalli ja poistu: nimi=sisältö</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="843"/>
+        <location filename="../main.cpp" line="899"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Poista tämännimen tallennettu viestimalli ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="848"/>
+        <location filename="../main.cpp" line="904"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Ota saapuvien viestien automaattinen vastaus käyttöön ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="851"/>
+        <location filename="../main.cpp" line="907"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Poista automaattinen vastaus käytöstä ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="854"/>
+        <location filename="../main.cpp" line="910"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>Listaa aktiiviset automaattisen vastauksen säännöt (tila mukaan lukien) ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="857"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Käytä tätä JSON-tiedostoa automaattisen vastauksen sääntöjen lähteenä ja poistu (tyhjä tyhjentää)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="919"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Aseta Cloud API -puhelinnumeron tunnus ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="867"/>
+        <location filename="../main.cpp" line="923"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Aseta Cloud API -käyttövaltuus ja poistu (tallennetaan tilin asetuksiin)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="928"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Aseta Cloud API Graph -versio (esim. v21.0) ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="876"/>
+        <location filename="../main.cpp" line="932"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Näytä onko Cloud API määritetty ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="935"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>Valitsimille --send --backend cloud: lähetä tämä Metan hyväksymä malli</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="939"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Kielikoodi valitsimelle --cloud-template (esim. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="887"/>
+        <location filename="../main.cpp" line="943"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>Sijaintipohjainen leipätekstiparametri valitsimelle --cloud-template (toistettava)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="892"/>
+        <location filename="../main.cpp" line="948"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>Ota paikallinen HTTP API käyttöön ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="895"/>
+        <location filename="../main.cpp" line="951"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>Poista paikallinen HTTP API käytöstä ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="954"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>Aseta paikallisen HTTP API:n portti (oletus 8590) ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="958"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>Aseta paikallisen HTTP API:n Bearer-tunnus ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="962"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>Näytä paikallisen HTTP API:n määritykset ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="910"/>
+        <location filename="../main.cpp" line="988"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Ota Cloud API -webhookien vastaanotto käyttöön ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="913"/>
+        <location filename="../main.cpp" line="991"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Poista Cloud API -webhookien vastaanotto käytöstä ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="994"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Aseta Cloud API -webhookin vahvistustunnus ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="998"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>Aseta Metan sovellussalaisuus webhookin allekirjoitustarkistuksiin ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="924"/>
+        <location filename="../main.cpp" line="1002"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Näytä Cloud API -webhookin määritykset ja poistu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1328"/>
+        <location filename="../main.cpp" line="1466"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1430"/>
+        <location filename="../main.cpp" line="1563"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Palautettiin käynnistyskaatumisesta siirtymällä turvalliseen renderöintiin. Voit säätää tätä kohdassa Asetukset → Suorituskyky.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="966"/>
         <source>Run as an MCP server on stdin/stdout, for AI clients</source>
         <translation>Suorita MCP-palvelimena stdin/stdout-virroissa tekoälyasiakkaita varten</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="969"/>
         <source>Allow AI clients to read chats, then exit</source>
         <translation>Salli tekoälyasiakkaiden lukea keskusteluja ja lopeta sitten</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="972"/>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Estä tekoälyasiakkaita lukemasta keskusteluja ja lopeta sitten</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="976"/>
         <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
         <translation>Salli tekoälyasiakkaiden ehdottaa viestejä, joista jokainen näytetään sinulle ennen lähettämistä, ja lopeta sitten</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1247"/>
         <source>Export profile</source>
         <translation>Vie profiili</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1269"/>
         <source>If you forget the password, the archive cannot be recovered.</source>
         <translation>Jos unohdat salasanan, arkistoa ei voi palauttaa.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="985"/>
         <source>Load WhatsApp Web, report whether it worked, and exit</source>
         <translation>Lataa WhatsApp Web, ilmoita, onnistuiko se, ja lopeta</translation>
     </message>
     <message>
+        <location filename="../sealedfile.cpp" line="112"/>
+        <location filename="../sealedfile.cpp" line="166"/>
         <source>Not enough memory</source>
         <translation>Muisti ei riitä</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1262"/>
         <source>Password (at least %1 characters)</source>
         <translation>Salasana (vähintään %1 merkkiä)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1256"/>
         <source>Protect it with a password</source>
         <translation>Suojaa se salasanalla</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1263"/>
         <source>Repeat the password</source>
         <translation>Toista salasana</translation>
     </message>
     <message>
+        <location filename="../appprofile.cpp" line="58"/>
         <source>Safe mode</source>
         <translation>Vikasietotila</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="980"/>
         <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
         <translation>Käynnistä ilman GPU:ta, mukautettua CSS:ää, lisäosia, teemoja ja oikeinkirjoituksen tarkistusta ongelman syyn löytämiseksi</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1250"/>
         <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
         <translation>Arkisto sisältää kirjautuneen WhatsApp-istuntosi: kuka tahansa sen avaava voi käyttää tiliäsi.</translation>
     </message>
     <message>
+        <location filename="../backup.cpp" line="124"/>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Väärä salasana, tai tiedosto on vioittunut.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="491"/>
         <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
         <translation>Jo lähes %1 ihmistä käyttää Whatlya joka päivä, ja määrä kasvaa koko ajan. Sovellus on ladattu yli %2 kertaa.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="500"/>
         <source>Give Whatly a star on GitHub</source>
         <translation>Anna Whatlylle tähti GitHubissa</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="496"/>
         <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
         <translation>Jos pidät Whatlysta, siitä kertominen ystäville tai tähden antaminen GitHubissa auttaa paljon. Kiitos!</translation>
     </message>
@@ -2593,50 +3138,52 @@ Please setup the password in the Settings first.</source>
 <context>
     <name>ScheduledMessages</name>
     <message>
-        <location filename="../scheduledmessages.cpp" line="245"/>
+        <location filename="../scheduledmessages.cpp" line="308"/>
         <source>Timed out waiting for the message to send</source>
         <translation>Aikakatkaisu odotettaessa viestin lähetystä</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="325"/>
+        <location filename="../scheduledmessages.cpp" line="391"/>
         <source>Daily</source>
         <translation>Päivittäin</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="327"/>
+        <location filename="../scheduledmessages.cpp" line="393"/>
         <source>Weekdays</source>
         <translation>Arkisin</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="329"/>
+        <location filename="../scheduledmessages.cpp" line="395"/>
         <source>Weekly</source>
         <translation>Viikoittain</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="333"/>
+        <location filename="../scheduledmessages.cpp" line="399"/>
         <source>Once</source>
         <translation>Kerran</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="339"/>
+        <location filename="../scheduledmessages.cpp" line="405"/>
         <source>Sent</source>
         <translation>Lähetetty</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="341"/>
+        <location filename="../scheduledmessages.cpp" line="407"/>
         <source>Failed</source>
         <translation>Epäonnistui</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="345"/>
+        <location filename="../scheduledmessages.cpp" line="411"/>
         <source>Pending</source>
         <translation>Odottaa</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="255"/>
         <source>The chat did not open. Check the number and your connection.</source>
         <translation>Keskustelu ei avautunut. Tarkista numero ja yhteytesi.</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="256"/>
         <source>No WhatsApp window is open</source>
         <translation>Yhtään WhatsApp-ikkunaa ei ole auki</translation>
     </message>
@@ -2645,8 +3192,9 @@ Please setup the password in the Settings first.</source>
     <name>ScheduledMessagesDialog</name>
     <message>
         <location filename="../scheduledmessagesdialog.cpp" line="22"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="114"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="120"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="131"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="137"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="172"/>
         <source>Scheduled messages</source>
         <translation>Ajastetut viestit</translation>
     </message>
@@ -2734,35 +3282,37 @@ Please setup the password in the Settings first.</source>
         <translation>Ajasta</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="89"/>
         <source>Remove selected</source>
         <translation>Poista valitut</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="87"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="90"/>
         <source>Clear sent/failed</source>
         <translation>Tyhjennä lähetetyt/epäonnistuneet</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="88"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="91"/>
         <source>Close</source>
         <translation>Sulje</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="115"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="132"/>
         <source>Enter a phone number and a message.</source>
         <translation>Syötä puhelinnumero ja viesti.</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="121"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="138"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Aika on menneisyydessä — lähetetäänkö tämä viesti nyt?</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
         <source>Try again</source>
         <translation>Yritä uudelleen</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="173"/>
         <source>This message may already have been sent. Check the chat first. Send it again?</source>
         <translation>Tämä viesti on ehkä jo lähetetty. Tarkista ensin keskustelu. Lähetetäänkö se uudelleen?</translation>
     </message>
@@ -2801,11 +3351,11 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="198"/>
-        <location filename="../settingswidget.ui" line="2041"/>
-        <location filename="../settingswidget.ui" line="2085"/>
-        <location filename="../settingswidget.ui" line="2252"/>
-        <location filename="../settingswidget.cpp" line="1735"/>
-        <location filename="../settingswidget.cpp" line="2036"/>
+        <location filename="../settingswidget.ui" line="2098"/>
+        <location filename="../settingswidget.ui" line="2142"/>
+        <location filename="../settingswidget.ui" line="2309"/>
+        <location filename="../settingswidget_connections.cpp" line="69"/>
+        <location filename="../settingswidget_performance.cpp" line="31"/>
         <source>Automatic</source>
         <translation>Automaattinen</translation>
     </message>
@@ -2861,7 +3411,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="326"/>
-        <location filename="../settingswidget.ui" line="1350"/>
+        <location filename="../settingswidget.ui" line="1364"/>
         <source> Secs</source>
         <translation> s</translation>
     </message>
@@ -3143,7 +3693,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="701"/>
-        <location filename="../settingswidget.cpp" line="1647"/>
+        <location filename="../settingswidget_appearance.cpp" line="181"/>
         <source>Custom CSS</source>
         <translation>Mukautettu CSS</translation>
     </message>
@@ -3200,7 +3750,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="766"/>
-        <location filename="../settingswidget.cpp" line="2642"/>
+        <location filename="../settingswidget_spelling.cpp" line="31"/>
         <source>Check spelling as I type</source>
         <translation>Tarkista oikeinkirjoitus kirjoitettaessa</translation>
     </message>
@@ -3256,7 +3806,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="841"/>
-        <location filename="../settingswidget.cpp" line="1623"/>
+        <location filename="../settingswidget_appearance.cpp" line="157"/>
         <source>Chat wallpaper</source>
         <translation>Keskustelun taustakuva</translation>
     </message>
@@ -3379,1145 +3929,1165 @@ Please setup the password in the Settings first.</source>
         <translation>  Näytä käyttöoikeudet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1292"/>
+        <location filename="../settingswidget.ui" line="1306"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable lock screen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ota lukitusnäyttö käyttöön.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1295"/>
+        <location filename="../settingswidget.ui" line="1309"/>
         <source>Enable App lock on start</source>
         <translation>Ota sovelluksen lukitus käyttöön käynnistyksessä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1302"/>
+        <location filename="../settingswidget.ui" line="1316"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When the window hides to the system tray, lock it behind the passcode. Requires a password to be set.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kun ikkuna piilotetaan ilmoitusalueelle, lukitse se pääsykoodin taakse. Vaatii salasanan asettamisen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1305"/>
+        <location filename="../settingswidget.ui" line="1319"/>
         <source>Lock when hidden to tray</source>
         <translation>Lukitse piilotettaessa ilmoitusalueelle</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1312"/>
+        <location filename="../settingswidget.ui" line="1326"/>
         <source>Also lock Whatly when the desktop session locks. Requires a password to be set. (Linux)</source>
         <translation>Lukitse Whatly myös työpöytäistunnon lukittuessa. Vaatii salasanan asettamisen. (Linux)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1315"/>
+        <location filename="../settingswidget.ui" line="1329"/>
         <source>Lock when the screen locks</source>
         <translation>Lukitse näytön lukittuessa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1322"/>
+        <location filename="../settingswidget.ui" line="1336"/>
         <source>Current Password</source>
         <translation>Nykyinen salasana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1329"/>
-        <location filename="../settingswidget.ui" line="1363"/>
+        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1377"/>
         <source>Change password</source>
         <translation>Vaihda salasana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1332"/>
-        <location filename="../settingswidget.ui" line="1441"/>
+        <location filename="../settingswidget.ui" line="1346"/>
+        <location filename="../settingswidget.ui" line="1455"/>
         <source>Change</source>
         <translation>Vaihda</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1357"/>
         <source>Enable auto locking after</source>
         <translation>Ota automaattinen lukitus käyttöön ajan kuluttua</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1366"/>
+        <location filename="../settingswidget.ui" line="1380"/>
         <source>Reset</source>
         <translation>Nollaa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1398"/>
+        <location filename="../settingswidget.ui" line="1412"/>
         <source>View password</source>
         <translation>Näytä salasana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1425"/>
+        <location filename="../settingswidget.ui" line="1439"/>
         <source>Default Download location</source>
         <translation>Oletuslatauskansio</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1438"/>
+        <location filename="../settingswidget.ui" line="1452"/>
         <source>Change Download Location</source>
         <translation>Vaihda latauskansio</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1457"/>
+        <location filename="../settingswidget.ui" line="1497"/>
         <source>Storage </source>
         <translation>Tallennustila </translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1477"/>
+        <location filename="../settingswidget.ui" line="1517"/>
         <source>Property</source>
         <translation>Ominaisuus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1484"/>
+        <location filename="../settingswidget.ui" line="1524"/>
         <source>  Clear (requires restart)</source>
         <translation>  Tyhjennä (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1495"/>
+        <location filename="../settingswidget.ui" line="1535"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Persistent data includes persistent cookies, HTML5 local storage, and visited links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pysyvät tiedot sisältävät pysyvät evästeet, HTML5-paikallismuistin ja vieraillut linkit.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1498"/>
+        <location filename="../settingswidget.ui" line="1538"/>
         <source>Persistent data</source>
         <translation>Pysyvät tiedot</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1505"/>
-        <location filename="../settingswidget.ui" line="1525"/>
+        <location filename="../settingswidget.ui" line="1545"/>
+        <location filename="../settingswidget.ui" line="1565"/>
         <source>-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1515"/>
+        <location filename="../settingswidget.ui" line="1555"/>
         <source>The HTTP/media cache. Clearing it is safe — it is re-downloaded as needed.</source>
         <translation>HTTP-/mediavälimuisti. Sen tyhjentäminen on turvallista — tiedot ladataan uudelleen tarpeen mukaan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1518"/>
+        <location filename="../settingswidget.ui" line="1558"/>
         <source>Cache</source>
         <translation>Välimuisti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1535"/>
+        <location filename="../settingswidget.ui" line="1575"/>
         <source>  Clear cache</source>
         <translation>  Tyhjennä välimuisti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1558"/>
+        <location filename="../settingswidget.ui" line="1598"/>
         <source>Size</source>
         <translation>Koko</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1580"/>
+        <location filename="../settingswidget.ui" line="1620"/>
         <source>Action</source>
         <translation>Toiminto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1594"/>
+        <location filename="../settingswidget.ui" line="1634"/>
         <source>Backup</source>
         <translation>Varmuuskopiointi</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1601"/>
+        <location filename="../settingswidget.ui" line="1641"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
         <translation>Tallenna tämä tili (asetukset, istunto ja lisäosat) .tar.gz-arkistoon. Arkisto sisältää kirjautuneen istuntosi — pidä se yksityisenä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1604"/>
+        <location filename="../settingswidget.ui" line="1644"/>
         <source>Export profile…</source>
         <translation>Vie profiili…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1611"/>
+        <location filename="../settingswidget.ui" line="1651"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
         <translation>Palauta tili .tar.gz-arkistosta. Tämä korvaa nykyiset tiedot ja vaatii uudelleenkäynnistyksen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1614"/>
+        <location filename="../settingswidget.ui" line="1654"/>
         <source>Import profile…</source>
         <translation>Tuo profiili…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1639"/>
+        <location filename="../settingswidget.ui" line="1679"/>
         <source>Performance (requires restart)</source>
         <translation>Suorituskyky (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1645"/>
+        <location filename="../settingswidget.ui" line="1685"/>
         <source>Fine-tune the rendering engine. The defaults are safe on most systems; if the window is blank or the app crashes on start, or if it stutters, try changing these. Changes apply after a restart.</source>
         <translation>Hienosäädä renderöintimoottoria. Oletukset ovat turvallisia useimmissa järjestelmissä; jos ikkuna on tyhjä, sovellus kaatuu käynnistyksessä tai se pätkii, kokeile muuttaa näitä. Muutokset tulevat voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1655"/>
+        <location filename="../settingswidget.ui" line="1695"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
         <translation>Renderöi kokonaan suorittimella (--disable-gpu). Korjaa tyhjät ikkunat ja käynnistyskaatumiset joillakin GPU-/ajurikokoonpanoilla. Oletus Linuxissa.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1658"/>
+        <location filename="../settingswidget.ui" line="1698"/>
         <source>Disable GPU acceleration</source>
         <translation>Poista GPU-kiihdytys käytöstä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1665"/>
+        <location filename="../settingswidget.ui" line="1705"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
         <translation>Koosta sivu suorittimella (--disable-gpu-compositing). Välttää vanhentuneiden kehysten välkkymisen joillakin ajureilla.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1668"/>
+        <location filename="../settingswidget.ui" line="1708"/>
         <source>Disable GPU compositing</source>
         <translation>Poista GPU-koostaminen käytöstä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1675"/>
+        <location filename="../settingswidget.ui" line="1715"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
         <translation>Poista GPU VSync käytöstä (--disable-gpu-vsync). Voi vähentää syöttöviivettä kuvan repeilyn kustannuksella.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1678"/>
+        <location filename="../settingswidget.ui" line="1718"/>
         <source>Disable GPU VSync</source>
         <translation>Poista GPU VSync käytöstä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1685"/>
+        <location filename="../settingswidget.ui" line="1725"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
         <translation>Suorita GPU-prosessi pääprosessin sisällä (--in-process-gpu). Kiertotapa joillekin hiekkalaatikkoympäristöille.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1688"/>
+        <location filename="../settingswidget.ui" line="1728"/>
         <source>Run GPU in-process</source>
         <translation>Suorita GPU pääprosessissa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1695"/>
+        <location filename="../settingswidget.ui" line="1735"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
         <translation>Pakota kiihdytys, vaikka ajuri olisi estolistalla (--ignore-gpu-blocklist). Kokeile tätä saadaksesi GPU:n takaisin käyttöön.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1698"/>
+        <location filename="../settingswidget.ui" line="1738"/>
         <source>Ignore GPU blocklist</source>
         <translation>Ohita GPU-estolista</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1705"/>
+        <location filename="../settingswidget.ui" line="1745"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
         <translation>Suorita kaikki yhdessä prosessissa (--single-process). Käyttää vähemmän muistia, mutta on epävakaampi.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1708"/>
+        <location filename="../settingswidget.ui" line="1748"/>
         <source>Single-process mode (lower memory)</source>
         <translation>Yhden prosessin tila (vähemmän muistia)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1715"/>
+        <location filename="../settingswidget.ui" line="1755"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
         <translation>Jaa yksi renderöintiprosessi sivustoa kohden (--process-per-site). Vähentää muistinkulutusta.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1718"/>
+        <location filename="../settingswidget.ui" line="1758"/>
         <source>One process per site (lower memory)</source>
         <translation>Yksi prosessi sivustoa kohden (vähemmän muistia)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1725"/>
+        <location filename="../settingswidget.ui" line="1765"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
         <translation>Pyydä JavaScript-moottoria käyttämään vähemmän muistia hieman nopeuden kustannuksella (V8 --optimize-for-size). Suositellaan ilmoitusalueella pysyvälle sovellukselle. Ohitetaan, jos alla on asetettu JavaScript-muistiraja.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1728"/>
+        <location filename="../settingswidget.ui" line="1768"/>
         <source>Optimize memory over speed (lower memory)</source>
         <translation>Optimoi muisti nopeuden sijaan (vähemmän muistia)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1735"/>
+        <location filename="../settingswidget.ui" line="1775"/>
         <source>Hide contact names and message previews in the chat list (hover to reveal one). Useful when sharing your screen. The open conversation is untouched.</source>
         <translation>Piilota yhteystietojen nimet ja viestien esikatselut keskusteluluettelossa (paljasta viemällä osoitin päälle). Hyödyllinen näyttöä jaettaessa. Avoin keskustelu pysyy ennallaan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1738"/>
+        <location filename="../settingswidget.ui" line="1778"/>
         <source>Focus mode (hide chat-list previews)</source>
         <translation>Keskittymistila (piilota luettelon esikatselut)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1745"/>
+        <location filename="../settingswidget.ui" line="1785"/>
         <source>Default photos and videos to HD quality in the media editor. Depends on WhatsApp Web&apos;s layout; if a WhatsApp update breaks it, turn it off.</source>
         <translation>Aseta kuvien ja videoiden oletuslaaduksi HD mediaeditorissa. Riippuu WhatsApp Webin asettelusta; jos WhatsApp-päivitys rikkoo sen, kytke se pois päältä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1748"/>
+        <location filename="../settingswidget.ui" line="1788"/>
         <source>Send photos and videos in HD by default</source>
         <translation>Lähetä kuvat ja videot oletuksena HD-laadulla</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1757"/>
+        <location filename="../settingswidget.ui" line="1797"/>
         <source>Hold a message for a few seconds after you press Enter, showing an &quot;Undo&quot; button before it is actually sent. Press Enter again to send at once.</source>
         <translation>Pidätä viestiä muutama sekunti Enterin painamisen jälkeen ja näytä &quot;Kumoa&quot;-painike ennen varsinaista lähetystä. Paina Enteriä uudelleen lähettääksesi heti.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1760"/>
+        <location filename="../settingswidget.ui" line="1800"/>
         <source>Undo send (hold Enter-sent messages briefly)</source>
         <translation>Kumoa lähetys (pidätä Enterillä lähetettyjä viestejä hetken)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1767"/>
+        <location filename="../settingswidget.ui" line="1807"/>
         <source>How long to hold a message before it is sent.</source>
         <translation>Kuinka kauan viestiä pidätetään ennen lähettämistä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1770"/>
+        <location filename="../settingswidget.ui" line="1810"/>
         <source> s</source>
         <translation> s</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1785"/>
+        <location filename="../settingswidget.ui" line="1825"/>
         <source>Inline translation</source>
         <translation>Tekstin käännös</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1791"/>
+        <location filename="../settingswidget.ui" line="1831"/>
         <source>Translate selected text or your message box through a LibreTranslate-compatible service. The request is made by the app, so the endpoint and key never reach WhatsApp Web. Bind keys to &quot;Translate selection&quot; / &quot;Translate message box&quot; in Shortcuts, or use the command palette.</source>
         <translation>Käännä valittu teksti tai viestikenttäsi LibreTranslate-yhteensopivan palvelun kautta. Pyynnön tekee sovellus, joten päätepiste ja avain eivät koskaan päädy WhatsApp Webiin. Sido näppäimet toiminnoille &quot;Käännä valinta&quot; / &quot;Käännä viestikenttä&quot; Pikanäppäimissä tai käytä komentovalikkoa.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1794"/>
+        <location filename="../settingswidget.ui" line="1834"/>
         <source>Enable inline translation</source>
         <translation>Ota tekstin käännös käyttöön</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1801"/>
-        <location filename="../settingswidget.ui" line="1871"/>
+        <location filename="../settingswidget.ui" line="1841"/>
+        <location filename="../settingswidget.ui" line="1911"/>
         <source>Endpoint</source>
         <translation>Päätepiste</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1808"/>
+        <location filename="../settingswidget.ui" line="1848"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
         <translation>LibreTranslate-yhteensopiva &quot;/translate&quot;-osoite, esim. http://localhost:5000/translate itse isännöidylle instanssille.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1811"/>
+        <location filename="../settingswidget.ui" line="1851"/>
         <source>https://your-libretranslate/translate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1818"/>
-        <location filename="../settingswidget.ui" line="1905"/>
+        <location filename="../settingswidget.ui" line="1858"/>
+        <location filename="../settingswidget.ui" line="1945"/>
         <source>API key (optional)</source>
         <translation>API-avain (valinnainen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1825"/>
+        <location filename="../settingswidget.ui" line="1865"/>
         <source>Only needed by endpoints that require one. Stored locally.</source>
         <translation>Tarvitaan vain, jos päätepiste vaatii sen. Tallennetaan paikallisesti.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1835"/>
+        <location filename="../settingswidget.ui" line="1875"/>
         <source>Target language</source>
         <translation>Kohdekieli</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1842"/>
+        <location filename="../settingswidget.ui" line="1882"/>
         <source>Two-letter code to translate into (e.g. en, es, fr). Leave empty to use the app&apos;s language. The source language is detected automatically.</source>
         <translation>Kaksikirjaiminen koodi, jolle käännetään (esim. en, es, fi). Jätä tyhjäksi käyttääksesi sovelluksen kieltä. Lähdekieli tunnistetaan automaattisesti.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1845"/>
+        <location filename="../settingswidget.ui" line="1885"/>
         <source>app language</source>
         <translation>sovelluksen kieli</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1855"/>
+        <location filename="../settingswidget.ui" line="1895"/>
         <source>AI assistant</source>
         <translation>Tekoälyavustaja</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1861"/>
+        <location filename="../settingswidget.ui" line="1901"/>
         <source>Summarise a chat, improve your draft or suggest a reply through an OpenAI-compatible service. The chat text is sent to that service, so use one you trust (a local runner keeps it on your machine). The request is made by the app, so the endpoint and key never reach WhatsApp Web. Actions live in the command palette and Shortcuts.</source>
         <translation>Tee yhteenveto keskustelusta, paranna luonnostasi tai ehdota vastausta OpenAI-yhteensopivan palvelun avulla. Keskusteluteksti lähetetään kyseiseen palveluun, joten käytä luotettavaa palvelua (paikallinen suoritus pitää sen koneellasi). Pyynnön tekee sovellus, joten päätepiste ja avain eivät koskaan päädy WhatsApp Webiin. Toiminnot löytyvät komentovalikosta ja Pikanäppäimistä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1864"/>
+        <location filename="../settingswidget.ui" line="1904"/>
         <source>Enable AI assistant</source>
         <translation>Ota tekoälyavustaja käyttöön</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1878"/>
+        <location filename="../settingswidget.ui" line="1918"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
         <translation>OpenAI-yhteensopiva /chat/completions-osoite, esim. https://api.openai.com/v1/chat/completions tai http://localhost:11434/v1/chat/completions paikalliselle Ollamalle.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1881"/>
+        <location filename="../settingswidget.ui" line="1921"/>
         <source>https://api.openai.com/v1/chat/completions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1888"/>
+        <location filename="../settingswidget.ui" line="1928"/>
         <source>Model</source>
         <translation>Malli</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1895"/>
+        <location filename="../settingswidget.ui" line="1935"/>
         <source>The model name the endpoint expects, e.g. gpt-4o-mini or llama3.</source>
         <translation>Päätepisteen odottama mallin nimi, esim. gpt-4o-mini tai llama3.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1898"/>
+        <location filename="../settingswidget.ui" line="1938"/>
         <source>e.g. gpt-4o-mini</source>
         <translation>esim. gpt-4o-mini</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1912"/>
+        <location filename="../settingswidget.ui" line="1952"/>
         <source>Sent as a Bearer token. Not needed by most local runners. Stored locally.</source>
         <translation>Lähetetään Bearer-tunnisteena. Useimmat paikalliset suoritukset eivät tarvitse tätä. Tallennetaan paikallisesti.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1929"/>
+        <location filename="../settingswidget.ui" line="1969"/>
         <source>Local models (Ollama)</source>
         <translation>Paikalliset mallit (Ollama)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1938"/>
+        <location filename="../settingswidget.ui" line="1978"/>
         <source>Check for a local Ollama and list its installed models.</source>
         <translation>Tarkista paikallinen Ollama ja listaa sen asennetut mallit.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1941"/>
+        <location filename="../settingswidget.ui" line="1981"/>
         <source>Detect Ollama</source>
         <translation>Tunnista Ollama</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1957"/>
+        <location filename="../settingswidget.ui" line="1997"/>
         <source>Installed model</source>
         <translation>Asennettu malli</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1964"/>
+        <location filename="../settingswidget.ui" line="2004"/>
         <source>Pick one of the models already installed in Ollama; it becomes the model above.</source>
         <translation>Valitse yksi Ollamassa jo asennetuista malleista; se asetetaan yllä olevaksi malliksi.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1971"/>
+        <location filename="../settingswidget.ui" line="2011"/>
         <source>Download a light model</source>
         <translation>Lataa kevyt malli</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1980"/>
+        <location filename="../settingswidget.ui" line="2020"/>
         <source>Light, fast models that run well on modest hardware.</source>
         <translation>Kevyet, nopeat mallit, jotka toimivat hyvin vaatimattomammallakin laitteistolla.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1987"/>
+        <location filename="../settingswidget.ui" line="2027"/>
         <source>Download</source>
         <translation>Lataa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2019"/>
+        <location filename="../settingswidget.ui" line="2059"/>
         <source>Stop WebRTC from revealing your local IP address over non-proxied connections.</source>
         <translation>Estä WebRTC:tä paljastamasta paikallista IP-osoitettasi ilman välityspalvelinta kulkevissa yhteyksissä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2022"/>
+        <location filename="../settingswidget.ui" line="2062"/>
         <source>Prevent WebRTC IP leak</source>
         <translation>Estä WebRTC:n IP-vuoto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2031"/>
+        <location filename="../settingswidget.ui" line="2088"/>
         <source>JavaScript memory limit</source>
         <translation>JavaScript-muistiraja</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2038"/>
+        <location filename="../settingswidget.ui" line="2095"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
         <translation>Rajoita JavaScript-kekoa (V8 --max-old-space-size). 0 = automaattinen. Pienennä tätä, jos sovellus käyttää liikaa RAM-muistia.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2044"/>
-        <location filename="../settingswidget.ui" line="2088"/>
+        <location filename="../settingswidget.ui" line="2101"/>
+        <location filename="../settingswidget.ui" line="2145"/>
         <source> MB</source>
         <translation> Mt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2061"/>
+        <location filename="../settingswidget.ui" line="2118"/>
         <source>HTTP cache</source>
         <translation>HTTP-välimuisti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2068"/>
+        <location filename="../settingswidget.ui" line="2125"/>
         <source>Where to keep the HTTP cache. Memory clears on exit; None disables caching.</source>
         <translation>Missä HTTP-välimuistia pidetään. Muisti tyhjenee poistuttaessa; Ei mitään poistaa välimuistin käytöstä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2075"/>
+        <location filename="../settingswidget.ui" line="2132"/>
         <source>Max size</source>
         <translation>Enimmäiskoko</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2082"/>
+        <location filename="../settingswidget.ui" line="2139"/>
         <source>Maximum on-disk cache size. 0 = automatic.</source>
         <translation>Välimuistin enimmäiskoko levyllä. 0 = automaattinen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2105"/>
+        <location filename="../settingswidget.ui" line="2162"/>
         <source>Font hinting</source>
         <translation>Fonttien vihjeistys</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2112"/>
+        <location filename="../settingswidget.ui" line="2169"/>
         <source>How glyph edges are snapped to pixels. Automatic follows your system; a lighter level can fix heavy or uneven text.</source>
         <translation>Miten merkkien reunat kohdistetaan pikseleihin. Automaattinen noudattaa järjestelmääsi; kevyempi taso voi korjata liian raskaan tai epätasaisen tekstin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2123"/>
+        <location filename="../settingswidget.ui" line="2180"/>
         <source>Free memory by unloading accounts you are not viewing. An unloaded account does not receive messages, and reloads to where it was when you switch back to it. Single-account setups are unaffected.</source>
         <translation>Vapauta muistia purkamalla tilit, joita et katsele. Purettu tili ei vastaanota viestejä, ja se latautuu takaisin entiseen tilaan vaihtaessasi siihen. Yhden tilin kokoonpanoihin tällä ei ole vaikutusta.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2126"/>
+        <location filename="../settingswidget.ui" line="2183"/>
         <source>Unload inactive accounts from memory</source>
         <translation>Pura käyttämättömät tilit muistista</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2133"/>
+        <location filename="../settingswidget.ui" line="2190"/>
         <source>after</source>
         <translation>jälkeen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2140"/>
+        <location filename="../settingswidget.ui" line="2197"/>
         <source> min</source>
         <translation> min</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2155"/>
+        <location filename="../settingswidget.ui" line="2212"/>
         <source>Also unload the account a window was showing, once that window has been minimised or put away to the tray for the same length of time as above. Nothing reaches an unloaded account: while Whatly is away there are no notifications from it and its counts stand still, and it takes a few seconds to come back when you return to the window. Needs the setting above.</source>
         <translation>Pura myös ikkunan näyttämä tili, kun ikkuna on ollut pienennettynä tai ilmoitusalueella yllä mainitun ajan. Purettuun tiliin ei saavu mitään: kun Whatly on poissa, siltä ei tule ilmoituksia ja sen lukemat pysähtyvät, ja paluu kestää muutaman sekunnin palatessasi ikkunaan. Vaatii yllä olevan asetuksen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2158"/>
+        <location filename="../settingswidget.ui" line="2215"/>
         <source>Unload also minimised and hidden accounts</source>
         <translation>Pura myös pienennetyt ja piilotetut tilit</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2168"/>
+        <location filename="../settingswidget.ui" line="2225"/>
         <source>Network &amp; Startup</source>
         <translation>Verkko ja käynnistys</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2174"/>
+        <location filename="../settingswidget.ui" line="2231"/>
         <source>Launch Whatly automatically when you log in to your desktop session.</source>
         <translation>Käynnistä Whatly automaattisesti kirjautuessasi työpöytäistuntoon.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2177"/>
+        <location filename="../settingswidget.ui" line="2234"/>
         <source>Start Whatly when I log in</source>
         <translation>Käynnistä Whatly kirjautuessa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2184"/>
+        <location filename="../settingswidget.ui" line="2241"/>
         <source>Let Whatly draw the window&apos;s border and title bar instead of the system, so they follow Whatly&apos;s own theme. On its own this only changes their appearance; tick &quot;Hide the title bar&quot; as well to get rid of the title row altogether. Applies after a restart.</source>
         <translation>Anna Whatlyn piirtää ikkunan reunus ja otsikkopalkki järjestelmän sijaan, jotta ne noudattavat Whatlyn omaa teemaa. Yksinään tämä muuttaa vain niiden ulkonäköä; valitse myös &quot;Piilota otsikkopalkki&quot; päästäksesi otsikkorivistä kokonaan eroon. Tulee voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2187"/>
+        <location filename="../settingswidget.ui" line="2244"/>
         <source>Use a custom window frame (requires restart)</source>
         <translation>Käytä mukautettua ikkunakehystä (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2200"/>
+        <location filename="../settingswidget.ui" line="2257"/>
         <source>Restart Whatly now so the settings above take effect. The windows, and this page with it, come back exactly as they are.</source>
         <translation>Käynnistä Whatly uudelleen nyt, jotta yllä olevat asetukset tulevat voimaan. Ikkunat ja tämä sivu palaavat täsmälleen ennalleen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2203"/>
+        <location filename="../settingswidget.ui" line="2260"/>
         <source>Restart now</source>
         <translation>Käynnistä uudelleen nyt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2210"/>
+        <location filename="../settingswidget.ui" line="2267"/>
         <source>Keep the account tab strip up even when there is only one account, so its &quot;+&quot; is always at hand. With it off, the strip appears once a second account exists; you can still add one with Ctrl+K.</source>
         <translation>Pidä tilien välilehtipalkki näkyvissä myös yhden tilin kanssa, jotta sen &quot;+&quot; on aina käsillä. Pois päältä kytkettynä palkki ilmestyy, kun toinen tili on olemassa; voit silti lisätä tilin näppäinyhdistelmällä Ctrl+K.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2213"/>
+        <location filename="../settingswidget.ui" line="2270"/>
         <source>Show the account tabs even with a single account</source>
         <translation>Näytä tilivälilehdet myös yhdellä tilillä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2220"/>
+        <location filename="../settingswidget.ui" line="2277"/>
         <source>Drop the title bar and put its buttons at the end of the account tab strip, the way a browser does, instead of giving them a row of their own. Switches on the custom window frame, which it needs. Applies after a restart.</source>
         <translation>Poista otsikkopalkki ja sijoita sen painikkeet tilivälilehtipalkin loppuun selainten tapaan oman rivin sijaan. Kytkee päälle mukautetun ikkunakehyksen, jota se edellyttää. Tulee voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2223"/>
+        <location filename="../settingswidget.ui" line="2280"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Piilota otsikkopalkki (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2230"/>
+        <location filename="../settingswidget.ui" line="2287"/>
         <source>Check GitHub once a day for a newer release and let you know. Whatly never downloads or installs anything on its own.</source>
         <translation>Tarkista GitHubista kerran päivässä, onko uudempaa julkaisua saatavilla, ja ilmoita siitä sinulle. Whatly ei koskaan lataa tai asenna mitään itsekseen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2233"/>
+        <location filename="../settingswidget.ui" line="2290"/>
         <source>Check for updates automatically</source>
         <translation>Tarkista päivitykset automaattisesti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2242"/>
+        <location filename="../settingswidget.ui" line="2299"/>
         <source>Interface scale (requires restart)</source>
         <translation>Käyttöliittymän skaalaus (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2249"/>
+        <location filename="../settingswidget.ui" line="2306"/>
         <source>Scale the whole window and the page (QT_SCALE_FACTOR). Automatic follows the desktop. A QT_SCALE_FACTOR environment variable, if set, overrides this. Applies after a restart.</source>
         <translation>Skaalaa koko ikkunan ja sivun (QT_SCALE_FACTOR). Automaattinen noudattaa työpöytää. Asetettu QT_SCALE_FACTOR-ympäristömuuttuja ohittaa tämän. Tulee voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2285"/>
+        <location filename="../settingswidget.ui" line="2342"/>
         <source>Proxy</source>
         <translation>Välityspalvelin</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2292"/>
+        <location filename="../settingswidget.ui" line="2349"/>
         <source>How Whatly connects to the network. System follows the operating system; None connects directly.</source>
         <translation>Miten Whatly yhdistää verkkoon. Järjestelmä noudattaa käyttöjärjestelmää; Ei mitään yhdistää suoraan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2317"/>
+        <location filename="../settingswidget.ui" line="2374"/>
         <source>Host</source>
         <translation>Palvelin</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2324"/>
+        <location filename="../settingswidget.ui" line="2381"/>
         <source>127.0.0.1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2331"/>
-        <location filename="../settingswidget.ui" line="2611"/>
+        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2668"/>
         <source>Port</source>
         <translation>Portti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2345"/>
+        <location filename="../settingswidget.ui" line="2402"/>
         <source>Username</source>
         <translation>Käyttäjätunnus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2352"/>
-        <location filename="../settingswidget.ui" line="2369"/>
+        <location filename="../settingswidget.ui" line="2409"/>
+        <location filename="../settingswidget.ui" line="2426"/>
         <source>Optional</source>
         <translation>Valinnainen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2359"/>
+        <location filename="../settingswidget.ui" line="2416"/>
         <source>Password</source>
         <translation>Salasana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2382"/>
+        <location filename="../settingswidget.ui" line="2439"/>
         <source>Custom JavaScript addons (requires restart)</source>
         <translation>Mukautetut JavaScript-lisäosat (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2445"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
         <translation>Lataa .js-tiedostoja suoritettavaksi WhatsApp Webissä. Jokainen lisäosa toimii omassa hiekkalaatikossaan, joten viallinen lisäosa ei voi kaataa muita tai sivua. Poista valinta poistaaksesi lisäosan käytöstä poistamatta sitä. Muutokset tulevat voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2410"/>
+        <location filename="../settingswidget.ui" line="2467"/>
         <source>Add addon…</source>
         <translation>Lisää lisäosa…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2417"/>
-        <location filename="../settingswidget.ui" line="2477"/>
+        <location filename="../settingswidget.ui" line="2474"/>
+        <location filename="../settingswidget.ui" line="2534"/>
         <source>Remove</source>
         <translation>Poista</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2442"/>
+        <location filename="../settingswidget.ui" line="2499"/>
         <source>Saved replies</source>
         <translation>Tallennetut vastaukset</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2448"/>
+        <location filename="../settingswidget.ui" line="2505"/>
         <source>Short texts you send often. Insert one from the command palette (Ctrl+K) — type &quot;Insert&quot; and pick it; the text is typed into the message box.</source>
         <translation>Lyhyet tekstit, joita lähetät usein. Lisää teksti komentovalikosta (Ctrl+K) — kirjoita &quot;Lisää&quot; ja valitse se; teksti kirjoitetaan viestikenttään.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2470"/>
+        <location filename="../settingswidget.ui" line="2527"/>
         <source>Add reply…</source>
         <translation>Lisää vastaus…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2502"/>
+        <location filename="../settingswidget.ui" line="2559"/>
         <source>Keyboard shortcuts (requires restart)</source>
         <translation>Pikanäppäimet (vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2508"/>
+        <location filename="../settingswidget.ui" line="2565"/>
         <source>Click a field and press the key combination. Clear a field to remove the shortcut. Changes apply after a restart.</source>
         <translation>Napsauta kenttää ja paina näppäinyhdistelmää. Tyhjennä kenttä poistaaksesi pikanäppäimen. Muutokset tulevat voimaan uudelleenkäynnistyksen jälkeen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2524"/>
+        <location filename="../settingswidget.ui" line="2581"/>
         <source>Cloud API (send without a browser session)</source>
         <translation>Cloud API (lähetä ilman selainistuntoa)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2530"/>
+        <location filename="../settingswidget.ui" line="2587"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
         <translation>Lähetä valitsimilla `--send --backend cloud` Meta WhatsApp Business Cloud API:n kautta — käynnissä olevaa WhatsApp Web -istuntoa ei tarvita. Käyttövaltuus on Metasta hankkimasi tunnus; se tallennetaan tämän tilin asetuksiin, eikä Whatly koskaan hae sitä itse.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2540"/>
+        <location filename="../settingswidget.ui" line="2597"/>
         <source>Phone-number ID</source>
         <translation>Puhelinnumeron tunnus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2554"/>
+        <location filename="../settingswidget.ui" line="2611"/>
         <source>Access token</source>
         <translation>Käyttövaltuus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2564"/>
+        <location filename="../settingswidget.ui" line="2621"/>
         <source>your Meta access token</source>
         <translation>Meta-käyttövaltuutesi</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2571"/>
+        <location filename="../settingswidget.ui" line="2628"/>
         <source>Graph API version</source>
         <translation>Graph API -versio</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2588"/>
+        <location filename="../settingswidget.ui" line="2645"/>
         <source>Local API &amp; Cloud webhooks</source>
         <translation>Paikallinen API ja Cloud-webhookit</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2594"/>
+        <location filename="../settingswidget.ui" line="2651"/>
         <source>A small HTTP endpoint on the loopback interface (127.0.0.1) lets other programs on this machine send through Whatly, and lets Meta deliver Cloud API webhooks (incoming messages) so auto-reply works without a browser. It is never exposed to the network; to receive webhooks from Meta, forward the port with a tunnel or reverse proxy (e.g. cloudflared or ngrok).</source>
         <translation>Pieni HTTP-päätepiste loopback-liitännässä (127.0.0.1) antaa muiden tämän koneen ohjelmien lähettää viestejä Whatlyn kautta ja antaa Metan toimittaa Cloud API -webhookeja (saapuvat viestit), jotta automaattinen vastaus toimii ilman selainta. Sitä ei koskaan altisteta verkkoon; vastaanottaaksesi webhookeja Metasta ohjaa portti tunnelilla tai käänteisvälityspalvelimella (esim. cloudflared tai ngrok).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2604"/>
+        <location filename="../settingswidget.ui" line="2661"/>
         <source>Enable the local HTTP API (send over HTTP)</source>
         <translation>Ota paikallinen HTTP API käyttöön (lähetä HTTP:n yli)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2628"/>
+        <location filename="../settingswidget.ui" line="2685"/>
         <source>Bearer token</source>
         <translation>Bearer-tunnus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2638"/>
+        <location filename="../settingswidget.ui" line="2695"/>
         <source>required to authorise requests</source>
         <translation>vaaditaan pyyntöjen valtuuttamiseen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2645"/>
+        <location filename="../settingswidget.ui" line="2723"/>
         <source>Receive Cloud API webhooks (incoming messages)</source>
         <translation>Vastaanota Cloud API -webhookeja (saapuvat viestit)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2652"/>
+        <location filename="../settingswidget.ui" line="2730"/>
         <source>Webhook verify token</source>
         <translation>Webhookin vahvistustunnus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2662"/>
+        <location filename="../settingswidget.ui" line="2740"/>
         <source>echoed to Meta during setup</source>
         <translation>toistetaan Metalle käyttöönoton aikana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2669"/>
+        <location filename="../settingswidget.ui" line="2747"/>
         <source>Meta app secret</source>
         <translation>Metan sovellussalaisuus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2679"/>
+        <location filename="../settingswidget.ui" line="2757"/>
         <source>verifies the webhook signature</source>
         <translation>vahvistaa webhookin allekirjoituksen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="543"/>
+        <location filename="../settingswidget.cpp" line="564"/>
         <source>Basics</source>
         <translation>Perusteet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="552"/>
+        <location filename="../settingswidget.cpp" line="581"/>
         <source>Appearance</source>
         <translation>Ulkoasu</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="572"/>
+        <location filename="../settingswidget.cpp" line="609"/>
+        <source>Hide Status in sidebar</source>
+        <translation>Piilota Tila sivupalkista</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="611"/>
+        <source>Hide Channels in sidebar</source>
+        <translation>Piilota Kanavat sivupalkista</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="613"/>
+        <source>Hide Communities in sidebar</source>
+        <translation>Piilota Yhteisöt sivupalkista</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="615"/>
+        <source>Hide Meta AI in sidebar</source>
+        <translation>Piilota Meta AI sivupalkista</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="624"/>
         <source>Notifications</source>
         <translation>Ilmoitukset</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="576"/>
+        <location filename="../settingswidget.cpp" line="628"/>
         <source>Chatting</source>
         <translation>Keskustelu</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="683"/>
+        <location filename="../settingswidget.cpp" line="735"/>
         <source>Privacy &amp; Lock</source>
         <translation>Tietosuoja ja lukitus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="697"/>
+        <location filename="../settingswidget.cpp" line="752"/>
         <source>Window &amp;&amp; zoom</source>
         <translation>Ikkuna &amp;&amp; zoomaus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="726"/>
+        <location filename="../settingswidget.cpp" line="781"/>
         <source>AI &amp;&amp; translation</source>
         <translation>Tekoäly &amp;&amp; käännös</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="733"/>
+        <location filename="../settingswidget.cpp" line="793"/>
         <source>Advanced</source>
         <translation>Lisäasetukset</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="871"/>
+        <location filename="../settingswidget.cpp" line="936"/>
         <source>Copy diagnostics</source>
         <translation>Kopioi vianmääritystiedot</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="974"/>
+        <location filename="../settingswidget.cpp" line="1041"/>
         <source>Fetching the list of languages…</source>
         <translation>Haetaan kieliluetteloa…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1197"/>
+        <location filename="../settingswidget.cpp" line="1220"/>
         <source>Shortcut in use</source>
         <translation>Pikanäppäin käytössä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1198"/>
+        <location filename="../settingswidget.cpp" line="1221"/>
         <source>That shortcut is already used by another action.</source>
         <translation>Tämä pikanäppäin on jo toisen toiminnon käytössä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1210"/>
+        <location filename="../settingswidget.cpp" line="1233"/>
         <source>Clear cache</source>
         <translation>Tyhjennä välimuisti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1211"/>
+        <location filename="../settingswidget.cpp" line="1234"/>
         <source>Clear the cache now? It will be re-downloaded as needed.</source>
         <translation>Tyhjennetäänkö välimuisti nyt? Se ladataan uudelleen tarpeen mukaan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1221"/>
-        <location filename="../settingswidget.cpp" line="1227"/>
-        <location filename="../settingswidget.cpp" line="1236"/>
-        <location filename="../settingswidget.cpp" line="1239"/>
+        <location filename="../settingswidget.cpp" line="1305"/>
+        <location filename="../settingswidget.cpp" line="1316"/>
+        <location filename="../settingswidget.cpp" line="1319"/>
         <source>Export profile</source>
         <translation>Vie profiili</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1237"/>
+        <location filename="../settingswidget.cpp" line="1317"/>
         <source>Profile exported.</source>
         <translation>Profiili viety.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <location filename="../settingswidget.cpp" line="1248"/>
-        <location filename="../settingswidget.cpp" line="1256"/>
-        <location filename="../settingswidget.cpp" line="1259"/>
+        <location filename="../settingswidget.cpp" line="1324"/>
+        <location filename="../settingswidget.cpp" line="1329"/>
+        <location filename="../settingswidget.cpp" line="1337"/>
+        <location filename="../settingswidget.cpp" line="1349"/>
+        <location filename="../settingswidget.cpp" line="1352"/>
         <source>Import profile</source>
         <translation>Tuo profiili</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1249"/>
+        <location filename="../settingswidget.cpp" line="1330"/>
         <source>This overwrites the current account&apos;s data with the archive, then Whatly must be restarted. Continue?</source>
         <translation>Tämä korvaa nykyisen tilin tiedot arkistolla, minkä jälkeen Whatly on käynnistettävä uudelleen. Jatketaanko?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1257"/>
+        <location filename="../settingswidget.cpp" line="1350"/>
         <source>Profile imported. Please restart Whatly.</source>
         <translation>Profiili tuotu. Käynnistä Whatly uudelleen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1280"/>
+        <location filename="../settingswidget.cpp" line="1373"/>
         <source>This will delete Persistent Data ! Persistent data includes persistent cookies and Cache, and Quit the application.</source>
         <translation>Tämä poistaa pysyvät tiedot! Pysyvät tiedot sisältävät pysyvät evästeet ja välimuistin, ja sovellus suljetaan.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1285"/>
+        <location filename="../settingswidget.cpp" line="1378"/>
         <source>Delete Cookies and Quit Application?</source>
         <translation>Poistetaanko evästeet ja lopetetaanko sovellus?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1391"/>
+        <location filename="../settingswidget.cpp" line="1450"/>
         <source>| Error</source>
         <translation>| Virhe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1392"/>
+        <location filename="../settingswidget.cpp" line="1451"/>
         <source>Cannot set an empty UserAgent String.</source>
         <translation>Tyhjää UserAgent-merkkijonoa ei voi asettaa.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1443"/>
+        <location filename="../settingswidget_appearance.cpp" line="110"/>
         <source>Automatic theme switching was disabled due to manual theme toggle.</source>
         <translation>Automaattinen teeman vaihto poistettiin käytöstä manuaalisen vaihdon vuoksi.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1460"/>
+        <location filename="../settingswidget.cpp" line="1502"/>
         <source>Require setup</source>
         <translation>Käyttöönotto vaaditaan</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1489"/>
+        <location filename="../settingswidget.cpp" line="1531"/>
         <source>App lock is not configured.</source>
         <translation>Sovelluksen lukitusta ei ole määritetty.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1493"/>
+        <location filename="../settingswidget.cpp" line="1535"/>
         <source>Do you want to setup App lock now?</source>
         <translation>Haluatko määrittää sovelluksen lukituksen nyt?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1535"/>
+        <location filename="../settingswidget.cpp" line="1577"/>
         <source>Feature permissions</source>
         <translation>Ominaisuuksien käyttöoikeudet</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1614"/>
+        <location filename="../settingswidget_appearance.cpp" line="148"/>
         <source>Choose a chat wallpaper</source>
         <translation>Valitse keskustelun taustakuva</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1616"/>
+        <location filename="../settingswidget_appearance.cpp" line="150"/>
         <source>Images (%1)</source>
         <translation>Kuvat (%1)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1624"/>
+        <location filename="../settingswidget_appearance.cpp" line="158"/>
         <source>Could not use that image: %1</source>
         <translation>Kuvaa ei voitu käyttää: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1639"/>
+        <location filename="../settingswidget_appearance.cpp" line="173"/>
         <source>Choose a CSS file</source>
         <translation>Valitse CSS-tiedosto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1641"/>
+        <location filename="../settingswidget_appearance.cpp" line="175"/>
         <source>Stylesheets (*.css);;All files (*)</source>
         <translation>Tyylitiedostot (*.css);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1648"/>
+        <location filename="../settingswidget_appearance.cpp" line="182"/>
         <source>Could not read that file: %1</source>
         <translation>Tiedostoa ei voitu lukea: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1726"/>
+        <location filename="../settingswidget_performance.cpp" line="22"/>
         <source>Disk</source>
         <translation>Levy</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1727"/>
+        <location filename="../settingswidget_performance.cpp" line="23"/>
         <source>Memory</source>
         <translation>Muisti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1728"/>
-        <location filename="../settingswidget.cpp" line="1736"/>
+        <location filename="../settingswidget_performance.cpp" line="24"/>
+        <location filename="../settingswidget_performance.cpp" line="32"/>
         <source>None</source>
         <translation>Ei mitään</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1737"/>
+        <location filename="../settingswidget_performance.cpp" line="33"/>
         <source>Slight</source>
         <translation>Kevyt</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1738"/>
+        <location filename="../settingswidget_performance.cpp" line="34"/>
         <source>Medium</source>
         <translation>Keskikokoinen</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1739"/>
+        <location filename="../settingswidget_performance.cpp" line="35"/>
         <source>Full</source>
         <translation>Täysi</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1885"/>
+        <location filename="../settingswidget_ai.cpp" line="45"/>
         <source>Ollama not found at this address.</source>
         <translation>Ollamaa ei löytynyt tästä osoitteesta.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1890"/>
+        <location filename="../settingswidget_ai.cpp" line="50"/>
         <source>Ollama found (%1 models installed).</source>
         <translation>Ollama löytyi (%1 mallia asennettuna).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1915"/>
+        <location filename="../settingswidget_ai.cpp" line="75"/>
         <source>Download complete.</source>
         <translation>Lataus valmis.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1918"/>
+        <location filename="../settingswidget_ai.cpp" line="78"/>
         <source>Download failed: %1</source>
         <translation>Lataus epäonnistui: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1929"/>
+        <location filename="../settingswidget_ai.cpp" line="89"/>
         <source>Checking…</source>
         <translation>Tarkistetaan…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1954"/>
+        <location filename="../settingswidget_ai.cpp" line="114"/>
         <source>Starting download of %1…</source>
         <translation>Aloitetaan kohteen %1 lataus…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2009"/>
+        <location filename="../settingswidget_connections.cpp" line="42"/>
         <source>System</source>
         <translation>Järjestelmä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2010"/>
+        <location filename="../settingswidget_connections.cpp" line="43"/>
         <source>None (direct)</source>
         <translation>Ei mitään (suora)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget_connections.cpp" line="44"/>
         <source>SOCKS5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2012"/>
+        <location filename="../settingswidget_connections.cpp" line="45"/>
         <source>HTTP</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2038"/>
+        <location filename="../settingswidget_connections.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Työpöytäportaali (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2040"/>
+        <location filename="../settingswidget_connections.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Järjestelmäpalvelu (libnotify)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Add reply</source>
         <translation>Lisää vastaus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Text to insert</source>
         <translation>Lisättävä teksti</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2246"/>
+        <location filename="../settingswidget.cpp" line="1794"/>
         <source>Choose a JavaScript file</source>
         <translation>Valitse JavaScript-tiedosto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2247"/>
+        <location filename="../settingswidget.cpp" line="1795"/>
         <source>JavaScript (*.js);;All files (*)</source>
         <translation>JavaScript (*.js);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2252"/>
+        <location filename="../settingswidget.cpp" line="1800"/>
         <source>Could not add addon</source>
         <translation>Lisäosaa ei voitu lisätä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2265"/>
+        <location filename="../settingswidget.cpp" line="1813"/>
         <source>Remove addon</source>
         <translation>Poista lisäosa</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2266"/>
+        <location filename="../settingswidget.cpp" line="1814"/>
         <source>Remove the addon &quot;%1&quot;? This deletes its file.</source>
         <translation>Poistetaanko lisäosa &quot;%1&quot;? Tämä poistaa sen tiedoston.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2376"/>
+        <location filename="../settingswidget_search.cpp" line="60"/>
         <source>Search settings</source>
         <translation>Hae asetuksista</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2378"/>
+        <location filename="../settingswidget_search.cpp" line="62"/>
         <source>Show only the settings that match. What you find is the setting itself, working where it stands — not a list to click through. Tooltips are searched as well as labels, and so are the English names of the settings when Whatly is running in another language.</source>
         <translation>Näytä vain hakua vastaavat asetukset. Löytämäsi on itse asetus toimivana paikallaan — ei läpikäytävä luettelo. Haku kattaa nimiöiden lisäksi työkaluvihjeet sekä asetusten englanninkieliset nimet, kun Whatly on käynnissä toisella kielellä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2500"/>
+        <location filename="../settingswidget_search.cpp" line="184"/>
         <source>No setting matches “%1”. Tooltips are searched too, so a plainer word usually finds it.</source>
         <translation>Yksikään asetus ei vastaa hakua “%1”. Myös työkaluvihjeistä haetaan, joten yleisempi sana löytää sen yleensä.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2641"/>
+        <location filename="../settingswidget_spelling.cpp" line="30"/>
         <source>Spell checker (no dictionaries installed)</source>
         <translation>Oikoluku (ei asennettuja sanakirjoja)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2747"/>
+        <location filename="../settingswidget_spelling.cpp" line="136"/>
         <source>Downloadable languages unavailable — click to try again</source>
         <translation>Ladattavia kieliä ei ole saatavilla — yritä uudelleen napsauttamalla</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2761"/>
+        <location filename="../settingswidget_spelling.cpp" line="150"/>
         <source>Tick the languages to check spelling against. Each row downloads or deletes its dictionary.</source>
         <translation>Valitse kielet, joita vasten oikeinkirjoitus tarkistetaan. Jokainen rivi lataa tai poistaa sanakirjansa.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2863"/>
+        <location filename="../settingswidget_spelling.cpp" line="252"/>
         <source>Choose languages…</source>
         <translation>Valitse kielet…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2869"/>
+        <location filename="../settingswidget_spelling.cpp" line="258"/>
         <source>%1 of %2 chosen</source>
         <translation>%1 / %2 valittu</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2871"/>
+        <location filename="../settingswidget_spelling.cpp" line="260"/>
         <source>%1 languages</source>
         <translation>%1 kieltä</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2996"/>
+        <location filename="../settingswidget_appearance.cpp" line="240"/>
         <source>WhatsApp default</source>
         <translation>WhatsAppin oletus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3035"/>
+        <location filename="../settingswidget_appearance.cpp" line="298"/>
         <source>System default</source>
         <translation>Järjestelmän oletus</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3092"/>
+        <location filename="../settingswidget_appearance.cpp" line="356"/>
         <source>The interface language will change when you restart %1.</source>
         <translation>Käyttöliittymän kieli vaihtuu, kun käynnistät sovelluksen %1 uudelleen.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3117"/>
+        <location filename="../settingswidget.cpp" line="1965"/>
         <source>App Lock Setup</source>
         <translation>Sovelluksen lukituksen käyttöönotto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3118"/>
+        <location filename="../settingswidget.cpp" line="1966"/>
         <source>Please setup the App lock password first.</source>
         <translation>Määritä sovelluksen lukituksen salasana ensin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3234"/>
-        <location filename="../settingswidget.cpp" line="3245"/>
+        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget.cpp" line="2022"/>
         <source>Select download directory</source>
         <translation>Valitse lataushakemisto</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3285"/>
+        <location filename="../settingswidget.cpp" line="2062"/>
         <source>You are about to change your current app lock password!
 
 This will LogOut your current session.
@@ -4525,19 +5095,22 @@ You may also require a complete restart of Application!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3291"/>
+        <location filename="../settingswidget.cpp" line="2068"/>
         <source>Do you want to proceed?</source>
         <translation>Haluatko jatkaa?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2702"/>
         <source>Let AI clients read your chats (MCP)</source>
         <translation>Salli tekoälyasiakkaiden lukea keskustelujasi (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="189"/>
         <source>Let AI clients read your chats?</source>
         <translation>Sallitaanko tekoälyasiakkaiden lukea keskustelujasi?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="190"/>
         <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
 
 • What they read is sent to the AI service they use, including what other people wrote to you.
@@ -4558,6 +5131,7 @@ Käytät tätä ominaisuutta omalla vastuullasi. Lue ensin rajoitukset, riskit j
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="145"/>
         <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
 
 • The message goes out as yours: read it before you accept.
@@ -4576,82 +5150,103 @@ Käytät tätä ominaisuutta omalla vastuullasi. Lue ensin rajoitukset, riskit j
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1306"/>
+        <location filename="../settingswidget.cpp" line="1325"/>
         <source>Archives (%1)</source>
         <translation>Arkistot (%1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2709"/>
         <source>Let AI clients propose messages; you accept each one (MCP)</source>
         <translation>Salli tekoälyasiakkaiden ehdottaa viestejä; sinä hyväksyt jokaisen (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="144"/>
         <source>Let AI clients propose messages?</source>
         <translation>Sallitaanko tekoälyasiakkaiden ehdottaa viestejä?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1338"/>
         <source>Password of the archive:</source>
         <translation>Arkiston salasana:</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1288"/>
         <source>Calls</source>
         <translation>Puhelut</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1295"/>
         <source>Test camera, microphone and screen</source>
         <translation>Testaa kamera, mikrofoni ja näyttö</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2072"/>
         <source>Remove trackers from links</source>
         <translation>Poista seuraimet linkeistä</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2069"/>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Avaa linkit ilman osia, joiden ainoa tarkoitus on seurata sinua, kuten utm_source tai fbclid.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1484"/>
         <source>By type: images, videos, audio, documents</source>
         <translation>Tyypin mukaan: kuvat, videot, äänet, asiakirjat</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="65"/>
         <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
         <translation>Järjestelmän avainnippua ei löytynyt, joten käyttöavaimesi ja välityspalvelimen salasana säilytetään Whatlyn asetustiedostossa.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1474"/>
         <source>No, all together</source>
         <translation>Ei, kaikki yhdessä</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1479"/>
         <source>One folder per chat</source>
         <translation>Yksi kansio keskustelua kohti</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1466"/>
         <source>Sort downloads into folders</source>
         <translation>Lajittele lataukset kansioihin</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="63"/>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Käyttöavaimesi ja välityspalvelimen salasana säilytetään järjestelmän avainnipussa.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="924"/>
         <source>Collect performance diagnostics</source>
         <translation>Kerää suorituskyvyn vianmääritystiedot</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="938"/>
         <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
         <translation>Kopioi kerätyt luvut leikepöydälle (ja lokiin), jotta ne voidaan liittää vikailmoitukseen.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="926"/>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Mittaa, kuinka sulavasti keskustelut vierivät ja kuinka nopeasti näppäinpainallukset näkyvät, vikailmoitukseen liittämistä varten. Vain ajat tallennetaan, ei koskaan sitä, mitä kirjoitat. Oletuksena pois päältä.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2716"/>
         <source>Tell other programs about new messages (GET /events)</source>
         <translation>Ilmoita muille ohjelmille uusista viesteistä (GET /events)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="169"/>
         <source>Tell other programs about new messages?</source>
         <translation>Ilmoitetaanko muille ohjelmille uusista viesteistä?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="170"/>
         <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
 
 Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
@@ -4660,14 +5255,17 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 Mitään ei lähetetä, kun Whatly on lukittu, eikä mitään keskustelua avata tai merkitä luetuksi. Anna tunnus vain ohjelmille, joihin luotat.</translation>
     </message>
     <message>
+        <location filename="../settingswidget_search.cpp" line="260"/>
         <source>Notification style</source>
         <translation>Ilmoitustyyli</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="286"/>
         <source>Help to improve it</source>
         <translation>Auta parantamaan sitä</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="285"/>
         <source>No native speaker has reviewed this translation yet.</source>
         <translation>Kukaan äidinkielinen puhuja ei ole vielä tarkistanut tätä käännöstä.</translation>
     </message>
@@ -4675,190 +5273,386 @@ Mitään ei lähetetä, kun Whatly on lukittu, eikä mitään keskustelua avata 
 <context>
     <name>SetupWizard</name>
     <message>
-        <location filename="../setupwizard.cpp" line="24"/>
-        <location filename="../setupwizard.cpp" line="30"/>
+        <location filename="../setupwizard.cpp" line="25"/>
+        <location filename="../setupwizard.cpp" line="31"/>
         <source>Welcome to Whatly</source>
         <translation>Tervetuloa Whatlyyn</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="31"/>
+        <location filename="../setupwizard.cpp" line="32"/>
         <source>A fast, native WhatsApp Web client for the desktop. Let&apos;s set a few things up — you can change all of this later in Settings.</source>
         <translation>Nopea, natiivi WhatsApp Web -työpöytäasiakas. Laitetaan muutama asia kuntoon — voit muuttaa kaikkia näitä myöhemmin Asetuksista.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="36"/>
+        <location filename="../setupwizard.cpp" line="37"/>
         <source>Whatly keeps your chats in a proper desktop window, with a tray icon, notifications, themes, and multiple accounts.</source>
         <translation>Whatly pitää keskustelusi kunnollisessa työpöytäikkunassa ilmoitusalueen kuvakkeella, ilmoituksilla, teemoilla ja useilla tileillä.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="46"/>
+        <location filename="../setupwizard.cpp" line="52"/>
         <source>A few preferences</source>
         <translation>Muutama asetus</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="47"/>
+        <location filename="../setupwizard.cpp" line="53"/>
         <source>Sensible defaults; tweak to taste.</source>
         <translation>Järkevät oletukset; säädä mieleiseksesi.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="50"/>
+        <location filename="../setupwizard.cpp" line="56"/>
         <source>Match the system light/dark theme</source>
         <translation>Noudata järjestelmän vaaleaa/tummaa teemaa</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="55"/>
+        <location filename="../setupwizard.cpp" line="61"/>
         <source>Start Whatly when I log in</source>
         <translation>Käynnistä Whatly kirjautuessa</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="61"/>
+        <location filename="../setupwizard.cpp" line="67"/>
         <source>Notification delivery:</source>
         <translation>Ilmoitusten toimitus:</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="64"/>
+        <location filename="../setupwizard.cpp" line="70"/>
         <source>Automatic</source>
         <translation>Automaattinen</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="65"/>
+        <location filename="../setupwizard.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Työpöytäportaali (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="67"/>
+        <location filename="../setupwizard.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Järjestelmäpalvelu (libnotify)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="77"/>
+        <location filename="../setupwizard.cpp" line="83"/>
         <source>All set</source>
         <translation>Kaikki valmista</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="78"/>
+        <location filename="../setupwizard.cpp" line="84"/>
         <source>You&apos;re ready to go. Scan the QR code with your phone to sign in.</source>
         <translation>Valmista tuli. Kirjaudu sisään skannaamalla QR-koodi puhelimellasi.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="82"/>
+        <location filename="../setupwizard.cpp" line="88"/>
         <source>Everything here lives in Settings if you change your mind.</source>
         <translation>Kaikki tämä löytyy Asetuksista, jos muutat mielesi.</translation>
     </message>
 </context>
 <context>
+    <name>Speech</name>
+    <message>
+        <location filename="../transcriber.cpp" line="45"/>
+        <source>Balanced (190 MB)</source>
+        <translation>Tasapainoinen (190 Mt)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="40"/>
+        <source>Fast (60 MB)</source>
+        <translation>Nopea (60 Mt)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="50"/>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Tarkin, hidas (575 Mt)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <location filename="../speechsettings.cpp" line="24"/>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Lisää painikkeen jokaiseen ääniviestiin. Ääni ei koskaan poistu tältä tietokoneelta, eikä toiselle henkilölle kerrota, että olet kuunnellut viestin. Vain malli ladataan kerran osoitteesta huggingface.co. Tekstissä voi olla virheitä.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="51"/>
+        <source>Cancel</source>
+        <translation>Peruuta</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="41"/>
+        <source>Delete</source>
+        <translation>Poista</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="39"/>
+        <source>Download</source>
+        <translation>Lataa</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="30"/>
+        <source>Model</source>
+        <translation>Malli</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="128"/>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Ladattu tiedosto on vioittunut. Yritä uudelleen.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="129"/>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Mallia ei voitu ladata. Yritä uudelleen.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="113"/>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Levyllä ei ole tarpeeksi vapaata tilaa.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="101"/>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Tämä suoritin tai tämä Whatlyn koontiversio ei pysty siihen.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="20"/>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Litteroi ääniviestit tällä tietokoneella</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="18"/>
+        <source>Voice notes to text</source>
+        <translation>Ääniviestit tekstiksi</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <location filename="../unreadinbox.cpp" line="52"/>
+        <source>Unread in all accounts</source>
+        <translation>Lukemattomat kaikilla tileillä</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="57"/>
+        <location filename="../unreadinbox.cpp" line="58"/>
+        <source>Search by name…</source>
+        <translation>Hae nimellä…</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="61"/>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Account</source>
+        <translation>Tili</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="62"/>
+        <location filename="../unreadinbox.cpp" line="152"/>
+        <source>All accounts</source>
+        <translation>Kaikki tilit</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Chat</source>
+        <translation>Keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Unread</source>
+        <translation>Lukemattomat</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Last message</source>
+        <translation>Viimeisin viesti</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="81"/>
+        <source>Open chat</source>
+        <translation>Avaa keskustelu</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="84"/>
+        <source>Mark as read</source>
+        <translation>Merkitse luetuksi</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="86"/>
+        <source>Remind me tomorrow</source>
+        <translation>Muistuta huomenna</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="88"/>
+        <source>Close</source>
+        <translation>Sulje</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="209"/>
+        <source>%1 (muted)</source>
+        <translation>%1 (mykistetty)</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Unread chats: %1</source>
+        <translation>Lukemattomat keskustelut: %1</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Nothing unread.</source>
+        <translation>Ei lukemattomia.</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="233"/>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Lataamattomat tilit näyttävät viimeksi ilmoittamansa tiedot: %1</translation>
+    </message>
+</context>
+<context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="145"/>
+        <location filename="../updatechecker.cpp" line="147"/>
         <source>Could not read the latest release</source>
         <translation>Viimeisintä julkaisua ei voitu lukea</translation>
     </message>
 </context>
 <context>
+    <name>VoiceNotes</name>
+    <message>
+        <location filename="../voicenotes.cpp" line="215"/>
+        <source>It could not be downloaded.</source>
+        <translation>Sitä ei voitu ladata.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="169"/>
+        <source>It could not be transcribed.</source>
+        <translation>Sitä ei voitu litteroida.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="213"/>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Se on pidempi kuin %1 minuuttia.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="172"/>
+        <source>No speech was recognised.</source>
+        <translation>Puhetta ei tunnistettu.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="106"/>
+        <source>Transcribe</source>
+        <translation>Litteroi</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="191"/>
+        <source>Transcribing…</source>
+        <translation>Litteroidaan…</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="164"/>
+        <source>Transcribing… %1%</source>
+        <translation>Litteroidaan… %1%</translation>
+    </message>
+</context>
+<context>
     <name>WebEnginePage</name>
     <message>
-        <location filename="../webenginepage.cpp" line="63"/>
+        <location filename="../webenginepage.cpp" line="73"/>
         <source>Share your screen</source>
         <translation>Jaa näyttösi</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="65"/>
+        <location filename="../webenginepage.cpp" line="75"/>
         <source>Choose what to share:</source>
         <translation>Valitse jaettava kohde:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="77"/>
+        <location filename="../webenginepage.cpp" line="87"/>
         <source>Untitled</source>
         <translation>Nimetön</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="81"/>
+        <location filename="../webenginepage.cpp" line="91"/>
         <source>Screen: </source>
         <translation>Näyttö: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="82"/>
+        <location filename="../webenginepage.cpp" line="92"/>
         <source>Window: </source>
         <translation>Ikkuna: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="189"/>
+        <location filename="../webenginepage.cpp" line="204"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Sallitaanko sovelluksen %1 käyttää sijaintitietojasi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="191"/>
+        <location filename="../webenginepage.cpp" line="206"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Sallitaanko sovelluksen %1 käyttää mikrofoniasi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="193"/>
+        <location filename="../webenginepage.cpp" line="208"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Sallitaanko sovelluksen %1 käyttää verkkokameraasi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="195"/>
+        <location filename="../webenginepage.cpp" line="210"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Sallitaanko sovelluksen %1 käyttää mikrofoniasi ja verkkokameraasi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="197"/>
+        <location filename="../webenginepage.cpp" line="212"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Sallitaanko sovelluksen %1 lukita hiiren osoitin?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="199"/>
+        <location filename="../webenginepage.cpp" line="214"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Sallitaanko sovelluksen %1 kaapata videokuvaa työpöydältäsi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="201"/>
+        <location filename="../webenginepage.cpp" line="216"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Sallitaanko sovelluksen %1 kaapata ääntä ja videokuvaa työpöydältäsi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="204"/>
+        <location filename="../webenginepage.cpp" line="219"/>
         <source>Allow %1 to show notification on your desktop?</source>
         <translation>Sallitaanko sovelluksen %1 näyttää ilmoituksia työpöydälläsi?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="206"/>
+        <location filename="../webenginepage.cpp" line="221"/>
         <source>Allow %1 to read your clipboard? This is needed to paste images into a chat.</source>
         <translation>Sallitaanko sovelluksen %1 lukea leikepöytääsi? Tätä tarvitaan kuvien liittämiseen keskusteluun.</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="209"/>
+        <location filename="../webenginepage.cpp" line="224"/>
         <source>Allow %1 to see the fonts installed on your system?</source>
         <translation>Sallitaanko sovelluksen %1 nähdä järjestelmääsi asennetut fontit?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="229"/>
-        <location filename="../webenginepage.cpp" line="443"/>
+        <location filename="../webenginepage.cpp" line="244"/>
+        <location filename="../webenginepage.cpp" line="489"/>
         <source>Permission Request</source>
         <translation>Käyttöoikeuspyyntö</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="366"/>
-        <location filename="../webenginepage.cpp" line="375"/>
+        <location filename="../webenginepage.cpp" line="412"/>
+        <location filename="../webenginepage.cpp" line="421"/>
         <source>Certificate Error</source>
         <translation>Varmennevirhe</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="395"/>
+        <location filename="../webenginepage.cpp" line="441"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Syötä käyttäjätunnus ja salasana kohteelle &quot;%1&quot; osoitteessa %2</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="425"/>
+        <location filename="../webenginepage.cpp" line="471"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Yhdistä välityspalvelimeen &quot;%1&quot; käyttäen:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="444"/>
+        <location filename="../webenginepage.cpp" line="490"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Sallitaanko sovelluksen %1 avata kaikki %2-linkit?</translation>
     </message>
     <message>
+        <location filename="../webenginepage.cpp" line="322"/>
         <source>The video could not be downloaded. (Click to dismiss.)</source>
         <translation>Videota ei voitu ladata. (Sulje napsauttamalla.)</translation>
     </message>
@@ -4907,546 +5701,6 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Liian suuri liitettäväksi (raja %1 Mt): %2</translation>
-    </message>
-</context>
-<context>
-    <name>MessageProposalDialog</name>
-    <message>
-        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
-        <translation>Tekoälyasiakas haluaa lähettää tämän viestin nimissäsi. Tarkista keskustelu ja teksti ennen hyväksymistä.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t send (%1)</source>
-        <translation>Älä lähetä (%1)</translation>
-    </message>
-    <message>
-        <source>From account: %1</source>
-        <translation>Tililtä: %1</translation>
-    </message>
-    <message>
-        <source>Send</source>
-        <translation>Lähetä</translation>
-    </message>
-    <message>
-        <source>Send this message?</source>
-        <translation>Lähetetäänkö tämä viesti?</translation>
-    </message>
-    <message>
-        <source>To: %1</source>
-        <translation>Vastaanottaja: %1</translation>
-    </message>
-</context>
-<context>
-    <name>MediaTestDialog</name>
-    <message>
-        <source>Test camera, microphone and screen</source>
-        <translation>Testaa kamera, mikrofoni ja näyttö</translation>
-    </message>
-    <message>
-        <source>Test camera</source>
-        <translation>Testaa kamera</translation>
-    </message>
-    <message>
-        <source>Test microphone</source>
-        <translation>Testaa mikrofoni</translation>
-    </message>
-    <message>
-        <source>Test speakers</source>
-        <translation>Testaa kaiuttimet</translation>
-    </message>
-    <message>
-        <source>Test screen sharing</source>
-        <translation>Testaa näytön jakaminen</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Pysäytä</translation>
-    </message>
-    <message>
-        <source>It works.</source>
-        <translation>Se toimii.</translation>
-    </message>
-    <message>
-        <source>Speak: the bar should move.</source>
-        <translation>Puhu: palkin pitäisi liikkua.</translation>
-    </message>
-    <message>
-        <source>You should hear a sound.</source>
-        <translation>Sinun pitäisi kuulla ääni.</translation>
-    </message>
-    <message>
-        <source>Nothing was found. Check that it is connected.</source>
-        <translation>Mitään ei löytynyt. Tarkista, että laite on yhdistetty.</translation>
-    </message>
-    <message>
-        <source>Access was refused.</source>
-        <translation>Käyttö estettiin.</translation>
-    </message>
-    <message>
-        <source>Another program may be using it.</source>
-        <translation>Toinen ohjelma saattaa käyttää sitä.</translation>
-    </message>
-    <message>
-        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
-        <translation>Se on päällä, mutta mitään ei tule läpi. Tarkista, ettei sitä ole mykistetty tai peitetty.</translation>
-    </message>
-    <message>
-        <source>It did not work: %1</source>
-        <translation>Se ei toiminut: %1</translation>
-    </message>
-    <message>
-        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
-        <translation>WhatsAppilla ei ole lupaa käyttää sitä. Muuta tämä kohdassa Asetukset, Käyttöoikeudet.</translation>
-    </message>
-    <message>
-        <source>Nothing is recorded or sent.</source>
-        <translation>Mitään ei tallenneta eikä lähetetä.</translation>
-    </message>
-</context>
-<context>
-    <name>AwaitingReplyDialog</name>
-    <message>
-        <source>Chat</source>
-        <translation>Keskustelu</translation>
-    </message>
-    <message>
-        <source>Chats waiting: %1</source>
-        <translation>Odottavat keskustelut: %1</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sulje</translation>
-    </message>
-    <message>
-        <source>Days without an answer:</source>
-        <translation>Päiviä ilman vastausta:</translation>
-    </message>
-    <message>
-        <source>Include groups</source>
-        <translation>Sisällytä ryhmät</translation>
-    </message>
-    <message>
-        <source>Nobody owes you a reply.</source>
-        <translation>Kukaan ei ole sinulle vastausta velkaa.</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Avaa keskustelu</translation>
-    </message>
-    <message>
-        <source>Reading your chats…</source>
-        <translation>Luetaan keskustelujasi…</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Muistuta huomenna</translation>
-    </message>
-    <message>
-        <source>Waiting for a reply</source>
-        <translation>Odottaa vastausta</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
-    </message>
-    <message>
-        <source>Your last message</source>
-        <translation>Viimeisin viestisi</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExportDialog</name>
-    <message>
-        <source>%1: %2 messages</source>
-        <translation>%1: %2 viestiä</translation>
-    </message>
-    <message>
-        <source>Change…</source>
-        <translation>Vaihda…</translation>
-    </message>
-    <message>
-        <source>Chats</source>
-        <translation>Keskustelut</translation>
-    </message>
-    <message>
-        <source>Chats exported: %1. New messages: %2.</source>
-        <translation>Vietyjä keskusteluja: %1. Uusia viestejä: %2.</translation>
-    </message>
-    <message>
-        <source>Choose a folder for the exported chats</source>
-        <translation>Valitse kansio viedyille keskusteluille</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sulje</translation>
-    </message>
-    <message>
-        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
-        <translation>Jokainen keskustelu tallennetaan omaan kansioonsa. Keskusteluja ei avata eikä merkitä luetuiksi. Viestit, jotka WhatsApp säilyttää vain puhelimessasi, jätetään pois.</translation>
-    </message>
-    <message>
-        <source>Export</source>
-        <translation>Vie</translation>
-    </message>
-    <message>
-        <source>Export several chats</source>
-        <translation>Vie useita keskusteluja</translation>
-    </message>
-    <message>
-        <source>Filter chats</source>
-        <translation>Suodata keskusteluja</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation>Kansio</translation>
-    </message>
-    <message>
-        <source>Include photos, videos, audio and documents</source>
-        <translation>Sisällytä kuvat, videot, äänet ja asiakirjat</translation>
-    </message>
-    <message>
-        <source>Not exported:</source>
-        <translation>Ei viety:</translation>
-    </message>
-    <message>
-        <source>Only what is new since the last export</source>
-        <translation>Vain edellisen viennin jälkeen tulleet uudet</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Avaa kansio</translation>
-    </message>
-    <message>
-        <source>Select all</source>
-        <translation>Valitse kaikki</translation>
-    </message>
-    <message>
-        <source>Select none</source>
-        <translation>Poista valinnat</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Pysäytä</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp ei antanut keskusteluluetteloa. Odota, kunnes se on latautunut.</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExporter</name>
-    <message>
-        <source>The account was closed.</source>
-        <translation>Tili suljettiin.</translation>
-    </message>
-    <message>
-        <source>The files could not be written.</source>
-        <translation>Tiedostoja ei voitu kirjoittaa.</translation>
-    </message>
-    <message>
-        <source>The folder could not be created.</source>
-        <translation>Kansiota ei voitu luoda.</translation>
-    </message>
-    <message>
-        <source>The previous export could not be read, so it was left alone.</source>
-        <translation>Edellistä vientiä ei voitu lukea, joten se jätettiin ennalleen.</translation>
-    </message>
-    <message>
-        <source>WhatsApp was reloaded.</source>
-        <translation>WhatsApp ladattiin uudelleen.</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadFolders</name>
-    <message>
-        <source>Audio</source>
-        <translation>Äänet</translation>
-    </message>
-    <message>
-        <source>Documents</source>
-        <translation>Asiakirjat</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Kuvat</translation>
-    </message>
-    <message>
-        <source>Videos</source>
-        <translation>Videot</translation>
-    </message>
-</context>
-<context>
-    <name>MediaFetch</name>
-    <message>
-        <source>Close</source>
-        <translation>Sulje</translation>
-    </message>
-    <message>
-        <source>Open with the system player</source>
-        <translation>Avaa järjestelmän soittimella</translation>
-    </message>
-    <message>
-        <source>Opening…</source>
-        <translation>Avataan…</translation>
-    </message>
-    <message>
-        <source>This video cannot be played here.</source>
-        <translation>Tätä videota ei voi toistaa täällä.</translation>
-    </message>
-</context>
-<context>
-    <name>UnreadInboxDialog</name>
-    <message>
-        <source>Unread in all accounts</source>
-        <translation>Lukemattomat kaikilla tileillä</translation>
-    </message>
-    <message>
-        <source>Search by name…</source>
-        <translation>Hae nimellä…</translation>
-    </message>
-    <message>
-        <source>Account</source>
-        <translation>Tili</translation>
-    </message>
-    <message>
-        <source>All accounts</source>
-        <translation>Kaikki tilit</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Keskustelu</translation>
-    </message>
-    <message>
-        <source>Unread</source>
-        <translation>Lukemattomat</translation>
-    </message>
-    <message>
-        <source>Last message</source>
-        <translation>Viimeisin viesti</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Avaa keskustelu</translation>
-    </message>
-    <message>
-        <source>Mark as read</source>
-        <translation>Merkitse luetuksi</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Muistuta huomenna</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sulje</translation>
-    </message>
-    <message>
-        <source>%1 (muted)</source>
-        <translation>%1 (mykistetty)</translation>
-    </message>
-    <message>
-        <source>Unread chats: %1</source>
-        <translation>Lukemattomat keskustelut: %1</translation>
-    </message>
-    <message>
-        <source>Nothing unread.</source>
-        <translation>Ei lukemattomia.</translation>
-    </message>
-    <message>
-        <source>Accounts not loaded show what they last reported: %1</source>
-        <translation>Lataamattomat tilit näyttävät viimeksi ilmoittamansa tiedot: %1</translation>
-    </message>
-</context>
-<context>
-    <name>Speech</name>
-    <message>
-        <source>Balanced (190 MB)</source>
-        <translation>Tasapainoinen (190 Mt)</translation>
-    </message>
-    <message>
-        <source>Fast (60 MB)</source>
-        <translation>Nopea (60 Mt)</translation>
-    </message>
-    <message>
-        <source>Most accurate, slow (575 MB)</source>
-        <translation>Tarkin, hidas (575 Mt)</translation>
-    </message>
-</context>
-<context>
-    <name>SpeechSettings</name>
-    <message>
-        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
-        <translation>Lisää painikkeen jokaiseen ääniviestiin. Ääni ei koskaan poistu tältä tietokoneelta, eikä toiselle henkilölle kerrota, että olet kuunnellut viestin. Vain malli ladataan kerran osoitteesta huggingface.co. Tekstissä voi olla virheitä.</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation>Peruuta</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation>Poista</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation>Lataa</translation>
-    </message>
-    <message>
-        <source>Model</source>
-        <translation>Malli</translation>
-    </message>
-    <message>
-        <source>The downloaded file is damaged. Try again.</source>
-        <translation>Ladattu tiedosto on vioittunut. Yritä uudelleen.</translation>
-    </message>
-    <message>
-        <source>The model could not be downloaded. Try again.</source>
-        <translation>Mallia ei voitu ladata. Yritä uudelleen.</translation>
-    </message>
-    <message>
-        <source>There is not enough free space on the disk.</source>
-        <translation>Levyllä ei ole tarpeeksi vapaata tilaa.</translation>
-    </message>
-    <message>
-        <source>This processor or this build of Whatly cannot do it.</source>
-        <translation>Tämä suoritin tai tämä Whatlyn koontiversio ei pysty siihen.</translation>
-    </message>
-    <message>
-        <source>Transcribe voice notes on this computer</source>
-        <translation>Litteroi ääniviestit tällä tietokoneella</translation>
-    </message>
-    <message>
-        <source>Voice notes to text</source>
-        <translation>Ääniviestit tekstiksi</translation>
-    </message>
-</context>
-<context>
-    <name>VoiceNotes</name>
-    <message>
-        <source>It could not be downloaded.</source>
-        <translation>Sitä ei voitu ladata.</translation>
-    </message>
-    <message>
-        <source>It could not be transcribed.</source>
-        <translation>Sitä ei voitu litteroida.</translation>
-    </message>
-    <message>
-        <source>It is longer than %1 minutes.</source>
-        <translation>Se on pidempi kuin %1 minuuttia.</translation>
-    </message>
-    <message>
-        <source>No speech was recognised.</source>
-        <translation>Puhetta ei tunnistettu.</translation>
-    </message>
-    <message>
-        <source>Transcribe</source>
-        <translation>Litteroi</translation>
-    </message>
-    <message>
-        <source>Transcribing…</source>
-        <translation>Litteroidaan…</translation>
-    </message>
-    <message>
-        <source>Transcribing… %1%</source>
-        <translation>Litteroidaan… %1%</translation>
-    </message>
-</context>
-<context>
-    <name>ChatSearchDialog</name>
-    <message>
-        <source>All chats</source>
-        <translation>Kaikki keskustelut</translation>
-    </message>
-    <message>
-        <source>Any date</source>
-        <translation>Mikä tahansa päivä</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Keskustelu</translation>
-    </message>
-    <message>
-        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
-        <translation>Keskusteluja: %1. Viestejä: %2. Haku kattaa vain viemäsi keskustelut.</translation>
-    </message>
-    <message>
-        <source>Choose the folder with the exported chats</source>
-        <translation>Valitse kansio, jossa viedyt keskustelut ovat</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Sulje</translation>
-    </message>
-    <message>
-        <source>Date</source>
-        <translation>Päivämäärä</translation>
-    </message>
-    <message>
-        <source>Found: %1.</source>
-        <translation>Löytyi: %1.</translation>
-    </message>
-    <message>
-        <source>Found: %1. The newest %2 are shown.</source>
-        <translation>Löytyi: %1. Näytetään uusimmat %2.</translation>
-    </message>
-    <message>
-        <source>From</source>
-        <translation>Alkaen</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>Viimeiset 12 kuukautta</translation>
-    </message>
-    <message>
-        <source>Last 30 days</source>
-        <translation>Viimeiset 30 päivää</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>Viimeiset 7 päivää</translation>
-    </message>
-    <message>
-        <source>Message</source>
-        <translation>Viesti</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Avaa keskustelu</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Avaa kansio</translation>
-    </message>
-    <message>
-        <source>Reading the exported chats…</source>
-        <translation>Luetaan vietyjä keskusteluja…</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation>Tulokset</translation>
-    </message>
-    <message>
-        <source>Search exported chats</source>
-        <translation>Hae viedyistä keskusteluista</translation>
-    </message>
-    <message>
-        <source>Search in all chats</source>
-        <translation>Hae kaikista keskusteluista</translation>
-    </message>
-    <message>
-        <source>Search in another folder…</source>
-        <translation>Hae toisesta kansiosta…</translation>
-    </message>
-    <message>
-        <source>The message and those around it</source>
-        <translation>Viesti ja sitä ympäröivät viestit</translation>
-    </message>
-    <message>
-        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
-        <translation>Kansiossa %1 ei ole vietyjä keskusteluja. Käytä ensin toimintoa ”Vie useita keskusteluja”.</translation>
-    </message>
-    <message>
-        <source>You</source>
-        <translation>Sinä</translation>
     </message>
 </context>
 </TS>

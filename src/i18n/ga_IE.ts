@@ -4,23 +4,23 @@
 <context>
     <name>About</name>
     <message>
-        <location filename="../about.cpp" line="88"/>
+        <location filename="../about.cpp" line="95"/>
         <source>Version: </source>
         <translation>Leagan: </translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="144"/>
+        <location filename="../about.cpp" line="151"/>
         <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Tuairiscigh Fabht</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="145"/>
+        <location filename="../about.cpp" line="152"/>
         <source>The debug information was too long for the browser to carry, so it has been copied to your clipboard instead. Paste it into the issue.</source>
         <translation>Bhí an fhaisnéis dífhabhtaithe rófhada don bhrabhsálaí a iompar, mar sin cóipeáladh go dtí do ghearrthaisce ina ionad í. Greamaigh isteach sa tuairisc í.</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="152"/>
+        <location filename="../about.cpp" line="159"/>
         <source> | About</source>
         <translation> | Faoi</translation>
     </message>
@@ -93,27 +93,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AiClient</name>
     <message>
-        <location filename="../aiassistant.cpp" line="241"/>
+        <location filename="../aiassistant.cpp" line="239"/>
         <source>No AI endpoint is configured (Settings → AI assistant).</source>
         <translation>Níl aon chríochphointe IS cumraithe (Socruithe → Cúntóir IS).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="245"/>
+        <location filename="../aiassistant.cpp" line="243"/>
         <source>No AI model is configured (Settings → AI assistant).</source>
         <translation>Níl aon mhúnla IS cumraithe (Socruithe → Cúntóir IS).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="249"/>
+        <location filename="../aiassistant.cpp" line="247"/>
         <source>There is nothing to send to the assistant.</source>
         <translation>Níl aon rud le seoladh chuig an gcúntóir.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="289"/>
+        <location filename="../aiassistant.cpp" line="287"/>
         <source>The assistant took too long and was cancelled.</source>
         <translation>Thóg an cúntóir rófhada agus cuireadh ar ceal é.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="292"/>
+        <location filename="../aiassistant.cpp" line="290"/>
         <source>The assistant request failed.</source>
         <translation>Theip ar iarratas an chúntóra.</translation>
     </message>
@@ -176,6 +176,199 @@ Please try again.</source>
     </message>
 </context>
 <context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Chat</source>
+        <translation>Comhrá</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="184"/>
+        <source>Chats waiting: %1</source>
+        <translation>Comhráite ag fanacht: %1</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="99"/>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="70"/>
+        <source>Days without an answer:</source>
+        <translation>Laethanta gan freagra:</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="75"/>
+        <source>Include groups</source>
+        <translation>Cuir grúpaí san áireamh</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="185"/>
+        <source>Nobody owes you a reply.</source>
+        <translation>Níl freagra ag dul duit ó aon duine.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="95"/>
+        <source>Open chat</source>
+        <translation>Oscail an comhrá</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="91"/>
+        <source>Reading your chats…</source>
+        <translation>Do chomhráite á léamh…</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="97"/>
+        <source>Remind me tomorrow</source>
+        <translation>Cuir i gcuimhne dom amárach</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="65"/>
+        <source>Waiting for a reply</source>
+        <translation>Ag fanacht le freagra</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="158"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Níor thug WhatsApp liosta na gcomhráite. Fan go dtí go mbeidh sé lódáilte.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Your last message</source>
+        <translation>Do theachtaireacht dheireanach</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="502"/>
+        <source>%1: %2 messages</source>
+        <translation>%1: %2 teachtaireacht</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="444"/>
+        <source>Change…</source>
+        <translation>Athraigh…</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="430"/>
+        <source>Chats</source>
+        <translation>Comhráite</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="514"/>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Comhráite easpórtáilte: %1. Teachtaireachtaí nua: %2.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="481"/>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Roghnaigh fillteán do na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="458"/>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="413"/>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Téann gach comhrá isteach ina fhillteán féin. Ní osclaítear na comhráite ná ní mharcáiltear mar léite iad. Fágtar ar lár teachtaireachtaí nach gcoinníonn WhatsApp ach ar do ghuthán.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="454"/>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Export</source>
+        <translation>Easpórtáil</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="408"/>
+        <source>Export several chats</source>
+        <translation>Easpórtáil roinnt comhráite</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="419"/>
+        <source>Filter chats</source>
+        <translation>Scag comhráite</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="443"/>
+        <source>Folder</source>
+        <translation>Fillteán</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="435"/>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Cuir grianghraif, físeáin, fuaim agus doiciméid san áireamh</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="516"/>
+        <source>Not exported:</source>
+        <translation>Gan easpórtáil:</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="433"/>
+        <source>Only what is new since the last export</source>
+        <translation>Na rudaí nua ón easpórtáil dheireanach amháin</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="457"/>
+        <source>Open folder</source>
+        <translation>Oscail an fillteán</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="421"/>
+        <source>Select all</source>
+        <translation>Roghnaigh gach rud</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="422"/>
+        <source>Select none</source>
+        <translation>Ná roghnaigh aon rud</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="541"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>Níor thug WhatsApp liosta na gcomhráite. Fan go dtí go mbeidh sé lódáilte.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="192"/>
+        <source>The account was closed.</source>
+        <translation>Dúnadh an cuntas.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="355"/>
+        <location filename="../bulkexport.cpp" line="383"/>
+        <source>The files could not be written.</source>
+        <translation>Níorbh fhéidir na comhaid a scríobh.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="262"/>
+        <location filename="../bulkexport.cpp" line="278"/>
+        <source>The folder could not be created.</source>
+        <translation>Níorbh fhéidir an fillteán a chruthú.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="273"/>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Níorbh fhéidir an easpórtáil roimhe seo a léamh, mar sin fágadh mar a bhí í.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="292"/>
+        <location filename="../bulkexport.cpp" line="300"/>
+        <source>WhatsApp was reloaded.</source>
+        <translation>Athlódáladh WhatsApp.</translation>
+    </message>
+</context>
+<context>
     <name>CertificateErrorDialog</name>
     <message>
         <location filename="../certificateerrordialog.ui" line="14"/>
@@ -221,6 +414,131 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Díbir</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <location filename="../chatsearch.cpp" line="258"/>
+        <source>All chats</source>
+        <translation>Gach comhrá</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="152"/>
+        <source>Any date</source>
+        <translation>Dáta ar bith</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="147"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Chat</source>
+        <translation>Comhrá</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="296"/>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Comhráite: %1. Teachtaireachtaí: %2. Ní chuardaítear ach an méid atá easpórtáilte agat.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="224"/>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Roghnaigh an fillteán ina bhfuil na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="188"/>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="151"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Date</source>
+        <translation>Dáta</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="302"/>
+        <source>Found: %1.</source>
+        <translation>Aimsithe: %1.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="299"/>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Aimsithe: %1. Taispeántar na cinn is nuaí (%2).</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>From</source>
+        <translation>Ó</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="155"/>
+        <source>Last 12 months</source>
+        <translation>An 12 mhí seo caite</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="154"/>
+        <source>Last 30 days</source>
+        <translation>An 30 lá seo caite</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="153"/>
+        <source>Last 7 days</source>
+        <translation>An 7 lá seo caite</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Message</source>
+        <translation>Teachtaireacht</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="185"/>
+        <source>Open chat</source>
+        <translation>Oscail an comhrá</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="186"/>
+        <source>Open folder</source>
+        <translation>Oscail an fillteán</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="245"/>
+        <source>Reading the exported chats…</source>
+        <translation>Na comhráite easpórtáilte á léamh…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="164"/>
+        <source>Results</source>
+        <translation>Torthaí</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="138"/>
+        <source>Search exported chats</source>
+        <translation>Cuardaigh na comhráite easpórtáilte</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="143"/>
+        <source>Search in all chats</source>
+        <translation>Cuardaigh i ngach comhrá</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="187"/>
+        <source>Search in another folder…</source>
+        <translation>Cuardaigh i bhfillteán eile…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="172"/>
+        <source>The message and those around it</source>
+        <translation>An teachtaireacht agus na cinn timpeall uirthi</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="273"/>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>Níl aon chomhrá easpórtáilte in %1. Úsáid “Easpórtáil roinnt comhráite” ar dtús.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="54"/>
+        <source>You</source>
+        <translation>Tusa</translation>
     </message>
 </context>
 <context>
@@ -356,6 +674,29 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>DownloadFolders</name>
+    <message>
+        <location filename="../downloadfolders.cpp" line="30"/>
+        <source>Audio</source>
+        <translation>Fuaim</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="31"/>
+        <source>Documents</source>
+        <translation>Doiciméid</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="26"/>
+        <source>Images</source>
+        <translation>Íomhánna</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="28"/>
+        <source>Videos</source>
+        <translation>Físeáin</translation>
+    </message>
+</context>
+<context>
     <name>DownloadManagerWidget</name>
     <message>
         <location filename="../downloadmanagerwidget.ui" line="20"/>
@@ -388,12 +729,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Oscail comhadlann na n-íoslódálacha</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="43"/>
+        <location filename="../downloadmanagerwidget.cpp" line="78"/>
         <source>File with same name already exist!</source>
         <translation>Tá comhad leis an ainm céanna ann cheana!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="44"/>
+        <location filename="../downloadmanagerwidget.cpp" line="79"/>
         <source>Save file with a new name?</source>
         <translation>Sábháil an comhad faoi ainm nua?</translation>
     </message>
@@ -412,57 +753,57 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Oscail an comhad le feidhmchlár an chórais</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="58"/>
+        <location filename="../downloadwidget.cpp" line="59"/>
         <source>%L1 B</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="60"/>
+        <location filename="../downloadwidget.cpp" line="61"/>
         <source>%L1 KiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="62"/>
+        <location filename="../downloadwidget.cpp" line="63"/>
         <source>%L1 MiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="64"/>
+        <location filename="../downloadwidget.cpp" line="65"/>
         <source>%L1 GiB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="86"/>
+        <location filename="../downloadwidget.cpp" line="87"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
         <translation>%p% - %1 as %2 íoslódáilte - %3/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="94"/>
+        <location filename="../downloadwidget.cpp" line="95"/>
         <source>unknown size - %1 downloaded - %2/s</source>
         <translation>méid anaithnid - %1 íoslódáilte - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="103"/>
+        <location filename="../downloadwidget.cpp" line="104"/>
         <source>completed - %1 downloaded - %2/s</source>
         <translation>críochnaithe - %1 íoslódáilte - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="111"/>
+        <location filename="../downloadwidget.cpp" line="112"/>
         <source>cancelled - %1 downloaded - %2/s</source>
         <translation>curtha ar ceal - %1 íoslódáilte - %2/s</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="119"/>
+        <location filename="../downloadwidget.cpp" line="120"/>
         <source>interrupted: %1</source>
         <translation>curtha isteach air: %1</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="127"/>
+        <location filename="../downloadwidget.cpp" line="128"/>
         <source>Stop downloading</source>
         <translation>Stop den íoslódáil</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="131"/>
+        <location filename="../downloadwidget.cpp" line="132"/>
         <source>Remove from list</source>
         <translation>Bain den liosta</translation>
     </message>
@@ -580,468 +921,476 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="128"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1417"/>
+        <location filename="../mainwindow_messages.cpp" line="165"/>
+        <location filename="../mainwindow_messages.cpp" line="280"/>
         <source>No WhatsApp window is open</source>
         <translation>Níl aon fhuinneog WhatsApp oscailte</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder</source>
         <translation>Meabhrúchán</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder: %1</source>
         <translation>Meabhrúchán: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Tá Whatly %1 ar fáil. Nuashonraigh é trí Flathub nó trí d&apos;ionad bogearraí.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="282"/>
+        <location filename="../mainwindow.cpp" line="294"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Tá Whatly %1 ar fáil. Nuashonraigh é le do bhainisteoir pacáistí.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="287"/>
+        <location filename="../mainwindow.cpp" line="299"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Tá Whatly %1 ar fáil. Roghnaigh Nuashonraigh anois chun na codanna a d&apos;athraigh amháin a fháil agus nuashonrú ar an láthair.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="290"/>
+        <location filename="../mainwindow.cpp" line="302"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Tá Whatly %1 ar fáil. Is féidir leis an AppImage seo é féin a nuashonrú ar an láthair le AppImageUpdate, gan ach na codanna a d&apos;athraigh a fháil.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="309"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Tá Whatly %1 ar fáil. Cliceáil chun an leathanach íoslódála a oscailt.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="308"/>
-        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow.cpp" line="324"/>
+        <location filename="../mainwindow.cpp" line="346"/>
         <source>Update available</source>
         <translation>Nuashonrú ar fáil</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="311"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="327"/>
+        <location filename="../mainwindow_notifications.cpp" line="192"/>
         <source>Open</source>
         <translation>Oscail</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="314"/>
+        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow_update.cpp" line="192"/>
         <source>Update now</source>
         <translation>Nuashonraigh anois</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="948"/>
-        <location filename="../mainwindow.cpp" line="957"/>
+        <location filename="../mainwindow.cpp" line="614"/>
+        <location filename="../mainwindow.cpp" line="623"/>
         <source>Diagnostics</source>
         <translation>Diagnóisic</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1055"/>
-        <location filename="../mainwindow.cpp" line="1061"/>
-        <location filename="../mainwindow_webengine.cpp" line="1052"/>
-        <location filename="../mainwindow_webengine.cpp" line="1055"/>
+        <location filename="../mainwindow.cpp" line="721"/>
+        <location filename="../mainwindow.cpp" line="727"/>
+        <location filename="../mainwindow_webengine.cpp" line="361"/>
+        <location filename="../mainwindow_webengine.cpp" line="364"/>
         <source>| Error</source>
         <translation>| Earráid</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="722"/>
         <source>Unlock to access Settings.</source>
         <translation>Díghlasáil chun rochtain a fháil ar Socruithe.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1062"/>
+        <location filename="../mainwindow.cpp" line="728"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1083"/>
+        <location filename="../mainwindow.cpp" line="749"/>
         <source> | Action required</source>
         <translation> | Gníomh ag teastáil</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1084"/>
+        <location filename="../mainwindow.cpp" line="750"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>Ní mór an leathanach a athlódáil chun leanúint ar aghaidh.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1263"/>
-        <location filename="../mainwindow.cpp" line="2003"/>
-        <location filename="../mainwindow_webengine.cpp" line="1806"/>
+        <location filename="../mainwindow_messages.cpp" line="42"/>
+        <location filename="../mainwindow_messages.cpp" line="369"/>
+        <location filename="../mainwindow_notifications.cpp" line="461"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Tá Whatly faoi ghlas. Díghlasáil é chun teachtaireachtaí a sheoladh.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1274"/>
+        <location filename="../mainwindow_messages.cpp" line="53"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Teastaíonn uimhir ghutháin mar fhaighteoir ón Cloud API.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow_messages.cpp" line="58"/>
         <source>The Cloud API is not configured.</source>
         <translation>Níl an Cloud API cumraithe.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1288"/>
+        <location filename="../mainwindow_messages.cpp" line="67"/>
         <source>Cloud API send failed: %1</source>
         <translation>Theip ar sheoladh tríd an Cloud API: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow_messages.cpp" line="92"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Níorbh fhéidir an faighteoir a thuiscint: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
-        <location filename="../mainwindow.cpp" line="1423"/>
+        <location filename="../mainwindow_messages.cpp" line="190"/>
+        <location filename="../mainwindow_messages.cpp" line="286"/>
         <source>Could not read the file to send: %1</source>
         <translation>Níorbh fhéidir an comhad le seoladh a léamh: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1351"/>
-        <location filename="../mainwindow.cpp" line="1433"/>
+        <location filename="../mainwindow_messages.cpp" line="199"/>
+        <location filename="../mainwindow_messages.cpp" line="296"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>Tá an comhad rómhór le seoladh thar an gcúl-inneall gréasáin.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1376"/>
+        <location filename="../mainwindow_messages.cpp" line="224"/>
         <source>Opening the group and sending…</source>
         <translation>Ag oscailt an ghrúpa agus ag seoladh…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1377"/>
+        <location filename="../mainwindow_messages.cpp" line="225"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>Ag oscailt an chomhrá le &quot;%1&quot; agus ag seoladh…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1408"/>
+        <location filename="../mainwindow_messages.cpp" line="271"/>
         <source>The local API could not start: %1</source>
         <translation>Níorbh fhéidir an API áitiúil a thosú: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1562"/>
-        <location filename="../mainwindow.cpp" line="1570"/>
-        <location filename="../mainwindow.cpp" line="1593"/>
-        <location filename="../mainwindow.cpp" line="1634"/>
-        <location filename="../mainwindow.cpp" line="1661"/>
-        <location filename="../mainwindow.cpp" line="1685"/>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow_update.cpp" line="42"/>
+        <location filename="../mainwindow_update.cpp" line="50"/>
+        <location filename="../mainwindow_update.cpp" line="73"/>
+        <location filename="../mainwindow_update.cpp" line="114"/>
+        <location filename="../mainwindow_update.cpp" line="141"/>
+        <location filename="../mainwindow_update.cpp" line="165"/>
+        <location filename="../mainwindow_update.cpp" line="176"/>
+        <location filename="../mainwindow_update.cpp" line="185"/>
+        <location filename="../mainwindow_update.cpp" line="207"/>
+        <location filename="../mainwindow_update.cpp" line="227"/>
+        <location filename="../mainwindow_update.cpp" line="242"/>
         <source>Software update</source>
         <translation>Nuashonrú bogearraí</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1563"/>
+        <location filename="../mainwindow_update.cpp" line="43"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Tá Whatly cothrom le dáta (leagan %1).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1571"/>
+        <location filename="../mainwindow_update.cpp" line="51"/>
         <source>Could not check for updates: %1</source>
         <translation>Níorbh fhéidir seiceáil le haghaidh nuashonruithe: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Updating Whatly…</source>
         <translation>Whatly á nuashonrú…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1651"/>
+        <location filename="../mainwindow_chattools.cpp" line="49"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Cancel</source>
         <translation>Cealaigh</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow_update.cpp" line="115"/>
+        <location filename="../mainwindow_update.cpp" line="230"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>Níorbh fhéidir an nuashonrú a chríochnú. Is féidir leat an leagan nua a íoslódáil ón leathanach eisiúna ina ionad.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1658"/>
+        <location filename="../mainwindow_update.cpp" line="138"/>
         <source>The previous version has been restored.</source>
         <translation>Athchóiríodh an leagan roimhe seo.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1662"/>
+        <location filename="../mainwindow_update.cpp" line="142"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>Theip ar fhíorú sínithe an nuashonraithe íoslódáilte agus níor cuireadh i bhfeidhm é.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1678"/>
+        <location filename="../mainwindow_update.cpp" line="158"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Nuashonraíodh Whatly, ach níorbh fhéidir a shíniú a fhíorú. Atosaigh anois chun an leagan nua a úsáid?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow_update.cpp" line="160"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Nuashonraíodh Whatly. Atosaigh anois chun an leagan nua a úsáid?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1697"/>
+        <location filename="../mainwindow_update.cpp" line="177"/>
+        <location filename="../mainwindow_update.cpp" line="243"/>
         <source>The update tool could not be started.</source>
         <translation>Níorbh fhéidir an uirlis nuashonraithe a thosú.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1723"/>
+        <location filename="../mainwindow_update.cpp" line="280"/>
         <source>Restart</source>
         <translation>Atosaigh</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1724"/>
+        <location filename="../mainwindow_update.cpp" line="281"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Níorbh fhéidir le Whatly cás nua a thosú, mar sin níor dhún sé an ceann seo. Scoir de agus athoscail é, le do thoil.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1861"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Expand the chat list</source>
         <translation>Leathnaigh liosta na gcomhráite</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow.cpp" line="881"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Collapse the chat list</source>
         <translation>Laghdaigh liosta na gcomhráite</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2025"/>
+        <location filename="../mainwindow_messages.cpp" line="391"/>
         <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Comhrá Nua</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2026"/>
+        <location filename="../mainwindow_messages.cpp" line="392"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Iontráil uimhir bhailí WhatsApp le cód tíre (m.sh. +353XXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="925"/>
         <source>Rate Application</source>
         <translation>Rátáil an Feidhmchlár</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="323"/>
+        <location filename="../mainwindow_accounts.cpp" line="176"/>
         <source>Connection to WhatsApp Web lost. Reconnecting…</source>
         <translation>Cailleadh an ceangal le WhatsApp Web. Ag athcheangal…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="324"/>
+        <location filename="../mainwindow_accounts.cpp" line="177"/>
         <source>Retry now</source>
         <translation>Bain triail eile as anois</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="325"/>
+        <location filename="../mainwindow_accounts.cpp" line="178"/>
         <source>Dismiss</source>
         <translation>Díbir</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="448"/>
+        <location filename="../mainwindow_accounts.cpp" line="304"/>
         <source>Switch to account: %1</source>
         <translation>Athraigh go cuntas: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="451"/>
-        <location filename="../mainwindow_tray.cpp" line="329"/>
+        <location filename="../mainwindow_accounts.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="352"/>
         <source>Add account…</source>
         <translation>Cuir cuntas leis…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="452"/>
+        <location filename="../mainwindow_accounts.cpp" line="308"/>
         <source>Quick message…</source>
         <translation>Teachtaireacht thapa…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="454"/>
+        <location filename="../mainwindow_accounts.cpp" line="310"/>
         <source>Disable DND on screen lock</source>
         <translation>Díchumasaigh Ná Cuir Isteach nuair a bhíonn an scáileán faoi ghlas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="455"/>
+        <location filename="../mainwindow_accounts.cpp" line="311"/>
         <source>Enable DND on screen lock</source>
         <translation>Cumasaigh Ná Cuir Isteach nuair a bhíonn an scáileán faoi ghlas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="461"/>
+        <location filename="../mainwindow_accounts.cpp" line="317"/>
         <source>Disable auto-reply on screen lock</source>
         <translation>Díchumasaigh uathfhreagra nuair a bhíonn an scáileán faoi ghlas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="462"/>
+        <location filename="../mainwindow_accounts.cpp" line="318"/>
         <source>Enable auto-reply on screen lock</source>
         <translation>Cumasaigh uathfhreagra nuair a bhíonn an scáileán faoi ghlas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="468"/>
+        <location filename="../mainwindow_accounts.cpp" line="324"/>
         <source>Disable 30-day cache auto-cleanup</source>
         <translation>Díchumasaigh uathghlanadh taisce 30 lá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="469"/>
+        <location filename="../mainwindow_accounts.cpp" line="325"/>
         <source>Enable 30-day cache auto-cleanup</source>
         <translation>Cumasaigh uathghlanadh taisce 30 lá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="479"/>
+        <location filename="../mainwindow_accounts.cpp" line="335"/>
         <source>Annotate &amp; paste image…</source>
         <translation>Anótáil &amp; greamaigh íomhá…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="485"/>
+        <location filename="../mainwindow_accounts.cpp" line="341"/>
         <source>Choose image to annotate</source>
         <translation>Roghnaigh íomhá le hanótáil</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="486"/>
+        <location filename="../mainwindow_accounts.cpp" line="342"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
         <translation>Íomhánna (*.png *.jpg *.jpeg *.webp *.bmp);;Gach comhad (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="504"/>
+        <location filename="../mainwindow_accounts.cpp" line="360"/>
         <source>Insert: %1</source>
         <translation>Ionsáigh: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="548"/>
+        <location filename="../mainwindow_accounts.cpp" line="404"/>
         <source>Chat: %1 (%2)</source>
         <translation>Comhrá: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="549"/>
+        <location filename="../mainwindow_accounts.cpp" line="405"/>
         <source>Chat: %1</source>
         <translation>Comhrá: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="850"/>
+        <location filename="../mainwindow_grid.cpp" line="273"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 neamhléite</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1658"/>
-        <location filename="../mainwindow_accounts.cpp" line="2295"/>
+        <location filename="../mainwindow_detached.cpp" line="586"/>
+        <location filename="../mainwindow_accounts.cpp" line="716"/>
         <source>Add another account</source>
         <translation>Cuir cuntas eile leis</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1687"/>
-        <location filename="../mainwindow_accounts.cpp" line="1717"/>
+        <location filename="../mainwindow_unread.cpp" line="302"/>
+        <location filename="../mainwindow_unread.cpp" line="332"/>
         <source>Restore</source>
         <translation>Athchóirigh</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chats</source>
         <translation>comhrá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_chattools.cpp" line="125"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chat</source>
         <translation>comhrá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1763"/>
+        <location filename="../mainwindow_accounts.cpp" line="741"/>
         <source>Add account</source>
         <translation>Cuir cuntas leis</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1764"/>
+        <location filename="../mainwindow_accounts.cpp" line="742"/>
         <source>Name for the new account:</source>
         <translation>Ainm don chuntas nua:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1765"/>
-        <location filename="../mainwindow_accounts.cpp" line="2633"/>
-        <location filename="../mainwindow_accounts.cpp" line="2638"/>
+        <location filename="../mainwindow_accounts.cpp" line="743"/>
+        <location filename="../mainwindow_accounts.cpp" line="874"/>
+        <location filename="../mainwindow_accounts.cpp" line="879"/>
         <source>Account %1</source>
         <translation>Cuntas %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Rename account</source>
         <translation>Athainmnigh an cuntas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Account name:</source>
         <translation>Ainm an chuntais:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2314"/>
+        <location filename="../mainwindow_detached.cpp" line="605"/>
         <source>Tip: give an account its own window</source>
         <translation>Leid: tabhair a fhuinneog féin do chuntas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2315"/>
+        <location filename="../mainwindow_detached.cpp" line="606"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2627"/>
-        <location filename="../mainwindow_accounts.cpp" line="2631"/>
+        <location filename="../mainwindow_accounts.cpp" line="868"/>
+        <location filename="../mainwindow_accounts.cpp" line="872"/>
         <source>Account 1</source>
         <translation>Cuntas 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2678"/>
+        <location filename="../mainwindow_accounts.cpp" line="919"/>
         <source>Rename…</source>
         <translation>Athainmnigh…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2679"/>
+        <location filename="../mainwindow_accounts.cpp" line="920"/>
         <source>Open in own window</source>
         <translation>Oscail ina fhuinneog féin</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2682"/>
+        <location filename="../mainwindow_accounts.cpp" line="923"/>
         <source>Set accent color…</source>
         <translation>Socraigh dath aibhsithe…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2685"/>
+        <location filename="../mainwindow_accounts.cpp" line="926"/>
         <source>Clear accent color</source>
         <translation>Glan an dath aibhsithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2686"/>
+        <location filename="../mainwindow_accounts.cpp" line="938"/>
         <source>Set notification sound…</source>
         <translation>Socraigh fuaim fógra…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2689"/>
+        <location filename="../mainwindow_accounts.cpp" line="941"/>
         <source>Clear notification sound</source>
         <translation>Glan fuaim an fhógra</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2691"/>
+        <location filename="../mainwindow_accounts.cpp" line="943"/>
         <source>Remove account</source>
         <translation>Bain cuntas</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2708"/>
+        <location filename="../mainwindow_accounts.cpp" line="960"/>
         <source>Choose account accent color</source>
         <translation>Roghnaigh dath aibhsithe an chuntais</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2718"/>
+        <location filename="../mainwindow_accounts.cpp" line="978"/>
         <source>Choose notification sound</source>
         <translation>Roghnaigh fuaim fógra</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2719"/>
+        <location filename="../mainwindow_accounts.cpp" line="979"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Comhaid fhuaime (*.wav *.ogg *.mp3 *.oga);;Gach comhad (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="134"/>
+        <location filename="../mainwindow_lock.cpp" line="145"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1050,7 +1399,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="42"/>
-        <location filename="../mainwindow_tray.cpp" line="381"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Fullscreen</source>
         <translation>Lánscáileán</translation>
     </message>
@@ -1091,7 +1440,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="124"/>
-        <location filename="../mainwindow_tray.cpp" line="383"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Reset zoom</source>
         <translation>Athshocraigh súmáil</translation>
     </message>
@@ -1102,7 +1451,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="157"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Spelling: next language</source>
         <translation>Litriú: an chéad teanga eile</translation>
     </message>
@@ -1118,13 +1467,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="178"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Translate selection</source>
         <translation>Aistrigh an roghnúchán</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="185"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="415"/>
         <source>Translate message box</source>
         <translation>Aistrigh bosca na teachtaireachta</translation>
     </message>
@@ -1134,581 +1483,617 @@ Open Settings now?</source>
         <translation>Easpórtáil comhrá…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="203"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="226"/>
+        <location filename="../mainwindow_tray.cpp" line="421"/>
         <source>AI: Summarise chat</source>
         <translation>IS: Achoimrigh comhrá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="210"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="233"/>
+        <location filename="../mainwindow_tray.cpp" line="422"/>
         <source>AI: Improve message</source>
         <translation>IS: Feabhsaigh teachtaireacht</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="240"/>
+        <location filename="../mainwindow_tray.cpp" line="423"/>
         <source>AI: Suggest a reply</source>
         <translation>IS: Mol freagra</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="225"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="248"/>
+        <location filename="../mainwindow_tray.cpp" line="426"/>
         <source>AI: Make it more formal</source>
         <translation>IS: Déan níos foirmiúla é</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="231"/>
-        <location filename="../mainwindow_tray.cpp" line="400"/>
+        <location filename="../mainwindow_tray.cpp" line="254"/>
+        <location filename="../mainwindow_tray.cpp" line="427"/>
         <source>AI: Make it friendlier</source>
         <translation>IS: Déan níos cairdiúla é</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="237"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="260"/>
+        <location filename="../mainwindow_tray.cpp" line="428"/>
         <source>AI: Make it shorter</source>
         <translation>IS: Déan níos giorra é</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="243"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="266"/>
+        <location filename="../mainwindow_tray.cpp" line="425"/>
         <source>AI: Summarise unread chats</source>
         <translation>IS: Achoimrigh comhráite neamhléite</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="252"/>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="275"/>
+        <location filename="../mainwindow_tray.cpp" line="429"/>
         <source>Do Not Disturb</source>
         <translation>Ná Cuir Isteach</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="258"/>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="281"/>
+        <location filename="../mainwindow_tray.cpp" line="430"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Ná Cuir Isteach: 1 uair an chloig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="263"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="286"/>
+        <location filename="../mainwindow_tray.cpp" line="431"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Ná Cuir Isteach: 2 uair an chloig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="268"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="432"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Ná Cuir Isteach: go maidin</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="277"/>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="300"/>
+        <location filename="../mainwindow_tray.cpp" line="433"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Cuir i gcuimhne dom freagra a thabhairt: i gceann 1 uair an chloig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="284"/>
-        <location filename="../mainwindow_tray.cpp" line="407"/>
+        <location filename="../mainwindow_tray.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="434"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Cuir i gcuimhne dom freagra a thabhairt: i gceann 3 uair an chloig</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="291"/>
-        <location filename="../mainwindow_tray.cpp" line="409"/>
+        <location filename="../mainwindow_tray.cpp" line="314"/>
+        <location filename="../mainwindow_tray.cpp" line="436"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Cuir i gcuimhne dom freagra a thabhairt: maidin amárach</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="298"/>
+        <location filename="../mainwindow_tray.cpp" line="321"/>
         <source>&amp;Toggle theme</source>
         <translation>Scoránaigh &amp;téama</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="309"/>
+        <location filename="../mainwindow_tray.cpp" line="332"/>
         <source>Tabbed view</source>
         <translation>Amharc cluaisíní</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="316"/>
-        <location filename="../mainwindow_tray.cpp" line="412"/>
+        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="439"/>
         <source>Grid view</source>
         <translation>Amharc greille</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="338"/>
-        <location filename="../mainwindow_tray.cpp" line="413"/>
+        <location filename="../mainwindow_tray.cpp" line="361"/>
+        <location filename="../mainwindow_tray.cpp" line="440"/>
         <source>Command palette</source>
         <translation>Pailéad orduithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="347"/>
+        <location filename="../mainwindow_tray.cpp" line="370"/>
         <source>&amp;About</source>
         <translation>&amp;Faoi</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="359"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>Check for updates</source>
         <translation>Seiceáil le haghaidh nuashonruithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="364"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>&amp;Quit</source>
         <translation>Sc&amp;oir</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="377"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>Reload</source>
         <translation>Athlódáil</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>Minimise to tray</source>
         <translation>Íoslaghdaigh go dtí an tráidire</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Lock</source>
         <translation>Glasáil</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Mute audio</source>
         <translation>Balbhaigh fuaim</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>New chat / open URL</source>
         <translation>Comhrá nua / oscail URL</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <source>Find in chats</source>
         <translation>Aimsigh i gcomhráite</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
-        <location filename="../mainwindow_webengine.cpp" line="1652"/>
-        <location filename="../mainwindow_webengine.cpp" line="1703"/>
-        <location filename="../mainwindow_webengine.cpp" line="1738"/>
-        <location filename="../mainwindow_webengine.cpp" line="1768"/>
-        <location filename="../mainwindow_webengine.cpp" line="1772"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
+        <location filename="../mainwindow_chattools.cpp" line="50"/>
+        <location filename="../mainwindow_chattools.cpp" line="101"/>
+        <location filename="../mainwindow_chattools.cpp" line="136"/>
+        <location filename="../mainwindow_chattools.cpp" line="166"/>
+        <location filename="../mainwindow_chattools.cpp" line="170"/>
+        <location filename="../mainwindow_tray.cpp" line="416"/>
         <source>Export chat</source>
         <translation>Easpórtáil comhrá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="331"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_webengine.cpp" line="303"/>
         <source>Settings</source>
         <translation>Socruithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="411"/>
+        <location filename="../mainwindow_tray.cpp" line="438"/>
         <source>Toggle theme</source>
         <translation>Scoránaigh téama</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="414"/>
+        <location filename="../mainwindow_tray.cpp" line="441"/>
         <source>Quit</source>
         <translation>Scoir</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_tray.cpp" line="464"/>
         <source>Windows</source>
         <translation>Fuinneoga</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="442"/>
+        <location filename="../mainwindow_tray.cpp" line="469"/>
         <source>Recent unread</source>
         <translation>Neamhléite le déanaí</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="459"/>
+        <location filename="../mainwindow_tray.cpp" line="486"/>
         <source>Spelling</source>
         <translation>Litriú</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="683"/>
+        <location filename="../mainwindow_tray.cpp" line="710"/>
         <source>hidden</source>
         <translation>folaithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="685"/>
+        <location filename="../mainwindow_tray.cpp" line="712"/>
         <source>minimised</source>
         <translation>íoslaghdaithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="722"/>
+        <location filename="../mainwindow_tray.cpp" line="749"/>
         <source>All of them</source>
         <translation>Gach ceann díobh</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="737"/>
+        <location filename="../mainwindow_tray.cpp" line="764"/>
         <source>No spell-check language is installed.</source>
         <translation>Níl aon teanga sheiceála litrithe suiteáilte.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="738"/>
+        <location filename="../mainwindow_tray.cpp" line="765"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Níl ach aon teanga sheiceála litrithe amháin roghnaithe. Roghnaigh tuilleadh sna Socruithe chun athrú eatarthu.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="761"/>
+        <location filename="../mainwindow_tray.cpp" line="788"/>
         <source>Spelling: every chosen language</source>
         <translation>Litriú: gach teanga roghnaithe</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="762"/>
+        <location filename="../mainwindow_tray.cpp" line="789"/>
         <source>Spelling: %1</source>
         <translation>Litriú: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="942"/>
+        <location filename="../mainwindow_notifications.cpp" line="338"/>
         <source>Reply</source>
         <translation>Freagair</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="943"/>
+        <location filename="../mainwindow_notifications.cpp" line="339"/>
         <source>Reply to %1…</source>
         <translation>Freagair %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="359"/>
         <source>Unlock to Reload the App.</source>
         <translation>Díghlasáil chun an Aip a Athlódáil.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1093"/>
+        <location filename="../mainwindow_webengine.cpp" line="417"/>
         <source>Waiting for network…</source>
         <translation>Ag fanacht leis an líonra…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="582"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>Cuireann WhatsApp glaonna gutha agus físe ar liath don leagan Chrome a thuairiscíonn an t-oibreán úsáideora seo (%1). Chun iad a fháil ar ais, socraigh an t-oibreán úsáideora sna Socruithe go ceann a thuairiscíonn Chrome %2. (Cliceáil chun é a dhíbirt.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1279"/>
+        <location filename="../mainwindow_webengine.cpp" line="606"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Ní féidir leis an tógáil seo físeáin H.264/MP4 a sheoladh: tógadh a inneall brabhsála gan na codáin dílseánacha. Oibríonn grianghraif agus físeáin WebM/VP9. Do MP4, bain úsáid as an Flatpak, a bhfuil a inneall tógtha leo. (Cliceáil chun é a dhíbirt.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1291"/>
+        <location filename="../mainwindow_webengine.cpp" line="618"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Ní féidir leis an tógáil seo físeáin H.264/MP4 a sheoladh: tógadh a inneall brabhsála gan na codáin dílseánacha, agus níl aon tógáil de Whatly leo ann don ardán seo. Oibríonn grianghraif agus físeáin WebM/VP9; chun MP4 a sheoladh, tiontaigh go WebM é ar dtús nó roinn mar dhoiciméad é. (Cliceáil chun é a dhíbirt.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1303"/>
+        <location filename="../mainwindow_webengine.cpp" line="630"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Teastaíonn na codáin chéanna le haghaidh glaonna gutha agus físe, mar sin ní féidir leis an tógáil seo iad a dhéanamh ach oiread.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1592"/>
+        <location filename="../mainwindow_ai.cpp" line="58"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Tá an t-aistriúchán inlíne múchta (cumasaigh é i Socruithe → Aistriúchán).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_ai.cpp" line="62"/>
         <source>The message box is empty.</source>
         <translation>Tá bosca na teachtaireachta folamh.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1597"/>
+        <location filename="../mainwindow_ai.cpp" line="63"/>
         <source>Select some text to translate first.</source>
         <translation>Roghnaigh roinnt téacs le haistriú ar dtús.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
         <source>No conversation is open.</source>
         <translation>Níl aon chomhrá oscailte.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
         <source>An export is already running.</source>
         <translation>Tá easpórtáil ar siúl cheana féin.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1644"/>
+        <location filename="../mainwindow_chattools.cpp" line="42"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Roghnaigh fillteán don chomhrá easpórtáilte</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_chattools.cpp" line="48"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Ag bailiú teachtaireachtaí… ag scrollú tríd an gcomhrá.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_chattools.cpp" line="96"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Ag bailiú teachtaireachtaí… (%1 go dtí seo)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1704"/>
+        <location filename="../mainwindow_chattools.cpp" line="102"/>
         <source>Could not read the conversation: %1</source>
         <translation>Níorbh fhéidir an comhrá a léamh: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1739"/>
+        <location filename="../mainwindow_chattools.cpp" line="137"/>
         <source>Could not create the export folder.</source>
         <translation>Níorbh fhéidir an fillteán easpórtála a chruthú.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1769"/>
+        <location filename="../mainwindow_chattools.cpp" line="167"/>
         <source>The export could not be fully written.</source>
         <translation>Níorbh fhéidir an easpórtáil a scríobh go hiomlán.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1773"/>
+        <location filename="../mainwindow_chattools.cpp" line="171"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Sábháladh %1 teachtaireacht agus %2 comhad meán chuig %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1862"/>
+        <location filename="../mainwindow_ai.cpp" line="112"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>Tá an cúntóir IS múchta (cumasaigh é i Socruithe → Cúntóir IS).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1867"/>
+        <location filename="../mainwindow_ai.cpp" line="117"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Níl aon rud ann don chúntóir oibriú air.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_ai.cpp" line="129"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Ag cur ceiste ar an gcúntóir… (cuimhne íseal: %1 MB saor; d&apos;fhéadfadh múnla áitiúil teip nó moill a chur ar an aip)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1884"/>
+        <location filename="../mainwindow_ai.cpp" line="134"/>
         <source>Asking the assistant…</source>
         <translation>Ag cur ceiste ar an gcúntóir…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1905"/>
+        <location filename="../mainwindow_ai.cpp" line="155"/>
         <source>AI assistant</source>
         <translation>Cúntóir IS</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1920"/>
+        <location filename="../mainwindow_ai.cpp" line="170"/>
         <source>Close</source>
         <translation>Dún</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1930"/>
-        <location filename="../mainwindow_webengine.cpp" line="1944"/>
-        <location filename="../mainwindow_webengine.cpp" line="1967"/>
+        <location filename="../mainwindow_ai.cpp" line="180"/>
+        <location filename="../mainwindow_ai.cpp" line="194"/>
+        <location filename="../mainwindow_ai.cpp" line="217"/>
         <source>AI result</source>
         <translation>Toradh IS</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1964"/>
+        <location filename="../mainwindow_ai.cpp" line="214"/>
         <source>Message updated.</source>
         <translation>Nuashonraíodh an teachtaireacht.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1980"/>
+        <location filename="../mainwindow_ai.cpp" line="230"/>
         <source>Chat summary</source>
         <translation>Achoimre comhrá</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb on.</source>
         <translation>Ná Cuir Isteach air.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb off.</source>
         <translation>Ná Cuir Isteach as.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
-        <location filename="../mainwindow_webengine.cpp" line="2074"/>
+        <location filename="../mainwindow_chattools.cpp" line="223"/>
+        <location filename="../mainwindow_chattools.cpp" line="239"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Ná Cuir Isteach air go dtí %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_chattools.cpp" line="254"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Oscail comhrá chun meabhrúchán freagra a shocrú.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2091"/>
+        <location filename="../mainwindow_chattools.cpp" line="265"/>
+        <location filename="../mainwindow_notifications.cpp" line="126"/>
         <source>Time to reply to this chat.</source>
         <translation>Tá sé in am freagra a thabhairt ar an gcomhrá seo.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_chattools.cpp" line="268"/>
+        <location filename="../mainwindow_notifications.cpp" line="129"/>
         <source>Reply reminder set for %1.</source>
         <translation>Socraíodh meabhrúchán freagra do %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2125"/>
-        <location filename="../mainwindow_webengine.cpp" line="2149"/>
+        <location filename="../mainwindow_webengine.cpp" line="738"/>
+        <location filename="../mainwindow_webengine.cpp" line="762"/>
         <source>Low disk space</source>
         <translation>Spás diosca íseal</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2126"/>
+        <location filename="../mainwindow_webengine.cpp" line="739"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>Níl ach %1 saor i bhfillteán sonraí Whatly.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2129"/>
+        <location filename="../mainwindow_webengine.cpp" line="742"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>Leis an méid sin spáis chomh beag, is féidir bunachar sonraí áitiúil WhatsApp Web a thruailliú le scríobh teasctha, rud a chuirfidh iallach ort do ghuthán a nascadh arís. Bog fillteán sonraí Whatly chuig diosca ina bhfuil níos mó spáis, nó saor spás.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2133"/>
+        <location filename="../mainwindow_webengine.cpp" line="746"/>
         <source>Change folder…</source>
         <translation>Athraigh fillteán…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2134"/>
+        <location filename="../mainwindow_update.cpp" line="194"/>
+        <location filename="../mainwindow_webengine.cpp" line="747"/>
         <source>Later</source>
         <translation>Níos déanaí</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="755"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Roghnaigh fillteán sonraí do Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2150"/>
+        <location filename="../mainwindow_webengine.cpp" line="763"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>Tá spás íseal sa bhfillteán sin freisin (%1 saor). Roghnaigh ceann eile, le do thoil.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2157"/>
+        <location filename="../mainwindow_webengine.cpp" line="770"/>
         <source>Restart Whatly</source>
         <translation>Atosaigh Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2158"/>
+        <location filename="../mainwindow_webengine.cpp" line="771"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>Úsáidfidh Whatly &quot;%1&quot; mar fhillteán sonraí tar éis atosaithe. Fanann do shonraí reatha san áit a bhfuil siad (is féidir leat iad a bhogadh ann thú féin). Atosaigh anois?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2178"/>
+        <location filename="../mainwindow_ai.cpp" line="274"/>
         <source>No unread chats to summarise.</source>
         <translation>Níl aon chomhráite neamhléite le hachoimriú.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2183"/>
+        <location filename="../mainwindow_ai.cpp" line="279"/>
         <source>Unread digest</source>
         <translation>Achoimre ar na cinn neamhléite</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="927"/>
         <source>Theme</source>
         <translation>Téama</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="929"/>
         <source>Default (follow app)</source>
         <translation>Réamhshocrú (lean an aip)</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="932"/>
         <source>Light</source>
         <translation>Geal</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="935"/>
         <source>Dark</source>
         <translation>Dorcha</translation>
     </message>
     <message>
+        <location filename="../mainwindow_messages.cpp" line="153"/>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Níorbh fhéidir an teachtaireacht ar ghlac tú léi a sheoladh. Seiceáil an comhrá.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="109"/>
         <source>Scheduled message not sent</source>
         <translation>Níor seoladh an teachtaireacht sceidealaithe</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="108"/>
         <source>Check whether this scheduled message was sent</source>
         <translation>Seiceáil ar seoladh an teachtaireacht sceidealaithe seo</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="115"/>
         <source>Mark as read</source>
         <translation>Marcáil mar léite</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="116"/>
         <source>Remind me in 1 hour</source>
         <translation>Cuir i gcuimhne dom i gceann 1 uair an chloig</translation>
     </message>
     <message>
+        <location filename="../mainwindow_chattools.cpp" line="283"/>
+        <location filename="../mainwindow_chattools.cpp" line="289"/>
+        <location filename="../mainwindow_chattools.cpp" line="305"/>
+        <location filename="../mainwindow_chattools.cpp" line="319"/>
+        <location filename="../mainwindow_notifications.cpp" line="137"/>
         <source>Whatly is locked. Unlock it first.</source>
         <translation>Tá Whatly faoi ghlas. Díghlasáil é ar dtús.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="141"/>
         <source>The chat could not be marked as read.</source>
         <translation>Níorbh fhéidir an comhrá a mharcáil mar léite.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="417"/>
         <source>Export several chats</source>
         <translation>Easpórtáil roinnt comhráite</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="201"/>
         <source>Export several chats…</source>
         <translation>Easpórtáil roinnt comhráite…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="419"/>
         <source>Waiting for a reply</source>
         <translation>Ag fanacht le freagra</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="214"/>
         <source>Waiting for a reply…</source>
         <translation>Ag fanacht le freagra…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="615"/>
         <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
         <translation>Níor tomhaiseadh aon rud fós. Cas air an bailiú, scrollaigh comhrá nó clóscríobh ar feadh cúpla soicind, agus ansin cóipeáil.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="624"/>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Cóipeáladh na figiúirí go dtí an ghearrthaisce (agus cuireadh leis an loga iad). Greamaigh isteach i do thuairisc fhabht iad.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="315"/>
         <source>Whatly %1 is available. Click to update.</source>
         <translation>Tá Whatly %1 ar fáil. Cliceáil chun nuashonrú.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="186"/>
         <source>Update to Whatly %1 now?</source>
         <translation>Nuashonraigh go Whatly %1 anois?</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="189"/>
         <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
         <translation>Íoslódálann Whatly an suiteálaí, seiceálann sé gurb é an comhad a foilsíodh é, dúnann sé, agus osclaíonn sé arís nuair atá sé críochnaithe. Iarrfaidh Windows cead.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="193"/>
         <source>See what&apos;s new</source>
         <translation>Féach cad atá nua</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="228"/>
         <source>The downloaded file is not the one that was published, so it was not installed.</source>
         <translation>Ní hé an comhad íoslódáilte an ceann a foilsíodh, mar sin níor suiteáladh é.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="219"/>
         <source>Unread in all accounts…</source>
         <translation>Neamhléite i ngach cuntas…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="420"/>
         <source>Unread in all accounts</source>
         <translation>Neamhléite i ngach cuntas</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="702"/>
         <source>%1, %2 unread</source>
         <translation>%1, %2 neamhléite</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="373"/>
         <source>Portable mode</source>
         <translation>Mód iniompartha</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="418"/>
         <source>Search exported chats</source>
         <translation>Cuardaigh na comhráite easpórtáilte</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="208"/>
         <source>Search exported chats…</source>
         <translation>Cuardaigh na comhráite easpórtáilte…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="374"/>
         <source>Whatly keeps everything in this folder:
 %1
 
@@ -1717,6 +2102,29 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 %1
 
 Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a oscailt. Ní chriptíonn glas na haipe é, mar sin coinnigh ar thiomántán criptithe é, agus dínasc an gléas ó do ghuthán má chailleann tú é.</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Open with the system player</source>
+        <translation>Oscail le seinnteoir an chórais</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Opening…</source>
+        <translation>Ag oscailt…</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="132"/>
+        <source>This video cannot be played here.</source>
+        <translation>Ní féidir an físeán seo a sheinm anseo.</translation>
     </message>
 </context>
 <context>
@@ -1730,6 +2138,123 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
         <location filename="../mediastuck.cpp" line="44"/>
         <source>This file did not download. WhatsApp keeps a copy on its servers only for a while, and it is usually gone by the time a message is old — there is nothing here that can fetch it back. Ask for it again from the phone that sent it. (Click to dismiss.)</source>
         <translation>Níor íoslódáladh an comhad seo. Ní choinníonn WhatsApp cóip ar a fhreastalaithe ach ar feadh tamaill, agus de ghnáth bíonn sé imithe faoin am a mbíonn teachtaireacht sean — níl aon rud anseo ar féidir leis é a fháil ar ais. Iarr arís é ón nguthán a sheol é. (Cliceáil chun é a dhíbirt.)</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <location filename="../mediatest.cpp" line="29"/>
+        <source>Test camera, microphone and screen</source>
+        <translation>Tástáil an ceamara, an micreafón agus an scáileán</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="65"/>
+        <source>Test camera</source>
+        <translation>Tástáil an ceamara</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="66"/>
+        <source>Test microphone</source>
+        <translation>Tástáil an micreafón</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="67"/>
+        <source>Test speakers</source>
+        <translation>Tástáil na callairí</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="68"/>
+        <source>Test screen sharing</source>
+        <translation>Tástáil comhroinnt an scáileáin</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="69"/>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="70"/>
+        <source>It works.</source>
+        <translation>Tá sé ag obair.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="71"/>
+        <source>Speak: the bar should move.</source>
+        <translation>Labhair: ba cheart don bharra bogadh.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="72"/>
+        <source>You should hear a sound.</source>
+        <translation>Ba cheart duit fuaim a chloisteáil.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="73"/>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Níor aimsíodh aon rud. Seiceáil go bhfuil sé ceangailte.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="74"/>
+        <source>Access was refused.</source>
+        <translation>Diúltaíodh rochtain.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="75"/>
+        <source>Another program may be using it.</source>
+        <translation>B&apos;fhéidir go bhfuil clár eile á úsáid.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="76"/>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Tá sé ar siúl, ach níl aon rud ag teacht isteach. Seiceáil nach bhfuil sé balbhaithe ná clúdaithe.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="78"/>
+        <source>It did not work: %1</source>
+        <translation>Níor oibrigh sé: %1</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="79"/>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>Níl cead ag WhatsApp é a úsáid. Athraigh é sin i Socruithe, Ceadanna.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="81"/>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ní dhéantar aon rud a thaifeadadh ná a sheoladh.</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <location filename="../messageproposal.cpp" line="26"/>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>Tá cliant IS ag iarraidh an teachtaireacht seo a sheoladh i d&apos;ainm. Seiceáil an comhrá agus an téacs sula nglacann tú leis.</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="58"/>
+        <location filename="../messageproposal.cpp" line="64"/>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Ná seol (%1)</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="35"/>
+        <source>From account: %1</source>
+        <translation>Ón gcuntas: %1</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="44"/>
+        <source>Send</source>
+        <translation>Seol</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="15"/>
+        <source>Send this message?</source>
+        <translation>Seol an teachtaireacht seo?</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="28"/>
+        <source>To: %1</source>
+        <translation>Chuig: %1</translation>
     </message>
 </context>
 <context>
@@ -1748,7 +2273,7 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="54"/>
+        <location filename="../notificationpopup.h" line="56"/>
         <source>Close</source>
         <translation>Dún</translation>
     </message>
@@ -1830,13 +2355,13 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../about.cpp" line="94"/>
-        <location filename="../about.cpp" line="172"/>
+        <location filename="../about.cpp" line="101"/>
+        <location filename="../about.cpp" line="179"/>
         <source>Show Debug Info</source>
         <translation>Taispeáin Faisnéis Dífhabhtaithe</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="129"/>
+        <location filename="../about.cpp" line="136"/>
         <source>&lt;!-- What did you do, what did you expect, and what happened instead? --&gt;
 
 
@@ -1844,68 +2369,68 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="177"/>
+        <location filename="../about.cpp" line="184"/>
         <source>Hide Debug Info</source>
         <translation>Folaigh Faisnéis Dífhabhtaithe</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="357"/>
-        <location filename="../utils.cpp" line="391"/>
+        <location filename="../utils.cpp" line="371"/>
+        <location filename="../utils.cpp" line="405"/>
         <source>Install mode</source>
         <translation>Mód suiteála</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="375"/>
+        <location filename="../utils.cpp" line="389"/>
         <source>Version</source>
         <translation>Leagan</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="377"/>
+        <location filename="../utils.cpp" line="391"/>
         <source>Source Branch</source>
         <translation>Brainse Foinse</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="379"/>
+        <location filename="../utils.cpp" line="393"/>
         <source>Commit Hash</source>
         <translation>Hais Tiomantais</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="381"/>
+        <location filename="../utils.cpp" line="395"/>
         <source>Build Datetime</source>
         <translation>Dáta &amp; Am Tógála</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="383"/>
+        <location filename="../utils.cpp" line="397"/>
         <source>Qt Runtime Version</source>
         <translation>Leagan Am Rite Qt</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="385"/>
+        <location filename="../utils.cpp" line="399"/>
         <source>Qt Compiled Version</source>
         <translation>Leagan Tiomsaithe Qt</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="387"/>
+        <location filename="../utils.cpp" line="401"/>
         <source>System</source>
         <translation>Córas</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="389"/>
+        <location filename="../utils.cpp" line="403"/>
         <source>Architecture</source>
         <translation>Ailtireacht</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="532"/>
+        <location filename="../utils.cpp" line="568"/>
         <source>Exception</source>
         <translation>Eisceacht</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="535"/>
+        <location filename="../utils.cpp" line="571"/>
         <source> has encountered a problem.</source>
         <translation>: tá fadhb tarlaithe.</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="538"/>
+        <location filename="../utils.cpp" line="574"/>
         <source> may need to Restart. Please report the error to developer.</source>
         <translation>: b&apos;fhéidir go mbeidh gá le hatosú. Tuairiscigh an earráid don fhorbróir, le do thoil.</translation>
     </message>
@@ -1971,7 +2496,7 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
     </message>
     <message>
         <location filename="../dictionaryrows.cpp" line="48"/>
-        <location filename="../dictionaryrows.cpp" line="305"/>
+        <location filename="../dictionaryrows.cpp" line="319"/>
         <source>bundled</source>
         <translation>cuachta</translation>
     </message>
@@ -2006,42 +2531,43 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
         <translation>Baineann an bosca bruscair é; is féidir é a íoslódáil arís.</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="150"/>
-        <location filename="../customcss.cpp" line="88"/>
-        <location filename="../customjs.cpp" line="84"/>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
+        <location filename="../chatwallpaper.cpp" line="151"/>
+        <location filename="../customcss.cpp" line="89"/>
+        <location filename="../customjs.cpp" line="85"/>
+        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="148"/>
         <source>Cannot create %1</source>
         <translation>Ní féidir %1 a chruthú</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="156"/>
+        <location filename="../chatwallpaper.cpp" line="157"/>
         <source>Cannot write %1</source>
         <translation>Ní féidir %1 a scríobh</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="17"/>
+        <location filename="../backup.cpp" line="23"/>
+        <location filename="../backup.cpp" line="50"/>
         <source>Could not run &apos;tar&apos;</source>
         <translation>Níorbh fhéidir &apos;tar&apos; a rith</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="36"/>
+        <location filename="../backup.cpp" line="89"/>
         <source>Nothing to back up</source>
         <translation>Níl aon rud le cúltacú</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="74"/>
+        <location filename="../backup.cpp" line="156"/>
         <source>Cannot copy %1</source>
         <translation>Ní féidir %1 a chóipeáil</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="86"/>
-        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="169"/>
+        <location filename="../backup.cpp" line="208"/>
         <source>Cannot create a temporary directory</source>
         <translation>Ní féidir comhadlann shealadach a chruthú</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="119"/>
+        <location filename="../backup.cpp" line="224"/>
         <source>Could not restore the settings file</source>
         <translation>Níorbh fhéidir an comhad socruithe a athchóiriú</translation>
     </message>
@@ -2056,37 +2582,37 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
         <translation>Ag seoladh i gceann</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="109"/>
+        <location filename="../translator.cpp" line="108"/>
         <source>Unexpected response from the translation service.</source>
         <translation>Freagra gan choinne ón tseirbhís aistriúcháin.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="126"/>
+        <location filename="../translator.cpp" line="125"/>
         <source>The translation service returned no text.</source>
         <translation>Níor thug an tseirbhís aistriúcháin aon téacs ar ais.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="246"/>
+        <location filename="../translator.cpp" line="243"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Níl aon chríochphointe aistriúcháin cumraithe (Socruithe → Aistriúchán).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="252"/>
+        <location filename="../translator.cpp" line="249"/>
         <source>Nothing to translate.</source>
         <translation>Níl aon rud le haistriú.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="278"/>
+        <location filename="../translator.cpp" line="275"/>
         <source>Translation failed.</source>
         <translation>Theip ar an aistriúchán.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="86"/>
+        <location filename="../aiassistant.cpp" line="84"/>
         <source>Unexpected response from the AI service.</source>
         <translation>Freagra gan choinne ón tseirbhís IS.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="108"/>
+        <location filename="../aiassistant.cpp" line="106"/>
         <source>The AI service returned no text.</source>
         <translation>Níor thug an tseirbhís IS aon téacs ar ais.</translation>
     </message>
@@ -2116,399 +2642,418 @@ Is féidir le duine ar bith a bhfuil an fillteán aige do sheisiún WhatsApp a o
         <translation>Microsoft Phi-3, láidir dá mhéid.</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="470"/>
+        <location filename="../webtweaks.cpp" line="575"/>
         <source>Switch to light theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="471"/>
+        <location filename="../webtweaks.cpp" line="576"/>
         <source>Switch to dark theme</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="472"/>
+        <location filename="../webtweaks.cpp" line="577"/>
         <source>Show the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="473"/>
+        <location filename="../webtweaks.cpp" line="578"/>
         <source>Blur the chats</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="474"/>
+        <location filename="../webtweaks.cpp" line="579"/>
         <source>Zoom in</source>
         <comment>WebTweaks</comment>
         <translation>Súmáil isteach</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="475"/>
+        <location filename="../webtweaks.cpp" line="580"/>
         <source>Zoom out</source>
         <comment>WebTweaks</comment>
         <translation>Súmáil amach</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="476"/>
+        <location filename="../webtweaks.cpp" line="581"/>
         <source>Reset zoom</source>
         <comment>WebTweaks</comment>
         <translation>Athshocraigh súmáil</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="477"/>
+        <location filename="../webtweaks.cpp" line="582"/>
         <source>Collapse the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Laghdaigh liosta na gcomhráite</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="478"/>
+        <location filename="../webtweaks.cpp" line="583"/>
         <source>Show the chat list</source>
         <comment>WebTweaks</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1047"/>
+        <location filename="../mainwindow_webengine.cpp" line="356"/>
         <source>Reloading...</source>
         <translation>Ag athlódáil...</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="207"/>
+        <location filename="../main.cpp" line="215"/>
         <source>Nothing to migrate from &quot;%1&quot; — already migrated, or no data found there.</source>
         <translation>Níl aon rud le himirce ó &quot;%1&quot; — imirce déanta cheana féin, nó níor aimsíodh sonraí ann.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Would copy:</source>
         <translation>Chóipeálfadh:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Copied:</source>
         <translation>Cóipeáladh:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="216"/>
+        <location filename="../main.cpp" line="224"/>
         <source>Run again without --dry-run to perform the copy.</source>
         <translation>Rith arís gan --dry-run chun an chóip a dhéanamh.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="684"/>
+        <location filename="../main.cpp" line="740"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Cliant WhatsApp Web lán-ghné bunaithe ar Qt WebEngine</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="691"/>
+        <location filename="../main.cpp" line="747"/>
         <source>Displays help on commandline options</source>
         <translation>Taispeánann sé cabhair faoi roghanna líne na n-orduithe</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="696"/>
+        <location filename="../main.cpp" line="752"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Osclaíonn sé an dialóg Socruithe i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="701"/>
+        <location filename="../main.cpp" line="757"/>
         <source>Locks a running instance of </source>
         <translation>Cuireann sé glas ar chás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="707"/>
+        <location filename="../main.cpp" line="763"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Osclaíonn sé an dialóg Faoi i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="712"/>
+        <location filename="../main.cpp" line="768"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Osclaíonn sé dialóg na dteachtaireachtaí sceidealaithe i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="719"/>
+        <location filename="../main.cpp" line="775"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Scoránaigh idir an téama dorcha &amp; geal i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="726"/>
+        <location filename="../main.cpp" line="782"/>
         <source>Reload the app in a running instance of </source>
         <translation>Athlódáil an aip i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="732"/>
+        <location filename="../main.cpp" line="788"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Oscail leid comhrá nua i gcás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="745"/>
+        <location filename="../main.cpp" line="801"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>Rith mar chuntas ar leith lena sheisiún agus a shocruithe féin, ina fhuinneog féin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="755"/>
+        <location filename="../main.cpp" line="811"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Inmheánach: fan go scoirfidh an próiseas leis an aitheantas seo sula dtosófar, in úsáid ag &quot;Atosaigh anois&quot;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="762"/>
+        <location filename="../main.cpp" line="818"/>
         <source>Show main window of running instance of </source>
         <translation>Taispeáin príomhfhuinneog chás atá ag rith de </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="769"/>
+        <location filename="../main.cpp" line="825"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Cóipeáil socruithe agus an seisiún logáilte isteach ó shuiteáil roimhe seo (m.sh. an tógáil níos sine &quot;whatsie&quot;) isteach sa cheann seo, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="776"/>
+        <location filename="../main.cpp" line="832"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>Le --migrate-from, ná tuairiscigh ach cad a chóipeálfaí</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="794"/>
+        <location filename="../main.cpp" line="850"/>
         <source>Print the current unread message count and exit</source>
         <translation>Priontáil líon reatha na dteachtaireachtaí neamhléite agus scoir</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="856"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Seol teachtaireacht tríd an gcás atá ag rith, agus scoir ansin (teastaíonn --to agus --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="804"/>
+        <location filename="../main.cpp" line="860"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Faighteoir do --send: uimhir ghutháin (idirnáisiúnta), aitheantas grúpa, nó ainm teagmhála</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="809"/>
+        <location filename="../main.cpp" line="865"/>
         <source>Message text for --send</source>
         <translation>Téacs na teachtaireachta do --send</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="812"/>
+        <location filename="../main.cpp" line="868"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Ceangail comhad do --send (déantar fotheideal dá --message, más ann dó)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="873"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Fotheideal don cheangaltán --file (ailias de --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="821"/>
+        <location filename="../main.cpp" line="877"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>An chaoi a seachadann --send: &apos;web&apos; (an seisiún WhatsApp Web atá ag rith) nó &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="827"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Úsáid an teimpléad sábháilte leis an ainm seo mar theachtaireacht --send (líon a {{fields}} le --var)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="888"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Líon réimse teimpléid: eochair=luach (in-athdhéanta)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="836"/>
+        <location filename="../main.cpp" line="892"/>
         <source>List the saved message templates and exit</source>
         <translation>Liostaigh na teimpléid teachtaireachtaí sábháilte agus scoir</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Sábháil (nó athsholáthar) teimpléad teachtaireachta, agus scoir ansin: ainm=corp</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="843"/>
+        <location filename="../main.cpp" line="899"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Scrios an teimpléad teachtaireachta sábháilte leis an ainm seo, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="848"/>
+        <location filename="../main.cpp" line="904"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Cas air uathfhreagra do theachtaireachtaí isteach, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="851"/>
+        <location filename="../main.cpp" line="907"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Múch uathfhreagra, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="854"/>
+        <location filename="../main.cpp" line="910"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>Liostaigh na rialacha uathfhreagra gníomhacha (stádas san áireamh) agus scoir</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="857"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Úsáid an comhad JSON seo mar fhoinse rialacha uathfhreagra, agus scoir ansin (folamh chun glanadh)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="919"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Socraigh aitheantas uimhir ghutháin an Cloud API, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="867"/>
+        <location filename="../main.cpp" line="923"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Socraigh ceadchomhartha rochtana an Cloud API, agus scoir ansin (stóráilte i gcumraíocht an chuntais)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="928"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Socraigh leagan graph an Cloud API (m.sh. v21.0), agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="876"/>
+        <location filename="../main.cpp" line="932"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Taispeáin an bhfuil an Cloud API cumraithe, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="935"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>Do --send --backend cloud: seol an teimpléad seo atá ceadaithe ag Meta</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="939"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Cód teanga do --cloud-template (m.sh. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="887"/>
+        <location filename="../main.cpp" line="943"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>Paraiméadar coirp suímh do --cloud-template (in-athdhéanta)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="892"/>
+        <location filename="../main.cpp" line="948"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>Cumasaigh an HTTP API áitiúil, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="895"/>
+        <location filename="../main.cpp" line="951"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>Díchumasaigh an HTTP API áitiúil, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="954"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>Socraigh port an HTTP API áitiúil (réamhshocrú 8590), agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="958"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>Socraigh ceadchomhartha iompróra an HTTP API áitiúil, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="962"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>Taispeáin cumraíocht an HTTP API áitiúil, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="910"/>
+        <location filename="../main.cpp" line="988"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Cumasaigh glacadh le webhooks an Cloud API, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="913"/>
+        <location filename="../main.cpp" line="991"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Díchumasaigh glacadh le webhooks an Cloud API, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="994"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Socraigh ceadchomhartha fíoraithe webhook an Cloud API, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="998"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>Socraigh rún aipe Meta do sheiceálacha sínithe webhook, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="924"/>
+        <location filename="../main.cpp" line="1002"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Taispeáin cumraíocht webhook an Cloud API, agus scoir ansin</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1328"/>
+        <location filename="../main.cpp" line="1466"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1430"/>
+        <location filename="../main.cpp" line="1563"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Tháinig sé ar ais ó thuairt tosaithe trí athrú go rindreáil shábháilte. Is féidir leat é seo a choigeartú i Socruithe → Feidhmíocht.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="966"/>
         <source>Run as an MCP server on stdin/stdout, for AI clients</source>
         <translation>Rith mar fhreastalaí MCP ar stdin/stdout, do chliaint IS</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="969"/>
         <source>Allow AI clients to read chats, then exit</source>
         <translation>Lig do chliaint IS comhráite a léamh, ansin scoir</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="972"/>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Cuir stop le cliaint IS comhráite a léamh, ansin scoir</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="976"/>
         <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
         <translation>Lig do chliaint IS teachtaireachtaí a mholadh, agus gach ceann á thaispeáint duit sula seoltar é, ansin scoir</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1247"/>
         <source>Export profile</source>
         <translation>Easpórtáil próifíl</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1269"/>
         <source>If you forget the password, the archive cannot be recovered.</source>
         <translation>Má dhéanann tú dearmad ar an bpasfhocal, ní féidir an chartlann a aisghabháil.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="985"/>
         <source>Load WhatsApp Web, report whether it worked, and exit</source>
         <translation>Lódáil WhatsApp Web, tuairiscigh ar éirigh leis, agus scoir</translation>
     </message>
     <message>
+        <location filename="../sealedfile.cpp" line="112"/>
+        <location filename="../sealedfile.cpp" line="166"/>
         <source>Not enough memory</source>
         <translation>Níl dóthain cuimhne ann</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1262"/>
         <source>Password (at least %1 characters)</source>
         <translation>Pasfhocal (%1 carachtar ar a laghad)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1256"/>
         <source>Protect it with a password</source>
         <translation>Cosain le pasfhocal é</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1263"/>
         <source>Repeat the password</source>
         <translation>Athscríobh an pasfhocal</translation>
     </message>
     <message>
+        <location filename="../appprofile.cpp" line="58"/>
         <source>Safe mode</source>
         <translation>Mód sábháilte</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="980"/>
         <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
         <translation>Tosaigh gan GPU, CSS saincheaptha, breiseáin, téamaí ná seiceáil litrithe, chun cúis faidhbe a aimsiú</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1250"/>
         <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
         <translation>Beidh do sheisiún WhatsApp logáilte isteach sa chartlann: is féidir le cibé duine a osclaíonn í do chuntas a úsáid.</translation>
     </message>
     <message>
+        <location filename="../backup.cpp" line="124"/>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Pasfhocal mícheart, nó tá an comhad damáistithe.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="491"/>
         <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
         <translation>Tá beagnach %1 duine ag úsáid Whatly gach lá cheana féin, agus tá an líon ag fás i gcónaí. Íoslódáladh níos mó ná %2 uair é.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="500"/>
         <source>Give Whatly a star on GitHub</source>
         <translation>Tabhair réalta do Whatly ar GitHub</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="496"/>
         <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
         <translation>Má thaitníonn sé leat, is mór an chabhair é a lua le do chairde nó réalta a thabhairt dó ar GitHub. Go raibh maith agat!</translation>
     </message>
@@ -2593,50 +3138,52 @@ Please setup the password in the Settings first.</source>
 <context>
     <name>ScheduledMessages</name>
     <message>
-        <location filename="../scheduledmessages.cpp" line="245"/>
+        <location filename="../scheduledmessages.cpp" line="308"/>
         <source>Timed out waiting for the message to send</source>
         <translation>Chuaigh an t-am thart ag fanacht leis an teachtaireacht a sheoladh</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="325"/>
+        <location filename="../scheduledmessages.cpp" line="391"/>
         <source>Daily</source>
         <translation>Go laethúil</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="327"/>
+        <location filename="../scheduledmessages.cpp" line="393"/>
         <source>Weekdays</source>
         <translation>Laethanta oibre</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="329"/>
+        <location filename="../scheduledmessages.cpp" line="395"/>
         <source>Weekly</source>
         <translation>Go seachtainiúil</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="333"/>
+        <location filename="../scheduledmessages.cpp" line="399"/>
         <source>Once</source>
         <translation>Uair amháin</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="339"/>
+        <location filename="../scheduledmessages.cpp" line="405"/>
         <source>Sent</source>
         <translation>Seolta</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="341"/>
+        <location filename="../scheduledmessages.cpp" line="407"/>
         <source>Failed</source>
         <translation>Theip air</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="345"/>
+        <location filename="../scheduledmessages.cpp" line="411"/>
         <source>Pending</source>
         <translation>Ar feitheamh</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="255"/>
         <source>The chat did not open. Check the number and your connection.</source>
         <translation>Níor osclaíodh an comhrá. Seiceáil an uimhir agus do nasc.</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="256"/>
         <source>No WhatsApp window is open</source>
         <translation>Níl aon fhuinneog WhatsApp oscailte</translation>
     </message>
@@ -2645,8 +3192,9 @@ Please setup the password in the Settings first.</source>
     <name>ScheduledMessagesDialog</name>
     <message>
         <location filename="../scheduledmessagesdialog.cpp" line="22"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="114"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="120"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="131"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="137"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="172"/>
         <source>Scheduled messages</source>
         <translation>Teachtaireachtaí sceidealaithe</translation>
     </message>
@@ -2734,35 +3282,37 @@ Please setup the password in the Settings first.</source>
         <translation>Sceidealaigh</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="89"/>
         <source>Remove selected</source>
         <translation>Bain na cinn roghnaithe</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="87"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="90"/>
         <source>Clear sent/failed</source>
         <translation>Glan na cinn sheolta/ar theip orthu</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="88"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="91"/>
         <source>Close</source>
         <translation>Dún</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="115"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="132"/>
         <source>Enter a phone number and a message.</source>
         <translation>Iontráil uimhir ghutháin agus teachtaireacht.</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="121"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="138"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Tá an t-am san am atá thart — seol an teachtaireacht seo anois?</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
         <source>Try again</source>
         <translation>Bain triail eile as</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="173"/>
         <source>This message may already have been sent. Check the chat first. Send it again?</source>
         <translation>Seans gur seoladh an teachtaireacht seo cheana. Seiceáil an comhrá ar dtús. Seol arís í?</translation>
     </message>
@@ -2801,11 +3351,11 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="198"/>
-        <location filename="../settingswidget.ui" line="2041"/>
-        <location filename="../settingswidget.ui" line="2085"/>
-        <location filename="../settingswidget.ui" line="2252"/>
-        <location filename="../settingswidget.cpp" line="1735"/>
-        <location filename="../settingswidget.cpp" line="2036"/>
+        <location filename="../settingswidget.ui" line="2098"/>
+        <location filename="../settingswidget.ui" line="2142"/>
+        <location filename="../settingswidget.ui" line="2309"/>
+        <location filename="../settingswidget_connections.cpp" line="69"/>
+        <location filename="../settingswidget_performance.cpp" line="31"/>
         <source>Automatic</source>
         <translation>Uathoibríoch</translation>
     </message>
@@ -2861,7 +3411,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="326"/>
-        <location filename="../settingswidget.ui" line="1350"/>
+        <location filename="../settingswidget.ui" line="1364"/>
         <source> Secs</source>
         <translation> Soic</translation>
     </message>
@@ -3143,7 +3693,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="701"/>
-        <location filename="../settingswidget.cpp" line="1647"/>
+        <location filename="../settingswidget_appearance.cpp" line="181"/>
         <source>Custom CSS</source>
         <translation>CSS Saincheaptha</translation>
     </message>
@@ -3200,7 +3750,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="766"/>
-        <location filename="../settingswidget.cpp" line="2642"/>
+        <location filename="../settingswidget_spelling.cpp" line="31"/>
         <source>Check spelling as I type</source>
         <translation>Seiceáil litriú agus mé ag clóscríobh</translation>
     </message>
@@ -3256,7 +3806,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="841"/>
-        <location filename="../settingswidget.cpp" line="1623"/>
+        <location filename="../settingswidget_appearance.cpp" line="157"/>
         <source>Chat wallpaper</source>
         <translation>Cúlbhrat comhrá</translation>
     </message>
@@ -3379,1145 +3929,1165 @@ Please setup the password in the Settings first.</source>
         <translation>  Taispeáin ceadanna</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1292"/>
+        <location filename="../settingswidget.ui" line="1306"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable lock screen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cumasaigh scáileán glais.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1295"/>
+        <location filename="../settingswidget.ui" line="1309"/>
         <source>Enable App lock on start</source>
         <translation>Cumasaigh glas na haipe ar thosú</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1302"/>
+        <location filename="../settingswidget.ui" line="1316"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When the window hides to the system tray, lock it behind the passcode. Requires a password to be set.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nuair a fholaíonn an fhuinneog go dtí tráidire an chórais, glasáil í taobh thiar den chód pas. Teastaíonn pasfhocal socraithe.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1305"/>
+        <location filename="../settingswidget.ui" line="1319"/>
         <source>Lock when hidden to tray</source>
         <translation>Glasáil nuair a fholaítear go dtí an tráidire</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1312"/>
+        <location filename="../settingswidget.ui" line="1326"/>
         <source>Also lock Whatly when the desktop session locks. Requires a password to be set. (Linux)</source>
         <translation>Glasáil Whatly freisin nuair a ghlasálann seisiún na deisce. Teastaíonn pasfhocal socraithe. (Linux)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1315"/>
+        <location filename="../settingswidget.ui" line="1329"/>
         <source>Lock when the screen locks</source>
         <translation>Glasáil nuair a ghlasálann an scáileán</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1322"/>
+        <location filename="../settingswidget.ui" line="1336"/>
         <source>Current Password</source>
         <translation>Pasfhocal Reatha</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1329"/>
-        <location filename="../settingswidget.ui" line="1363"/>
+        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1377"/>
         <source>Change password</source>
         <translation>Athraigh pasfhocal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1332"/>
-        <location filename="../settingswidget.ui" line="1441"/>
+        <location filename="../settingswidget.ui" line="1346"/>
+        <location filename="../settingswidget.ui" line="1455"/>
         <source>Change</source>
         <translation>Athraigh</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1357"/>
         <source>Enable auto locking after</source>
         <translation>Cumasaigh uathghlasáil tar éis</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1366"/>
+        <location filename="../settingswidget.ui" line="1380"/>
         <source>Reset</source>
         <translation>Athshocraigh</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1398"/>
+        <location filename="../settingswidget.ui" line="1412"/>
         <source>View password</source>
         <translation>Féach ar phasfhocal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1425"/>
+        <location filename="../settingswidget.ui" line="1439"/>
         <source>Default Download location</source>
         <translation>Suíomh réamhshocraithe íoslódála</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1438"/>
+        <location filename="../settingswidget.ui" line="1452"/>
         <source>Change Download Location</source>
         <translation>Athraigh Suíomh Íoslódála</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1457"/>
+        <location filename="../settingswidget.ui" line="1497"/>
         <source>Storage </source>
         <translation>Stóras </translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1477"/>
+        <location filename="../settingswidget.ui" line="1517"/>
         <source>Property</source>
         <translation>Airí</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1484"/>
+        <location filename="../settingswidget.ui" line="1524"/>
         <source>  Clear (requires restart)</source>
         <translation>  Glan (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1495"/>
+        <location filename="../settingswidget.ui" line="1535"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Persistent data includes persistent cookies, HTML5 local storage, and visited links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cuimsíonn sonraí buana fianáin bhuana, stóras áitiúil HTML5, agus naisc ar tugadh cuairt orthu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1498"/>
+        <location filename="../settingswidget.ui" line="1538"/>
         <source>Persistent data</source>
         <translation>Sonraí buana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1505"/>
-        <location filename="../settingswidget.ui" line="1525"/>
+        <location filename="../settingswidget.ui" line="1545"/>
+        <location filename="../settingswidget.ui" line="1565"/>
         <source>-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1515"/>
+        <location filename="../settingswidget.ui" line="1555"/>
         <source>The HTTP/media cache. Clearing it is safe — it is re-downloaded as needed.</source>
         <translation>An taisce HTTP/meán. Tá sé sábháilte í a ghlanadh — déantar í a ath-íoslódáil de réir mar is gá.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1518"/>
+        <location filename="../settingswidget.ui" line="1558"/>
         <source>Cache</source>
         <translation>Taisce</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1535"/>
+        <location filename="../settingswidget.ui" line="1575"/>
         <source>  Clear cache</source>
         <translation>  Glan an taisce</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1558"/>
+        <location filename="../settingswidget.ui" line="1598"/>
         <source>Size</source>
         <translation>Méid</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1580"/>
+        <location filename="../settingswidget.ui" line="1620"/>
         <source>Action</source>
         <translation>Gníomh</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1594"/>
+        <location filename="../settingswidget.ui" line="1634"/>
         <source>Backup</source>
         <translation>Cúltaca</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1601"/>
+        <location filename="../settingswidget.ui" line="1641"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
         <translation>Sábháil an cuntas seo (socruithe, seisiún agus breiseáin) chuig cartlann .tar.gz. Tá do sheisiún logáilte isteach sa chartlann — coinnigh príobháideach í.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1604"/>
+        <location filename="../settingswidget.ui" line="1644"/>
         <source>Export profile…</source>
         <translation>Easpórtáil próifíl…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1611"/>
+        <location filename="../settingswidget.ui" line="1651"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
         <translation>Athchóirigh cuntas ó chartlann .tar.gz. Forscríobhann sé seo na sonraí reatha agus tá atosú de dhíth.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1614"/>
+        <location filename="../settingswidget.ui" line="1654"/>
         <source>Import profile…</source>
         <translation>Iompórtáil próifíl…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1639"/>
+        <location filename="../settingswidget.ui" line="1679"/>
         <source>Performance (requires restart)</source>
         <translation>Feidhmíocht (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1645"/>
+        <location filename="../settingswidget.ui" line="1685"/>
         <source>Fine-tune the rendering engine. The defaults are safe on most systems; if the window is blank or the app crashes on start, or if it stutters, try changing these. Changes apply after a restart.</source>
         <translation>Mionchoigeartaigh an t-inneall rindreála. Tá na réamhshocruithe sábháilte ar fhormhór na gcóras; má bhíonn an fhuinneog bán nó má thuairteálann an aip ar thosú, nó má bhíonn stadanna ann, bain triail as iad seo a athrú. Cuirtear athruithe i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1655"/>
+        <location filename="../settingswidget.ui" line="1695"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
         <translation>Rindreáil go hiomlán ar an CPU (--disable-gpu). Ceartaíonn sé fuinneoga bána agus tuairteanna tosaithe ar roinnt socruithe GPU/tiománaí. Réamhshocrú ar Linux.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1658"/>
+        <location filename="../settingswidget.ui" line="1698"/>
         <source>Disable GPU acceleration</source>
         <translation>Díchumasaigh luasghéarú GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1665"/>
+        <location filename="../settingswidget.ui" line="1705"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
         <translation>Comhshuigh an leathanach ar an CPU (--disable-gpu-compositing). Seachnaíonn sé caochadh seanfhrámaí ar roinnt tiománaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1668"/>
+        <location filename="../settingswidget.ui" line="1708"/>
         <source>Disable GPU compositing</source>
         <translation>Díchumasaigh comhshuíomh GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1675"/>
+        <location filename="../settingswidget.ui" line="1715"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
         <translation>Díchumasaigh VSync GPU (--disable-gpu-vsync). D&apos;fhéadfadh sé moill ionchuir a laghdú ar chostas stróicthe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1678"/>
+        <location filename="../settingswidget.ui" line="1718"/>
         <source>Disable GPU VSync</source>
         <translation>Díchumasaigh VSync GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1685"/>
+        <location filename="../settingswidget.ui" line="1725"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
         <translation>Rith an próiseas GPU laistigh den phríomhphróiseas (--in-process-gpu). Réiteach sealadach do roinnt socruithe i mbosca gainimh.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1688"/>
+        <location filename="../settingswidget.ui" line="1728"/>
         <source>Run GPU in-process</source>
         <translation>Rith GPU sa phríomhphróiseas</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1695"/>
+        <location filename="../settingswidget.ui" line="1735"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
         <translation>Cuir luasghéarú i bhfeidhm fiú nuair atá an tiománaí ar an liosta coiscthe (--ignore-gpu-blocklist). Bain triail as seo chun an GPU a chur ar siúl arís.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1698"/>
+        <location filename="../settingswidget.ui" line="1738"/>
         <source>Ignore GPU blocklist</source>
         <translation>Déan neamhaird de liosta coiscthe GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1705"/>
+        <location filename="../settingswidget.ui" line="1745"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
         <translation>Rith gach rud i bpróiseas amháin (--single-process). Úsáideann sé níos lú cuimhne ach tá sé níos lú cobhsaí.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1708"/>
+        <location filename="../settingswidget.ui" line="1748"/>
         <source>Single-process mode (lower memory)</source>
         <translation>Mód aonphróisis (níos lú cuimhne)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1715"/>
+        <location filename="../settingswidget.ui" line="1755"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
         <translation>Roinn aon phróiseas rindreála amháin in aghaidh an tsuímh (--process-per-site). Laghdaíonn sé úsáid chuimhne.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1718"/>
+        <location filename="../settingswidget.ui" line="1758"/>
         <source>One process per site (lower memory)</source>
         <translation>Próiseas amháin in aghaidh an tsuímh (níos lú cuimhne)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1725"/>
+        <location filename="../settingswidget.ui" line="1765"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
         <translation>Iarr ar an inneall JavaScript níos lú cuimhne a úsáid ar chostas beag luais (V8 --optimize-for-size). Molta d&apos;aip a fhanann sa tráidire. Déantar neamhaird de nuair a bhíonn teorainn chuimhne JavaScript socraithe thíos.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1728"/>
+        <location filename="../settingswidget.ui" line="1768"/>
         <source>Optimize memory over speed (lower memory)</source>
         <translation>Optamaigh cuimhne thar luas (níos lú cuimhne)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1735"/>
+        <location filename="../settingswidget.ui" line="1775"/>
         <source>Hide contact names and message previews in the chat list (hover to reveal one). Useful when sharing your screen. The open conversation is untouched.</source>
         <translation>Folaigh ainmneacha teagmhálaithe agus réamhamhairc teachtaireachtaí i liosta na gcomhráite (fan os a chionn chun ceann a nochtadh). Úsáideach nuair a bhíonn do scáileán á roinnt agat. Fágtar an comhrá oscailte gan athrú.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1738"/>
+        <location filename="../settingswidget.ui" line="1778"/>
         <source>Focus mode (hide chat-list previews)</source>
         <translation>Mód fócais (folaigh réamhamhairc liosta na gcomhráite)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1745"/>
+        <location filename="../settingswidget.ui" line="1785"/>
         <source>Default photos and videos to HD quality in the media editor. Depends on WhatsApp Web&apos;s layout; if a WhatsApp update breaks it, turn it off.</source>
         <translation>Socraigh grianghraif agus físeáin ar cháilíocht HD de réir réamhshocraithe san eagarthóir meán. Braitheann sé ar leagan amach WhatsApp Web; má bhriseann nuashonrú WhatsApp é, múch é.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1748"/>
+        <location filename="../settingswidget.ui" line="1788"/>
         <source>Send photos and videos in HD by default</source>
         <translation>Seol grianghraif agus físeáin i HD de réir réamhshocraithe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1757"/>
+        <location filename="../settingswidget.ui" line="1797"/>
         <source>Hold a message for a few seconds after you press Enter, showing an &quot;Undo&quot; button before it is actually sent. Press Enter again to send at once.</source>
         <translation>Coimeád teachtaireacht ar feadh cúpla soicind tar éis duit Enter a bhrú, ag taispeáint cnaipe &quot;Cuir ar ceal&quot; sula seoltar í i ndáiríre. Brúigh Enter arís chun í a sheoladh láithreach.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1760"/>
+        <location filename="../settingswidget.ui" line="1800"/>
         <source>Undo send (hold Enter-sent messages briefly)</source>
         <translation>Cuir seoladh ar ceal (coinnigh teachtaireachtaí a sheoltar le Enter go hachomair)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1767"/>
+        <location filename="../settingswidget.ui" line="1807"/>
         <source>How long to hold a message before it is sent.</source>
         <translation>Cé chomh fada is a choimeádtar teachtaireacht sula seoltar í.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1770"/>
+        <location filename="../settingswidget.ui" line="1810"/>
         <source> s</source>
         <translation> s</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1785"/>
+        <location filename="../settingswidget.ui" line="1825"/>
         <source>Inline translation</source>
         <translation>Aistriúchán inlíne</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1791"/>
+        <location filename="../settingswidget.ui" line="1831"/>
         <source>Translate selected text or your message box through a LibreTranslate-compatible service. The request is made by the app, so the endpoint and key never reach WhatsApp Web. Bind keys to &quot;Translate selection&quot; / &quot;Translate message box&quot; in Shortcuts, or use the command palette.</source>
         <translation>Aistrigh téacs roghnaithe nó bosca do theachtaireachta trí sheirbhís atá comhoiriúnach le LibreTranslate. Déanann an aip an t-iarratas, mar sin ní shroicheann an críochphointe ná an eochair WhatsApp Web riamh. Ceangail eochracha le &quot;Aistrigh an roghnúchán&quot; / &quot;Aistrigh bosca na teachtaireachta&quot; in Aicearraí, nó úsáid an pailéad orduithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1794"/>
+        <location filename="../settingswidget.ui" line="1834"/>
         <source>Enable inline translation</source>
         <translation>Cumasaigh aistriúchán inlíne</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1801"/>
-        <location filename="../settingswidget.ui" line="1871"/>
+        <location filename="../settingswidget.ui" line="1841"/>
+        <location filename="../settingswidget.ui" line="1911"/>
         <source>Endpoint</source>
         <translation>Críochphointe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1808"/>
+        <location filename="../settingswidget.ui" line="1848"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
         <translation>URL &quot;/translate&quot; atá comhoiriúnach le LibreTranslate, m.sh. http://localhost:5000/translate do chás féin-óstáilte.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1811"/>
+        <location filename="../settingswidget.ui" line="1851"/>
         <source>https://your-libretranslate/translate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1818"/>
-        <location filename="../settingswidget.ui" line="1905"/>
+        <location filename="../settingswidget.ui" line="1858"/>
+        <location filename="../settingswidget.ui" line="1945"/>
         <source>API key (optional)</source>
         <translation>Eochair API (roghnach)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1825"/>
+        <location filename="../settingswidget.ui" line="1865"/>
         <source>Only needed by endpoints that require one. Stored locally.</source>
         <translation>Ní gá í ach do chríochphointí a éilíonn ceann. Stóráilte go háitiúil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1835"/>
+        <location filename="../settingswidget.ui" line="1875"/>
         <source>Target language</source>
         <translation>Sprioctheanga</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1842"/>
+        <location filename="../settingswidget.ui" line="1882"/>
         <source>Two-letter code to translate into (e.g. en, es, fr). Leave empty to use the app&apos;s language. The source language is detected automatically.</source>
         <translation>Cód dhá litir le haistriú chuige (m.sh. ga, en, es, fr). Fág folamh chun teanga na haipe a úsáid. Braitear an bhunteanga go huathoibríoch.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1845"/>
+        <location filename="../settingswidget.ui" line="1885"/>
         <source>app language</source>
         <translation>teanga na haipe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1855"/>
+        <location filename="../settingswidget.ui" line="1895"/>
         <source>AI assistant</source>
         <translation>Cúntóir IS</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1861"/>
+        <location filename="../settingswidget.ui" line="1901"/>
         <source>Summarise a chat, improve your draft or suggest a reply through an OpenAI-compatible service. The chat text is sent to that service, so use one you trust (a local runner keeps it on your machine). The request is made by the app, so the endpoint and key never reach WhatsApp Web. Actions live in the command palette and Shortcuts.</source>
         <translation>Déan achoimre ar chomhrá, feabhsaigh do dhréacht nó mol freagra trí sheirbhís atá comhoiriúnach le OpenAI. Seoltar téacs an chomhrá chuig an tseirbhís sin, mar sin úsáid ceann a bhfuil muinín agat as (coinníonn reathaí áitiúil ar do mheaisín féin é). Déanann an aip an t-iarratas, mar sin ní shroicheann an críochphointe ná an eochair WhatsApp Web riamh. Tá na gníomhartha sa phailéad orduithe agus in Aicearraí.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1864"/>
+        <location filename="../settingswidget.ui" line="1904"/>
         <source>Enable AI assistant</source>
         <translation>Cumasaigh cúntóir IS</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1878"/>
+        <location filename="../settingswidget.ui" line="1918"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
         <translation>URL /chat/completions atá comhoiriúnach le OpenAI, m.sh. https://api.openai.com/v1/chat/completions nó http://localhost:11434/v1/chat/completions do Ollama áitiúil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1881"/>
+        <location filename="../settingswidget.ui" line="1921"/>
         <source>https://api.openai.com/v1/chat/completions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1888"/>
+        <location filename="../settingswidget.ui" line="1928"/>
         <source>Model</source>
         <translation>Múnla</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1895"/>
+        <location filename="../settingswidget.ui" line="1935"/>
         <source>The model name the endpoint expects, e.g. gpt-4o-mini or llama3.</source>
         <translation>Ainm an mhúnla a bhfuil súil ag an gcríochphointe leis, m.sh. gpt-4o-mini nó llama3.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1898"/>
+        <location filename="../settingswidget.ui" line="1938"/>
         <source>e.g. gpt-4o-mini</source>
         <translation>m.sh. gpt-4o-mini</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1912"/>
+        <location filename="../settingswidget.ui" line="1952"/>
         <source>Sent as a Bearer token. Not needed by most local runners. Stored locally.</source>
         <translation>Seolta mar cheadchomhartha Bearer. Ní gá d&apos;fhormhór na reathaithe áitiúla é. Stóráilte go háitiúil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1929"/>
+        <location filename="../settingswidget.ui" line="1969"/>
         <source>Local models (Ollama)</source>
         <translation>Múnlaí áitiúla (Ollama)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1938"/>
+        <location filename="../settingswidget.ui" line="1978"/>
         <source>Check for a local Ollama and list its installed models.</source>
         <translation>Seiceáil an bhfuil Ollama áitiúil ann agus liostaigh a mhúnlaí suiteáilte.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1941"/>
+        <location filename="../settingswidget.ui" line="1981"/>
         <source>Detect Ollama</source>
         <translation>Braith Ollama</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1957"/>
+        <location filename="../settingswidget.ui" line="1997"/>
         <source>Installed model</source>
         <translation>Múnla suiteáilte</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1964"/>
+        <location filename="../settingswidget.ui" line="2004"/>
         <source>Pick one of the models already installed in Ollama; it becomes the model above.</source>
         <translation>Roghnaigh ceann de na múnlaí atá suiteáilte in Ollama cheana; déantar an múnla thuas de.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1971"/>
+        <location filename="../settingswidget.ui" line="2011"/>
         <source>Download a light model</source>
         <translation>Íoslódáil múnla éadrom</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1980"/>
+        <location filename="../settingswidget.ui" line="2020"/>
         <source>Light, fast models that run well on modest hardware.</source>
         <translation>Múnlaí éadroma, tapa a ritheann go maith ar chrua-earraí measartha.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1987"/>
+        <location filename="../settingswidget.ui" line="2027"/>
         <source>Download</source>
         <translation>Íoslódáil</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2019"/>
+        <location filename="../settingswidget.ui" line="2059"/>
         <source>Stop WebRTC from revealing your local IP address over non-proxied connections.</source>
         <translation>Cuir cosc ar WebRTC do sheoladh IP áitiúil a nochtadh thar naisc gan seachfhreastalaí.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2022"/>
+        <location filename="../settingswidget.ui" line="2062"/>
         <source>Prevent WebRTC IP leak</source>
         <translation>Cosc ar sceitheadh IP WebRTC</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2031"/>
+        <location filename="../settingswidget.ui" line="2088"/>
         <source>JavaScript memory limit</source>
         <translation>Teorainn chuimhne JavaScript</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2038"/>
+        <location filename="../settingswidget.ui" line="2095"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
         <translation>Cuir teorainn ar charn JavaScript (V8 --max-old-space-size). 0 = uathoibríoch. Laghdaigh é má úsáideann an aip an iomarca RAM.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2044"/>
-        <location filename="../settingswidget.ui" line="2088"/>
+        <location filename="../settingswidget.ui" line="2101"/>
+        <location filename="../settingswidget.ui" line="2145"/>
         <source> MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2061"/>
+        <location filename="../settingswidget.ui" line="2118"/>
         <source>HTTP cache</source>
         <translation>Taisce HTTP</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2068"/>
+        <location filename="../settingswidget.ui" line="2125"/>
         <source>Where to keep the HTTP cache. Memory clears on exit; None disables caching.</source>
         <translation>An áit le taisce HTTP a choinneáil. Glanann Cuimhne ar scor; díchumasaíonn Dada an taisceadh.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2075"/>
+        <location filename="../settingswidget.ui" line="2132"/>
         <source>Max size</source>
         <translation>Uasmhéid</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2082"/>
+        <location filename="../settingswidget.ui" line="2139"/>
         <source>Maximum on-disk cache size. 0 = automatic.</source>
         <translation>Uasmhéid na taisce ar dhiosca. 0 = uathoibríoch.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2105"/>
+        <location filename="../settingswidget.ui" line="2162"/>
         <source>Font hinting</source>
         <translation>Leideanna cló</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2112"/>
+        <location filename="../settingswidget.ui" line="2169"/>
         <source>How glyph edges are snapped to pixels. Automatic follows your system; a lighter level can fix heavy or uneven text.</source>
         <translation>An chaoi a gcuirtear imill na nglifeanna ar picteilíní. Leanann Uathoibríoch do chóras; is féidir le leibhéal níos éadroime téacs trom nó míchothrom a cheartú.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2123"/>
+        <location filename="../settingswidget.ui" line="2180"/>
         <source>Free memory by unloading accounts you are not viewing. An unloaded account does not receive messages, and reloads to where it was when you switch back to it. Single-account setups are unaffected.</source>
         <translation>Saor cuimhne trí chuntais nach bhfuil tú ag féachaint orthu a dhílódáil. Ní fhaigheann cuntas dílódáilte teachtaireachtaí, agus athlódálann sé go dtí an áit a raibh sé nuair a athraíonn tú ar ais chuige. Ní dhéantar difear do shocruithe aon chuntais.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2126"/>
+        <location filename="../settingswidget.ui" line="2183"/>
         <source>Unload inactive accounts from memory</source>
         <translation>Dílódáil cuntais neamhghníomhacha ón gcuimhne</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2133"/>
+        <location filename="../settingswidget.ui" line="2190"/>
         <source>after</source>
         <translation>tar éis</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2140"/>
+        <location filename="../settingswidget.ui" line="2197"/>
         <source> min</source>
         <translation> nóim</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2155"/>
+        <location filename="../settingswidget.ui" line="2212"/>
         <source>Also unload the account a window was showing, once that window has been minimised or put away to the tray for the same length of time as above. Nothing reaches an unloaded account: while Whatly is away there are no notifications from it and its counts stand still, and it takes a few seconds to come back when you return to the window. Needs the setting above.</source>
         <translation>Dílódáil freisin an cuntas a bhí á thaispeáint ag fuinneog, nuair a bhíonn an fhuinneog sin íoslaghdaithe nó curtha i leataobh go dtí an tráidire ar feadh an achair ama chéanna thuas. Ní shroicheann aon rud cuntas dílódáilte: fad is atá Whatly as láthair ní bhíonn aon fhógra uaidh agus fanann a chomhaireamh ina stad, agus tógann sé cúpla soicind teacht ar ais nuair a fhilleann tú ar an bhfuinneog. Teastaíonn an socrú thuas.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2158"/>
+        <location filename="../settingswidget.ui" line="2215"/>
         <source>Unload also minimised and hidden accounts</source>
         <translation>Dílódáil cuntais íoslaghdaithe agus folaithe freisin</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2168"/>
+        <location filename="../settingswidget.ui" line="2225"/>
         <source>Network &amp; Startup</source>
         <translation>Líonra &amp; Tosú</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2174"/>
+        <location filename="../settingswidget.ui" line="2231"/>
         <source>Launch Whatly automatically when you log in to your desktop session.</source>
         <translation>Tosaigh Whatly go huathoibríoch nuair a logálann tú isteach i do sheisiún deisce.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2177"/>
+        <location filename="../settingswidget.ui" line="2234"/>
         <source>Start Whatly when I log in</source>
         <translation>Tosaigh Whatly nuair a logálaim isteach</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2184"/>
+        <location filename="../settingswidget.ui" line="2241"/>
         <source>Let Whatly draw the window&apos;s border and title bar instead of the system, so they follow Whatly&apos;s own theme. On its own this only changes their appearance; tick &quot;Hide the title bar&quot; as well to get rid of the title row altogether. Applies after a restart.</source>
         <translation>Lig do Whatly imlíne agus barra teidil na fuinneoige a tharraingt in ionad an chórais, ionas go leanann siad téama Whatly féin. As féin ní athraíonn sé seo ach a gcuma; cuir tic le &quot;Folaigh an barra teidil&quot; freisin chun fáil réidh leis an tsraith teidil ar fad. Cuirtear i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2187"/>
+        <location filename="../settingswidget.ui" line="2244"/>
         <source>Use a custom window frame (requires restart)</source>
         <translation>Úsáid fráma fuinneoige saincheaptha (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2200"/>
+        <location filename="../settingswidget.ui" line="2257"/>
         <source>Restart Whatly now so the settings above take effect. The windows, and this page with it, come back exactly as they are.</source>
         <translation>Atosaigh Whatly anois ionas go dtiocfaidh na socruithe thuas i bhfeidhm. Tagann na fuinneoga, agus an leathanach seo leo, ar ais díreach mar atá siad.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2203"/>
+        <location filename="../settingswidget.ui" line="2260"/>
         <source>Restart now</source>
         <translation>Atosaigh anois</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2210"/>
+        <location filename="../settingswidget.ui" line="2267"/>
         <source>Keep the account tab strip up even when there is only one account, so its &quot;+&quot; is always at hand. With it off, the strip appears once a second account exists; you can still add one with Ctrl+K.</source>
         <translation>Coinnigh stiall chluaisíní an chuntais suas fiú nuair nach bhfuil ach aon chuntas amháin ann, ionas go mbíonn a &quot;+&quot; ar láimh i gcónaí. Nuair a bhíonn sí as, taispeántar an stiall nuair a bhíonn dara cuntas ann; is féidir leat ceann a chur leis fós le Ctrl+K.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2213"/>
+        <location filename="../settingswidget.ui" line="2270"/>
         <source>Show the account tabs even with a single account</source>
         <translation>Taispeáin cluaisíní an chuntais fiú le haon chuntas amháin</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2220"/>
+        <location filename="../settingswidget.ui" line="2277"/>
         <source>Drop the title bar and put its buttons at the end of the account tab strip, the way a browser does, instead of giving them a row of their own. Switches on the custom window frame, which it needs. Applies after a restart.</source>
         <translation>Bain an barra teidil agus cuir a chnaipí ag deireadh stiall chluaisíní an chuntais, mar a dhéanann brabhsálaí, in ionad a sraith féin a thabhairt dóibh. Cuireann sé an fráma fuinneoige saincheaptha ar siúl, a theastaíonn uaidh. Cuirtear i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2223"/>
+        <location filename="../settingswidget.ui" line="2280"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Folaigh an barra teidil (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2230"/>
+        <location filename="../settingswidget.ui" line="2287"/>
         <source>Check GitHub once a day for a newer release and let you know. Whatly never downloads or installs anything on its own.</source>
         <translation>Seiceáil GitHub uair sa lá le haghaidh eisiúna níos nuaí agus cuir in iúl duit. Ní íoslódálann agus ní shuiteálann Whatly aon rud leis féin riamh.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2233"/>
+        <location filename="../settingswidget.ui" line="2290"/>
         <source>Check for updates automatically</source>
         <translation>Seiceáil le haghaidh nuashonruithe go huathoibríoch</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2242"/>
+        <location filename="../settingswidget.ui" line="2299"/>
         <source>Interface scale (requires restart)</source>
         <translation>Scála an chomhéadain (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2249"/>
+        <location filename="../settingswidget.ui" line="2306"/>
         <source>Scale the whole window and the page (QT_SCALE_FACTOR). Automatic follows the desktop. A QT_SCALE_FACTOR environment variable, if set, overrides this. Applies after a restart.</source>
         <translation>Scálaigh an fhuinneog iomlán agus an leathanach (QT_SCALE_FACTOR). Leanann Uathoibríoch an deasc. Sáraíonn athróg timpeallachta QT_SCALE_FACTOR, má bhíonn sí socraithe, é seo. Cuirtear i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2285"/>
+        <location filename="../settingswidget.ui" line="2342"/>
         <source>Proxy</source>
         <translation>Seachfhreastalaí</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2292"/>
+        <location filename="../settingswidget.ui" line="2349"/>
         <source>How Whatly connects to the network. System follows the operating system; None connects directly.</source>
         <translation>An chaoi a gceanglaíonn Whatly leis an líonra. Leanann Córas an córas oibriúcháin; ceanglaíonn Dada go díreach.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2317"/>
+        <location filename="../settingswidget.ui" line="2374"/>
         <source>Host</source>
         <translation>Óstach</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2324"/>
+        <location filename="../settingswidget.ui" line="2381"/>
         <source>127.0.0.1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2331"/>
-        <location filename="../settingswidget.ui" line="2611"/>
+        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2668"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2345"/>
+        <location filename="../settingswidget.ui" line="2402"/>
         <source>Username</source>
         <translation>Ainm úsáideora</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2352"/>
-        <location filename="../settingswidget.ui" line="2369"/>
+        <location filename="../settingswidget.ui" line="2409"/>
+        <location filename="../settingswidget.ui" line="2426"/>
         <source>Optional</source>
         <translation>Roghnach</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2359"/>
+        <location filename="../settingswidget.ui" line="2416"/>
         <source>Password</source>
         <translation>Pasfhocal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2382"/>
+        <location filename="../settingswidget.ui" line="2439"/>
         <source>Custom JavaScript addons (requires restart)</source>
         <translation>Breiseáin JavaScript saincheaptha (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2445"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
         <translation>Lódáil comhaid .js le rith ar WhatsApp Web. Ritheann gach breiseán ina bhosca gainimh féin, ionas nach féidir le ceann briste na cinn eile ná an leathanach a leagan. Bain an tic de bhreiseán chun é a dhíchumasú gan é a bhaint. Cuirtear athruithe i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2410"/>
+        <location filename="../settingswidget.ui" line="2467"/>
         <source>Add addon…</source>
         <translation>Cuir breiseán leis…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2417"/>
-        <location filename="../settingswidget.ui" line="2477"/>
+        <location filename="../settingswidget.ui" line="2474"/>
+        <location filename="../settingswidget.ui" line="2534"/>
         <source>Remove</source>
         <translation>Bain</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2442"/>
+        <location filename="../settingswidget.ui" line="2499"/>
         <source>Saved replies</source>
         <translation>Freagraí sábháilte</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2448"/>
+        <location filename="../settingswidget.ui" line="2505"/>
         <source>Short texts you send often. Insert one from the command palette (Ctrl+K) — type &quot;Insert&quot; and pick it; the text is typed into the message box.</source>
         <translation>Téacsanna gearra a sheolann tú go minic. Ionsáigh ceann ón bpailéad orduithe (Ctrl+K) — clóscríobh &quot;Ionsáigh&quot; agus roghnaigh é; clóscríobhtar an téacs isteach i mbosca na teachtaireachta.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2470"/>
+        <location filename="../settingswidget.ui" line="2527"/>
         <source>Add reply…</source>
         <translation>Cuir freagra leis…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2502"/>
+        <location filename="../settingswidget.ui" line="2559"/>
         <source>Keyboard shortcuts (requires restart)</source>
         <translation>Aicearraí méarchláir (atosú de dhíth)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2508"/>
+        <location filename="../settingswidget.ui" line="2565"/>
         <source>Click a field and press the key combination. Clear a field to remove the shortcut. Changes apply after a restart.</source>
         <translation>Cliceáil réimse agus brúigh an teaglaim eochracha. Glan réimse chun an t-aicearra a bhaint. Cuirtear athruithe i bhfeidhm tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2524"/>
+        <location filename="../settingswidget.ui" line="2581"/>
         <source>Cloud API (send without a browser session)</source>
         <translation>Cloud API (seol gan seisiún brabhsálaí)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2530"/>
+        <location filename="../settingswidget.ui" line="2587"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
         <translation>Seol le `--send --backend cloud` tríd an Meta WhatsApp Business Cloud API — ní gá aon seisiún WhatsApp Web a bheith ag rith. Is ceadchomhartha rochtana a sholáthraíonn tusa ó Meta é; stóráiltear i gcumraíocht an chuntais seo é agus ní fhaigheann Whatly é féin riamh.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2540"/>
+        <location filename="../settingswidget.ui" line="2597"/>
         <source>Phone-number ID</source>
         <translation>Aitheantas uimhir ghutháin</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2554"/>
+        <location filename="../settingswidget.ui" line="2611"/>
         <source>Access token</source>
         <translation>Ceadchomhartha rochtana</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2564"/>
+        <location filename="../settingswidget.ui" line="2621"/>
         <source>your Meta access token</source>
         <translation>do cheadchomhartha rochtana Meta</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2571"/>
+        <location filename="../settingswidget.ui" line="2628"/>
         <source>Graph API version</source>
         <translation>Leagan Graph API</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2588"/>
+        <location filename="../settingswidget.ui" line="2645"/>
         <source>Local API &amp; Cloud webhooks</source>
         <translation>API áitiúil &amp; Webhooks Cloud</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2594"/>
+        <location filename="../settingswidget.ui" line="2651"/>
         <source>A small HTTP endpoint on the loopback interface (127.0.0.1) lets other programs on this machine send through Whatly, and lets Meta deliver Cloud API webhooks (incoming messages) so auto-reply works without a browser. It is never exposed to the network; to receive webhooks from Meta, forward the port with a tunnel or reverse proxy (e.g. cloudflared or ngrok).</source>
         <translation>Ligeann críochphointe beag HTTP ar an gcomhéadan lúbthiar (127.0.0.1) do chláir eile ar an meaisín seo seoladh trí Whatly, agus ligeann sé do Meta webhooks Cloud API (teachtaireachtaí isteach) a sheachadadh ionas go n-oibríonn uathfhreagra gan bhrabhsálaí. Ní nochtar don líonra é riamh; chun webhooks a fháil ó Meta, cuir an port ar aghaidh le tollán nó seachfhreastalaí aisiompaithe (m.sh. cloudflared nó ngrok).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2604"/>
+        <location filename="../settingswidget.ui" line="2661"/>
         <source>Enable the local HTTP API (send over HTTP)</source>
         <translation>Cumasaigh an HTTP API áitiúil (seol thar HTTP)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2628"/>
+        <location filename="../settingswidget.ui" line="2685"/>
         <source>Bearer token</source>
         <translation>Ceadchomhartha iompróra</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2638"/>
+        <location filename="../settingswidget.ui" line="2695"/>
         <source>required to authorise requests</source>
         <translation>ag teastáil chun iarratais a údarú</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2645"/>
+        <location filename="../settingswidget.ui" line="2723"/>
         <source>Receive Cloud API webhooks (incoming messages)</source>
         <translation>Faigh webhooks Cloud API (teachtaireachtaí isteach)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2652"/>
+        <location filename="../settingswidget.ui" line="2730"/>
         <source>Webhook verify token</source>
         <translation>Ceadchomhartha fíoraithe webhook</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2662"/>
+        <location filename="../settingswidget.ui" line="2740"/>
         <source>echoed to Meta during setup</source>
         <translation>macallaite chuig Meta le linn socraithe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2669"/>
+        <location filename="../settingswidget.ui" line="2747"/>
         <source>Meta app secret</source>
         <translation>Rún aipe Meta</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2679"/>
+        <location filename="../settingswidget.ui" line="2757"/>
         <source>verifies the webhook signature</source>
         <translation>fíoraíonn sé síniú an webhook</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="543"/>
+        <location filename="../settingswidget.cpp" line="564"/>
         <source>Basics</source>
         <translation>Bunúsacha</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="552"/>
+        <location filename="../settingswidget.cpp" line="581"/>
         <source>Appearance</source>
         <translation>Cuma</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="572"/>
+        <location filename="../settingswidget.cpp" line="609"/>
+        <source>Hide Status in sidebar</source>
+        <translation>Folaigh Stádas sa bharra taoibh</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="611"/>
+        <source>Hide Channels in sidebar</source>
+        <translation>Folaigh Cainéil sa bharra taoibh</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="613"/>
+        <source>Hide Communities in sidebar</source>
+        <translation>Folaigh Pobail sa bharra taoibh</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="615"/>
+        <source>Hide Meta AI in sidebar</source>
+        <translation>Folaigh Meta AI sa bharra taoibh</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="624"/>
         <source>Notifications</source>
         <translation>Fógraí</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="576"/>
+        <location filename="../settingswidget.cpp" line="628"/>
         <source>Chatting</source>
         <translation>Comhrá</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="683"/>
+        <location filename="../settingswidget.cpp" line="735"/>
         <source>Privacy &amp; Lock</source>
         <translation>Príobháideacht &amp; Glas</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="697"/>
+        <location filename="../settingswidget.cpp" line="752"/>
         <source>Window &amp;&amp; zoom</source>
         <translation>Fuinneog &amp;&amp; súmáil</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="726"/>
+        <location filename="../settingswidget.cpp" line="781"/>
         <source>AI &amp;&amp; translation</source>
         <translation>IS &amp;&amp; aistriúchán</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="733"/>
+        <location filename="../settingswidget.cpp" line="793"/>
         <source>Advanced</source>
         <translation>Ardleibhéal</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="871"/>
+        <location filename="../settingswidget.cpp" line="936"/>
         <source>Copy diagnostics</source>
         <translation>Cóipeáil diagnóisic</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="974"/>
+        <location filename="../settingswidget.cpp" line="1041"/>
         <source>Fetching the list of languages…</source>
         <translation>Ag fáil liosta na dteangacha…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1197"/>
+        <location filename="../settingswidget.cpp" line="1220"/>
         <source>Shortcut in use</source>
         <translation>Aicearra in úsáid</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1198"/>
+        <location filename="../settingswidget.cpp" line="1221"/>
         <source>That shortcut is already used by another action.</source>
         <translation>Tá an t-aicearra sin á úsáid ag gníomh eile cheana féin.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1210"/>
+        <location filename="../settingswidget.cpp" line="1233"/>
         <source>Clear cache</source>
         <translation>Glan an taisce</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1211"/>
+        <location filename="../settingswidget.cpp" line="1234"/>
         <source>Clear the cache now? It will be re-downloaded as needed.</source>
         <translation>Glan an taisce anois? Déanfar í a ath-íoslódáil de réir mar is gá.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1221"/>
-        <location filename="../settingswidget.cpp" line="1227"/>
-        <location filename="../settingswidget.cpp" line="1236"/>
-        <location filename="../settingswidget.cpp" line="1239"/>
+        <location filename="../settingswidget.cpp" line="1305"/>
+        <location filename="../settingswidget.cpp" line="1316"/>
+        <location filename="../settingswidget.cpp" line="1319"/>
         <source>Export profile</source>
         <translation>Easpórtáil próifíl</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1237"/>
+        <location filename="../settingswidget.cpp" line="1317"/>
         <source>Profile exported.</source>
         <translation>Easpórtáladh an phróifíl.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <location filename="../settingswidget.cpp" line="1248"/>
-        <location filename="../settingswidget.cpp" line="1256"/>
-        <location filename="../settingswidget.cpp" line="1259"/>
+        <location filename="../settingswidget.cpp" line="1324"/>
+        <location filename="../settingswidget.cpp" line="1329"/>
+        <location filename="../settingswidget.cpp" line="1337"/>
+        <location filename="../settingswidget.cpp" line="1349"/>
+        <location filename="../settingswidget.cpp" line="1352"/>
         <source>Import profile</source>
         <translation>Iompórtáil próifíl</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1249"/>
+        <location filename="../settingswidget.cpp" line="1330"/>
         <source>This overwrites the current account&apos;s data with the archive, then Whatly must be restarted. Continue?</source>
         <translation>Forscríobhann sé seo sonraí an chuntais reatha leis an gcartlann, agus ansin ní mór Whatly a atosú. Lean ar aghaidh?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1257"/>
+        <location filename="../settingswidget.cpp" line="1350"/>
         <source>Profile imported. Please restart Whatly.</source>
         <translation>Iompórtáladh an phróifíl. Atosaigh Whatly, le do thoil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1280"/>
+        <location filename="../settingswidget.cpp" line="1373"/>
         <source>This will delete Persistent Data ! Persistent data includes persistent cookies and Cache, and Quit the application.</source>
         <translation>Scriosfaidh sé seo Sonraí Buana! Cuimsíonn sonraí buana fianáin bhuana agus Taisce, agus Scoirfidh sé den fheidhmchlár.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1285"/>
+        <location filename="../settingswidget.cpp" line="1378"/>
         <source>Delete Cookies and Quit Application?</source>
         <translation>Scrios Fianáin agus Scoir den Fheidhmchlár?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1391"/>
+        <location filename="../settingswidget.cpp" line="1450"/>
         <source>| Error</source>
         <translation>| Earráid</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1392"/>
+        <location filename="../settingswidget.cpp" line="1451"/>
         <source>Cannot set an empty UserAgent String.</source>
         <translation>Ní féidir Teaghrán UserAgent folamh a shocrú.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1443"/>
+        <location filename="../settingswidget_appearance.cpp" line="110"/>
         <source>Automatic theme switching was disabled due to manual theme toggle.</source>
         <translation>Díchumasaíodh athrú téama uathoibríoch mar gheall ar scoránú láimhe an téama.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1460"/>
+        <location filename="../settingswidget.cpp" line="1502"/>
         <source>Require setup</source>
         <translation>Socrú ag teastáil</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1489"/>
+        <location filename="../settingswidget.cpp" line="1531"/>
         <source>App lock is not configured.</source>
         <translation>Níl glas na haipe cumraithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1493"/>
+        <location filename="../settingswidget.cpp" line="1535"/>
         <source>Do you want to setup App lock now?</source>
         <translation>Ar mhaith leat glas na haipe a shocrú anois?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1535"/>
+        <location filename="../settingswidget.cpp" line="1577"/>
         <source>Feature permissions</source>
         <translation>Ceadanna gné</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1614"/>
+        <location filename="../settingswidget_appearance.cpp" line="148"/>
         <source>Choose a chat wallpaper</source>
         <translation>Roghnaigh cúlbhrat comhrá</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1616"/>
+        <location filename="../settingswidget_appearance.cpp" line="150"/>
         <source>Images (%1)</source>
         <translation>Íomhánna (%1)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1624"/>
+        <location filename="../settingswidget_appearance.cpp" line="158"/>
         <source>Could not use that image: %1</source>
         <translation>Níorbh fhéidir an íomhá sin a úsáid: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1639"/>
+        <location filename="../settingswidget_appearance.cpp" line="173"/>
         <source>Choose a CSS file</source>
         <translation>Roghnaigh comhad CSS</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1641"/>
+        <location filename="../settingswidget_appearance.cpp" line="175"/>
         <source>Stylesheets (*.css);;All files (*)</source>
         <translation>Stílbhileoga (*.css);;Gach comhad (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1648"/>
+        <location filename="../settingswidget_appearance.cpp" line="182"/>
         <source>Could not read that file: %1</source>
         <translation>Níorbh fhéidir an comhad sin a léamh: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1726"/>
+        <location filename="../settingswidget_performance.cpp" line="22"/>
         <source>Disk</source>
         <translation>Diosca</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1727"/>
+        <location filename="../settingswidget_performance.cpp" line="23"/>
         <source>Memory</source>
         <translation>Cuimhne</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1728"/>
-        <location filename="../settingswidget.cpp" line="1736"/>
+        <location filename="../settingswidget_performance.cpp" line="24"/>
+        <location filename="../settingswidget_performance.cpp" line="32"/>
         <source>None</source>
         <translation>Dada</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1737"/>
+        <location filename="../settingswidget_performance.cpp" line="33"/>
         <source>Slight</source>
         <translation>Beag</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1738"/>
+        <location filename="../settingswidget_performance.cpp" line="34"/>
         <source>Medium</source>
         <translation>Meánach</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1739"/>
+        <location filename="../settingswidget_performance.cpp" line="35"/>
         <source>Full</source>
         <translation>Iomlán</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1885"/>
+        <location filename="../settingswidget_ai.cpp" line="45"/>
         <source>Ollama not found at this address.</source>
         <translation>Níor aimsíodh Ollama ag an seoladh seo.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1890"/>
+        <location filename="../settingswidget_ai.cpp" line="50"/>
         <source>Ollama found (%1 models installed).</source>
         <translation>Aimsíodh Ollama (%1 múnla suiteáilte).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1915"/>
+        <location filename="../settingswidget_ai.cpp" line="75"/>
         <source>Download complete.</source>
         <translation>Íoslódáil críochnaithe.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1918"/>
+        <location filename="../settingswidget_ai.cpp" line="78"/>
         <source>Download failed: %1</source>
         <translation>Theip ar an íoslódáil: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1929"/>
+        <location filename="../settingswidget_ai.cpp" line="89"/>
         <source>Checking…</source>
         <translation>Ag seiceáil…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1954"/>
+        <location filename="../settingswidget_ai.cpp" line="114"/>
         <source>Starting download of %1…</source>
         <translation>Ag tosú ar íoslódáil %1…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2009"/>
+        <location filename="../settingswidget_connections.cpp" line="42"/>
         <source>System</source>
         <translation>Córas</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2010"/>
+        <location filename="../settingswidget_connections.cpp" line="43"/>
         <source>None (direct)</source>
         <translation>Dada (díreach)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget_connections.cpp" line="44"/>
         <source>SOCKS5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2012"/>
+        <location filename="../settingswidget_connections.cpp" line="45"/>
         <source>HTTP</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2038"/>
+        <location filename="../settingswidget_connections.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Tairseach deisce (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2040"/>
+        <location filename="../settingswidget_connections.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Seirbhís chórais (libnotify)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Add reply</source>
         <translation>Cuir freagra leis</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
         <source>Name</source>
         <translation>Ainm</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Text to insert</source>
         <translation>Téacs le hionsá</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2246"/>
+        <location filename="../settingswidget.cpp" line="1794"/>
         <source>Choose a JavaScript file</source>
         <translation>Roghnaigh comhad JavaScript</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2247"/>
+        <location filename="../settingswidget.cpp" line="1795"/>
         <source>JavaScript (*.js);;All files (*)</source>
         <translation>JavaScript (*.js);;Gach comhad (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2252"/>
+        <location filename="../settingswidget.cpp" line="1800"/>
         <source>Could not add addon</source>
         <translation>Níorbh fhéidir breiseán a chur leis</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2265"/>
+        <location filename="../settingswidget.cpp" line="1813"/>
         <source>Remove addon</source>
         <translation>Bain breiseán</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2266"/>
+        <location filename="../settingswidget.cpp" line="1814"/>
         <source>Remove the addon &quot;%1&quot;? This deletes its file.</source>
         <translation>Bain an breiseán &quot;%1&quot;? Scriosann sé seo a chomhad.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2376"/>
+        <location filename="../settingswidget_search.cpp" line="60"/>
         <source>Search settings</source>
         <translation>Cuardaigh socruithe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2378"/>
+        <location filename="../settingswidget_search.cpp" line="62"/>
         <source>Show only the settings that match. What you find is the setting itself, working where it stands — not a list to click through. Tooltips are searched as well as labels, and so are the English names of the settings when Whatly is running in another language.</source>
         <translation>Ná taispeáin ach na socruithe a mheaitseálann. Is é an socrú féin a aimsíonn tú, ag obair san áit ina bhfuil sé — ní liosta le cliceáil tríd. Cuardaítear leideanna uirlisí chomh maith le lipéid, agus ainmneacha Béarla na socruithe chomh maith nuair a bhíonn Whatly ag rith i dteanga eile.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2500"/>
+        <location filename="../settingswidget_search.cpp" line="184"/>
         <source>No setting matches “%1”. Tooltips are searched too, so a plainer word usually finds it.</source>
         <translation>Ní mheaitseálann aon socrú “%1”. Cuardaítear leideanna uirlisí freisin, mar sin aimsíonn focal níos simplí é de ghnáth.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2641"/>
+        <location filename="../settingswidget_spelling.cpp" line="30"/>
         <source>Spell checker (no dictionaries installed)</source>
         <translation>Seiceálaí litrithe (níl aon fhoclóir suiteáilte)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2747"/>
+        <location filename="../settingswidget_spelling.cpp" line="136"/>
         <source>Downloadable languages unavailable — click to try again</source>
         <translation>Teangacha in-íoslódáilte ar iarraidh — cliceáil chun triail eile a bhaint as</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2761"/>
+        <location filename="../settingswidget_spelling.cpp" line="150"/>
         <source>Tick the languages to check spelling against. Each row downloads or deletes its dictionary.</source>
         <translation>Cuir tic leis na teangacha le seiceáil litrithe ina n-aghaidh. Íoslódálann nó scriosann gach ró a fhoclóir.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2863"/>
+        <location filename="../settingswidget_spelling.cpp" line="252"/>
         <source>Choose languages…</source>
         <translation>Roghnaigh teangacha…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2869"/>
+        <location filename="../settingswidget_spelling.cpp" line="258"/>
         <source>%1 of %2 chosen</source>
         <translation>%1 as %2 roghnaithe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2871"/>
+        <location filename="../settingswidget_spelling.cpp" line="260"/>
         <source>%1 languages</source>
         <translation>%1 teanga</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2996"/>
+        <location filename="../settingswidget_appearance.cpp" line="240"/>
         <source>WhatsApp default</source>
         <translation>Réamhshocrú WhatsApp</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3035"/>
+        <location filename="../settingswidget_appearance.cpp" line="298"/>
         <source>System default</source>
         <translation>Réamhshocrú an chórais</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3092"/>
+        <location filename="../settingswidget_appearance.cpp" line="356"/>
         <source>The interface language will change when you restart %1.</source>
         <translation>Athróidh teanga an chomhéadain nuair a atosóidh tú %1.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3117"/>
+        <location filename="../settingswidget.cpp" line="1965"/>
         <source>App Lock Setup</source>
         <translation>Socrú Ghlais na hAipe</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3118"/>
+        <location filename="../settingswidget.cpp" line="1966"/>
         <source>Please setup the App lock password first.</source>
         <translation>Socraigh pasfhocal ghlais na haipe ar dtús, le do thoil.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3234"/>
-        <location filename="../settingswidget.cpp" line="3245"/>
+        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget.cpp" line="2022"/>
         <source>Select download directory</source>
         <translation>Roghnaigh comhadlann íoslódála</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3285"/>
+        <location filename="../settingswidget.cpp" line="2062"/>
         <source>You are about to change your current app lock password!
 
 This will LogOut your current session.
@@ -4525,19 +5095,22 @@ You may also require a complete restart of Application!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3291"/>
+        <location filename="../settingswidget.cpp" line="2068"/>
         <source>Do you want to proceed?</source>
         <translation>Ar mhaith leat dul ar aghaidh?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2702"/>
         <source>Let AI clients read your chats (MCP)</source>
         <translation>Lig do chliaint IS do chomhráite a léamh (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="189"/>
         <source>Let AI clients read your chats?</source>
         <translation>Lig do chliaint IS do chomhráite a léamh?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="190"/>
         <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
 
 • What they read is sent to the AI service they use, including what other people wrote to you.
@@ -4558,6 +5131,7 @@ Is ar do phriacal féin a úsáideann tú an ghné seo. Léigh na teorainneacha,
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="145"/>
         <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
 
 • The message goes out as yours: read it before you accept.
@@ -4576,82 +5150,103 @@ Is ar do phriacal féin a úsáideann tú an ghné seo. Léigh na teorainneacha,
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1306"/>
+        <location filename="../settingswidget.cpp" line="1325"/>
         <source>Archives (%1)</source>
         <translation>Cartlanna (%1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2709"/>
         <source>Let AI clients propose messages; you accept each one (MCP)</source>
         <translation>Lig do chliaint IS teachtaireachtaí a mholadh; glacann tusa le gach ceann (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="144"/>
         <source>Let AI clients propose messages?</source>
         <translation>Lig do chliaint IS teachtaireachtaí a mholadh?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1338"/>
         <source>Password of the archive:</source>
         <translation>Pasfhocal na cartlainne:</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1288"/>
         <source>Calls</source>
         <translation>Glaonna</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1295"/>
         <source>Test camera, microphone and screen</source>
         <translation>Tástáil an ceamara, an micreafón agus an scáileán</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2072"/>
         <source>Remove trackers from links</source>
         <translation>Bain lorgairí as naisc</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2069"/>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Osclaíonn sé naisc gan na codanna nach bhfuil de chuspóir acu ach tú a rianú, amhail utm_source nó fbclid.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1484"/>
         <source>By type: images, videos, audio, documents</source>
         <translation>De réir cineáil: íomhánna, físeáin, fuaim, doiciméid</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="65"/>
         <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
         <translation>Níor aimsíodh fáinne eochracha córais, mar sin coinnítear d&apos;eochracha rochtana agus pasfhocal an tseachfhreastalaí i gcomhad socruithe Whatly.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1474"/>
         <source>No, all together</source>
         <translation>Ná sórtáil, gach rud le chéile</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1479"/>
         <source>One folder per chat</source>
         <translation>Fillteán amháin in aghaidh an chomhrá</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1466"/>
         <source>Sort downloads into folders</source>
         <translation>Sórtáil íoslódálacha i bhfillteáin</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="63"/>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Coinnítear d&apos;eochracha rochtana agus pasfhocal an tseachfhreastalaí i bhfáinne eochracha an chórais.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="924"/>
         <source>Collect performance diagnostics</source>
         <translation>Bailigh diagnóisic feidhmíochta</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="938"/>
         <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
         <translation>Cóipeáil na figiúirí a bailíodh go dtí an ghearrthaisce (agus an loga) ionas gur féidir iad a ghreamú isteach i dtuairisc fhabht.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="926"/>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Tomhaiseann sé cé chomh réidh is a scrollaíonn comhráite agus cá fhad a thógann sé ar eochracha a thaispeáint, le ceangal le tuairisc fhabht. Ní thaifeadtar ach amanna, agus ní thaifeadtar a gclóscríobhann tú riamh. As de réir réamhshocraithe.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2716"/>
         <source>Tell other programs about new messages (GET /events)</source>
         <translation>Cuir teachtaireachtaí nua in iúl do chláir eile (GET /events)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="169"/>
         <source>Tell other programs about new messages?</source>
         <translation>Teachtaireachtaí nua a chur in iúl do chláir eile?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="170"/>
         <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
 
 Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
@@ -4660,14 +5255,17 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 Ní sheoltar aon rud fad atá Whatly faoi ghlas, agus ní osclaítear aon chomhrá ná ní mharcáiltear mar léite é. Ná tabhair an ceadchomhartha ach do chláir a bhfuil muinín agat astu.</translation>
     </message>
     <message>
+        <location filename="../settingswidget_search.cpp" line="260"/>
         <source>Notification style</source>
         <translation>Stíl na bhfógraí</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="286"/>
         <source>Help to improve it</source>
         <translation>Cabhraigh lena fheabhsú</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="285"/>
         <source>No native speaker has reviewed this translation yet.</source>
         <translation>Níl an t-aistriúchán seo seiceáilte ag cainteoir dúchais fós.</translation>
     </message>
@@ -4675,190 +5273,386 @@ Ní sheoltar aon rud fad atá Whatly faoi ghlas, agus ní osclaítear aon chomhr
 <context>
     <name>SetupWizard</name>
     <message>
-        <location filename="../setupwizard.cpp" line="24"/>
-        <location filename="../setupwizard.cpp" line="30"/>
+        <location filename="../setupwizard.cpp" line="25"/>
+        <location filename="../setupwizard.cpp" line="31"/>
         <source>Welcome to Whatly</source>
         <translation>Fáilte go Whatly</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="31"/>
+        <location filename="../setupwizard.cpp" line="32"/>
         <source>A fast, native WhatsApp Web client for the desktop. Let&apos;s set a few things up — you can change all of this later in Settings.</source>
         <translation>Cliant WhatsApp Web dúchasach tapa don deasc. Socraímis cúpla rud — is féidir leat é seo go léir a athrú níos déanaí sna Socruithe.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="36"/>
+        <location filename="../setupwizard.cpp" line="37"/>
         <source>Whatly keeps your chats in a proper desktop window, with a tray icon, notifications, themes, and multiple accounts.</source>
         <translation>Coinníonn Whatly do chomhráite i bhfuinneog cheart deisce, le deilbhín tráidire, fógraí, téamaí, agus ilchuntais.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="46"/>
+        <location filename="../setupwizard.cpp" line="52"/>
         <source>A few preferences</source>
         <translation>Cúpla rogha</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="47"/>
+        <location filename="../setupwizard.cpp" line="53"/>
         <source>Sensible defaults; tweak to taste.</source>
         <translation>Réamhshocruithe ciallmhara; mionathraigh de réir do thola.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="50"/>
+        <location filename="../setupwizard.cpp" line="56"/>
         <source>Match the system light/dark theme</source>
         <translation>Meaitseáil téama geal/dorcha an chórais</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="55"/>
+        <location filename="../setupwizard.cpp" line="61"/>
         <source>Start Whatly when I log in</source>
         <translation>Tosaigh Whatly nuair a logálaim isteach</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="61"/>
+        <location filename="../setupwizard.cpp" line="67"/>
         <source>Notification delivery:</source>
         <translation>Seachadadh fógraí:</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="64"/>
+        <location filename="../setupwizard.cpp" line="70"/>
         <source>Automatic</source>
         <translation>Uathoibríoch</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="65"/>
+        <location filename="../setupwizard.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Tairseach deisce (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="67"/>
+        <location filename="../setupwizard.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Seirbhís chórais (libnotify)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="77"/>
+        <location filename="../setupwizard.cpp" line="83"/>
         <source>All set</source>
         <translation>Gach rud réidh</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="78"/>
+        <location filename="../setupwizard.cpp" line="84"/>
         <source>You&apos;re ready to go. Scan the QR code with your phone to sign in.</source>
         <translation>Tá tú réidh le dul. Scan an cód QR le do ghuthán chun síniú isteach.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="82"/>
+        <location filename="../setupwizard.cpp" line="88"/>
         <source>Everything here lives in Settings if you change your mind.</source>
         <translation>Tá gach rud anseo sna Socruithe má athraíonn tú d&apos;intinn.</translation>
     </message>
 </context>
 <context>
+    <name>Speech</name>
+    <message>
+        <location filename="../transcriber.cpp" line="45"/>
+        <source>Balanced (190 MB)</source>
+        <translation>Cothromaithe (190 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="40"/>
+        <source>Fast (60 MB)</source>
+        <translation>Tapa (60 MB)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="50"/>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Is cruinne, mall (575 MB)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <location filename="../speechsettings.cpp" line="24"/>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Cuireann sé seo cnaipe le gach nóta gutha. Ní fhágann an fhuaim an ríomhaire seo choíche, agus ní chuirtear in iúl don duine eile gur éist tú léi. Ní íoslódáiltear ach an múnla, uair amháin, ó huggingface.co. D&apos;fhéadfadh botúin a bheith sa téacs.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="51"/>
+        <source>Cancel</source>
+        <translation>Cealaigh</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="41"/>
+        <source>Delete</source>
+        <translation>Scrios</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="39"/>
+        <source>Download</source>
+        <translation>Íoslódáil</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="30"/>
+        <source>Model</source>
+        <translation>Múnla</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="128"/>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Tá an comhad íoslódáilte damáistithe. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="129"/>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Níorbh fhéidir an múnla a íoslódáil. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="113"/>
+        <source>There is not enough free space on the disk.</source>
+        <translation>Níl go leor spáis saor ar an diosca.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="101"/>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Ní féidir leis an bpróiseálaí seo ná leis an tógáil seo de Whatly é a dhéanamh.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="20"/>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Tras-scríobh nótaí gutha ar an ríomhaire seo</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="18"/>
+        <source>Voice notes to text</source>
+        <translation>Nótaí gutha go téacs</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <location filename="../unreadinbox.cpp" line="52"/>
+        <source>Unread in all accounts</source>
+        <translation>Neamhléite i ngach cuntas</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="57"/>
+        <location filename="../unreadinbox.cpp" line="58"/>
+        <source>Search by name…</source>
+        <translation>Cuardaigh de réir ainm…</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="61"/>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Account</source>
+        <translation>Cuntas</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="62"/>
+        <location filename="../unreadinbox.cpp" line="152"/>
+        <source>All accounts</source>
+        <translation>Gach cuntas</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Chat</source>
+        <translation>Comhrá</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Unread</source>
+        <translation>Neamhléite</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Last message</source>
+        <translation>Teachtaireacht dheireanach</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="81"/>
+        <source>Open chat</source>
+        <translation>Oscail an comhrá</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="84"/>
+        <source>Mark as read</source>
+        <translation>Marcáil mar léite</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="86"/>
+        <source>Remind me tomorrow</source>
+        <translation>Cuir i gcuimhne dom amárach</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="88"/>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="209"/>
+        <source>%1 (muted)</source>
+        <translation>%1 (balbhaithe)</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Unread chats: %1</source>
+        <translation>Comhráite neamhléite: %1</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Nothing unread.</source>
+        <translation>Níl aon rud neamhléite.</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="233"/>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Taispeánann cuntais nach bhfuil lódáilte an méid a thuairiscigh siad go deireanach: %1</translation>
+    </message>
+</context>
+<context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="145"/>
+        <location filename="../updatechecker.cpp" line="147"/>
         <source>Could not read the latest release</source>
         <translation>Níorbh fhéidir an eisiúint is déanaí a léamh</translation>
     </message>
 </context>
 <context>
+    <name>VoiceNotes</name>
+    <message>
+        <location filename="../voicenotes.cpp" line="215"/>
+        <source>It could not be downloaded.</source>
+        <translation>Níorbh fhéidir é a íoslódáil.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="169"/>
+        <source>It could not be transcribed.</source>
+        <translation>Níorbh fhéidir é a thras-scríobh.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="213"/>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Tá sé níos faide ná %1 nóiméad.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="172"/>
+        <source>No speech was recognised.</source>
+        <translation>Níor aithníodh aon chaint.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="106"/>
+        <source>Transcribe</source>
+        <translation>Tras-scríobh</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="191"/>
+        <source>Transcribing…</source>
+        <translation>Á thras-scríobh…</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="164"/>
+        <source>Transcribing… %1%</source>
+        <translation>Á thras-scríobh… %1%</translation>
+    </message>
+</context>
+<context>
     <name>WebEnginePage</name>
     <message>
-        <location filename="../webenginepage.cpp" line="63"/>
+        <location filename="../webenginepage.cpp" line="73"/>
         <source>Share your screen</source>
         <translation>Roinn do scáileán</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="65"/>
+        <location filename="../webenginepage.cpp" line="75"/>
         <source>Choose what to share:</source>
         <translation>Roghnaigh cad atá le roinnt:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="77"/>
+        <location filename="../webenginepage.cpp" line="87"/>
         <source>Untitled</source>
         <translation>Gan teideal</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="81"/>
+        <location filename="../webenginepage.cpp" line="91"/>
         <source>Screen: </source>
         <translation>Scáileán: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="82"/>
+        <location filename="../webenginepage.cpp" line="92"/>
         <source>Window: </source>
         <translation>Fuinneog: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="189"/>
+        <location filename="../webenginepage.cpp" line="204"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Cead a thabhairt do %1 rochtain a fháil ar d&apos;fhaisnéis suímh?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="191"/>
+        <location filename="../webenginepage.cpp" line="206"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Cead a thabhairt do %1 rochtain a fháil ar do mhicreafón?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="193"/>
+        <location filename="../webenginepage.cpp" line="208"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Cead a thabhairt do %1 rochtain a fháil ar do cheamara gréasáin?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="195"/>
+        <location filename="../webenginepage.cpp" line="210"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Cead a thabhairt do %1 rochtain a fháil ar do mhicreafón agus ar do cheamara gréasáin?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="197"/>
+        <location filename="../webenginepage.cpp" line="212"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Cead a thabhairt do %1 cúrsóir do luiche a ghlasáil?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="199"/>
+        <location filename="../webenginepage.cpp" line="214"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Cead a thabhairt do %1 físeán de do dheasc a ghabháil?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="201"/>
+        <location filename="../webenginepage.cpp" line="216"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Cead a thabhairt do %1 fuaim agus físeán de do dheasc a ghabháil?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="204"/>
+        <location filename="../webenginepage.cpp" line="219"/>
         <source>Allow %1 to show notification on your desktop?</source>
         <translation>Cead a thabhairt do %1 fógra a thaispeáint ar do dheasc?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="206"/>
+        <location filename="../webenginepage.cpp" line="221"/>
         <source>Allow %1 to read your clipboard? This is needed to paste images into a chat.</source>
         <translation>Cead a thabhairt do %1 do ghearrthaisce a léamh? Tá sé seo riachtanach chun íomhánna a ghreamú isteach i gcomhrá.</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="209"/>
+        <location filename="../webenginepage.cpp" line="224"/>
         <source>Allow %1 to see the fonts installed on your system?</source>
         <translation>Cead a thabhairt do %1 na clónna atá suiteáilte ar do chóras a fheiceáil?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="229"/>
-        <location filename="../webenginepage.cpp" line="443"/>
+        <location filename="../webenginepage.cpp" line="244"/>
+        <location filename="../webenginepage.cpp" line="489"/>
         <source>Permission Request</source>
         <translation>Iarratas ar Chead</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="366"/>
-        <location filename="../webenginepage.cpp" line="375"/>
+        <location filename="../webenginepage.cpp" line="412"/>
+        <location filename="../webenginepage.cpp" line="421"/>
         <source>Certificate Error</source>
         <translation>Earráid Teastais</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="395"/>
+        <location filename="../webenginepage.cpp" line="441"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Iontráil ainm úsáideora agus pasfhocal do &quot;%1&quot; ag %2</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="425"/>
+        <location filename="../webenginepage.cpp" line="471"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Ceangail leis an seachfhreastalaí &quot;%1&quot; ag úsáid:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="444"/>
+        <location filename="../webenginepage.cpp" line="490"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Cead a thabhairt do %1 gach nasc %2 a oscailt?</translation>
     </message>
     <message>
+        <location filename="../webenginepage.cpp" line="322"/>
         <source>The video could not be downloaded. (Click to dismiss.)</source>
         <translation>Níorbh fhéidir an físeán a íoslódáil. (Cliceáil chun é seo a dhíbirt.)</translation>
     </message>
@@ -4907,546 +5701,6 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Rómhór le ceangal (teorainn %1 MB): %2</translation>
-    </message>
-</context>
-<context>
-    <name>MessageProposalDialog</name>
-    <message>
-        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
-        <translation>Tá cliant IS ag iarraidh an teachtaireacht seo a sheoladh i d&apos;ainm. Seiceáil an comhrá agus an téacs sula nglacann tú leis.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t send (%1)</source>
-        <translation>Ná seol (%1)</translation>
-    </message>
-    <message>
-        <source>From account: %1</source>
-        <translation>Ón gcuntas: %1</translation>
-    </message>
-    <message>
-        <source>Send</source>
-        <translation>Seol</translation>
-    </message>
-    <message>
-        <source>Send this message?</source>
-        <translation>Seol an teachtaireacht seo?</translation>
-    </message>
-    <message>
-        <source>To: %1</source>
-        <translation>Chuig: %1</translation>
-    </message>
-</context>
-<context>
-    <name>MediaTestDialog</name>
-    <message>
-        <source>Test camera, microphone and screen</source>
-        <translation>Tástáil an ceamara, an micreafón agus an scáileán</translation>
-    </message>
-    <message>
-        <source>Test camera</source>
-        <translation>Tástáil an ceamara</translation>
-    </message>
-    <message>
-        <source>Test microphone</source>
-        <translation>Tástáil an micreafón</translation>
-    </message>
-    <message>
-        <source>Test speakers</source>
-        <translation>Tástáil na callairí</translation>
-    </message>
-    <message>
-        <source>Test screen sharing</source>
-        <translation>Tástáil comhroinnt an scáileáin</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Stop</translation>
-    </message>
-    <message>
-        <source>It works.</source>
-        <translation>Tá sé ag obair.</translation>
-    </message>
-    <message>
-        <source>Speak: the bar should move.</source>
-        <translation>Labhair: ba cheart don bharra bogadh.</translation>
-    </message>
-    <message>
-        <source>You should hear a sound.</source>
-        <translation>Ba cheart duit fuaim a chloisteáil.</translation>
-    </message>
-    <message>
-        <source>Nothing was found. Check that it is connected.</source>
-        <translation>Níor aimsíodh aon rud. Seiceáil go bhfuil sé ceangailte.</translation>
-    </message>
-    <message>
-        <source>Access was refused.</source>
-        <translation>Diúltaíodh rochtain.</translation>
-    </message>
-    <message>
-        <source>Another program may be using it.</source>
-        <translation>B&apos;fhéidir go bhfuil clár eile á úsáid.</translation>
-    </message>
-    <message>
-        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
-        <translation>Tá sé ar siúl, ach níl aon rud ag teacht isteach. Seiceáil nach bhfuil sé balbhaithe ná clúdaithe.</translation>
-    </message>
-    <message>
-        <source>It did not work: %1</source>
-        <translation>Níor oibrigh sé: %1</translation>
-    </message>
-    <message>
-        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
-        <translation>Níl cead ag WhatsApp é a úsáid. Athraigh é sin i Socruithe, Ceadanna.</translation>
-    </message>
-    <message>
-        <source>Nothing is recorded or sent.</source>
-        <translation>Ní dhéantar aon rud a thaifeadadh ná a sheoladh.</translation>
-    </message>
-</context>
-<context>
-    <name>AwaitingReplyDialog</name>
-    <message>
-        <source>Chat</source>
-        <translation>Comhrá</translation>
-    </message>
-    <message>
-        <source>Chats waiting: %1</source>
-        <translation>Comhráite ag fanacht: %1</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Dún</translation>
-    </message>
-    <message>
-        <source>Days without an answer:</source>
-        <translation>Laethanta gan freagra:</translation>
-    </message>
-    <message>
-        <source>Include groups</source>
-        <translation>Cuir grúpaí san áireamh</translation>
-    </message>
-    <message>
-        <source>Nobody owes you a reply.</source>
-        <translation>Níl freagra ag dul duit ó aon duine.</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Oscail an comhrá</translation>
-    </message>
-    <message>
-        <source>Reading your chats…</source>
-        <translation>Do chomhráite á léamh…</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Cuir i gcuimhne dom amárach</translation>
-    </message>
-    <message>
-        <source>Waiting for a reply</source>
-        <translation>Ag fanacht le freagra</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>Níor thug WhatsApp liosta na gcomhráite. Fan go dtí go mbeidh sé lódáilte.</translation>
-    </message>
-    <message>
-        <source>Your last message</source>
-        <translation>Do theachtaireacht dheireanach</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExportDialog</name>
-    <message>
-        <source>%1: %2 messages</source>
-        <translation>%1: %2 teachtaireacht</translation>
-    </message>
-    <message>
-        <source>Change…</source>
-        <translation>Athraigh…</translation>
-    </message>
-    <message>
-        <source>Chats</source>
-        <translation>Comhráite</translation>
-    </message>
-    <message>
-        <source>Chats exported: %1. New messages: %2.</source>
-        <translation>Comhráite easpórtáilte: %1. Teachtaireachtaí nua: %2.</translation>
-    </message>
-    <message>
-        <source>Choose a folder for the exported chats</source>
-        <translation>Roghnaigh fillteán do na comhráite easpórtáilte</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Dún</translation>
-    </message>
-    <message>
-        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
-        <translation>Téann gach comhrá isteach ina fhillteán féin. Ní osclaítear na comhráite ná ní mharcáiltear mar léite iad. Fágtar ar lár teachtaireachtaí nach gcoinníonn WhatsApp ach ar do ghuthán.</translation>
-    </message>
-    <message>
-        <source>Export</source>
-        <translation>Easpórtáil</translation>
-    </message>
-    <message>
-        <source>Export several chats</source>
-        <translation>Easpórtáil roinnt comhráite</translation>
-    </message>
-    <message>
-        <source>Filter chats</source>
-        <translation>Scag comhráite</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation>Fillteán</translation>
-    </message>
-    <message>
-        <source>Include photos, videos, audio and documents</source>
-        <translation>Cuir grianghraif, físeáin, fuaim agus doiciméid san áireamh</translation>
-    </message>
-    <message>
-        <source>Not exported:</source>
-        <translation>Gan easpórtáil:</translation>
-    </message>
-    <message>
-        <source>Only what is new since the last export</source>
-        <translation>Na rudaí nua ón easpórtáil dheireanach amháin</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Oscail an fillteán</translation>
-    </message>
-    <message>
-        <source>Select all</source>
-        <translation>Roghnaigh gach rud</translation>
-    </message>
-    <message>
-        <source>Select none</source>
-        <translation>Ná roghnaigh aon rud</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Stop</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>Níor thug WhatsApp liosta na gcomhráite. Fan go dtí go mbeidh sé lódáilte.</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExporter</name>
-    <message>
-        <source>The account was closed.</source>
-        <translation>Dúnadh an cuntas.</translation>
-    </message>
-    <message>
-        <source>The files could not be written.</source>
-        <translation>Níorbh fhéidir na comhaid a scríobh.</translation>
-    </message>
-    <message>
-        <source>The folder could not be created.</source>
-        <translation>Níorbh fhéidir an fillteán a chruthú.</translation>
-    </message>
-    <message>
-        <source>The previous export could not be read, so it was left alone.</source>
-        <translation>Níorbh fhéidir an easpórtáil roimhe seo a léamh, mar sin fágadh mar a bhí í.</translation>
-    </message>
-    <message>
-        <source>WhatsApp was reloaded.</source>
-        <translation>Athlódáladh WhatsApp.</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadFolders</name>
-    <message>
-        <source>Audio</source>
-        <translation>Fuaim</translation>
-    </message>
-    <message>
-        <source>Documents</source>
-        <translation>Doiciméid</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Íomhánna</translation>
-    </message>
-    <message>
-        <source>Videos</source>
-        <translation>Físeáin</translation>
-    </message>
-</context>
-<context>
-    <name>MediaFetch</name>
-    <message>
-        <source>Close</source>
-        <translation>Dún</translation>
-    </message>
-    <message>
-        <source>Open with the system player</source>
-        <translation>Oscail le seinnteoir an chórais</translation>
-    </message>
-    <message>
-        <source>Opening…</source>
-        <translation>Ag oscailt…</translation>
-    </message>
-    <message>
-        <source>This video cannot be played here.</source>
-        <translation>Ní féidir an físeán seo a sheinm anseo.</translation>
-    </message>
-</context>
-<context>
-    <name>UnreadInboxDialog</name>
-    <message>
-        <source>Unread in all accounts</source>
-        <translation>Neamhléite i ngach cuntas</translation>
-    </message>
-    <message>
-        <source>Search by name…</source>
-        <translation>Cuardaigh de réir ainm…</translation>
-    </message>
-    <message>
-        <source>Account</source>
-        <translation>Cuntas</translation>
-    </message>
-    <message>
-        <source>All accounts</source>
-        <translation>Gach cuntas</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Comhrá</translation>
-    </message>
-    <message>
-        <source>Unread</source>
-        <translation>Neamhléite</translation>
-    </message>
-    <message>
-        <source>Last message</source>
-        <translation>Teachtaireacht dheireanach</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Oscail an comhrá</translation>
-    </message>
-    <message>
-        <source>Mark as read</source>
-        <translation>Marcáil mar léite</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Cuir i gcuimhne dom amárach</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Dún</translation>
-    </message>
-    <message>
-        <source>%1 (muted)</source>
-        <translation>%1 (balbhaithe)</translation>
-    </message>
-    <message>
-        <source>Unread chats: %1</source>
-        <translation>Comhráite neamhléite: %1</translation>
-    </message>
-    <message>
-        <source>Nothing unread.</source>
-        <translation>Níl aon rud neamhléite.</translation>
-    </message>
-    <message>
-        <source>Accounts not loaded show what they last reported: %1</source>
-        <translation>Taispeánann cuntais nach bhfuil lódáilte an méid a thuairiscigh siad go deireanach: %1</translation>
-    </message>
-</context>
-<context>
-    <name>Speech</name>
-    <message>
-        <source>Balanced (190 MB)</source>
-        <translation>Cothromaithe (190 MB)</translation>
-    </message>
-    <message>
-        <source>Fast (60 MB)</source>
-        <translation>Tapa (60 MB)</translation>
-    </message>
-    <message>
-        <source>Most accurate, slow (575 MB)</source>
-        <translation>Is cruinne, mall (575 MB)</translation>
-    </message>
-</context>
-<context>
-    <name>SpeechSettings</name>
-    <message>
-        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
-        <translation>Cuireann sé seo cnaipe le gach nóta gutha. Ní fhágann an fhuaim an ríomhaire seo choíche, agus ní chuirtear in iúl don duine eile gur éist tú léi. Ní íoslódáiltear ach an múnla, uair amháin, ó huggingface.co. D&apos;fhéadfadh botúin a bheith sa téacs.</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation>Cealaigh</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation>Scrios</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation>Íoslódáil</translation>
-    </message>
-    <message>
-        <source>Model</source>
-        <translation>Múnla</translation>
-    </message>
-    <message>
-        <source>The downloaded file is damaged. Try again.</source>
-        <translation>Tá an comhad íoslódáilte damáistithe. Bain triail eile as.</translation>
-    </message>
-    <message>
-        <source>The model could not be downloaded. Try again.</source>
-        <translation>Níorbh fhéidir an múnla a íoslódáil. Bain triail eile as.</translation>
-    </message>
-    <message>
-        <source>There is not enough free space on the disk.</source>
-        <translation>Níl go leor spáis saor ar an diosca.</translation>
-    </message>
-    <message>
-        <source>This processor or this build of Whatly cannot do it.</source>
-        <translation>Ní féidir leis an bpróiseálaí seo ná leis an tógáil seo de Whatly é a dhéanamh.</translation>
-    </message>
-    <message>
-        <source>Transcribe voice notes on this computer</source>
-        <translation>Tras-scríobh nótaí gutha ar an ríomhaire seo</translation>
-    </message>
-    <message>
-        <source>Voice notes to text</source>
-        <translation>Nótaí gutha go téacs</translation>
-    </message>
-</context>
-<context>
-    <name>VoiceNotes</name>
-    <message>
-        <source>It could not be downloaded.</source>
-        <translation>Níorbh fhéidir é a íoslódáil.</translation>
-    </message>
-    <message>
-        <source>It could not be transcribed.</source>
-        <translation>Níorbh fhéidir é a thras-scríobh.</translation>
-    </message>
-    <message>
-        <source>It is longer than %1 minutes.</source>
-        <translation>Tá sé níos faide ná %1 nóiméad.</translation>
-    </message>
-    <message>
-        <source>No speech was recognised.</source>
-        <translation>Níor aithníodh aon chaint.</translation>
-    </message>
-    <message>
-        <source>Transcribe</source>
-        <translation>Tras-scríobh</translation>
-    </message>
-    <message>
-        <source>Transcribing…</source>
-        <translation>Á thras-scríobh…</translation>
-    </message>
-    <message>
-        <source>Transcribing… %1%</source>
-        <translation>Á thras-scríobh… %1%</translation>
-    </message>
-</context>
-<context>
-    <name>ChatSearchDialog</name>
-    <message>
-        <source>All chats</source>
-        <translation>Gach comhrá</translation>
-    </message>
-    <message>
-        <source>Any date</source>
-        <translation>Dáta ar bith</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Comhrá</translation>
-    </message>
-    <message>
-        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
-        <translation>Comhráite: %1. Teachtaireachtaí: %2. Ní chuardaítear ach an méid atá easpórtáilte agat.</translation>
-    </message>
-    <message>
-        <source>Choose the folder with the exported chats</source>
-        <translation>Roghnaigh an fillteán ina bhfuil na comhráite easpórtáilte</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Dún</translation>
-    </message>
-    <message>
-        <source>Date</source>
-        <translation>Dáta</translation>
-    </message>
-    <message>
-        <source>Found: %1.</source>
-        <translation>Aimsithe: %1.</translation>
-    </message>
-    <message>
-        <source>Found: %1. The newest %2 are shown.</source>
-        <translation>Aimsithe: %1. Taispeántar na cinn is nuaí (%2).</translation>
-    </message>
-    <message>
-        <source>From</source>
-        <translation>Ó</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>An 12 mhí seo caite</translation>
-    </message>
-    <message>
-        <source>Last 30 days</source>
-        <translation>An 30 lá seo caite</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>An 7 lá seo caite</translation>
-    </message>
-    <message>
-        <source>Message</source>
-        <translation>Teachtaireacht</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Oscail an comhrá</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Oscail an fillteán</translation>
-    </message>
-    <message>
-        <source>Reading the exported chats…</source>
-        <translation>Na comhráite easpórtáilte á léamh…</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation>Torthaí</translation>
-    </message>
-    <message>
-        <source>Search exported chats</source>
-        <translation>Cuardaigh na comhráite easpórtáilte</translation>
-    </message>
-    <message>
-        <source>Search in all chats</source>
-        <translation>Cuardaigh i ngach comhrá</translation>
-    </message>
-    <message>
-        <source>Search in another folder…</source>
-        <translation>Cuardaigh i bhfillteán eile…</translation>
-    </message>
-    <message>
-        <source>The message and those around it</source>
-        <translation>An teachtaireacht agus na cinn timpeall uirthi</translation>
-    </message>
-    <message>
-        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
-        <translation>Níl aon chomhrá easpórtáilte in %1. Úsáid “Easpórtáil roinnt comhráite” ar dtús.</translation>
-    </message>
-    <message>
-        <source>You</source>
-        <translation>Tusa</translation>
     </message>
 </context>
 </TS>

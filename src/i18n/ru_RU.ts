@@ -64,7 +64,7 @@ p, li { white-space: pre-wrap; }
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Копирует приведённую ниже отладочную информацию в буфер обмена и открывает трекер задач, чтобы вставить её прямо в отчёт.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="144"/>
+        <location filename="../about.cpp" line="151"/>
         <location filename="../about.ui" line="220"/>
         <source>Report a Bug</source>
         <translation>Сообщить об ошибке</translation>
@@ -75,17 +75,17 @@ p, li { white-space: pre-wrap; }
         <translation>Отладочная информация</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="88"/>
+        <location filename="../about.cpp" line="95"/>
         <source>Version: </source>
         <translation>Версия: </translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="145"/>
+        <location filename="../about.cpp" line="152"/>
         <source>The debug information was too long for the browser to carry, so it has been copied to your clipboard instead. Paste it into the issue.</source>
         <translation>Отладочная информация оказалась слишком длинной для браузера, поэтому она скопирована в буфер обмена. Вставьте её в отчёт.</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="152"/>
+        <location filename="../about.cpp" line="159"/>
         <source> | About</source>
         <translation> | О программе</translation>
     </message>
@@ -93,27 +93,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AiClient</name>
     <message>
-        <location filename="../aiassistant.cpp" line="241"/>
+        <location filename="../aiassistant.cpp" line="239"/>
         <source>No AI endpoint is configured (Settings → AI assistant).</source>
         <translation>Не настроен адрес ИИ-сервиса (Настройки → ИИ-ассистент).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="245"/>
+        <location filename="../aiassistant.cpp" line="243"/>
         <source>No AI model is configured (Settings → AI assistant).</source>
         <translation>Не настроена модель ИИ (Настройки → ИИ-ассистент).</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="249"/>
+        <location filename="../aiassistant.cpp" line="247"/>
         <source>There is nothing to send to the assistant.</source>
         <translation>Нечего отправить ассистенту.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="289"/>
+        <location filename="../aiassistant.cpp" line="287"/>
         <source>The assistant took too long and was cancelled.</source>
         <translation>Ассистент отвечал слишком долго, запрос отменён.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="292"/>
+        <location filename="../aiassistant.cpp" line="290"/>
         <source>The assistant request failed.</source>
         <translation>Запрос к ассистенту не удался.</translation>
     </message>
@@ -182,6 +182,199 @@ Please try again.</source>
     </message>
 </context>
 <context>
+    <name>AwaitingReplyDialog</name>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="184"/>
+        <source>Chats waiting: %1</source>
+        <translation>Чаты в ожидании: %1</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="99"/>
+        <source>Close</source>
+        <translation>Закрыть</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="70"/>
+        <source>Days without an answer:</source>
+        <translation>Дней без ответа:</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="75"/>
+        <source>Include groups</source>
+        <translation>Включая группы</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="185"/>
+        <source>Nobody owes you a reply.</source>
+        <translation>Никто не должен вам ответа.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="95"/>
+        <source>Open chat</source>
+        <translation>Открыть чат</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="91"/>
+        <source>Reading your chats…</source>
+        <translation>Чтение ваших чатов…</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="97"/>
+        <source>Remind me tomorrow</source>
+        <translation>Напомнить завтра</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="65"/>
+        <source>Waiting for a reply</source>
+        <translation>Ожидают ответа</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="158"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp не предоставил список чатов. Дождитесь его загрузки.</translation>
+    </message>
+    <message>
+        <location filename="../awaitingreply.cpp" line="86"/>
+        <source>Your last message</source>
+        <translation>Ваше последнее сообщение</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExportDialog</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="502"/>
+        <source>%1: %2 messages</source>
+        <translation>%1 (сообщений: %2)</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="444"/>
+        <source>Change…</source>
+        <translation>Изменить…</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="430"/>
+        <source>Chats</source>
+        <translation>Чаты</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="514"/>
+        <source>Chats exported: %1. New messages: %2.</source>
+        <translation>Экспортировано чатов: %1. Новых сообщений: %2.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="481"/>
+        <source>Choose a folder for the exported chats</source>
+        <translation>Выберите папку для экспортированных чатов</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="458"/>
+        <source>Close</source>
+        <translation>Закрыть</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="413"/>
+        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
+        <translation>Каждый чат сохраняется в отдельную папку. Чаты не открываются и не отмечаются как прочитанные. Сообщения, которые WhatsApp хранит только на вашем телефоне, не включаются.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="454"/>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Export</source>
+        <translation>Экспортировать</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="408"/>
+        <source>Export several chats</source>
+        <translation>Экспортировать несколько чатов</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="419"/>
+        <source>Filter chats</source>
+        <translation>Фильтр чатов</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="443"/>
+        <source>Folder</source>
+        <translation>Папка</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="435"/>
+        <source>Include photos, videos, audio and documents</source>
+        <translation>Включить фото, видео, аудио и документы</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="516"/>
+        <source>Not exported:</source>
+        <translation>Не экспортированы:</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="433"/>
+        <source>Only what is new since the last export</source>
+        <translation>Только новое с последнего экспорта</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="457"/>
+        <source>Open folder</source>
+        <translation>Открыть папку</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="421"/>
+        <source>Select all</source>
+        <translation>Выбрать все</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="422"/>
+        <source>Select none</source>
+        <translation>Снять выделение</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="550"/>
+        <source>Stop</source>
+        <translation>Остановить</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="541"/>
+        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
+        <translation>WhatsApp не предоставил список чатов. Дождитесь его загрузки.</translation>
+    </message>
+</context>
+<context>
+    <name>BulkExporter</name>
+    <message>
+        <location filename="../bulkexport.cpp" line="192"/>
+        <source>The account was closed.</source>
+        <translation>Аккаунт был закрыт.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="355"/>
+        <location filename="../bulkexport.cpp" line="383"/>
+        <source>The files could not be written.</source>
+        <translation>Не удалось записать файлы.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="262"/>
+        <location filename="../bulkexport.cpp" line="278"/>
+        <source>The folder could not be created.</source>
+        <translation>Не удалось создать папку.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="273"/>
+        <source>The previous export could not be read, so it was left alone.</source>
+        <translation>Не удалось прочитать предыдущий экспорт, поэтому он оставлен без изменений.</translation>
+    </message>
+    <message>
+        <location filename="../bulkexport.cpp" line="292"/>
+        <location filename="../bulkexport.cpp" line="300"/>
+        <source>WhatsApp was reloaded.</source>
+        <translation>WhatsApp был перезагружен.</translation>
+    </message>
+</context>
+<context>
     <name>CertificateErrorDialog</name>
     <message>
         <location filename="../certificateerrordialog.ui" line="14"/>
@@ -229,6 +422,131 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../chatliststrip.cpp" line="1419"/>
         <source>Dismiss</source>
         <translation>Скрыть</translation>
+    </message>
+</context>
+<context>
+    <name>ChatSearchDialog</name>
+    <message>
+        <location filename="../chatsearch.cpp" line="258"/>
+        <source>All chats</source>
+        <translation>Все чаты</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="152"/>
+        <source>Any date</source>
+        <translation>Любая дата</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="147"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="296"/>
+        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
+        <translation>Чаты: %1. Сообщения: %2. Поиск ведётся только по тому, что вы экспортировали.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="224"/>
+        <source>Choose the folder with the exported chats</source>
+        <translation>Выберите папку с экспортированными чатами</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="188"/>
+        <source>Close</source>
+        <translation>Закрыть</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="151"/>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Date</source>
+        <translation>Дата</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="302"/>
+        <source>Found: %1.</source>
+        <translation>Найдено: %1.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="299"/>
+        <source>Found: %1. The newest %2 are shown.</source>
+        <translation>Найдено: %1. Показаны самые новые: %2.</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>From</source>
+        <translation>С</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="155"/>
+        <source>Last 12 months</source>
+        <translation>Последние 12 месяцев</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="154"/>
+        <source>Last 30 days</source>
+        <translation>Последние 30 дней</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="153"/>
+        <source>Last 7 days</source>
+        <translation>Последние 7 дней</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="167"/>
+        <source>Message</source>
+        <translation>Сообщение</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="185"/>
+        <source>Open chat</source>
+        <translation>Открыть чат</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="186"/>
+        <source>Open folder</source>
+        <translation>Открыть папку</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="245"/>
+        <source>Reading the exported chats…</source>
+        <translation>Чтение экспортированных чатов…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="164"/>
+        <source>Results</source>
+        <translation>Результаты</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="138"/>
+        <source>Search exported chats</source>
+        <translation>Поиск в экспортированных чатах</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="143"/>
+        <source>Search in all chats</source>
+        <translation>Поиск во всех чатах</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="187"/>
+        <source>Search in another folder…</source>
+        <translation>Искать в другой папке…</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="172"/>
+        <source>The message and those around it</source>
+        <translation>Сообщение и соседние с ним</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="273"/>
+        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
+        <translation>В %1 нет экспортированных чатов. Сначала воспользуйтесь командой «Экспортировать несколько чатов».</translation>
+    </message>
+    <message>
+        <location filename="../chatsearch.cpp" line="54"/>
+        <source>You</source>
+        <translation>Вы</translation>
     </message>
 </context>
 <context>
@@ -364,6 +682,29 @@ Do you wish to override the security check and continue ?   </source>
     </message>
 </context>
 <context>
+    <name>DownloadFolders</name>
+    <message>
+        <location filename="../downloadfolders.cpp" line="30"/>
+        <source>Audio</source>
+        <translation>Аудио</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="31"/>
+        <source>Documents</source>
+        <translation>Документы</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="26"/>
+        <source>Images</source>
+        <translation>Изображения</translation>
+    </message>
+    <message>
+        <location filename="../downloadfolders.cpp" line="28"/>
+        <source>Videos</source>
+        <translation>Видео</translation>
+    </message>
+</context>
+<context>
     <name>DownloadManagerWidget</name>
     <message>
         <location filename="../downloadmanagerwidget.ui" line="20"/>
@@ -396,12 +737,12 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Открыть папку загрузок</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="43"/>
+        <location filename="../downloadmanagerwidget.cpp" line="78"/>
         <source>File with same name already exist!</source>
         <translation>Файл с таким именем уже существует!</translation>
     </message>
     <message>
-        <location filename="../downloadmanagerwidget.cpp" line="44"/>
+        <location filename="../downloadmanagerwidget.cpp" line="79"/>
         <source>Save file with a new name?</source>
         <translation>Сохранить файл под новым именем?</translation>
     </message>
@@ -420,57 +761,57 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Открыть файл системным приложением</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="58"/>
+        <location filename="../downloadwidget.cpp" line="59"/>
         <source>%L1 B</source>
         <translation>%L1 Б</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="60"/>
+        <location filename="../downloadwidget.cpp" line="61"/>
         <source>%L1 KiB</source>
         <translation>%L1 КиБ</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="62"/>
+        <location filename="../downloadwidget.cpp" line="63"/>
         <source>%L1 MiB</source>
         <translation>%L1 МиБ</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="64"/>
+        <location filename="../downloadwidget.cpp" line="65"/>
         <source>%L1 GiB</source>
         <translation>%L1 ГиБ</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="86"/>
+        <location filename="../downloadwidget.cpp" line="87"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
         <translation>%p% - загружено %1 из %2 - %3/с</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="94"/>
+        <location filename="../downloadwidget.cpp" line="95"/>
         <source>unknown size - %1 downloaded - %2/s</source>
         <translation>неизвестный размер - загружено %1 - %2/с</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="103"/>
+        <location filename="../downloadwidget.cpp" line="104"/>
         <source>completed - %1 downloaded - %2/s</source>
         <translation>завершено - загружено %1 - %2/с</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="111"/>
+        <location filename="../downloadwidget.cpp" line="112"/>
         <source>cancelled - %1 downloaded - %2/s</source>
         <translation>отменено - загружено %1 - %2/с</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="119"/>
+        <location filename="../downloadwidget.cpp" line="120"/>
         <source>interrupted: %1</source>
         <translation>прервано: %1</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="127"/>
+        <location filename="../downloadwidget.cpp" line="128"/>
         <source>Stop downloading</source>
         <translation>Остановить загрузку</translation>
     </message>
     <message>
-        <location filename="../downloadwidget.cpp" line="131"/>
+        <location filename="../downloadwidget.cpp" line="132"/>
         <source>Remove from list</source>
         <translation>Удалить из списка</translation>
     </message>
@@ -588,488 +929,499 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="442"/>
+        <location filename="../mainwindow_tray.cpp" line="469"/>
         <source>Recent unread</source>
         <translation>Недавние непрочитанные</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="942"/>
+        <location filename="../mainwindow_notifications.cpp" line="338"/>
         <source>Reply</source>
         <translation>Ответить</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="943"/>
+        <location filename="../mainwindow_notifications.cpp" line="339"/>
         <source>Reply to %1…</source>
         <translation>Ответить %1…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1093"/>
+        <location filename="../mainwindow_webengine.cpp" line="417"/>
         <source>Waiting for network…</source>
         <translation>Ожидание сети…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1255"/>
+        <location filename="../mainwindow_webengine.cpp" line="582"/>
         <source>WhatsApp greys out voice and video calls for the Chrome version this user agent reports (%1). To get them back, set the user agent in Settings to one that reports Chrome %2. (Click to dismiss.)</source>
         <translation>WhatsApp отключает голосовые и видеозвонки для версии Chrome, которую сообщает этот user agent (%1). Чтобы вернуть их, укажите в настройках user agent, сообщающий Chrome %2. (Нажмите, чтобы закрыть.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1279"/>
+        <location filename="../mainwindow_webengine.cpp" line="606"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs. Photos and WebM/VP9 videos work. For MP4, use the Flatpak, whose engine is built with them. (Click to dismiss.)</source>
         <translation>Эта сборка не может отправлять видео H.264/MP4: её движок браузера собран без проприетарных кодеков. Фото и видео WebM/VP9 работают. Для MP4 используйте версию Flatpak, движок которой собран с ними. (Нажмите, чтобы закрыть.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1592"/>
+        <location filename="../mainwindow_ai.cpp" line="58"/>
         <source>Inline translation is off (enable it in Settings → Translation).</source>
         <translation>Встроенный перевод выключен (включите его в Настройки → Перевод).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1596"/>
+        <location filename="../mainwindow_ai.cpp" line="62"/>
         <source>The message box is empty.</source>
         <translation>Поле сообщения пусто.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1597"/>
+        <location filename="../mainwindow_ai.cpp" line="63"/>
         <source>Select some text to translate first.</source>
         <translation>Сначала выделите текст для перевода.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
         <source>No conversation is open.</source>
         <translation>Ни один разговор не открыт.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
         <source>An export is already running.</source>
         <translation>Экспорт уже выполняется.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1644"/>
+        <location filename="../mainwindow_chattools.cpp" line="42"/>
         <source>Choose a folder for the exported chat</source>
         <translation>Выберите папку для экспортированного чата</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1650"/>
+        <location filename="../mainwindow_chattools.cpp" line="48"/>
         <source>Collecting messages… scrolling through the conversation.</source>
         <translation>Сбор сообщений… прокрутка разговора.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
-        <location filename="../mainwindow_webengine.cpp" line="1651"/>
+        <location filename="../mainwindow_chattools.cpp" line="49"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Cancel</source>
         <translation type="unfinished">Отмена</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1698"/>
+        <location filename="../mainwindow_chattools.cpp" line="96"/>
         <source>Collecting messages… (%1 so far)</source>
         <translation>Сбор сообщений… (пока %1)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1704"/>
+        <location filename="../mainwindow_chattools.cpp" line="102"/>
         <source>Could not read the conversation: %1</source>
         <translation>Не удалось прочитать разговор: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb on.</source>
         <translation>Не беспокоить включено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2050"/>
+        <location filename="../mainwindow_chattools.cpp" line="215"/>
         <source>Do Not Disturb off.</source>
         <translation>Не беспокоить выключено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2058"/>
-        <location filename="../mainwindow_webengine.cpp" line="2074"/>
+        <location filename="../mainwindow_chattools.cpp" line="223"/>
+        <location filename="../mainwindow_chattools.cpp" line="239"/>
         <source>Do Not Disturb on until %1.</source>
         <translation>Не беспокоить включено до %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2085"/>
+        <location filename="../mainwindow_chattools.cpp" line="254"/>
         <source>Open a chat to set a reply reminder.</source>
         <translation>Откройте чат, чтобы поставить напоминание об ответе.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2091"/>
+        <location filename="../mainwindow_chattools.cpp" line="265"/>
+        <location filename="../mainwindow_notifications.cpp" line="126"/>
         <source>Time to reply to this chat.</source>
         <translation>Пора ответить в этом чате.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2094"/>
+        <location filename="../mainwindow_chattools.cpp" line="268"/>
+        <location filename="../mainwindow_notifications.cpp" line="129"/>
         <source>Reply reminder set for %1.</source>
         <translation>Напоминание об ответе установлено на %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2125"/>
-        <location filename="../mainwindow_webengine.cpp" line="2149"/>
+        <location filename="../mainwindow_webengine.cpp" line="738"/>
+        <location filename="../mainwindow_webengine.cpp" line="762"/>
         <source>Low disk space</source>
         <translation>Мало места на диске</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2126"/>
+        <location filename="../mainwindow_webengine.cpp" line="739"/>
         <source>Whatly&apos;s data folder has only %1 free.</source>
         <translation>В папке данных Whatly свободно всего %1.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2129"/>
+        <location filename="../mainwindow_webengine.cpp" line="742"/>
         <source>With so little space, WhatsApp Web&apos;s local database can be corrupted by a truncated write, which forces you to link your phone again. Move Whatly&apos;s data folder to a disk with more room, or free up space.</source>
         <translation>При таком малом объёме локальная база данных WhatsApp Web может повредиться из-за оборванной записи, и придётся заново привязывать телефон. Переместите папку данных Whatly на диск большего объёма или освободите место.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2133"/>
+        <location filename="../mainwindow_webengine.cpp" line="746"/>
         <source>Change folder…</source>
         <translation>Сменить папку…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2134"/>
+        <location filename="../mainwindow_update.cpp" line="194"/>
+        <location filename="../mainwindow_webengine.cpp" line="747"/>
         <source>Later</source>
         <translation type="unfinished">Позже</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2142"/>
+        <location filename="../mainwindow_webengine.cpp" line="755"/>
         <source>Choose a data folder for Whatly</source>
         <translation>Выберите папку данных для Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2150"/>
+        <location filename="../mainwindow_webengine.cpp" line="763"/>
         <source>That folder is also low on space (%1 free). Please pick another.</source>
         <translation>В этой папке тоже мало места (свободно %1). Выберите другую.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2157"/>
+        <location filename="../mainwindow_webengine.cpp" line="770"/>
         <source>Restart Whatly</source>
         <translation>Перезапустить Whatly</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2158"/>
+        <location filename="../mainwindow_webengine.cpp" line="771"/>
         <source>Whatly will use &quot;%1&quot; as its data folder after a restart. Your current data stays where it is (you can move it there yourself). Restart now?</source>
         <translation>После перезапуска Whatly будет использовать «%1» как папку данных. Текущие данные останутся на месте (можете перенести их сами). Перезапустить сейчас?</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2178"/>
+        <location filename="../mainwindow_ai.cpp" line="274"/>
         <source>No unread chats to summarise.</source>
         <translation>Нет непрочитанных чатов для сводки.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="2183"/>
+        <location filename="../mainwindow_ai.cpp" line="279"/>
         <source>Unread digest</source>
         <translation>Сводка непрочитанного</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
-        <location filename="../mainwindow_webengine.cpp" line="1727"/>
+        <location filename="../mainwindow_chattools.cpp" line="125"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chat</source>
         <translation>чат</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1688"/>
+        <location filename="../mainwindow_unread.cpp" line="303"/>
         <source>chats</source>
         <translation>чаты</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1739"/>
+        <location filename="../mainwindow_chattools.cpp" line="137"/>
         <source>Could not create the export folder.</source>
         <translation>Не удалось создать папку экспорта.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1769"/>
+        <location filename="../mainwindow_chattools.cpp" line="167"/>
         <source>The export could not be fully written.</source>
         <translation>Не удалось полностью записать экспорт.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1773"/>
+        <location filename="../mainwindow_chattools.cpp" line="171"/>
         <source>Saved %1 messages and %2 media files to %3</source>
         <translation>Сохранено %1 сообщений и %2 медиафайлов в %3</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1862"/>
+        <location filename="../mainwindow_ai.cpp" line="112"/>
         <source>The AI assistant is off (enable it in Settings → AI assistant).</source>
         <translation>ИИ-ассистент выключен (включите его в Настройки → ИИ-ассистент).</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1867"/>
+        <location filename="../mainwindow_ai.cpp" line="117"/>
         <source>There is nothing for the assistant to work on.</source>
         <translation>Ассистенту не над чем работать.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1879"/>
+        <location filename="../mainwindow_ai.cpp" line="129"/>
         <source>Asking the assistant… (low memory: %1 MB free; a local model may fail or slow the app)</source>
         <translation>Запрос к ассистенту… (мало памяти: свободно %1 МБ; локальная модель может дать сбой или замедлить приложение)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1884"/>
+        <location filename="../mainwindow_ai.cpp" line="134"/>
         <source>Asking the assistant…</source>
         <translation>Запрос к ассистенту…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1905"/>
+        <location filename="../mainwindow_ai.cpp" line="155"/>
         <source>AI assistant</source>
         <translation type="unfinished">ИИ-ассистент</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1964"/>
+        <location filename="../mainwindow_ai.cpp" line="214"/>
         <source>Message updated.</source>
         <translation>Сообщение обновлено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1930"/>
-        <location filename="../mainwindow_webengine.cpp" line="1944"/>
-        <location filename="../mainwindow_webengine.cpp" line="1967"/>
+        <location filename="../mainwindow_ai.cpp" line="180"/>
+        <location filename="../mainwindow_ai.cpp" line="194"/>
+        <location filename="../mainwindow_ai.cpp" line="217"/>
         <source>AI result</source>
         <translation>Результат ИИ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1291"/>
+        <location filename="../mainwindow_webengine.cpp" line="618"/>
         <source>This build cannot send H.264/MP4 videos: its browser engine was built without the proprietary codecs, and no build of Whatly with them exists for this platform. Photos and WebM/VP9 videos work; to send an MP4, convert it to WebM first or share it as a document. (Click to dismiss.)</source>
         <translation>Эта сборка не может отправлять видео H.264/MP4: её браузерный движок собран без проприетарных кодеков, и для этой платформы нет сборки Whatly с ними. Фото и видео WebM/VP9 работают; чтобы отправить MP4, сначала преобразуйте его в WebM или отправьте как документ. (Нажмите, чтобы закрыть.)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1303"/>
+        <location filename="../mainwindow_webengine.cpp" line="630"/>
         <source>Voice and video calls need the same codecs, so this build cannot make them either.</source>
         <translation>Голосовые и видеозвонки используют те же кодеки, поэтому эта сборка тоже не сможет их выполнять.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1980"/>
+        <location filename="../mainwindow_ai.cpp" line="230"/>
         <source>Chat summary</source>
         <translation>Сводка чата</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1920"/>
+        <location filename="../mainwindow_ai.cpp" line="170"/>
         <source>Close</source>
         <translation type="unfinished">Закрыть</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="128"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1417"/>
+        <location filename="../mainwindow_messages.cpp" line="165"/>
+        <location filename="../mainwindow_messages.cpp" line="280"/>
         <source>No WhatsApp window is open</source>
         <translation>Нет открытого окна WhatsApp</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow_messages.cpp" line="92"/>
         <source>Could not understand the recipient: %1</source>
         <translation>Не удалось распознать получателя: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1376"/>
+        <location filename="../mainwindow_messages.cpp" line="224"/>
         <source>Opening the group and sending…</source>
         <translation>Открытие группы и отправка…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1408"/>
+        <location filename="../mainwindow_messages.cpp" line="271"/>
         <source>The local API could not start: %1</source>
         <translation>Не удалось запустить локальный API: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1288"/>
+        <location filename="../mainwindow_messages.cpp" line="67"/>
         <source>Cloud API send failed: %1</source>
         <translation>Не удалось отправить через Cloud API: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow_messages.cpp" line="58"/>
         <source>The Cloud API is not configured.</source>
         <translation>Cloud API не настроен.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1274"/>
+        <location filename="../mainwindow_messages.cpp" line="53"/>
         <source>The Cloud API needs a phone number as the recipient.</source>
         <translation>Для Cloud API нужен номер телефона в качестве получателя.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1377"/>
+        <location filename="../mainwindow_messages.cpp" line="225"/>
         <source>Opening the chat with &quot;%1&quot; and sending…</source>
         <translation>Открытие чата с &quot;%1&quot; и отправка…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder</source>
         <translation>Напоминание</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="133"/>
+        <location filename="../mainwindow.cpp" line="116"/>
         <source>Reminder: %1</source>
         <translation>Напоминание: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="308"/>
-        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow.cpp" line="324"/>
+        <location filename="../mainwindow.cpp" line="346"/>
         <source>Update available</source>
         <translation>Доступно обновление</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="297"/>
+        <location filename="../mainwindow.cpp" line="309"/>
         <source>Whatly %1 is available. Click to open the download page.</source>
         <translation>Доступна версия Whatly %1. Нажмите, чтобы открыть страницу загрузки.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="277"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>Whatly %1 is available. Update it through Flathub or your software centre.</source>
         <translation>Whatly %1 доступен. Обновите его через Flathub или центр приложений.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="282"/>
+        <location filename="../mainwindow.cpp" line="294"/>
         <source>Whatly %1 is available. Update it with your package manager.</source>
         <translation>Whatly %1 доступен. Обновите его через менеджер пакетов.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="287"/>
+        <location filename="../mainwindow.cpp" line="299"/>
         <source>Whatly %1 is available. Choose Update now to fetch just the parts that changed and update in place.</source>
         <translation>Доступен Whatly %1. Выберите «Обновить сейчас», чтобы загрузить только изменившиеся части и обновить на месте.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="290"/>
+        <location filename="../mainwindow.cpp" line="302"/>
         <source>Whatly %1 is available. This AppImage can update itself in place with AppImageUpdate, fetching only the parts that changed.</source>
         <translation>Whatly %1 доступен. Этот AppImage может обновиться на месте с помощью AppImageUpdate, загрузив только изменившиеся части.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="314"/>
+        <location filename="../mainwindow.cpp" line="330"/>
+        <location filename="../mainwindow_update.cpp" line="192"/>
         <source>Update now</source>
         <translation>Обновить сейчас</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="948"/>
-        <location filename="../mainwindow.cpp" line="957"/>
+        <location filename="../mainwindow.cpp" line="614"/>
+        <location filename="../mainwindow.cpp" line="623"/>
         <source>Diagnostics</source>
         <translation>Диагностика</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1055"/>
-        <location filename="../mainwindow.cpp" line="1061"/>
-        <location filename="../mainwindow_webengine.cpp" line="1052"/>
-        <location filename="../mainwindow_webengine.cpp" line="1055"/>
+        <location filename="../mainwindow.cpp" line="721"/>
+        <location filename="../mainwindow.cpp" line="727"/>
+        <location filename="../mainwindow_webengine.cpp" line="361"/>
+        <location filename="../mainwindow_webengine.cpp" line="364"/>
         <source>| Error</source>
         <translation>| Ошибка</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="722"/>
         <source>Unlock to access Settings.</source>
         <translation>Разблокируйте, чтобы открыть настройки.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1062"/>
+        <location filename="../mainwindow.cpp" line="728"/>
         <source>Unable to initialize settings module.
 Webengine is not initialized.</source>
         <translation>Не удаётся инициализировать модуль настроек.
 WebEngine не инициализирован.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1083"/>
+        <location filename="../mainwindow.cpp" line="749"/>
         <source> | Action required</source>
         <translation> | Требуется действие</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1084"/>
+        <location filename="../mainwindow.cpp" line="750"/>
         <source>Page needs to be reloaded to continue.</source>
         <translation>Чтобы продолжить, страницу нужно перезагрузить.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1263"/>
-        <location filename="../mainwindow.cpp" line="2003"/>
-        <location filename="../mainwindow_webengine.cpp" line="1806"/>
+        <location filename="../mainwindow_messages.cpp" line="42"/>
+        <location filename="../mainwindow_messages.cpp" line="369"/>
+        <location filename="../mainwindow_notifications.cpp" line="461"/>
         <source>Whatly is locked. Unlock it to send messages.</source>
         <translation>Whatly заблокирован. Разблокируйте его, чтобы отправлять сообщения.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1563"/>
+        <location filename="../mainwindow_update.cpp" line="43"/>
         <source>Whatly is up to date (version %1).</source>
         <translation>Whatly обновлён до последней версии (%1).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1571"/>
+        <location filename="../mainwindow_update.cpp" line="51"/>
         <source>Could not check for updates: %1</source>
         <translation>Не удалось проверить обновления: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1591"/>
+        <location filename="../mainwindow_update.cpp" line="71"/>
+        <location filename="../mainwindow_update.cpp" line="206"/>
         <source>Updating Whatly…</source>
         <translation>Обновление Whatly…</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1562"/>
-        <location filename="../mainwindow.cpp" line="1570"/>
-        <location filename="../mainwindow.cpp" line="1593"/>
-        <location filename="../mainwindow.cpp" line="1634"/>
-        <location filename="../mainwindow.cpp" line="1661"/>
-        <location filename="../mainwindow.cpp" line="1685"/>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow_update.cpp" line="42"/>
+        <location filename="../mainwindow_update.cpp" line="50"/>
+        <location filename="../mainwindow_update.cpp" line="73"/>
+        <location filename="../mainwindow_update.cpp" line="114"/>
+        <location filename="../mainwindow_update.cpp" line="141"/>
+        <location filename="../mainwindow_update.cpp" line="165"/>
+        <location filename="../mainwindow_update.cpp" line="176"/>
+        <location filename="../mainwindow_update.cpp" line="185"/>
+        <location filename="../mainwindow_update.cpp" line="207"/>
+        <location filename="../mainwindow_update.cpp" line="227"/>
+        <location filename="../mainwindow_update.cpp" line="242"/>
         <source>Software update</source>
         <translation>Обновление ПО</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow_update.cpp" line="115"/>
+        <location filename="../mainwindow_update.cpp" line="230"/>
         <source>The update could not be completed. You can download the new version from the release page instead.</source>
         <translation>Не удалось завершить обновление. Вы можете скачать новую версию со страницы релиза.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1658"/>
+        <location filename="../mainwindow_update.cpp" line="138"/>
         <source>The previous version has been restored.</source>
         <translation>Предыдущая версия восстановлена.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1662"/>
+        <location filename="../mainwindow_update.cpp" line="142"/>
         <source>The downloaded update failed signature verification and was not applied.</source>
         <translation>Загруженное обновление не прошло проверку подписи и не было применено.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1678"/>
+        <location filename="../mainwindow_update.cpp" line="158"/>
         <source>Whatly was updated, but its signature could not be verified. Restart now to use the new version?</source>
         <translation>Whatly обновлён, но не удалось проверить его подпись. Перезапустить сейчас, чтобы использовать новую версию?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow_update.cpp" line="160"/>
         <source>Whatly was updated. Restart now to use the new version?</source>
         <translation>Whatly обновлён. Перезапустить сейчас, чтобы использовать новую версию?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1697"/>
+        <location filename="../mainwindow_update.cpp" line="177"/>
+        <location filename="../mainwindow_update.cpp" line="243"/>
         <source>The update tool could not be started.</source>
         <translation>Не удалось запустить инструмент обновления.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1723"/>
+        <location filename="../mainwindow_update.cpp" line="280"/>
         <source>Restart</source>
         <translation>Перезапустить</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1724"/>
+        <location filename="../mainwindow_update.cpp" line="281"/>
         <source>Whatly could not start a new instance, so it has not closed this one. Please quit and reopen it.</source>
         <translation>Whatly не удалось запустить новый экземпляр, поэтому текущий не был закрыт. Закройте приложение и откройте его снова.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1861"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Expand the chat list</source>
         <translation>Развернуть список чатов</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
-        <location filename="../mainwindow_tray.cpp" line="386"/>
+        <location filename="../mainwindow.cpp" line="881"/>
+        <location filename="../mainwindow_tray.cpp" line="409"/>
         <source>Collapse the chat list</source>
         <translation>Свернуть список чатов</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="311"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="327"/>
+        <location filename="../mainwindow_notifications.cpp" line="192"/>
         <source>Open</source>
         <translation>Открыть</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2025"/>
+        <location filename="../mainwindow_messages.cpp" line="391"/>
         <location filename="../mainwindow_tray.cpp" line="37"/>
         <source>New Chat</source>
         <translation>Новый чат</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2026"/>
+        <location filename="../mainwindow_messages.cpp" line="392"/>
         <source>Enter a valid WhatsApp number with country code (ex- +91XXXXXXXXXX)</source>
         <translation>Введите корректный номер WhatsApp с кодом страны (напр. +7XXXXXXXXXX)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2056"/>
+        <location filename="../mainwindow.cpp" line="925"/>
         <source>Rate Application</source>
         <translation>Оценить приложение</translation>
     </message>
     <message>
-        <location filename="../mainwindow_lock.cpp" line="134"/>
+        <location filename="../mainwindow_lock.cpp" line="145"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.
 
@@ -1081,7 +1433,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="42"/>
-        <location filename="../mainwindow_tray.cpp" line="381"/>
+        <location filename="../mainwindow_tray.cpp" line="404"/>
         <source>Fullscreen</source>
         <translation>Полный экран</translation>
     </message>
@@ -1122,7 +1474,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="124"/>
-        <location filename="../mainwindow_tray.cpp" line="383"/>
+        <location filename="../mainwindow_tray.cpp" line="406"/>
         <source>Reset zoom</source>
         <translation>Сбросить масштаб</translation>
     </message>
@@ -1133,7 +1485,7 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="157"/>
-        <location filename="../mainwindow_tray.cpp" line="388"/>
+        <location filename="../mainwindow_tray.cpp" line="411"/>
         <source>Spelling: next language</source>
         <translation>Проверка орфографии: следующий язык</translation>
     </message>
@@ -1149,13 +1501,13 @@ Open Settings now?</source>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="178"/>
-        <location filename="../mainwindow_tray.cpp" line="390"/>
+        <location filename="../mainwindow_tray.cpp" line="413"/>
         <source>Translate selection</source>
         <translation>Перевести выделенное</translation>
     </message>
     <message>
         <location filename="../mainwindow_tray.cpp" line="185"/>
-        <location filename="../mainwindow_tray.cpp" line="392"/>
+        <location filename="../mainwindow_tray.cpp" line="415"/>
         <source>Translate message box</source>
         <translation>Перевести поле сообщения</translation>
     </message>
@@ -1165,406 +1517,406 @@ Open Settings now?</source>
         <translation>Экспортировать чат…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="203"/>
-        <location filename="../mainwindow_tray.cpp" line="394"/>
+        <location filename="../mainwindow_tray.cpp" line="226"/>
+        <location filename="../mainwindow_tray.cpp" line="421"/>
         <source>AI: Summarise chat</source>
         <translation>ИИ: Сводка чата</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="210"/>
-        <location filename="../mainwindow_tray.cpp" line="395"/>
+        <location filename="../mainwindow_tray.cpp" line="233"/>
+        <location filename="../mainwindow_tray.cpp" line="422"/>
         <source>AI: Improve message</source>
         <translation>ИИ: Улучшить сообщение</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="217"/>
-        <location filename="../mainwindow_tray.cpp" line="396"/>
+        <location filename="../mainwindow_tray.cpp" line="240"/>
+        <location filename="../mainwindow_tray.cpp" line="423"/>
         <source>AI: Suggest a reply</source>
         <translation>ИИ: Предложить ответ</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="225"/>
-        <location filename="../mainwindow_tray.cpp" line="399"/>
+        <location filename="../mainwindow_tray.cpp" line="248"/>
+        <location filename="../mainwindow_tray.cpp" line="426"/>
         <source>AI: Make it more formal</source>
         <translation>ИИ: Сделать формальнее</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="231"/>
-        <location filename="../mainwindow_tray.cpp" line="400"/>
+        <location filename="../mainwindow_tray.cpp" line="254"/>
+        <location filename="../mainwindow_tray.cpp" line="427"/>
         <source>AI: Make it friendlier</source>
         <translation>ИИ: Сделать дружелюбнее</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="237"/>
-        <location filename="../mainwindow_tray.cpp" line="401"/>
+        <location filename="../mainwindow_tray.cpp" line="260"/>
+        <location filename="../mainwindow_tray.cpp" line="428"/>
         <source>AI: Make it shorter</source>
         <translation>ИИ: Сделать короче</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="243"/>
-        <location filename="../mainwindow_tray.cpp" line="398"/>
+        <location filename="../mainwindow_tray.cpp" line="266"/>
+        <location filename="../mainwindow_tray.cpp" line="425"/>
         <source>AI: Summarise unread chats</source>
         <translation>ИИ: Сводка непрочитанных чатов</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="252"/>
-        <location filename="../mainwindow_tray.cpp" line="402"/>
+        <location filename="../mainwindow_tray.cpp" line="275"/>
+        <location filename="../mainwindow_tray.cpp" line="429"/>
         <source>Do Not Disturb</source>
         <translation type="unfinished">Не беспокоить</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="258"/>
-        <location filename="../mainwindow_tray.cpp" line="403"/>
+        <location filename="../mainwindow_tray.cpp" line="281"/>
+        <location filename="../mainwindow_tray.cpp" line="430"/>
         <source>Do Not Disturb: 1 hour</source>
         <translation>Не беспокоить: 1 час</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="263"/>
-        <location filename="../mainwindow_tray.cpp" line="404"/>
+        <location filename="../mainwindow_tray.cpp" line="286"/>
+        <location filename="../mainwindow_tray.cpp" line="431"/>
         <source>Do Not Disturb: 2 hours</source>
         <translation>Не беспокоить: 2 часа</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="268"/>
-        <location filename="../mainwindow_tray.cpp" line="405"/>
+        <location filename="../mainwindow_tray.cpp" line="291"/>
+        <location filename="../mainwindow_tray.cpp" line="432"/>
         <source>Do Not Disturb: until morning</source>
         <translation>Не беспокоить: до утра</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="277"/>
-        <location filename="../mainwindow_tray.cpp" line="406"/>
+        <location filename="../mainwindow_tray.cpp" line="300"/>
+        <location filename="../mainwindow_tray.cpp" line="433"/>
         <source>Remind me to reply: in 1 hour</source>
         <translation>Напомнить ответить: через 1 час</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="284"/>
-        <location filename="../mainwindow_tray.cpp" line="407"/>
+        <location filename="../mainwindow_tray.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="434"/>
         <source>Remind me to reply: in 3 hours</source>
         <translation>Напомнить ответить: через 3 часа</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="291"/>
-        <location filename="../mainwindow_tray.cpp" line="409"/>
+        <location filename="../mainwindow_tray.cpp" line="314"/>
+        <location filename="../mainwindow_tray.cpp" line="436"/>
         <source>Remind me to reply: tomorrow morning</source>
         <translation>Напомнить ответить: завтра утром</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="298"/>
+        <location filename="../mainwindow_tray.cpp" line="321"/>
         <source>&amp;Toggle theme</source>
         <translation>Сменить &amp;тему</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="309"/>
+        <location filename="../mainwindow_tray.cpp" line="332"/>
         <source>Tabbed view</source>
         <translation>Вид вкладками</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="316"/>
-        <location filename="../mainwindow_tray.cpp" line="412"/>
+        <location filename="../mainwindow_tray.cpp" line="339"/>
+        <location filename="../mainwindow_tray.cpp" line="439"/>
         <source>Grid view</source>
         <translation>Вид сеткой</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="338"/>
-        <location filename="../mainwindow_tray.cpp" line="413"/>
+        <location filename="../mainwindow_tray.cpp" line="361"/>
+        <location filename="../mainwindow_tray.cpp" line="440"/>
         <source>Command palette</source>
         <translation>Палитра команд</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="347"/>
+        <location filename="../mainwindow_tray.cpp" line="370"/>
         <source>&amp;About</source>
         <translation>&amp;О программе</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="359"/>
+        <location filename="../mainwindow_tray.cpp" line="382"/>
         <source>Check for updates</source>
         <translation>Проверить обновления</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="364"/>
+        <location filename="../mainwindow_tray.cpp" line="387"/>
         <source>&amp;Quit</source>
         <translation>В&amp;ыход</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="377"/>
+        <location filename="../mainwindow_tray.cpp" line="400"/>
         <source>Reload</source>
         <translation>Перезагрузить</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="378"/>
+        <location filename="../mainwindow_tray.cpp" line="401"/>
         <source>Minimise to tray</source>
         <translation>Свернуть в трей</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="379"/>
+        <location filename="../mainwindow_tray.cpp" line="402"/>
         <source>Lock</source>
         <translation>Заблокировать</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="380"/>
+        <location filename="../mainwindow_tray.cpp" line="403"/>
         <source>Mute audio</source>
         <translation>Отключить звук</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="382"/>
+        <location filename="../mainwindow_tray.cpp" line="405"/>
         <source>New chat / open URL</source>
         <translation>Новый чат / открыть URL</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="387"/>
+        <location filename="../mainwindow_tray.cpp" line="410"/>
         <source>Find in chats</source>
         <translation>Найти в чатах</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="393"/>
-        <location filename="../mainwindow_webengine.cpp" line="1635"/>
-        <location filename="../mainwindow_webengine.cpp" line="1639"/>
-        <location filename="../mainwindow_webengine.cpp" line="1652"/>
-        <location filename="../mainwindow_webengine.cpp" line="1703"/>
-        <location filename="../mainwindow_webengine.cpp" line="1738"/>
-        <location filename="../mainwindow_webengine.cpp" line="1768"/>
-        <location filename="../mainwindow_webengine.cpp" line="1772"/>
+        <location filename="../mainwindow_chattools.cpp" line="33"/>
+        <location filename="../mainwindow_chattools.cpp" line="37"/>
+        <location filename="../mainwindow_chattools.cpp" line="50"/>
+        <location filename="../mainwindow_chattools.cpp" line="101"/>
+        <location filename="../mainwindow_chattools.cpp" line="136"/>
+        <location filename="../mainwindow_chattools.cpp" line="166"/>
+        <location filename="../mainwindow_chattools.cpp" line="170"/>
+        <location filename="../mainwindow_tray.cpp" line="416"/>
         <source>Export chat</source>
         <translation>Экспортировать чат</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="410"/>
-        <location filename="../mainwindow_webengine.cpp" line="331"/>
+        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_webengine.cpp" line="303"/>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="411"/>
+        <location filename="../mainwindow_tray.cpp" line="438"/>
         <source>Toggle theme</source>
         <translation>Переключить тему</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="414"/>
+        <location filename="../mainwindow_tray.cpp" line="441"/>
         <source>Quit</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="437"/>
+        <location filename="../mainwindow_tray.cpp" line="464"/>
         <source>Windows</source>
         <translation>Окна</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="459"/>
+        <location filename="../mainwindow_tray.cpp" line="486"/>
         <source>Spelling</source>
         <translation>Орфография</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="683"/>
+        <location filename="../mainwindow_tray.cpp" line="710"/>
         <source>hidden</source>
         <translation>скрыто</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="685"/>
+        <location filename="../mainwindow_tray.cpp" line="712"/>
         <source>minimised</source>
         <translation>свёрнуто</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="722"/>
+        <location filename="../mainwindow_tray.cpp" line="749"/>
         <source>All of them</source>
         <translation>Все</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="737"/>
+        <location filename="../mainwindow_tray.cpp" line="764"/>
         <source>No spell-check language is installed.</source>
         <translation>Не установлено ни одного языка проверки орфографии.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="738"/>
+        <location filename="../mainwindow_tray.cpp" line="765"/>
         <source>Only one spell-check language is chosen. Pick more in Settings to switch between them.</source>
         <translation>Выбран только один язык проверки. Выберите больше в настройках, чтобы переключаться между ними.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="761"/>
+        <location filename="../mainwindow_tray.cpp" line="788"/>
         <source>Spelling: every chosen language</source>
         <translation>Орфография: все выбранные языки</translation>
     </message>
     <message>
-        <location filename="../mainwindow_tray.cpp" line="762"/>
+        <location filename="../mainwindow_tray.cpp" line="789"/>
         <source>Spelling: %1</source>
         <translation>Орфография: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2678"/>
+        <location filename="../mainwindow_accounts.cpp" line="919"/>
         <source>Rename…</source>
         <translation>Переименовать…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2679"/>
+        <location filename="../mainwindow_accounts.cpp" line="920"/>
         <source>Open in own window</source>
         <translation>Открыть в отдельном окне</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2682"/>
+        <location filename="../mainwindow_accounts.cpp" line="923"/>
         <source>Set accent color…</source>
         <translation>Задать цвет акцента…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2685"/>
+        <location filename="../mainwindow_accounts.cpp" line="926"/>
         <source>Clear accent color</source>
         <translation>Сбросить цвет акцента</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2686"/>
+        <location filename="../mainwindow_accounts.cpp" line="938"/>
         <source>Set notification sound…</source>
         <translation>Задать звук уведомления…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2689"/>
+        <location filename="../mainwindow_accounts.cpp" line="941"/>
         <source>Clear notification sound</source>
         <translation>Сбросить звук уведомления</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2691"/>
+        <location filename="../mainwindow_accounts.cpp" line="943"/>
         <source>Remove account</source>
         <translation>Удалить аккаунт</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="448"/>
+        <location filename="../mainwindow_accounts.cpp" line="304"/>
         <source>Switch to account: %1</source>
         <translation>Переключиться на аккаунт: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="323"/>
+        <location filename="../mainwindow_accounts.cpp" line="176"/>
         <source>Connection to WhatsApp Web lost. Reconnecting…</source>
         <translation>Соединение с WhatsApp Web потеряно. Переподключение…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="324"/>
+        <location filename="../mainwindow_accounts.cpp" line="177"/>
         <source>Retry now</source>
         <translation>Повторить сейчас</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="325"/>
+        <location filename="../mainwindow_accounts.cpp" line="178"/>
         <source>Dismiss</source>
         <translation>Скрыть</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="451"/>
-        <location filename="../mainwindow_tray.cpp" line="329"/>
+        <location filename="../mainwindow_accounts.cpp" line="307"/>
+        <location filename="../mainwindow_tray.cpp" line="352"/>
         <source>Add account…</source>
         <translation>Добавить аккаунт…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="452"/>
+        <location filename="../mainwindow_accounts.cpp" line="308"/>
         <source>Quick message…</source>
         <translation>Быстрое сообщение…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="454"/>
+        <location filename="../mainwindow_accounts.cpp" line="310"/>
         <source>Disable DND on screen lock</source>
         <translation>Откл. «Не беспокоить» при блокировке экрана</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="455"/>
+        <location filename="../mainwindow_accounts.cpp" line="311"/>
         <source>Enable DND on screen lock</source>
         <translation>Вкл. «Не беспокоить» при блокировке экрана</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="461"/>
+        <location filename="../mainwindow_accounts.cpp" line="317"/>
         <source>Disable auto-reply on screen lock</source>
         <translation>Откл. автоответ при блокировке экрана</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="462"/>
+        <location filename="../mainwindow_accounts.cpp" line="318"/>
         <source>Enable auto-reply on screen lock</source>
         <translation>Вкл. автоответ при блокировке экрана</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="468"/>
+        <location filename="../mainwindow_accounts.cpp" line="324"/>
         <source>Disable 30-day cache auto-cleanup</source>
         <translation>Отключить автоочистку кэша (30 дней)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="469"/>
+        <location filename="../mainwindow_accounts.cpp" line="325"/>
         <source>Enable 30-day cache auto-cleanup</source>
         <translation>Включить автоочистку кэша (30 дней)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="479"/>
+        <location filename="../mainwindow_accounts.cpp" line="335"/>
         <source>Annotate &amp; paste image…</source>
         <translation>Аннотировать и вставить…</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="485"/>
+        <location filename="../mainwindow_accounts.cpp" line="341"/>
         <source>Choose image to annotate</source>
         <translation>Выберите изображение</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="486"/>
+        <location filename="../mainwindow_accounts.cpp" line="342"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp);;All files (*)</source>
         <translation>Изображения (*.png *.jpg *.jpeg *.webp *.bmp);;Все файлы (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="504"/>
+        <location filename="../mainwindow_accounts.cpp" line="360"/>
         <source>Insert: %1</source>
         <translation>Вставить: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="548"/>
+        <location filename="../mainwindow_accounts.cpp" line="404"/>
         <source>Chat: %1 (%2)</source>
         <translation>Чат: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="549"/>
+        <location filename="../mainwindow_accounts.cpp" line="405"/>
         <source>Chat: %1</source>
         <translation>Чат: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="850"/>
+        <location filename="../mainwindow_grid.cpp" line="273"/>
         <source>%1 — %2 unread</source>
         <translation>%1 — %2 непрочитанных</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1658"/>
-        <location filename="../mainwindow_accounts.cpp" line="2295"/>
+        <location filename="../mainwindow_detached.cpp" line="586"/>
+        <location filename="../mainwindow_accounts.cpp" line="716"/>
         <source>Add another account</source>
         <translation>Добавить ещё аккаунт</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1687"/>
-        <location filename="../mainwindow_accounts.cpp" line="1717"/>
+        <location filename="../mainwindow_unread.cpp" line="302"/>
+        <location filename="../mainwindow_unread.cpp" line="332"/>
         <source>Restore</source>
         <translation>Восстановить</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1763"/>
+        <location filename="../mainwindow_accounts.cpp" line="741"/>
         <source>Add account</source>
         <translation>Добавить аккаунт</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1764"/>
+        <location filename="../mainwindow_accounts.cpp" line="742"/>
         <source>Name for the new account:</source>
         <translation>Имя нового аккаунта:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1765"/>
-        <location filename="../mainwindow_accounts.cpp" line="2633"/>
-        <location filename="../mainwindow_accounts.cpp" line="2638"/>
+        <location filename="../mainwindow_accounts.cpp" line="743"/>
+        <location filename="../mainwindow_accounts.cpp" line="874"/>
+        <location filename="../mainwindow_accounts.cpp" line="879"/>
         <source>Account %1</source>
         <translation>Аккаунт %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Rename account</source>
         <translation>Переименовать аккаунт</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="1794"/>
+        <location filename="../mainwindow_accounts.cpp" line="772"/>
         <source>Account name:</source>
         <translation>Имя аккаунта:</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2314"/>
+        <location filename="../mainwindow_detached.cpp" line="605"/>
         <source>Tip: give an account its own window</source>
         <translation>Совет: выделите учётной записи отдельное окно</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2315"/>
+        <location filename="../mainwindow_detached.cpp" line="606"/>
         <source>You now have more than one account, shown as tabs along the top.
 
 You can pull any account out into its own window: right-click its tab and choose “Open in own window”. Close that window to dock the account back as a tab.</source>
@@ -1573,156 +1925,189 @@ You can pull any account out into its own window: right-click its tab and choose
 Любую учётную запись можно вынести в отдельное окно: щёлкните её вкладку правой кнопкой мыши и выберите «Открыть в отдельном окне». Закройте это окно, чтобы вернуть учётную запись обратно в виде вкладки.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2627"/>
-        <location filename="../mainwindow_accounts.cpp" line="2631"/>
+        <location filename="../mainwindow_accounts.cpp" line="868"/>
+        <location filename="../mainwindow_accounts.cpp" line="872"/>
         <source>Account 1</source>
         <translation>Аккаунт 1</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2708"/>
+        <location filename="../mainwindow_accounts.cpp" line="960"/>
         <source>Choose account accent color</source>
         <translation>Выбрать цвет акцента аккаунта</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2718"/>
+        <location filename="../mainwindow_accounts.cpp" line="978"/>
         <source>Choose notification sound</source>
         <translation>Выбрать звук уведомления</translation>
     </message>
     <message>
-        <location filename="../mainwindow_accounts.cpp" line="2719"/>
+        <location filename="../mainwindow_accounts.cpp" line="979"/>
         <source>Audio files (*.wav *.ogg *.mp3 *.oga);;All files (*)</source>
         <translation>Аудиофайлы (*.wav *.ogg *.mp3 *.oga);;Все файлы (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1050"/>
+        <location filename="../mainwindow_webengine.cpp" line="359"/>
         <source>Unlock to Reload the App.</source>
         <translation>Разблокируйте, чтобы перезагрузить приложение.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1342"/>
-        <location filename="../mainwindow.cpp" line="1423"/>
+        <location filename="../mainwindow_messages.cpp" line="190"/>
+        <location filename="../mainwindow_messages.cpp" line="286"/>
         <source>Could not read the file to send: %1</source>
         <translation>Не удалось прочитать файл для отправки: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1351"/>
-        <location filename="../mainwindow.cpp" line="1433"/>
+        <location filename="../mainwindow_messages.cpp" line="199"/>
+        <location filename="../mainwindow_messages.cpp" line="296"/>
         <source>The file is too large to send over the web backend.</source>
         <translation>Файл слишком большой для отправки через веб-бэкенд.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="927"/>
         <source>Theme</source>
         <translation>Тема оформления</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="929"/>
         <source>Default (follow app)</source>
         <translation>По умолчанию (как в приложении)</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="932"/>
         <source>Light</source>
         <translation>Светлая</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="935"/>
         <source>Dark</source>
         <translation>Тёмная</translation>
     </message>
     <message>
+        <location filename="../mainwindow_messages.cpp" line="153"/>
         <source>The message you accepted could not be sent. Check the chat.</source>
         <translation>Не удалось отправить подтверждённое вами сообщение. Проверьте чат.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="109"/>
         <source>Scheduled message not sent</source>
         <translation>Запланированное сообщение не отправлено</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="108"/>
         <source>Check whether this scheduled message was sent</source>
         <translation>Проверьте, было ли отправлено это запланированное сообщение</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="115"/>
         <source>Mark as read</source>
         <translation>Отметить как прочитанное</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="116"/>
         <source>Remind me in 1 hour</source>
         <translation>Напомнить через 1 час</translation>
     </message>
     <message>
+        <location filename="../mainwindow_chattools.cpp" line="283"/>
+        <location filename="../mainwindow_chattools.cpp" line="289"/>
+        <location filename="../mainwindow_chattools.cpp" line="305"/>
+        <location filename="../mainwindow_chattools.cpp" line="319"/>
+        <location filename="../mainwindow_notifications.cpp" line="137"/>
         <source>Whatly is locked. Unlock it first.</source>
         <translation>Whatly заблокирован. Сначала разблокируйте его.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_notifications.cpp" line="141"/>
         <source>The chat could not be marked as read.</source>
         <translation>Не удалось отметить чат как прочитанный.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="417"/>
         <source>Export several chats</source>
         <translation>Экспортировать несколько чатов</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="201"/>
         <source>Export several chats…</source>
         <translation>Экспортировать несколько чатов…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="419"/>
         <source>Waiting for a reply</source>
         <translation>Ожидают ответа</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="214"/>
         <source>Waiting for a reply…</source>
         <translation>Ожидают ответа…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="615"/>
         <source>Nothing has been measured yet. Turn on collection, scroll a chat or type for a few seconds, then copy.</source>
         <translation>Пока ничего не измерено. Включите сбор, несколько секунд прокручивайте чат или печатайте, затем скопируйте.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="624"/>
         <source>The figures were copied to the clipboard (and added to the log). Paste them into your bug report.</source>
         <translation>Показатели скопированы в буфер обмена (и добавлены в журнал). Вставьте их в свой отчёт об ошибке.</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="315"/>
         <source>Whatly %1 is available. Click to update.</source>
         <translation>Доступен Whatly %1. Нажмите, чтобы обновить.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="186"/>
         <source>Update to Whatly %1 now?</source>
         <translation>Обновить до Whatly %1 сейчас?</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="189"/>
         <source>Whatly downloads the installer, checks that it is the published file, closes, and opens again when it has finished. Windows will ask for permission.</source>
         <translation>Whatly загрузит установщик, проверит, что это опубликованный файл, закроется и снова откроется по завершении. Windows запросит разрешение.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="193"/>
         <source>See what&apos;s new</source>
         <translation>Что нового</translation>
     </message>
     <message>
+        <location filename="../mainwindow_update.cpp" line="228"/>
         <source>The downloaded file is not the one that was published, so it was not installed.</source>
         <translation>Загруженный файл не совпадает с опубликованным, поэтому он не был установлен.</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="219"/>
         <source>Unread in all accounts…</source>
         <translation>Непрочитанные во всех аккаунтах…</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="420"/>
         <source>Unread in all accounts</source>
         <translation>Непрочитанные во всех аккаунтах</translation>
     </message>
     <message>
+        <location filename="../mainwindow_accounts.cpp" line="702"/>
         <source>%1, %2 unread</source>
         <translation>%1, непрочитанных: %2</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="373"/>
         <source>Portable mode</source>
         <translation>Портативный режим</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="418"/>
         <source>Search exported chats</source>
         <translation>Поиск в экспортированных чатах</translation>
     </message>
     <message>
+        <location filename="../mainwindow_tray.cpp" line="208"/>
         <source>Search exported chats…</source>
         <translation>Поиск в экспортированных чатах…</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="374"/>
         <source>Whatly keeps everything in this folder:
 %1
 
@@ -1731,6 +2116,29 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 %1
 
 Любой, у кого есть эта папка, может открыть ваш сеанс WhatsApp. Блокировка приложения её не шифрует, поэтому храните её на зашифрованном диске, а в случае потери отвяжите устройство на телефоне.</translation>
+    </message>
+</context>
+<context>
+    <name>MediaFetch</name>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Close</source>
+        <translation>Закрыть</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Open with the system player</source>
+        <translation>Открыть в системном плеере</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="133"/>
+        <source>Opening…</source>
+        <translation>Открытие…</translation>
+    </message>
+    <message>
+        <location filename="../mediafetch.cpp" line="132"/>
+        <source>This video cannot be played here.</source>
+        <translation>Это видео нельзя воспроизвести здесь.</translation>
     </message>
 </context>
 <context>
@@ -1744,6 +2152,123 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
         <location filename="../mediastuck.cpp" line="44"/>
         <source>This file did not download. WhatsApp keeps a copy on its servers only for a while, and it is usually gone by the time a message is old — there is nothing here that can fetch it back. Ask for it again from the phone that sent it. (Click to dismiss.)</source>
         <translation>Этот файл не загрузился. WhatsApp хранит копию на своих серверах лишь некоторое время, и к тому моменту, когда сообщение стало старым, её обычно уже нет — здесь нечем её вернуть. Запросите его снова с телефона, который его отправил. (Нажмите, чтобы закрыть.)</translation>
+    </message>
+</context>
+<context>
+    <name>MediaTestDialog</name>
+    <message>
+        <location filename="../mediatest.cpp" line="29"/>
+        <source>Test camera, microphone and screen</source>
+        <translation>Проверить камеру, микрофон и экран</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="65"/>
+        <source>Test camera</source>
+        <translation>Проверить камеру</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="66"/>
+        <source>Test microphone</source>
+        <translation>Проверить микрофон</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="67"/>
+        <source>Test speakers</source>
+        <translation>Проверить динамики</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="68"/>
+        <source>Test screen sharing</source>
+        <translation>Проверить демонстрацию экрана</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="69"/>
+        <source>Stop</source>
+        <translation>Остановить</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="70"/>
+        <source>It works.</source>
+        <translation>Работает.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="71"/>
+        <source>Speak: the bar should move.</source>
+        <translation>Говорите: полоса должна двигаться.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="72"/>
+        <source>You should hear a sound.</source>
+        <translation>Вы должны услышать звук.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="73"/>
+        <source>Nothing was found. Check that it is connected.</source>
+        <translation>Ничего не найдено. Проверьте, подключено ли устройство.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="74"/>
+        <source>Access was refused.</source>
+        <translation>В доступе отказано.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="75"/>
+        <source>Another program may be using it.</source>
+        <translation>Возможно, устройство используется другой программой.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="76"/>
+        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
+        <translation>Устройство включено, но сигнал не поступает. Проверьте, не отключён ли звук и не закрыта ли камера.</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="78"/>
+        <source>It did not work: %1</source>
+        <translation>Не удалось: %1</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="79"/>
+        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
+        <translation>У WhatsApp нет разрешения на использование. Измените это в разделе «Настройки», «Разрешения».</translation>
+    </message>
+    <message>
+        <location filename="../mediatest.cpp" line="81"/>
+        <source>Nothing is recorded or sent.</source>
+        <translation>Ничего не записывается и не отправляется.</translation>
+    </message>
+</context>
+<context>
+    <name>MessageProposalDialog</name>
+    <message>
+        <location filename="../messageproposal.cpp" line="26"/>
+        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
+        <translation>ИИ-клиент хочет отправить это сообщение от вашего имени. Проверьте чат и текст, прежде чем подтвердить.</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="58"/>
+        <location filename="../messageproposal.cpp" line="64"/>
+        <source>Don&apos;t send (%1)</source>
+        <translation>Не отправлять (%1)</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="35"/>
+        <source>From account: %1</source>
+        <translation>Из аккаунта: %1</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="44"/>
+        <source>Send</source>
+        <translation>Отправить</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="15"/>
+        <source>Send this message?</source>
+        <translation>Отправить это сообщение?</translation>
+    </message>
+    <message>
+        <location filename="../messageproposal.cpp" line="28"/>
+        <source>To: %1</source>
+        <translation>Кому: %1</translation>
     </message>
 </context>
 <context>
@@ -1762,7 +2287,7 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
 <context>
     <name>NotificationPopup</name>
     <message>
-        <location filename="../notificationpopup.h" line="54"/>
+        <location filename="../notificationpopup.h" line="56"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
@@ -1899,13 +2424,13 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
         <translation>Токен сборки: %1</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="94"/>
-        <location filename="../about.cpp" line="172"/>
+        <location filename="../about.cpp" line="101"/>
+        <location filename="../about.cpp" line="179"/>
         <source>Show Debug Info</source>
         <translation>Показать отладочную информацию</translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="129"/>
+        <location filename="../about.cpp" line="136"/>
         <source>&lt;!-- What did you do, what did you expect, and what happened instead? --&gt;
 
 
@@ -1913,434 +2438,435 @@ Whoever has the folder can open your WhatsApp session. The app lock does not enc
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../about.cpp" line="177"/>
+        <location filename="../about.cpp" line="184"/>
         <source>Hide Debug Info</source>
         <translation>Скрыть отладочную информацию</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="207"/>
+        <location filename="../main.cpp" line="215"/>
         <source>Nothing to migrate from &quot;%1&quot; — already migrated, or no data found there.</source>
         <translation>Нечего переносить из «%1» — уже перенесено или данные не найдены.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Would copy:</source>
         <translation>Будет скопировано:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="212"/>
+        <location filename="../main.cpp" line="220"/>
         <source>Copied:</source>
         <translation>Скопировано:</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="216"/>
+        <location filename="../main.cpp" line="224"/>
         <source>Run again without --dry-run to perform the copy.</source>
         <translation>Запустите снова без --dry-run, чтобы выполнить копирование.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="684"/>
+        <location filename="../main.cpp" line="740"/>
         <source>Feature rich WhatsApp web client based on Qt WebEngine</source>
         <translation>Многофункциональный клиент WhatsApp Web на основе Qt WebEngine</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="691"/>
+        <location filename="../main.cpp" line="747"/>
         <source>Displays help on commandline options</source>
         <translation>Показывает справку по параметрам командной строки</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="696"/>
+        <location filename="../main.cpp" line="752"/>
         <source>Opens Settings dialog in a running instance of </source>
         <translation>Открывает настройки в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="701"/>
+        <location filename="../main.cpp" line="757"/>
         <source>Locks a running instance of </source>
         <translation>Блокирует запущенный экземпляр </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="707"/>
+        <location filename="../main.cpp" line="763"/>
         <source>Opens About dialog in a running instance of </source>
         <translation>Открывает окно «О программе» в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="712"/>
+        <location filename="../main.cpp" line="768"/>
         <source>Opens the scheduled messages dialog in a running instance of </source>
         <translation>Открывает диалог запланированных сообщений в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="719"/>
+        <location filename="../main.cpp" line="775"/>
         <source>Toggle between dark &amp; light theme in a running instance of </source>
         <translation>Переключает светлую и тёмную тему в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="726"/>
+        <location filename="../main.cpp" line="782"/>
         <source>Reload the app in a running instance of </source>
         <translation>Перезагружает приложение в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="732"/>
+        <location filename="../main.cpp" line="788"/>
         <source>Open new chat prompt in a running instance of </source>
         <translation>Открывает окно нового чата в запущенном экземпляре </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="745"/>
+        <location filename="../main.cpp" line="801"/>
         <source>Run as a separate account with its own session and settings, in its own window</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Запустить как отдельный аккаунт с собственной сессией и настройками, в своём окне&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="762"/>
+        <location filename="../main.cpp" line="818"/>
         <source>Show main window of running instance of </source>
         <translation>Показывает главное окно запущенного экземпляра </translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="769"/>
+        <location filename="../main.cpp" line="825"/>
         <source>Copy settings and the logged-in session from a previous install (e.g. the older &quot;whatsie&quot; build) into this one, then exit</source>
         <translation>Скопировать настройки и активный сеанс из предыдущей установки (например, старой версии «whatsie») в эту и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="776"/>
+        <location filename="../main.cpp" line="832"/>
         <source>With --migrate-from, only report what would be copied</source>
         <translation>С --migrate-from только показать, что будет скопировано</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="794"/>
+        <location filename="../main.cpp" line="850"/>
         <source>Print the current unread message count and exit</source>
         <translation>Вывести текущее число непрочитанных сообщений и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1328"/>
+        <location filename="../main.cpp" line="1466"/>
         <source>App lock is not configured, 
 Please setup the password in the Settings first.</source>
         <translation>Блокировка приложения не настроена.
 Сначала задайте пароль в настройках.</translation>
     </message>
     <message>
-        <location filename="../mainwindow_webengine.cpp" line="1047"/>
+        <location filename="../mainwindow_webengine.cpp" line="356"/>
         <source>Reloading...</source>
         <translation>Перезагрузка...</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="357"/>
-        <location filename="../utils.cpp" line="391"/>
+        <location filename="../utils.cpp" line="371"/>
+        <location filename="../utils.cpp" line="405"/>
         <source>Install mode</source>
         <translation>Режим установки</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="375"/>
+        <location filename="../utils.cpp" line="389"/>
         <source>Version</source>
         <translation>Версия</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="377"/>
+        <location filename="../utils.cpp" line="391"/>
         <source>Source Branch</source>
         <translation>Ветка исходного кода</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="379"/>
+        <location filename="../utils.cpp" line="393"/>
         <source>Commit Hash</source>
         <translation>Хеш коммита</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="381"/>
+        <location filename="../utils.cpp" line="395"/>
         <source>Build Datetime</source>
         <translation>Дата сборки</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="383"/>
+        <location filename="../utils.cpp" line="397"/>
         <source>Qt Runtime Version</source>
         <translation>Версия Qt во время выполнения</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="385"/>
+        <location filename="../utils.cpp" line="399"/>
         <source>Qt Compiled Version</source>
         <translation>Версия Qt при сборке</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="387"/>
+        <location filename="../utils.cpp" line="401"/>
         <source>System</source>
         <translation>Система</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="389"/>
+        <location filename="../utils.cpp" line="403"/>
         <source>Architecture</source>
         <translation>Архитектура</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="532"/>
+        <location filename="../utils.cpp" line="568"/>
         <source>Exception</source>
         <translation>Исключение</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="535"/>
+        <location filename="../utils.cpp" line="571"/>
         <source> has encountered a problem.</source>
         <translation> столкнулось с проблемой.</translation>
     </message>
     <message>
-        <location filename="../utils.cpp" line="538"/>
+        <location filename="../utils.cpp" line="574"/>
         <source> may need to Restart. Please report the error to developer.</source>
         <translation> может потребоваться перезапуск. Сообщите об ошибке разработчику.</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="17"/>
+        <location filename="../backup.cpp" line="23"/>
+        <location filename="../backup.cpp" line="50"/>
         <source>Could not run &apos;tar&apos;</source>
         <translation>Не удалось запустить &apos;tar&apos;</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="36"/>
+        <location filename="../backup.cpp" line="89"/>
         <source>Nothing to back up</source>
         <translation>Нечего сохранять</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="150"/>
-        <location filename="../customcss.cpp" line="88"/>
-        <location filename="../customjs.cpp" line="84"/>
-        <location filename="../backup.cpp" line="48"/>
-        <location filename="../backup.cpp" line="66"/>
+        <location filename="../chatwallpaper.cpp" line="151"/>
+        <location filename="../customcss.cpp" line="89"/>
+        <location filename="../customjs.cpp" line="85"/>
+        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="148"/>
         <source>Cannot create %1</source>
         <translation>Не удаётся создать %1</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="74"/>
+        <location filename="../backup.cpp" line="156"/>
         <source>Cannot copy %1</source>
         <translation>Не удалось скопировать %1</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="86"/>
-        <location filename="../backup.cpp" line="107"/>
+        <location filename="../backup.cpp" line="169"/>
+        <location filename="../backup.cpp" line="208"/>
         <source>Cannot create a temporary directory</source>
         <translation>Не удалось создать временный каталог</translation>
     </message>
     <message>
-        <location filename="../backup.cpp" line="119"/>
+        <location filename="../backup.cpp" line="224"/>
         <source>Could not restore the settings file</source>
         <translation>Не удалось восстановить файл настроек</translation>
     </message>
     <message>
-        <location filename="../chatwallpaper.cpp" line="156"/>
+        <location filename="../chatwallpaper.cpp" line="157"/>
         <source>Cannot write %1</source>
         <translation>Не удаётся записать %1</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="470"/>
+        <location filename="../webtweaks.cpp" line="575"/>
         <source>Switch to light theme</source>
         <comment>WebTweaks</comment>
         <translation>Переключить на светлую тему</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="471"/>
+        <location filename="../webtweaks.cpp" line="576"/>
         <source>Switch to dark theme</source>
         <comment>WebTweaks</comment>
         <translation>Переключить на тёмную тему</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="472"/>
+        <location filename="../webtweaks.cpp" line="577"/>
         <source>Show the chats</source>
         <comment>WebTweaks</comment>
         <translation>Показать чаты</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="473"/>
+        <location filename="../webtweaks.cpp" line="578"/>
         <source>Blur the chats</source>
         <comment>WebTweaks</comment>
         <translation>Размыть чаты</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="474"/>
+        <location filename="../webtweaks.cpp" line="579"/>
         <source>Zoom in</source>
         <comment>WebTweaks</comment>
         <translation>Увеличить</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="475"/>
+        <location filename="../webtweaks.cpp" line="580"/>
         <source>Zoom out</source>
         <comment>WebTweaks</comment>
         <translation>Уменьшить</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="476"/>
+        <location filename="../webtweaks.cpp" line="581"/>
         <source>Reset zoom</source>
         <comment>WebTweaks</comment>
         <translation>Сбросить масштаб</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="477"/>
+        <location filename="../webtweaks.cpp" line="582"/>
         <source>Collapse the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Свернуть список чатов</translation>
     </message>
     <message>
-        <location filename="../webtweaks.cpp" line="478"/>
+        <location filename="../webtweaks.cpp" line="583"/>
         <source>Show the chat list</source>
         <comment>WebTweaks</comment>
         <translation>Показать список чатов</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="1430"/>
+        <location filename="../main.cpp" line="1563"/>
         <source>Recovered from a start-up crash by switching to safe rendering. You can adjust this in Settings → Performance.</source>
         <translation>Восстановлено после сбоя при запуске путём переключения на безопасный режим отображения. Это можно изменить в Настройки → Производительность.</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="800"/>
+        <location filename="../main.cpp" line="856"/>
         <source>Send a message via the running instance, then exit (needs --to and --message)</source>
         <translation>Отправляет сообщение через запущенный экземпляр и завершает работу (нужны --to и --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="804"/>
+        <location filename="../main.cpp" line="860"/>
         <source>Recipient for --send: a phone number (international), a group id, or a contact name</source>
         <translation>Получатель для --send: номер телефона (международный), идентификатор группы или имя контакта</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="809"/>
+        <location filename="../main.cpp" line="865"/>
         <source>Message text for --send</source>
         <translation>Текст сообщения для --send</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="821"/>
+        <location filename="../main.cpp" line="877"/>
         <source>How --send delivers: &apos;web&apos; (the running WhatsApp Web session) or &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</source>
         <translation>Как доставляет --send: &apos;web&apos; (запущенная сессия WhatsApp Web) или &apos;cloud&apos; (Meta WhatsApp Business Cloud API)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="812"/>
+        <location filename="../main.cpp" line="868"/>
         <source>Attach a file for --send (its --message, if any, becomes the caption)</source>
         <translation>Прикрепляет файл для --send (--message, если задан, становится подписью)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="755"/>
+        <location filename="../main.cpp" line="811"/>
         <source>Internal: wait for the process with this id to exit before starting, used by &quot;Restart now&quot;</source>
         <translation>Внутреннее: дождаться завершения процесса с этим id перед запуском, используется командой &quot;Перезапустить сейчас&quot;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="817"/>
+        <location filename="../main.cpp" line="873"/>
         <source>Caption for the --file attachment (alias of --message)</source>
         <translation>Подпись для вложения --file (псевдоним --message)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="827"/>
+        <location filename="../main.cpp" line="883"/>
         <source>Use the saved template of this name as the --send message (fill its {{fields}} with --var)</source>
         <translation>Использовать сохранённый шаблон с этим именем как сообщение --send (заполнить его {{поля}} через --var)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="832"/>
+        <location filename="../main.cpp" line="888"/>
         <source>Fill a template field: key=value (repeatable)</source>
         <translation>Заполнить поле шаблона: key=value (можно повторять)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="836"/>
+        <location filename="../main.cpp" line="892"/>
         <source>List the saved message templates and exit</source>
         <translation>Показать сохранённые шаблоны сообщений и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="839"/>
+        <location filename="../main.cpp" line="895"/>
         <source>Save (or replace) a message template, then exit: name=body</source>
         <translation>Сохранить (или заменить) шаблон сообщения, затем выйти: name=body</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="843"/>
+        <location filename="../main.cpp" line="899"/>
         <source>Delete the saved message template of this name, then exit</source>
         <translation>Удалить сохранённый шаблон сообщения с этим именем и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="848"/>
+        <location filename="../main.cpp" line="904"/>
         <source>Turn auto-reply to incoming messages on, then exit</source>
         <translation>Включить автоответ на входящие сообщения и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="851"/>
+        <location filename="../main.cpp" line="907"/>
         <source>Turn auto-reply off, then exit</source>
         <translation>Выключить автоответ и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="854"/>
+        <location filename="../main.cpp" line="910"/>
         <source>List the active auto-reply rules (status included) and exit</source>
         <translation>Показать активные правила автоответа (со статусом) и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="857"/>
+        <location filename="../main.cpp" line="913"/>
         <source>Use this JSON file as a source of auto-reply rules, then exit (empty to clear)</source>
         <translation>Использовать этот JSON-файл как источник правил автоответа и выйти (пусто — очистить)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="863"/>
+        <location filename="../main.cpp" line="919"/>
         <source>Set the Cloud API phone-number id, then exit</source>
         <translation>Задать идентификатор номера телефона Cloud API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="867"/>
+        <location filename="../main.cpp" line="923"/>
         <source>Set the Cloud API access token, then exit (stored in the account config)</source>
         <translation>Задать токен доступа Cloud API и выйти (сохраняется в конфигурации учётной записи)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="872"/>
+        <location filename="../main.cpp" line="928"/>
         <source>Set the Cloud API graph version (e.g. v21.0), then exit</source>
         <translation>Задать версию graph для Cloud API (напр. v21.0) и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="876"/>
+        <location filename="../main.cpp" line="932"/>
         <source>Show whether the Cloud API is configured, then exit</source>
         <translation>Показать, настроен ли Cloud API, и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="879"/>
+        <location filename="../main.cpp" line="935"/>
         <source>For --send --backend cloud: send this Meta-approved template</source>
         <translation>Для --send --backend cloud: отправить этот одобренный Meta шаблон</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="883"/>
+        <location filename="../main.cpp" line="939"/>
         <source>Language code for --cloud-template (e.g. es, en_US)</source>
         <translation>Код языка для --cloud-template (напр. es, en_US)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="887"/>
+        <location filename="../main.cpp" line="943"/>
         <source>A positional body parameter for --cloud-template (repeatable)</source>
         <translation>Позиционный параметр тела для --cloud-template (можно повторять)</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="892"/>
+        <location filename="../main.cpp" line="948"/>
         <source>Enable the local HTTP API, then exit</source>
         <translation>Включить локальный HTTP API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="895"/>
+        <location filename="../main.cpp" line="951"/>
         <source>Disable the local HTTP API, then exit</source>
         <translation>Отключить локальный HTTP API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="898"/>
+        <location filename="../main.cpp" line="954"/>
         <source>Set the local HTTP API port (default 8590), then exit</source>
         <translation>Задать порт локального HTTP API (по умолчанию 8590) и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="902"/>
+        <location filename="../main.cpp" line="958"/>
         <source>Set the local HTTP API bearer token, then exit</source>
         <translation>Задать Bearer-токен локального HTTP API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="906"/>
+        <location filename="../main.cpp" line="962"/>
         <source>Show the local HTTP API configuration, then exit</source>
         <translation>Показать конфигурацию локального HTTP API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="910"/>
+        <location filename="../main.cpp" line="988"/>
         <source>Enable receiving Cloud API webhooks, then exit</source>
         <translation>Включить приём вебхуков Cloud API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="913"/>
+        <location filename="../main.cpp" line="991"/>
         <source>Disable receiving Cloud API webhooks, then exit</source>
         <translation>Отключить приём вебхуков Cloud API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="916"/>
+        <location filename="../main.cpp" line="994"/>
         <source>Set the Cloud API webhook verify token, then exit</source>
         <translation>Задать токен проверки вебхука Cloud API и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="920"/>
+        <location filename="../main.cpp" line="998"/>
         <source>Set the Meta app secret for webhook signature checks, then exit</source>
         <translation>Задать секрет приложения Meta для проверки подписи вебхука и выйти</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="924"/>
+        <location filename="../main.cpp" line="1002"/>
         <source>Show the Cloud API webhook configuration, then exit</source>
         <translation>Показать конфигурацию вебхука Cloud API и выйти</translation>
     </message>
@@ -2355,37 +2881,37 @@ Please setup the password in the Settings first.</source>
         <translation>Отправка через</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="109"/>
+        <location filename="../translator.cpp" line="108"/>
         <source>Unexpected response from the translation service.</source>
         <translation>Неожиданный ответ службы перевода.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="126"/>
+        <location filename="../translator.cpp" line="125"/>
         <source>The translation service returned no text.</source>
         <translation>Служба перевода не вернула текст.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="246"/>
+        <location filename="../translator.cpp" line="243"/>
         <source>No translation endpoint is configured (Settings → Translation).</source>
         <translation>Не настроен адрес сервиса перевода (Настройки → Перевод).</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="252"/>
+        <location filename="../translator.cpp" line="249"/>
         <source>Nothing to translate.</source>
         <translation>Нечего переводить.</translation>
     </message>
     <message>
-        <location filename="../translator.cpp" line="278"/>
+        <location filename="../translator.cpp" line="275"/>
         <source>Translation failed.</source>
         <translation>Не удалось перевести.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="86"/>
+        <location filename="../aiassistant.cpp" line="84"/>
         <source>Unexpected response from the AI service.</source>
         <translation>Неожиданный ответ ИИ-сервиса.</translation>
     </message>
     <message>
-        <location filename="../aiassistant.cpp" line="108"/>
+        <location filename="../aiassistant.cpp" line="106"/>
         <source>The AI service returned no text.</source>
         <translation>ИИ-сервис не вернул текст.</translation>
     </message>
@@ -2421,7 +2947,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../dictionaryrows.cpp" line="48"/>
-        <location filename="../dictionaryrows.cpp" line="305"/>
+        <location filename="../dictionaryrows.cpp" line="319"/>
         <source>bundled</source>
         <translation>в комплекте</translation>
     </message>
@@ -2456,74 +2982,93 @@ Please setup the password in the Settings first.</source>
         <translation>Корзина удаляет его; его можно загрузить снова.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="966"/>
         <source>Run as an MCP server on stdin/stdout, for AI clients</source>
         <translation>Запустить как MCP-сервер на stdin/stdout для ИИ-клиентов</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="969"/>
         <source>Allow AI clients to read chats, then exit</source>
         <translation>Разрешить ИИ-клиентам читать чаты и выйти</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="972"/>
         <source>Stop AI clients from reading chats, then exit</source>
         <translation>Запретить ИИ-клиентам читать чаты и выйти</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="976"/>
         <source>Allow AI clients to propose messages, each one shown to you before it is sent, then exit</source>
         <translation>Разрешить ИИ-клиентам предлагать сообщения, каждое из которых показывается вам перед отправкой, и выйти</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1247"/>
         <source>Export profile</source>
         <translation>Экспорт профиля</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1269"/>
         <source>If you forget the password, the archive cannot be recovered.</source>
         <translation>Если вы забудете пароль, восстановить архив будет невозможно.</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="985"/>
         <source>Load WhatsApp Web, report whether it worked, and exit</source>
         <translation>Загрузить WhatsApp Web, сообщить, удалось ли это, и выйти</translation>
     </message>
     <message>
+        <location filename="../sealedfile.cpp" line="112"/>
+        <location filename="../sealedfile.cpp" line="166"/>
         <source>Not enough memory</source>
         <translation>Недостаточно памяти</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1262"/>
         <source>Password (at least %1 characters)</source>
         <translation>Пароль (минимальное число символов: %1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1256"/>
         <source>Protect it with a password</source>
         <translation>Защитить паролем</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1263"/>
         <source>Repeat the password</source>
         <translation>Повторите пароль</translation>
     </message>
     <message>
+        <location filename="../appprofile.cpp" line="58"/>
         <source>Safe mode</source>
         <translation>Безопасный режим</translation>
     </message>
     <message>
+        <location filename="../main.cpp" line="980"/>
         <source>Start without GPU, custom CSS, addons, themes or spell checking, to find the cause of a problem</source>
         <translation>Запустить без GPU, пользовательского CSS, дополнений, тем и проверки орфографии, чтобы найти причину проблемы</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1250"/>
         <source>The archive will contain your logged-in WhatsApp session: whoever opens it can use your account.</source>
         <translation>Архив будет содержать ваш активный сеанс WhatsApp: любой, кто его откроет, сможет пользоваться вашим аккаунтом.</translation>
     </message>
     <message>
+        <location filename="../backup.cpp" line="124"/>
         <source>Wrong password, or the file is damaged.</source>
         <translation>Неверный пароль, или файл повреждён.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="491"/>
         <source>Almost %1 people already use Whatly every day, and the number keeps growing. It has been downloaded more than %2 times.</source>
         <translation>Почти %1 человек уже пользуются Whatly каждый день, и их число продолжает расти. Приложение скачали более %2 раз.</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="500"/>
         <source>Give Whatly a star on GitHub</source>
         <translation>Поставить Whatly звезду на GitHub</translation>
     </message>
     <message>
+        <location filename="../utils.cpp" line="496"/>
         <source>If you like it, telling your friends about it or giving it a star on GitHub helps a lot. Thank you!</source>
         <translation>Если вам нравится Whatly, расскажите о нём друзьям или поставьте звезду на GitHub: это очень помогает. Спасибо!</translation>
     </message>
@@ -2608,50 +3153,52 @@ Please setup the password in the Settings first.</source>
 <context>
     <name>ScheduledMessages</name>
     <message>
-        <location filename="../scheduledmessages.cpp" line="245"/>
+        <location filename="../scheduledmessages.cpp" line="308"/>
         <source>Timed out waiting for the message to send</source>
         <translation>Истекло время ожидания отправки сообщения</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="325"/>
+        <location filename="../scheduledmessages.cpp" line="391"/>
         <source>Daily</source>
         <translation>Ежедневно</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="327"/>
+        <location filename="../scheduledmessages.cpp" line="393"/>
         <source>Weekdays</source>
         <translation>По будням</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="329"/>
+        <location filename="../scheduledmessages.cpp" line="395"/>
         <source>Weekly</source>
         <translation>Еженедельно</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="333"/>
+        <location filename="../scheduledmessages.cpp" line="399"/>
         <source>Once</source>
         <translation>Один раз</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="339"/>
+        <location filename="../scheduledmessages.cpp" line="405"/>
         <source>Sent</source>
         <translation>Отправлено</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="341"/>
+        <location filename="../scheduledmessages.cpp" line="407"/>
         <source>Failed</source>
         <translation>Ошибка</translation>
     </message>
     <message>
-        <location filename="../scheduledmessages.cpp" line="345"/>
+        <location filename="../scheduledmessages.cpp" line="411"/>
         <source>Pending</source>
         <translation>Ожидание</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="255"/>
         <source>The chat did not open. Check the number and your connection.</source>
         <translation>Чат не открылся. Проверьте номер и подключение.</translation>
     </message>
     <message>
+        <location filename="../scheduledmessages.cpp" line="256"/>
         <source>No WhatsApp window is open</source>
         <translation>Нет открытого окна WhatsApp</translation>
     </message>
@@ -2660,8 +3207,9 @@ Please setup the password in the Settings first.</source>
     <name>ScheduledMessagesDialog</name>
     <message>
         <location filename="../scheduledmessagesdialog.cpp" line="22"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="114"/>
-        <location filename="../scheduledmessagesdialog.cpp" line="120"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="131"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="137"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="172"/>
         <source>Scheduled messages</source>
         <translation>Запланированные сообщения</translation>
     </message>
@@ -2749,35 +3297,37 @@ Please setup the password in the Settings first.</source>
         <translation>Запланировать</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="89"/>
         <source>Remove selected</source>
         <translation>Удалить выбранное</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="87"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="90"/>
         <source>Clear sent/failed</source>
         <translation>Очистить отправленные/неудачные</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="88"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="91"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="115"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="132"/>
         <source>Enter a phone number and a message.</source>
         <translation>Введите номер телефона и сообщение.</translation>
     </message>
     <message>
-        <location filename="../scheduledmessagesdialog.cpp" line="121"/>
+        <location filename="../scheduledmessagesdialog.cpp" line="138"/>
         <source>The time is in the past — send this message now?</source>
         <translation>Время уже прошло — отправить это сообщение сейчас?</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="86"/>
         <source>Try again</source>
         <translation>Повторить попытку</translation>
     </message>
     <message>
+        <location filename="../scheduledmessagesdialog.cpp" line="173"/>
         <source>This message may already have been sent. Check the chat first. Send it again?</source>
         <translation>Возможно, это сообщение уже отправлено. Сначала проверьте чат. Отправить его ещё раз?</translation>
     </message>
@@ -2815,37 +3365,37 @@ Please setup the password in the Settings first.</source>
         <translation>напр. Шумная группа</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2133"/>
+        <location filename="../settingswidget.ui" line="2190"/>
         <source>after</source>
         <translation>через</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2140"/>
+        <location filename="../settingswidget.ui" line="2197"/>
         <source> min</source>
         <translation> мин</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2105"/>
+        <location filename="../settingswidget.ui" line="2162"/>
         <source>Font hinting</source>
         <translation>Хинтинг шрифтов</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2112"/>
+        <location filename="../settingswidget.ui" line="2169"/>
         <source>How glyph edges are snapped to pixels. Automatic follows your system; a lighter level can fix heavy or uneven text.</source>
         <translation>Как края глифов привязываются к пикселям. «Автоматически» следует системе; более лёгкий уровень может исправить тяжёлый или неровный текст.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1737"/>
+        <location filename="../settingswidget_performance.cpp" line="33"/>
         <source>Slight</source>
         <translation>Слабый</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1738"/>
+        <location filename="../settingswidget_performance.cpp" line="34"/>
         <source>Medium</source>
         <translation>Средний</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1739"/>
+        <location filename="../settingswidget_performance.cpp" line="35"/>
         <source>Full</source>
         <translation>Полный</translation>
     </message>
@@ -2916,11 +3466,11 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="198"/>
-        <location filename="../settingswidget.ui" line="2041"/>
-        <location filename="../settingswidget.ui" line="2085"/>
-        <location filename="../settingswidget.ui" line="2252"/>
-        <location filename="../settingswidget.cpp" line="1735"/>
-        <location filename="../settingswidget.cpp" line="2036"/>
+        <location filename="../settingswidget.ui" line="2098"/>
+        <location filename="../settingswidget.ui" line="2142"/>
+        <location filename="../settingswidget.ui" line="2309"/>
+        <location filename="../settingswidget_connections.cpp" line="69"/>
+        <location filename="../settingswidget_performance.cpp" line="31"/>
         <source>Automatic</source>
         <translation>Автоматически</translation>
     </message>
@@ -2976,7 +3526,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="326"/>
-        <location filename="../settingswidget.ui" line="1350"/>
+        <location filename="../settingswidget.ui" line="1364"/>
         <source> Secs</source>
         <translation> с</translation>
     </message>
@@ -3203,7 +3753,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="701"/>
-        <location filename="../settingswidget.cpp" line="1647"/>
+        <location filename="../settingswidget_appearance.cpp" line="181"/>
         <source>Custom CSS</source>
         <translation>Пользовательский CSS</translation>
     </message>
@@ -3260,7 +3810,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="766"/>
-        <location filename="../settingswidget.cpp" line="2642"/>
+        <location filename="../settingswidget_spelling.cpp" line="31"/>
         <source>Check spelling as I type</source>
         <translation>Проверять орфографию при вводе</translation>
     </message>
@@ -3291,7 +3841,7 @@ Please setup the password in the Settings first.</source>
     </message>
     <message>
         <location filename="../settingswidget.ui" line="841"/>
-        <location filename="../settingswidget.cpp" line="1623"/>
+        <location filename="../settingswidget_appearance.cpp" line="157"/>
         <source>Chat wallpaper</source>
         <translation>Обои чата</translation>
     </message>
@@ -3414,631 +3964,631 @@ Please setup the password in the Settings first.</source>
         <translation>  Показать разрешения</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1292"/>
+        <location filename="../settingswidget.ui" line="1306"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable lock screen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Включить экран блокировки.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1295"/>
+        <location filename="../settingswidget.ui" line="1309"/>
         <source>Enable App lock on start</source>
         <translation>Включать блокировку при запуске</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1302"/>
+        <location filename="../settingswidget.ui" line="1316"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When the window hides to the system tray, lock it behind the passcode. Requires a password to be set.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Когда окно сворачивается в системный трей, блокировать его кодом. Требуется заданный пароль.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1305"/>
+        <location filename="../settingswidget.ui" line="1319"/>
         <source>Lock when hidden to tray</source>
         <translation>Блокировать при сворачивании в трей</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1312"/>
+        <location filename="../settingswidget.ui" line="1326"/>
         <source>Also lock Whatly when the desktop session locks. Requires a password to be set. (Linux)</source>
         <translation>Также блокировать Whatly при блокировке сеанса рабочего стола. Требуется установленный пароль. (Linux)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1315"/>
+        <location filename="../settingswidget.ui" line="1329"/>
         <source>Lock when the screen locks</source>
         <translation>Блокировать при блокировке экрана</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1322"/>
+        <location filename="../settingswidget.ui" line="1336"/>
         <source>Current Password</source>
         <translation>Текущий пароль</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1329"/>
-        <location filename="../settingswidget.ui" line="1363"/>
+        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1377"/>
         <source>Change password</source>
         <translation>Сменить пароль</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1332"/>
-        <location filename="../settingswidget.ui" line="1441"/>
+        <location filename="../settingswidget.ui" line="1346"/>
+        <location filename="../settingswidget.ui" line="1455"/>
         <source>Change</source>
         <translation>Сменить</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1343"/>
+        <location filename="../settingswidget.ui" line="1357"/>
         <source>Enable auto locking after</source>
         <translation>Включить автоблокировку через</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1366"/>
+        <location filename="../settingswidget.ui" line="1380"/>
         <source>Reset</source>
         <translation>Сбросить</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1398"/>
+        <location filename="../settingswidget.ui" line="1412"/>
         <source>View password</source>
         <translation>Показать пароль</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1425"/>
+        <location filename="../settingswidget.ui" line="1439"/>
         <source>Default Download location</source>
         <translation>Папка загрузок по умолчанию</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1438"/>
+        <location filename="../settingswidget.ui" line="1452"/>
         <source>Change Download Location</source>
         <translation>Изменить папку загрузок</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1457"/>
+        <location filename="../settingswidget.ui" line="1497"/>
         <source>Storage </source>
         <translation>Хранилище </translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1477"/>
+        <location filename="../settingswidget.ui" line="1517"/>
         <source>Property</source>
         <translation>Свойство</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1484"/>
+        <location filename="../settingswidget.ui" line="1524"/>
         <source>  Clear (requires restart)</source>
         <translation>  Очистить (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1495"/>
+        <location filename="../settingswidget.ui" line="1535"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Persistent data includes persistent cookies, HTML5 local storage, and visited links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Постоянные данные включают постоянные cookie, локальное хранилище HTML5 и посещённые ссылки.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1498"/>
+        <location filename="../settingswidget.ui" line="1538"/>
         <source>Persistent data</source>
         <translation>Постоянные данные</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1505"/>
-        <location filename="../settingswidget.ui" line="1525"/>
+        <location filename="../settingswidget.ui" line="1545"/>
+        <location filename="../settingswidget.ui" line="1565"/>
         <source>-</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1515"/>
+        <location filename="../settingswidget.ui" line="1555"/>
         <source>The HTTP/media cache. Clearing it is safe — it is re-downloaded as needed.</source>
         <translation>Кэш HTTP и медиафайлов. Его очистка безопасна — он загружается заново по мере необходимости.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1518"/>
+        <location filename="../settingswidget.ui" line="1558"/>
         <source>Cache</source>
         <translation>Кэш</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1535"/>
+        <location filename="../settingswidget.ui" line="1575"/>
         <source>  Clear cache</source>
         <translation>  Очистить кэш</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1558"/>
+        <location filename="../settingswidget.ui" line="1598"/>
         <source>Size</source>
         <translation>Размер</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1580"/>
+        <location filename="../settingswidget.ui" line="1620"/>
         <source>Action</source>
         <translation>Действие</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1594"/>
+        <location filename="../settingswidget.ui" line="1634"/>
         <source>Backup</source>
         <translation>Резервная копия</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1601"/>
+        <location filename="../settingswidget.ui" line="1641"/>
         <source>Save this account (settings, session and addons) to a .tar.gz archive. The archive contains your logged-in session — keep it private.</source>
         <translation>Сохранить эту учётную запись (настройки, сеанс и дополнения) в архив .tar.gz. Архив содержит ваш активный сеанс — храните его в тайне.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1604"/>
+        <location filename="../settingswidget.ui" line="1644"/>
         <source>Export profile…</source>
         <translation>Экспорт профиля…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1611"/>
+        <location filename="../settingswidget.ui" line="1651"/>
         <source>Restore an account from a .tar.gz archive. This overwrites the current data and needs a restart.</source>
         <translation>Восстановление учётной записи из архива .tar.gz. Текущие данные будут перезаписаны, потребуется перезапуск.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1614"/>
+        <location filename="../settingswidget.ui" line="1654"/>
         <source>Import profile…</source>
         <translation>Импорт профиля…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1639"/>
+        <location filename="../settingswidget.ui" line="1679"/>
         <source>Performance (requires restart)</source>
         <translation>Производительность (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1645"/>
+        <location filename="../settingswidget.ui" line="1685"/>
         <source>Fine-tune the rendering engine. The defaults are safe on most systems; if the window is blank or the app crashes on start, or if it stutters, try changing these. Changes apply after a restart.</source>
         <translation>Тонкая настройка движка отрисовки. Значения по умолчанию безопасны для большинства систем; если окно пустое, приложение падает при запуске или подтормаживает, попробуйте изменить эти параметры. Изменения вступают в силу после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1655"/>
+        <location filename="../settingswidget.ui" line="1695"/>
         <source>Render entirely on the CPU (--disable-gpu). Fixes blank windows and start-up crashes on some GPU/driver setups. Default on Linux.</source>
         <translation>Полная отрисовка на CPU (--disable-gpu). Устраняет пустые окна и падения при запуске на некоторых конфигурациях GPU/драйверов. По умолчанию в Linux.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1658"/>
+        <location filename="../settingswidget.ui" line="1698"/>
         <source>Disable GPU acceleration</source>
         <translation>Отключить ускорение GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1665"/>
+        <location filename="../settingswidget.ui" line="1705"/>
         <source>Composite the page on the CPU (--disable-gpu-compositing). Avoids stale-frame flicker on some drivers.</source>
         <translation>Композитинг страницы на CPU (--disable-gpu-compositing). Устраняет мерцание устаревших кадров на некоторых драйверах.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1668"/>
+        <location filename="../settingswidget.ui" line="1708"/>
         <source>Disable GPU compositing</source>
         <translation>Отключить композитинг GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1675"/>
+        <location filename="../settingswidget.ui" line="1715"/>
         <source>Disable GPU VSync (--disable-gpu-vsync). May reduce input lag at the cost of tearing.</source>
         <translation>Отключить VSync для GPU (--disable-gpu-vsync). Может снизить задержку ввода ценой разрывов изображения.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1678"/>
+        <location filename="../settingswidget.ui" line="1718"/>
         <source>Disable GPU VSync</source>
         <translation>Отключить VSync для GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1685"/>
+        <location filename="../settingswidget.ui" line="1725"/>
         <source>Run the GPU process inside the main process (--in-process-gpu). A workaround for some sandboxed setups.</source>
         <translation>Запускать процесс GPU внутри основного процесса (--in-process-gpu). Обходной путь для некоторых изолированных сред.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1688"/>
+        <location filename="../settingswidget.ui" line="1728"/>
         <source>Run GPU in-process</source>
         <translation>Запускать GPU в основном процессе</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1695"/>
+        <location filename="../settingswidget.ui" line="1735"/>
         <source>Force acceleration even when the driver is blocklisted (--ignore-gpu-blocklist). Try this to turn the GPU back on.</source>
         <translation>Принудительно включить ускорение, даже если драйвер в чёрном списке (--ignore-gpu-blocklist). Попробуйте, чтобы снова включить GPU.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1698"/>
+        <location filename="../settingswidget.ui" line="1738"/>
         <source>Ignore GPU blocklist</source>
         <translation>Игнорировать чёрный список GPU</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1705"/>
+        <location filename="../settingswidget.ui" line="1745"/>
         <source>Run everything in a single process (--single-process). Uses less memory but is less stable.</source>
         <translation>Запускать всё в одном процессе (--single-process). Использует меньше памяти, но менее стабильно.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1708"/>
+        <location filename="../settingswidget.ui" line="1748"/>
         <source>Single-process mode (lower memory)</source>
         <translation>Однопроцессный режим (меньше памяти)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1715"/>
+        <location filename="../settingswidget.ui" line="1755"/>
         <source>Share one renderer process per site (--process-per-site). Reduces memory use.</source>
         <translation>Общий процесс отрисовки для каждого сайта (--process-per-site). Снижает использование памяти.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1718"/>
+        <location filename="../settingswidget.ui" line="1758"/>
         <source>One process per site (lower memory)</source>
         <translation>Один процесс на сайт (меньше памяти)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1725"/>
+        <location filename="../settingswidget.ui" line="1765"/>
         <source>Ask the JavaScript engine to use less memory at a small cost in speed (V8 --optimize-for-size). Recommended for an app that stays in the tray. Ignored when a JavaScript memory limit is set below.</source>
         <translation>Просит движок JavaScript использовать меньше памяти ценой небольшой потери скорости (V8 --optimize-for-size). Рекомендуется для приложения, которое остаётся в системном лотке. Игнорируется, если ниже задан лимит памяти JavaScript.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1728"/>
+        <location filename="../settingswidget.ui" line="1768"/>
         <source>Optimize memory over speed (lower memory)</source>
         <translation>Оптимизировать память вместо скорости (меньше памяти)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1735"/>
+        <location filename="../settingswidget.ui" line="1775"/>
         <source>Hide contact names and message previews in the chat list (hover to reveal one). Useful when sharing your screen. The open conversation is untouched.</source>
         <translation>Скрывает имена контактов и превью сообщений в списке чатов (наведите курсор, чтобы показать одно). Удобно при демонстрации экрана. Открытая переписка не изменяется.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1738"/>
+        <location filename="../settingswidget.ui" line="1778"/>
         <source>Focus mode (hide chat-list previews)</source>
         <translation>Режим фокуса (скрыть превью чатов)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1745"/>
+        <location filename="../settingswidget.ui" line="1785"/>
         <source>Default photos and videos to HD quality in the media editor. Depends on WhatsApp Web&apos;s layout; if a WhatsApp update breaks it, turn it off.</source>
         <translation>По умолчанию использовать HD-качество для фото и видео в редакторе медиафайлов. Зависит от вёрстки WhatsApp Web; если обновление WhatsApp нарушит работу, отключите эту опцию.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1748"/>
+        <location filename="../settingswidget.ui" line="1788"/>
         <source>Send photos and videos in HD by default</source>
         <translation>Отправлять фото и видео в HD по умолчанию</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1757"/>
+        <location filename="../settingswidget.ui" line="1797"/>
         <source>Hold a message for a few seconds after you press Enter, showing an &quot;Undo&quot; button before it is actually sent. Press Enter again to send at once.</source>
         <translation>Задерживает сообщение на несколько секунд после нажатия Enter, показывая кнопку «Отменить» до фактической отправки. Нажмите Enter ещё раз, чтобы отправить сразу.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1760"/>
+        <location filename="../settingswidget.ui" line="1800"/>
         <source>Undo send (hold Enter-sent messages briefly)</source>
         <translation>Отмена отправки (кратко задерживать сообщения, отправляемые Enter)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1767"/>
+        <location filename="../settingswidget.ui" line="1807"/>
         <source>How long to hold a message before it is sent.</source>
         <translation>Как долго задерживать сообщение перед отправкой.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1770"/>
+        <location filename="../settingswidget.ui" line="1810"/>
         <source> s</source>
         <translation> с</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1785"/>
+        <location filename="../settingswidget.ui" line="1825"/>
         <source>Inline translation</source>
         <translation>Встроенный перевод</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1791"/>
+        <location filename="../settingswidget.ui" line="1831"/>
         <source>Translate selected text or your message box through a LibreTranslate-compatible service. The request is made by the app, so the endpoint and key never reach WhatsApp Web. Bind keys to &quot;Translate selection&quot; / &quot;Translate message box&quot; in Shortcuts, or use the command palette.</source>
         <translation>Переводит выделенный текст или поле сообщения через сервис, совместимый с LibreTranslate. Запрос делает приложение, поэтому адрес и ключ никогда не попадают в WhatsApp Web. Назначьте клавиши для «Перевести выделенное» / «Перевести поле сообщения» в Сочетаниях клавиш или используйте палитру команд.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1794"/>
+        <location filename="../settingswidget.ui" line="1834"/>
         <source>Enable inline translation</source>
         <translation>Включить встроенный перевод</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1801"/>
-        <location filename="../settingswidget.ui" line="1871"/>
+        <location filename="../settingswidget.ui" line="1841"/>
+        <location filename="../settingswidget.ui" line="1911"/>
         <source>Endpoint</source>
         <translation>Адрес сервиса</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1808"/>
+        <location filename="../settingswidget.ui" line="1848"/>
         <source>A LibreTranslate-compatible &quot;/translate&quot; URL, e.g. http://localhost:5000/translate for a self-hosted instance.</source>
         <translation>URL «/translate», совместимый с LibreTranslate, например http://localhost:5000/translate для собственного сервера.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1811"/>
+        <location filename="../settingswidget.ui" line="1851"/>
         <source>https://your-libretranslate/translate</source>
         <translation>https://your-libretranslate/translate</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1818"/>
-        <location filename="../settingswidget.ui" line="1905"/>
+        <location filename="../settingswidget.ui" line="1858"/>
+        <location filename="../settingswidget.ui" line="1945"/>
         <source>API key (optional)</source>
         <translation>Ключ API (необязательно)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1825"/>
+        <location filename="../settingswidget.ui" line="1865"/>
         <source>Only needed by endpoints that require one. Stored locally.</source>
         <translation>Нужен только для сервисов, которые его требуют. Хранится локально.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1835"/>
+        <location filename="../settingswidget.ui" line="1875"/>
         <source>Target language</source>
         <translation>Язык перевода</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1842"/>
+        <location filename="../settingswidget.ui" line="1882"/>
         <source>Two-letter code to translate into (e.g. en, es, fr). Leave empty to use the app&apos;s language. The source language is detected automatically.</source>
         <translation>Двухбуквенный код языка перевода (например en, es, fr). Оставьте пустым, чтобы использовать язык приложения. Язык оригинала определяется автоматически.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1845"/>
+        <location filename="../settingswidget.ui" line="1885"/>
         <source>app language</source>
         <translation>язык приложения</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1855"/>
+        <location filename="../settingswidget.ui" line="1895"/>
         <source>AI assistant</source>
         <translation>ИИ-ассистент</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1861"/>
+        <location filename="../settingswidget.ui" line="1901"/>
         <source>Summarise a chat, improve your draft or suggest a reply through an OpenAI-compatible service. The chat text is sent to that service, so use one you trust (a local runner keeps it on your machine). The request is made by the app, so the endpoint and key never reach WhatsApp Web. Actions live in the command palette and Shortcuts.</source>
         <translation>Составляет сводку чата, улучшает черновик или предлагает ответ через сервис, совместимый с OpenAI. Текст чата отправляется в этот сервис, поэтому используйте доверенный (локальный сервер оставит его на вашем устройстве). Запрос делает приложение, поэтому адрес и ключ никогда не попадают в WhatsApp Web. Действия находятся в палитре команд и в Сочетаниях клавиш.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1864"/>
+        <location filename="../settingswidget.ui" line="1904"/>
         <source>Enable AI assistant</source>
         <translation>Включить ИИ-ассистент</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1878"/>
+        <location filename="../settingswidget.ui" line="1918"/>
         <source>An OpenAI-compatible /chat/completions URL, e.g. https://api.openai.com/v1/chat/completions or http://localhost:11434/v1/chat/completions for a local Ollama.</source>
         <translation>URL /chat/completions, совместимый с OpenAI, например https://api.openai.com/v1/chat/completions или http://localhost:11434/v1/chat/completions для локального Ollama.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1881"/>
+        <location filename="../settingswidget.ui" line="1921"/>
         <source>https://api.openai.com/v1/chat/completions</source>
         <translation>https://api.openai.com/v1/chat/completions</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1888"/>
+        <location filename="../settingswidget.ui" line="1928"/>
         <source>Model</source>
         <translation>Модель</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1895"/>
+        <location filename="../settingswidget.ui" line="1935"/>
         <source>The model name the endpoint expects, e.g. gpt-4o-mini or llama3.</source>
         <translation>Имя модели, ожидаемое сервисом, например gpt-4o-mini или llama3.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1898"/>
+        <location filename="../settingswidget.ui" line="1938"/>
         <source>e.g. gpt-4o-mini</source>
         <translation>например gpt-4o-mini</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1912"/>
+        <location filename="../settingswidget.ui" line="1952"/>
         <source>Sent as a Bearer token. Not needed by most local runners. Stored locally.</source>
         <translation>Отправляется как Bearer-токен. Большинству локальных серверов не нужен. Хранится локально.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1929"/>
+        <location filename="../settingswidget.ui" line="1969"/>
         <source>Local models (Ollama)</source>
         <translation>Локальные модели (Ollama)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1938"/>
+        <location filename="../settingswidget.ui" line="1978"/>
         <source>Check for a local Ollama and list its installed models.</source>
         <translation>Ищет локальный Ollama и показывает установленные модели.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1941"/>
+        <location filename="../settingswidget.ui" line="1981"/>
         <source>Detect Ollama</source>
         <translation>Найти Ollama</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1957"/>
+        <location filename="../settingswidget.ui" line="1997"/>
         <source>Installed model</source>
         <translation>Установленная модель</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1964"/>
+        <location filename="../settingswidget.ui" line="2004"/>
         <source>Pick one of the models already installed in Ollama; it becomes the model above.</source>
         <translation>Выберите одну из моделей, уже установленных в Ollama; она станет моделью выше.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1971"/>
+        <location filename="../settingswidget.ui" line="2011"/>
         <source>Download a light model</source>
         <translation>Скачать лёгкую модель</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1980"/>
+        <location filename="../settingswidget.ui" line="2020"/>
         <source>Light, fast models that run well on modest hardware.</source>
         <translation>Лёгкие и быстрые модели, хорошо работающие на скромном железе.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="1987"/>
+        <location filename="../settingswidget.ui" line="2027"/>
         <source>Download</source>
         <translation>Скачать</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2019"/>
+        <location filename="../settingswidget.ui" line="2059"/>
         <source>Stop WebRTC from revealing your local IP address over non-proxied connections.</source>
         <translation>Запретить WebRTC раскрывать ваш локальный IP-адрес через соединения без прокси.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2022"/>
+        <location filename="../settingswidget.ui" line="2062"/>
         <source>Prevent WebRTC IP leak</source>
         <translation>Предотвратить утечку IP через WebRTC</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2031"/>
+        <location filename="../settingswidget.ui" line="2088"/>
         <source>JavaScript memory limit</source>
         <translation>Лимит памяти JavaScript</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2038"/>
+        <location filename="../settingswidget.ui" line="2095"/>
         <source>Cap the JavaScript heap (V8 --max-old-space-size). 0 = automatic. Lower it if the app uses too much RAM.</source>
         <translation>Ограничить кучу JavaScript (V8 --max-old-space-size). 0 = автоматически. Уменьшите, если приложение использует слишком много RAM.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2044"/>
-        <location filename="../settingswidget.ui" line="2088"/>
+        <location filename="../settingswidget.ui" line="2101"/>
+        <location filename="../settingswidget.ui" line="2145"/>
         <source> MB</source>
         <translation> МБ</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2061"/>
+        <location filename="../settingswidget.ui" line="2118"/>
         <source>HTTP cache</source>
         <translation>Кэш HTTP</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2068"/>
+        <location filename="../settingswidget.ui" line="2125"/>
         <source>Where to keep the HTTP cache. Memory clears on exit; None disables caching.</source>
         <translation>Где хранить кэш HTTP. Память очищается при выходе; None отключает кэширование.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2075"/>
+        <location filename="../settingswidget.ui" line="2132"/>
         <source>Max size</source>
         <translation>Макс. размер</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2082"/>
+        <location filename="../settingswidget.ui" line="2139"/>
         <source>Maximum on-disk cache size. 0 = automatic.</source>
         <translation>Максимальный размер кэша на диске. 0 = автоматически.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2123"/>
+        <location filename="../settingswidget.ui" line="2180"/>
         <source>Free memory by unloading accounts you are not viewing. An unloaded account does not receive messages, and reloads to where it was when you switch back to it. Single-account setups are unaffected.</source>
         <translation>Освобождайте память, выгружая учётные записи, которые вы не просматриваете. Выгруженная учётная запись не получает сообщения и при возврате загружается в том состоянии, в котором была. На конфигурации с одной учётной записью это не влияет.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2126"/>
+        <location filename="../settingswidget.ui" line="2183"/>
         <source>Unload inactive accounts from memory</source>
         <translation>Выгружать неактивные учётные записи из памяти</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2155"/>
+        <location filename="../settingswidget.ui" line="2212"/>
         <source>Also unload the account a window was showing, once that window has been minimised or put away to the tray for the same length of time as above. Nothing reaches an unloaded account: while Whatly is away there are no notifications from it and its counts stand still, and it takes a few seconds to come back when you return to the window. Needs the setting above.</source>
         <translation>Также выгружает аккаунт, который показывало окно, как только это окно свёрнуто или убрано в трей на то же время, что указано выше. До выгруженного аккаунта ничего не доходит: пока Whatly отсутствует, от него нет уведомлений, а его счётчики стоят на месте, и после возвращения к окну требуется несколько секунд, чтобы он вернулся. Требует настройку выше.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2158"/>
+        <location filename="../settingswidget.ui" line="2215"/>
         <source>Unload also minimised and hidden accounts</source>
         <translation>Выгружать также свёрнутые и скрытые аккаунты</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2168"/>
+        <location filename="../settingswidget.ui" line="2225"/>
         <source>Network &amp; Startup</source>
         <translation>Сеть и запуск</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2174"/>
+        <location filename="../settingswidget.ui" line="2231"/>
         <source>Launch Whatly automatically when you log in to your desktop session.</source>
         <translation>Автоматически запускать Whatly при входе в сеанс рабочего стола.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2177"/>
+        <location filename="../settingswidget.ui" line="2234"/>
         <source>Start Whatly when I log in</source>
         <translation>Запускать Whatly при входе в систему</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2187"/>
+        <location filename="../settingswidget.ui" line="2244"/>
         <source>Use a custom window frame (requires restart)</source>
         <translation>Использовать собственную рамку окна (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2200"/>
+        <location filename="../settingswidget.ui" line="2257"/>
         <source>Restart Whatly now so the settings above take effect. The windows, and this page with it, come back exactly as they are.</source>
         <translation>Перезапустите Whatly сейчас, чтобы указанные выше настройки вступили в силу. Окна, а вместе с ними и эта страница, вернутся точно в том же виде.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2203"/>
+        <location filename="../settingswidget.ui" line="2260"/>
         <source>Restart now</source>
         <translation>Перезапустить сейчас</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2210"/>
+        <location filename="../settingswidget.ui" line="2267"/>
         <source>Keep the account tab strip up even when there is only one account, so its &quot;+&quot; is always at hand. With it off, the strip appears once a second account exists; you can still add one with Ctrl+K.</source>
         <translation>Всегда показывать панель вкладок аккаунтов, даже если аккаунт только один, чтобы её &quot;+&quot; был всегда под рукой. Если отключено, панель появляется при наличии второго аккаунта; добавить его всё равно можно через Ctrl+K.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2213"/>
+        <location filename="../settingswidget.ui" line="2270"/>
         <source>Show the account tabs even with a single account</source>
         <translation>Показывать вкладки аккаунтов даже при одном аккаунте</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2220"/>
+        <location filename="../settingswidget.ui" line="2277"/>
         <source>Drop the title bar and put its buttons at the end of the account tab strip, the way a browser does, instead of giving them a row of their own. Switches on the custom window frame, which it needs. Applies after a restart.</source>
         <translation>Убирает строку заголовка и переносит её кнопки в конец панели вкладок аккаунтов, как в браузере, вместо отдельной строки. Включает нужную для этого пользовательскую рамку окна. Применяется после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2223"/>
+        <location filename="../settingswidget.ui" line="2280"/>
         <source>Hide the title bar (requires restart)</source>
         <translation>Скрыть строку заголовка (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2230"/>
+        <location filename="../settingswidget.ui" line="2287"/>
         <source>Check GitHub once a day for a newer release and let you know. Whatly never downloads or installs anything on its own.</source>
         <translation>Проверять GitHub раз в день на наличие новой версии и уведомлять вас. Whatly никогда ничего не загружает и не устанавливает самостоятельно.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2233"/>
+        <location filename="../settingswidget.ui" line="2290"/>
         <source>Check for updates automatically</source>
         <translation>Проверять обновления автоматически</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2249"/>
+        <location filename="../settingswidget.ui" line="2306"/>
         <source>Scale the whole window and the page (QT_SCALE_FACTOR). Automatic follows the desktop. A QT_SCALE_FACTOR environment variable, if set, overrides this. Applies after a restart.</source>
         <translation>Масштабирование всего окна и страницы (QT_SCALE_FACTOR). «Автоматически» использует настройки рабочего стола. Если задана переменная окружения QT_SCALE_FACTOR, она имеет приоритет. Применяется после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2285"/>
+        <location filename="../settingswidget.ui" line="2342"/>
         <source>Proxy</source>
         <translation>Прокси</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2292"/>
+        <location filename="../settingswidget.ui" line="2349"/>
         <source>How Whatly connects to the network. System follows the operating system; None connects directly.</source>
         <translation>Способ подключения Whatly к сети. «Системный» использует настройки операционной системы; «Без прокси» подключается напрямую.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2317"/>
+        <location filename="../settingswidget.ui" line="2374"/>
         <source>Host</source>
         <translation>Хост</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2324"/>
+        <location filename="../settingswidget.ui" line="2381"/>
         <source>127.0.0.1</source>
         <translation>127.0.0.1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2331"/>
-        <location filename="../settingswidget.ui" line="2611"/>
+        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2668"/>
         <source>Port</source>
         <translation>Порт</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2345"/>
+        <location filename="../settingswidget.ui" line="2402"/>
         <source>Username</source>
         <translation>Имя пользователя</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2352"/>
-        <location filename="../settingswidget.ui" line="2369"/>
+        <location filename="../settingswidget.ui" line="2409"/>
+        <location filename="../settingswidget.ui" line="2426"/>
         <source>Optional</source>
         <translation>Необязательно</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2359"/>
+        <location filename="../settingswidget.ui" line="2416"/>
         <source>Password</source>
         <translation>Пароль</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2388"/>
+        <location filename="../settingswidget.ui" line="2445"/>
         <source>Load .js files to run on WhatsApp Web. Each addon runs in its own sandbox, so a broken one cannot take down the others or the page. Untick an addon to disable it without removing it. Changes apply after a restart.</source>
         <translation>Загружайте файлы .js для запуска в WhatsApp Web. Каждое дополнение работает в собственной песочнице, поэтому сбойное не нарушит работу остальных или страницы. Снимите флажок, чтобы отключить дополнение, не удаляя его. Изменения вступят в силу после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2410"/>
+        <location filename="../settingswidget.ui" line="2467"/>
         <source>Add addon…</source>
         <translation>Добавить дополнение…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2417"/>
-        <location filename="../settingswidget.ui" line="2477"/>
+        <location filename="../settingswidget.ui" line="2474"/>
+        <location filename="../settingswidget.ui" line="2534"/>
         <source>Remove</source>
         <translation>Удалить</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2442"/>
+        <location filename="../settingswidget.ui" line="2499"/>
         <source>Saved replies</source>
         <translation>Сохранённые ответы</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2448"/>
+        <location filename="../settingswidget.ui" line="2505"/>
         <source>Short texts you send often. Insert one from the command palette (Ctrl+K) — type &quot;Insert&quot; and pick it; the text is typed into the message box.</source>
         <translation>Короткие тексты, которые вы часто отправляете. Вставьте один из палитры команд (Ctrl+K) — введите &quot;Вставить&quot; и выберите его; текст будет вписан в поле сообщения.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2470"/>
+        <location filename="../settingswidget.ui" line="2527"/>
         <source>Add reply…</source>
         <translation>Добавить ответ…</translation>
     </message>
@@ -4058,481 +4608,501 @@ Please setup the password in the Settings first.</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Добавляет кнопки уменьшения / сброса / увеличения на боковую панель WhatsApp, чтобы масштабировать страницу на лету без открытия настроек.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2184"/>
+        <location filename="../settingswidget.ui" line="2241"/>
         <source>Let Whatly draw the window&apos;s border and title bar instead of the system, so they follow Whatly&apos;s own theme. On its own this only changes their appearance; tick &quot;Hide the title bar&quot; as well to get rid of the title row altogether. Applies after a restart.</source>
         <translation>Разрешите Whatly рисовать рамку и строку заголовка окна вместо системы, чтобы они следовали собственной теме Whatly. Само по себе это меняет только их внешний вид; отметьте также &quot;Скрыть строку заголовка&quot;, чтобы полностью убрать строку заголовка. Применяется после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2242"/>
+        <location filename="../settingswidget.ui" line="2299"/>
         <source>Interface scale (requires restart)</source>
         <translation>Масштаб интерфейса (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2382"/>
+        <location filename="../settingswidget.ui" line="2439"/>
         <source>Custom JavaScript addons (requires restart)</source>
         <translation>Пользовательские дополнения JavaScript (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2502"/>
+        <location filename="../settingswidget.ui" line="2559"/>
         <source>Keyboard shortcuts (requires restart)</source>
         <translation>Сочетания клавиш (требуется перезапуск)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2588"/>
+        <location filename="../settingswidget.ui" line="2645"/>
         <source>Local API &amp; Cloud webhooks</source>
         <translation>Локальный API и вебхуки Cloud</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2594"/>
+        <location filename="../settingswidget.ui" line="2651"/>
         <source>A small HTTP endpoint on the loopback interface (127.0.0.1) lets other programs on this machine send through Whatly, and lets Meta deliver Cloud API webhooks (incoming messages) so auto-reply works without a browser. It is never exposed to the network; to receive webhooks from Meta, forward the port with a tunnel or reverse proxy (e.g. cloudflared or ngrok).</source>
         <translation>Небольшая HTTP-точка на интерфейсе обратной петли (127.0.0.1) позволяет другим программам на этом компьютере отправлять через Whatly, а Meta — доставлять вебхуки Cloud API (входящие сообщения), чтобы автоответы работали без браузера. Она никогда не открыта в сеть; чтобы получать вебхуки от Meta, перенаправьте порт через туннель или обратный прокси (например, cloudflared или ngrok).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2604"/>
+        <location filename="../settingswidget.ui" line="2661"/>
         <source>Enable the local HTTP API (send over HTTP)</source>
         <translation>Включить локальный HTTP API (отправка по HTTP)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2628"/>
+        <location filename="../settingswidget.ui" line="2685"/>
         <source>Bearer token</source>
         <translation>Токен Bearer</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2638"/>
+        <location filename="../settingswidget.ui" line="2695"/>
         <source>required to authorise requests</source>
         <translation>требуется для авторизации запросов</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2645"/>
+        <location filename="../settingswidget.ui" line="2723"/>
         <source>Receive Cloud API webhooks (incoming messages)</source>
         <translation>Получать вебхуки Cloud API (входящие сообщения)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2652"/>
+        <location filename="../settingswidget.ui" line="2730"/>
         <source>Webhook verify token</source>
         <translation>Токен проверки вебхука</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2662"/>
+        <location filename="../settingswidget.ui" line="2740"/>
         <source>echoed to Meta during setup</source>
         <translation>отправляется в Meta при настройке</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2669"/>
+        <location filename="../settingswidget.ui" line="2747"/>
         <source>Meta app secret</source>
         <translation>Секрет приложения Meta</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2679"/>
+        <location filename="../settingswidget.ui" line="2757"/>
         <source>verifies the webhook signature</source>
         <translation>проверяет подпись вебхука</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2524"/>
+        <location filename="../settingswidget.ui" line="2581"/>
         <source>Cloud API (send without a browser session)</source>
         <translation>Cloud API (отправка без сессии браузера)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2530"/>
+        <location filename="../settingswidget.ui" line="2587"/>
         <source>Send with `--send --backend cloud` through the Meta WhatsApp Business Cloud API — no running WhatsApp Web session needed. The access token is one you supply from Meta; it is stored in this account&apos;s config and Whatly never obtains it itself.</source>
         <translation>Отправляйте с помощью `--send --backend cloud` через Meta WhatsApp Business Cloud API — без запущенной сессии WhatsApp Web. Токен доступа вы предоставляете сами из Meta; он хранится в конфигурации этой учётной записи, и Whatly никогда не получает его самостоятельно.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2540"/>
+        <location filename="../settingswidget.ui" line="2597"/>
         <source>Phone-number ID</source>
         <translation>Идентификатор номера телефона</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2554"/>
+        <location filename="../settingswidget.ui" line="2611"/>
         <source>Access token</source>
         <translation>Токен доступа</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2564"/>
+        <location filename="../settingswidget.ui" line="2621"/>
         <source>your Meta access token</source>
         <translation>ваш токен доступа Meta</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2571"/>
+        <location filename="../settingswidget.ui" line="2628"/>
         <source>Graph API version</source>
         <translation>Версия Graph API</translation>
     </message>
     <message>
-        <location filename="../settingswidget.ui" line="2508"/>
+        <location filename="../settingswidget.ui" line="2565"/>
         <source>Click a field and press the key combination. Clear a field to remove the shortcut. Changes apply after a restart.</source>
         <translation>Щёлкните поле и нажмите сочетание клавиш. Очистите поле, чтобы удалить сочетание. Изменения вступают в силу после перезапуска.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1280"/>
+        <location filename="../settingswidget.cpp" line="1373"/>
         <source>This will delete Persistent Data ! Persistent data includes persistent cookies and Cache, and Quit the application.</source>
         <translation>Это удалит постоянные данные (включая постоянные файлы cookie и кэш) и закроет приложение.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1285"/>
+        <location filename="../settingswidget.cpp" line="1378"/>
         <source>Delete Cookies and Quit Application?</source>
         <translation>Удалить файлы cookie и закрыть приложение?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1391"/>
+        <location filename="../settingswidget.cpp" line="1450"/>
         <source>| Error</source>
         <translation>| Ошибка</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1392"/>
+        <location filename="../settingswidget.cpp" line="1451"/>
         <source>Cannot set an empty UserAgent String.</source>
         <translation>Нельзя задать пустую строку User-Agent.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1443"/>
+        <location filename="../settingswidget_appearance.cpp" line="110"/>
         <source>Automatic theme switching was disabled due to manual theme toggle.</source>
         <translation>Автоматическое переключение темы отключено из-за ручной смены темы.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1460"/>
+        <location filename="../settingswidget.cpp" line="1502"/>
         <source>Require setup</source>
         <translation>Требуется настройка</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1489"/>
+        <location filename="../settingswidget.cpp" line="1531"/>
         <source>App lock is not configured.</source>
         <translation>Блокировка приложения не настроена.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1493"/>
+        <location filename="../settingswidget.cpp" line="1535"/>
         <source>Do you want to setup App lock now?</source>
         <translation>Настроить блокировку приложения сейчас?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1535"/>
+        <location filename="../settingswidget.cpp" line="1577"/>
         <source>Feature permissions</source>
         <translation>Разрешения функций</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1614"/>
+        <location filename="../settingswidget_appearance.cpp" line="148"/>
         <source>Choose a chat wallpaper</source>
         <translation>Выберите обои чата</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1616"/>
+        <location filename="../settingswidget_appearance.cpp" line="150"/>
         <source>Images (%1)</source>
         <translation>Изображения (%1)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1624"/>
+        <location filename="../settingswidget_appearance.cpp" line="158"/>
         <source>Could not use that image: %1</source>
         <translation>Не удалось использовать это изображение: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1639"/>
+        <location filename="../settingswidget_appearance.cpp" line="173"/>
         <source>Choose a CSS file</source>
         <translation>Выберите файл CSS</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1641"/>
+        <location filename="../settingswidget_appearance.cpp" line="175"/>
         <source>Stylesheets (*.css);;All files (*)</source>
         <translation>Таблицы стилей (*.css);;Все файлы (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1648"/>
+        <location filename="../settingswidget_appearance.cpp" line="182"/>
         <source>Could not read that file: %1</source>
         <translation>Не удалось прочитать этот файл: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1726"/>
+        <location filename="../settingswidget_performance.cpp" line="22"/>
         <source>Disk</source>
         <translation>Диск</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1727"/>
+        <location filename="../settingswidget_performance.cpp" line="23"/>
         <source>Memory</source>
         <translation>Память</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1885"/>
+        <location filename="../settingswidget_ai.cpp" line="45"/>
         <source>Ollama not found at this address.</source>
         <translation>Ollama не найден по этому адресу.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1915"/>
+        <location filename="../settingswidget_ai.cpp" line="75"/>
         <source>Download complete.</source>
         <translation>Загрузка завершена.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1918"/>
+        <location filename="../settingswidget_ai.cpp" line="78"/>
         <source>Download failed: %1</source>
         <translation>Не удалось скачать: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1929"/>
+        <location filename="../settingswidget_ai.cpp" line="89"/>
         <source>Checking…</source>
         <translation>Проверка…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1954"/>
+        <location filename="../settingswidget_ai.cpp" line="114"/>
         <source>Starting download of %1…</source>
         <translation>Начинается загрузка %1…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2009"/>
+        <location filename="../settingswidget_connections.cpp" line="42"/>
         <source>System</source>
         <translation>Система</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2010"/>
+        <location filename="../settingswidget_connections.cpp" line="43"/>
         <source>None (direct)</source>
         <translation>Без прокси (напрямую)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget_connections.cpp" line="44"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2012"/>
+        <location filename="../settingswidget_connections.cpp" line="45"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2038"/>
+        <location filename="../settingswidget_connections.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Портал рабочего стола (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2040"/>
+        <location filename="../settingswidget_connections.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Системная служба (libnotify)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Add reply</source>
         <translation>Добавить ответ</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2225"/>
+        <location filename="../settingswidget_ai.cpp" line="128"/>
         <source>Name</source>
         <translation>Имя</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2229"/>
+        <location filename="../settingswidget_ai.cpp" line="132"/>
         <source>Text to insert</source>
         <translation>Текст для вставки</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2246"/>
+        <location filename="../settingswidget.cpp" line="1794"/>
         <source>Choose a JavaScript file</source>
         <translation>Выберите файл JavaScript</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2247"/>
+        <location filename="../settingswidget.cpp" line="1795"/>
         <source>JavaScript (*.js);;All files (*)</source>
         <translation>JavaScript (*.js);;Все файлы (*)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2252"/>
+        <location filename="../settingswidget.cpp" line="1800"/>
         <source>Could not add addon</source>
         <translation>Не удалось добавить дополнение</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2265"/>
+        <location filename="../settingswidget.cpp" line="1813"/>
         <source>Remove addon</source>
         <translation>Удалить дополнение</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2266"/>
+        <location filename="../settingswidget.cpp" line="1814"/>
         <source>Remove the addon &quot;%1&quot;? This deletes its file.</source>
         <translation>Удалить дополнение &quot;%1&quot;? Его файл будет удалён.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2376"/>
+        <location filename="../settingswidget_search.cpp" line="60"/>
         <source>Search settings</source>
         <translation>Поиск настроек</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2378"/>
+        <location filename="../settingswidget_search.cpp" line="62"/>
         <source>Show only the settings that match. What you find is the setting itself, working where it stands — not a list to click through. Tooltips are searched as well as labels, and so are the English names of the settings when Whatly is running in another language.</source>
         <translation>Показывает только подходящие настройки. То, что вы находите, — сама настройка, работающая на своём месте, а не список для перехода. Помимо подписей ищутся подсказки, а также английские названия настроек, когда Whatly работает на другом языке.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2500"/>
+        <location filename="../settingswidget_search.cpp" line="184"/>
         <source>No setting matches “%1”. Tooltips are searched too, so a plainer word usually finds it.</source>
         <translation>Нет настроек, соответствующих «%1». Подсказки тоже ищутся, поэтому более простое слово обычно помогает.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2641"/>
+        <location filename="../settingswidget_spelling.cpp" line="30"/>
         <source>Spell checker (no dictionaries installed)</source>
         <translation>Проверка орфографии (словари не установлены)</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2747"/>
+        <location filename="../settingswidget_spelling.cpp" line="136"/>
         <source>Downloadable languages unavailable — click to try again</source>
         <translation>Загружаемые языки недоступны — нажмите, чтобы повторить</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2761"/>
+        <location filename="../settingswidget_spelling.cpp" line="150"/>
         <source>Tick the languages to check spelling against. Each row downloads or deletes its dictionary.</source>
         <translation>Отметьте языки для проверки орфографии. Каждая строка загружает или удаляет свой словарь.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1728"/>
-        <location filename="../settingswidget.cpp" line="1736"/>
+        <location filename="../settingswidget_performance.cpp" line="24"/>
+        <location filename="../settingswidget_performance.cpp" line="32"/>
         <source>None</source>
         <translation>Нет</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="543"/>
+        <location filename="../settingswidget.cpp" line="564"/>
         <source>Basics</source>
         <translation>Основное</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="552"/>
+        <location filename="../settingswidget.cpp" line="581"/>
         <source>Appearance</source>
         <translation>Внешний вид</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="572"/>
+        <location filename="../settingswidget.cpp" line="609"/>
+        <source>Hide Status in sidebar</source>
+        <translation>Скрыть Статус на боковой панели</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="611"/>
+        <source>Hide Channels in sidebar</source>
+        <translation>Скрыть Каналы на боковой панели</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="613"/>
+        <source>Hide Communities in sidebar</source>
+        <translation>Скрыть Сообщества на боковой панели</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="615"/>
+        <source>Hide Meta AI in sidebar</source>
+        <translation>Скрыть Meta AI на боковой панели</translation>
+    </message>
+    <message>
+        <location filename="../settingswidget.cpp" line="624"/>
         <source>Notifications</source>
         <translation>Уведомления</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="576"/>
+        <location filename="../settingswidget.cpp" line="628"/>
         <source>Chatting</source>
         <translation>Общение</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="683"/>
+        <location filename="../settingswidget.cpp" line="735"/>
         <source>Privacy &amp; Lock</source>
         <translation>Конфиденциальность и блокировка</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="697"/>
+        <location filename="../settingswidget.cpp" line="752"/>
         <source>Window &amp;&amp; zoom</source>
         <translation>Окно и масштаб</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="726"/>
+        <location filename="../settingswidget.cpp" line="781"/>
         <source>AI &amp;&amp; translation</source>
         <translation>ИИ &amp;&amp; перевод</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="733"/>
+        <location filename="../settingswidget.cpp" line="793"/>
         <source>Advanced</source>
         <translation>Дополнительно</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="871"/>
+        <location filename="../settingswidget.cpp" line="936"/>
         <source>Copy diagnostics</source>
         <translation>Копировать диагностику</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="974"/>
+        <location filename="../settingswidget.cpp" line="1041"/>
         <source>Fetching the list of languages…</source>
         <translation>Получение списка языков…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1197"/>
+        <location filename="../settingswidget.cpp" line="1220"/>
         <source>Shortcut in use</source>
         <translation>Сочетание уже используется</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1198"/>
+        <location filename="../settingswidget.cpp" line="1221"/>
         <source>That shortcut is already used by another action.</source>
         <translation>Это сочетание клавиш уже используется другим действием.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1210"/>
+        <location filename="../settingswidget.cpp" line="1233"/>
         <source>Clear cache</source>
         <translation>Очистить кэш</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1211"/>
+        <location filename="../settingswidget.cpp" line="1234"/>
         <source>Clear the cache now? It will be re-downloaded as needed.</source>
         <translation>Очистить кэш сейчас? Он будет загружен заново по мере необходимости.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1221"/>
-        <location filename="../settingswidget.cpp" line="1227"/>
-        <location filename="../settingswidget.cpp" line="1236"/>
-        <location filename="../settingswidget.cpp" line="1239"/>
+        <location filename="../settingswidget.cpp" line="1305"/>
+        <location filename="../settingswidget.cpp" line="1316"/>
+        <location filename="../settingswidget.cpp" line="1319"/>
         <source>Export profile</source>
         <translation>Экспорт профиля</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1237"/>
+        <location filename="../settingswidget.cpp" line="1317"/>
         <source>Profile exported.</source>
         <translation>Профиль экспортирован.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1244"/>
-        <location filename="../settingswidget.cpp" line="1248"/>
-        <location filename="../settingswidget.cpp" line="1256"/>
-        <location filename="../settingswidget.cpp" line="1259"/>
+        <location filename="../settingswidget.cpp" line="1324"/>
+        <location filename="../settingswidget.cpp" line="1329"/>
+        <location filename="../settingswidget.cpp" line="1337"/>
+        <location filename="../settingswidget.cpp" line="1349"/>
+        <location filename="../settingswidget.cpp" line="1352"/>
         <source>Import profile</source>
         <translation>Импорт профиля</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1249"/>
+        <location filename="../settingswidget.cpp" line="1330"/>
         <source>This overwrites the current account&apos;s data with the archive, then Whatly must be restarted. Continue?</source>
         <translation>Это перезапишет данные текущей учётной записи содержимым архива, после чего Whatly потребуется перезапустить. Продолжить?</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1257"/>
+        <location filename="../settingswidget.cpp" line="1350"/>
         <source>Profile imported. Please restart Whatly.</source>
         <translation>Профиль импортирован. Перезапустите Whatly.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="1890"/>
+        <location filename="../settingswidget_ai.cpp" line="50"/>
         <source>Ollama found (%1 models installed).</source>
         <translation>Ollama найден (установлено моделей: %1).</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2863"/>
+        <location filename="../settingswidget_spelling.cpp" line="252"/>
         <source>Choose languages…</source>
         <translation>Выберите языки…</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2869"/>
+        <location filename="../settingswidget_spelling.cpp" line="258"/>
         <source>%1 of %2 chosen</source>
         <translation>%1 из %2 выбранных</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2871"/>
+        <location filename="../settingswidget_spelling.cpp" line="260"/>
         <source>%1 languages</source>
         <translation>Языков: %1</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="2996"/>
+        <location filename="../settingswidget_appearance.cpp" line="240"/>
         <source>WhatsApp default</source>
         <translation>По умолчанию WhatsApp</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3035"/>
+        <location filename="../settingswidget_appearance.cpp" line="298"/>
         <source>System default</source>
         <translation>Системный по умолчанию</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3092"/>
+        <location filename="../settingswidget_appearance.cpp" line="356"/>
         <source>The interface language will change when you restart %1.</source>
         <translation>Язык интерфейса изменится после перезапуска %1.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3117"/>
+        <location filename="../settingswidget.cpp" line="1965"/>
         <source>App Lock Setup</source>
         <translation>Настройка блокировки</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3118"/>
+        <location filename="../settingswidget.cpp" line="1966"/>
         <source>Please setup the App lock password first.</source>
         <translation>Сначала задайте пароль блокировки приложения.</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3234"/>
-        <location filename="../settingswidget.cpp" line="3245"/>
+        <location filename="../settingswidget.cpp" line="2011"/>
+        <location filename="../settingswidget.cpp" line="2022"/>
         <source>Select download directory</source>
         <translation>Выберите папку загрузок</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3285"/>
+        <location filename="../settingswidget.cpp" line="2062"/>
         <source>You are about to change your current app lock password!
 
 This will LogOut your current session.
@@ -4543,19 +5113,22 @@ You may also require a complete restart of Application!</source>
 Может также потребоваться полный перезапуск приложения!</translation>
     </message>
     <message>
-        <location filename="../settingswidget.cpp" line="3291"/>
+        <location filename="../settingswidget.cpp" line="2068"/>
         <source>Do you want to proceed?</source>
         <translation>Хотите продолжить?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2702"/>
         <source>Let AI clients read your chats (MCP)</source>
         <translation>Разрешить ИИ-клиентам читать ваши чаты (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="189"/>
         <source>Let AI clients read your chats?</source>
         <translation>Разрешить ИИ-клиентам читать ваши чаты?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="190"/>
         <source>AI clients connected to Whatly (MCP) will be able to read your chat list and messages.
 
 • What they read is sent to the AI service they use, including what other people wrote to you.
@@ -4576,6 +5149,7 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="145"/>
         <source>AI clients connected to Whatly (MCP) will be able to ask you to send a message. Whatly shows you the chat and the text, and sends it only if you accept.
 
 • The message goes out as yours: read it before you accept.
@@ -4594,82 +5168,103 @@ https://github.com/shakaran/whatly/blob/main/docs/MCP.md</source>
 https://github.com/shakaran/whatly/blob/main/docs/MCP.md</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1306"/>
+        <location filename="../settingswidget.cpp" line="1325"/>
         <source>Archives (%1)</source>
         <translation>Архивы (%1)</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2709"/>
         <source>Let AI clients propose messages; you accept each one (MCP)</source>
         <translation>Разрешить ИИ-клиентам предлагать сообщения; каждое подтверждаете вы (MCP)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="144"/>
         <source>Let AI clients propose messages?</source>
         <translation>Разрешить ИИ-клиентам предлагать сообщения?</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="1338"/>
         <source>Password of the archive:</source>
         <translation>Пароль архива:</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1288"/>
         <source>Calls</source>
         <translation>Звонки</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1295"/>
         <source>Test camera, microphone and screen</source>
         <translation>Проверить камеру, микрофон и экран</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2072"/>
         <source>Remove trackers from links</source>
         <translation>Удалять трекеры из ссылок</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2069"/>
         <source>Opens links without the parts that only serve to follow you, such as utm_source or fbclid.</source>
         <translation>Открывает ссылки без частей, которые служат только для слежки за вами, например utm_source или fbclid.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1484"/>
         <source>By type: images, videos, audio, documents</source>
         <translation>По типу: изображения, видео, аудио, документы</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="65"/>
         <source>No system keyring was found, so your access keys and the proxy password are kept in Whatly&apos;s settings file.</source>
         <translation>Системная связка ключей не найдена, поэтому ваши ключи доступа и пароль прокси хранятся в файле настроек Whatly.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1474"/>
         <source>No, all together</source>
         <translation>Нет, всё вместе</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1479"/>
         <source>One folder per chat</source>
         <translation>Отдельная папка для каждого чата</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="1466"/>
         <source>Sort downloads into folders</source>
         <translation>Распределять загрузки по папкам</translation>
     </message>
     <message>
+        <location filename="../settingswidget_performance.cpp" line="63"/>
         <source>Your access keys and the proxy password are kept in the system keyring.</source>
         <translation>Ваши ключи доступа и пароль прокси хранятся в системной связке ключей.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="924"/>
         <source>Collect performance diagnostics</source>
         <translation>Собирать диагностику производительности</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="938"/>
         <source>Copy the collected figures to the clipboard (and the log) so they can be pasted into a bug report.</source>
         <translation>Копирует собранные показатели в буфер обмена (и в журнал), чтобы их можно было вставить в отчёт об ошибке.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.cpp" line="926"/>
         <source>Measures how smoothly chats scroll and how long keys take to show, to attach to a bug report. Only times are recorded, never what you type. Off by default.</source>
         <translation>Измеряет, насколько плавно прокручиваются чаты и как быстро появляется набираемый текст, чтобы приложить к отчёту об ошибке. Записывается только время и никогда то, что вы печатаете. По умолчанию выключено.</translation>
     </message>
     <message>
+        <location filename="../settingswidget.ui" line="2716"/>
         <source>Tell other programs about new messages (GET /events)</source>
         <translation>Сообщать другим программам о новых сообщениях (GET /events)</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="169"/>
         <source>Tell other programs about new messages?</source>
         <translation>Сообщать другим программам о новых сообщениях?</translation>
     </message>
     <message>
+        <location filename="../settingswidget_connections.cpp" line="170"/>
         <source>Any program on this computer that has the bearer token will receive each message as it arrives, from every chat and account, including what other people wrote to you.
 
 Nothing is sent while Whatly is locked, and no chat is opened or marked as read. Give the token only to programs you trust.</source>
@@ -4678,14 +5273,17 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 Пока Whatly заблокирован, ничего не отправляется, а чаты не открываются и не отмечаются как прочитанные. Передавайте токен только тем программам, которым доверяете.</translation>
     </message>
     <message>
+        <location filename="../settingswidget_search.cpp" line="260"/>
         <source>Notification style</source>
         <translation>Стиль уведомлений</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="286"/>
         <source>Help to improve it</source>
         <translation>Помогите его улучшить</translation>
     </message>
     <message>
+        <location filename="../settingswidget_appearance.cpp" line="285"/>
         <source>No native speaker has reviewed this translation yet.</source>
         <translation>Этот перевод ещё не проверял ни один носитель языка.</translation>
     </message>
@@ -4693,190 +5291,386 @@ Nothing is sent while Whatly is locked, and no chat is opened or marked as read.
 <context>
     <name>SetupWizard</name>
     <message>
-        <location filename="../setupwizard.cpp" line="24"/>
-        <location filename="../setupwizard.cpp" line="30"/>
+        <location filename="../setupwizard.cpp" line="25"/>
+        <location filename="../setupwizard.cpp" line="31"/>
         <source>Welcome to Whatly</source>
         <translation>Добро пожаловать в Whatly</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="31"/>
+        <location filename="../setupwizard.cpp" line="32"/>
         <source>A fast, native WhatsApp Web client for the desktop. Let&apos;s set a few things up — you can change all of this later in Settings.</source>
         <translation>Быстрый нативный клиент WhatsApp Web для компьютера. Давайте кое-что настроим — всё это можно изменить позже в настройках.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="36"/>
+        <location filename="../setupwizard.cpp" line="37"/>
         <source>Whatly keeps your chats in a proper desktop window, with a tray icon, notifications, themes, and multiple accounts.</source>
         <translation>Whatly держит ваши чаты в полноценном окне на рабочем столе — со значком в трее, уведомлениями, темами и поддержкой нескольких аккаунтов.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="46"/>
+        <location filename="../setupwizard.cpp" line="52"/>
         <source>A few preferences</source>
         <translation>Несколько настроек</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="47"/>
+        <location filename="../setupwizard.cpp" line="53"/>
         <source>Sensible defaults; tweak to taste.</source>
         <translation>Разумные настройки по умолчанию; настройте по вкусу.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="50"/>
+        <location filename="../setupwizard.cpp" line="56"/>
         <source>Match the system light/dark theme</source>
         <translation>Использовать светлую или тёмную тему системы</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="55"/>
+        <location filename="../setupwizard.cpp" line="61"/>
         <source>Start Whatly when I log in</source>
         <translation>Запускать Whatly при входе в систему</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="61"/>
+        <location filename="../setupwizard.cpp" line="67"/>
         <source>Notification delivery:</source>
         <translation>Доставка уведомлений:</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="64"/>
+        <location filename="../setupwizard.cpp" line="70"/>
         <source>Automatic</source>
         <translation>Автоматически</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="65"/>
+        <location filename="../setupwizard.cpp" line="71"/>
         <source>Desktop portal (Flatpak)</source>
         <translation>Портал рабочего стола (Flatpak)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="67"/>
+        <location filename="../setupwizard.cpp" line="73"/>
         <source>System service (libnotify)</source>
         <translation>Системная служба (libnotify)</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="77"/>
+        <location filename="../setupwizard.cpp" line="83"/>
         <source>All set</source>
         <translation>Всё готово</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="78"/>
+        <location filename="../setupwizard.cpp" line="84"/>
         <source>You&apos;re ready to go. Scan the QR code with your phone to sign in.</source>
         <translation>Всё готово. Отсканируйте QR-код телефоном, чтобы войти.</translation>
     </message>
     <message>
-        <location filename="../setupwizard.cpp" line="82"/>
+        <location filename="../setupwizard.cpp" line="88"/>
         <source>Everything here lives in Settings if you change your mind.</source>
         <translation>Всё это находится в настройках, если вы передумаете.</translation>
     </message>
 </context>
 <context>
+    <name>Speech</name>
+    <message>
+        <location filename="../transcriber.cpp" line="45"/>
+        <source>Balanced (190 MB)</source>
+        <translation>Сбалансированная (190 МБ)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="40"/>
+        <source>Fast (60 MB)</source>
+        <translation>Быстрая (60 МБ)</translation>
+    </message>
+    <message>
+        <location filename="../transcriber.cpp" line="50"/>
+        <source>Most accurate, slow (575 MB)</source>
+        <translation>Самая точная, медленная (575 МБ)</translation>
+    </message>
+</context>
+<context>
+    <name>SpeechSettings</name>
+    <message>
+        <location filename="../speechsettings.cpp" line="24"/>
+        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
+        <translation>Добавляет кнопку к каждому голосовому сообщению. Звук никогда не покидает этот компьютер, а собеседник не узнает, что вы его прослушали. Скачивается только модель, один раз, с huggingface.co. В тексте возможны ошибки.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="51"/>
+        <source>Cancel</source>
+        <translation>Отмена</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="41"/>
+        <source>Delete</source>
+        <translation>Удалить</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="39"/>
+        <source>Download</source>
+        <translation>Скачать</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="30"/>
+        <source>Model</source>
+        <translation>Модель</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="128"/>
+        <source>The downloaded file is damaged. Try again.</source>
+        <translation>Скачанный файл повреждён. Попробуйте ещё раз.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="129"/>
+        <source>The model could not be downloaded. Try again.</source>
+        <translation>Не удалось скачать модель. Попробуйте ещё раз.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="113"/>
+        <source>There is not enough free space on the disk.</source>
+        <translation>На диске недостаточно свободного места.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="101"/>
+        <source>This processor or this build of Whatly cannot do it.</source>
+        <translation>Этот процессор или эта сборка Whatly не поддерживает такую возможность.</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="20"/>
+        <source>Transcribe voice notes on this computer</source>
+        <translation>Расшифровывать голосовые сообщения на этом компьютере</translation>
+    </message>
+    <message>
+        <location filename="../speechsettings.cpp" line="18"/>
+        <source>Voice notes to text</source>
+        <translation>Голосовые сообщения в текст</translation>
+    </message>
+</context>
+<context>
+    <name>UnreadInboxDialog</name>
+    <message>
+        <location filename="../unreadinbox.cpp" line="52"/>
+        <source>Unread in all accounts</source>
+        <translation>Непрочитанные во всех аккаунтах</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="57"/>
+        <location filename="../unreadinbox.cpp" line="58"/>
+        <source>Search by name…</source>
+        <translation>Поиск по имени…</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="61"/>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Account</source>
+        <translation>Аккаунт</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="62"/>
+        <location filename="../unreadinbox.cpp" line="152"/>
+        <source>All accounts</source>
+        <translation>Все аккаунты</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Chat</source>
+        <translation>Чат</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Unread</source>
+        <translation>Непрочитанные</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="72"/>
+        <source>Last message</source>
+        <translation>Последнее сообщение</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="81"/>
+        <source>Open chat</source>
+        <translation>Открыть чат</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="84"/>
+        <source>Mark as read</source>
+        <translation>Отметить как прочитанное</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="86"/>
+        <source>Remind me tomorrow</source>
+        <translation>Напомнить завтра</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="88"/>
+        <source>Close</source>
+        <translation>Закрыть</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="209"/>
+        <source>%1 (muted)</source>
+        <translation>%1 (без звука)</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Unread chats: %1</source>
+        <translation>Непрочитанные чаты: %1</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="230"/>
+        <source>Nothing unread.</source>
+        <translation>Нет непрочитанного.</translation>
+    </message>
+    <message>
+        <location filename="../unreadinbox.cpp" line="233"/>
+        <source>Accounts not loaded show what they last reported: %1</source>
+        <translation>Для незагруженных аккаунтов показаны последние полученные данные: %1</translation>
+    </message>
+</context>
+<context>
     <name>UpdateChecker</name>
     <message>
-        <location filename="../updatechecker.cpp" line="145"/>
+        <location filename="../updatechecker.cpp" line="147"/>
         <source>Could not read the latest release</source>
         <translation>Не удалось прочитать последнюю версию</translation>
     </message>
 </context>
 <context>
+    <name>VoiceNotes</name>
+    <message>
+        <location filename="../voicenotes.cpp" line="215"/>
+        <source>It could not be downloaded.</source>
+        <translation>Не удалось скачать голосовое сообщение.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="169"/>
+        <source>It could not be transcribed.</source>
+        <translation>Не удалось расшифровать голосовое сообщение.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="213"/>
+        <source>It is longer than %1 minutes.</source>
+        <translation>Голосовое сообщение длиннее %1 мин.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="172"/>
+        <source>No speech was recognised.</source>
+        <translation>Речь не распознана.</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="106"/>
+        <source>Transcribe</source>
+        <translation>Расшифровать</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="191"/>
+        <source>Transcribing…</source>
+        <translation>Расшифровка…</translation>
+    </message>
+    <message>
+        <location filename="../voicenotes.cpp" line="164"/>
+        <source>Transcribing… %1%</source>
+        <translation>Расшифровка… %1%</translation>
+    </message>
+</context>
+<context>
     <name>WebEnginePage</name>
     <message>
-        <location filename="../webenginepage.cpp" line="63"/>
+        <location filename="../webenginepage.cpp" line="73"/>
         <source>Share your screen</source>
         <translation>Демонстрация экрана</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="65"/>
+        <location filename="../webenginepage.cpp" line="75"/>
         <source>Choose what to share:</source>
         <translation>Выберите, чем поделиться:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="77"/>
+        <location filename="../webenginepage.cpp" line="87"/>
         <source>Untitled</source>
         <translation>Без названия</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="81"/>
+        <location filename="../webenginepage.cpp" line="91"/>
         <source>Screen: </source>
         <translation>Экран: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="82"/>
+        <location filename="../webenginepage.cpp" line="92"/>
         <source>Window: </source>
         <translation>Окно: </translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="189"/>
+        <location filename="../webenginepage.cpp" line="204"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Разрешить %1 доступ к данным о вашем местоположении?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="191"/>
+        <location filename="../webenginepage.cpp" line="206"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Разрешить %1 доступ к микрофону?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="193"/>
+        <location filename="../webenginepage.cpp" line="208"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Разрешить %1 доступ к камере?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="195"/>
+        <location filename="../webenginepage.cpp" line="210"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Разрешить %1 доступ к микрофону и камере?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="197"/>
+        <location filename="../webenginepage.cpp" line="212"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Разрешить %1 захватывать курсор мыши?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="199"/>
+        <location filename="../webenginepage.cpp" line="214"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Разрешить %1 записывать видео вашего рабочего стола?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="201"/>
+        <location filename="../webenginepage.cpp" line="216"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Разрешить %1 записывать звук и видео вашего рабочего стола?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="204"/>
+        <location filename="../webenginepage.cpp" line="219"/>
         <source>Allow %1 to show notification on your desktop?</source>
         <translation>Разрешить %1 показывать уведомления на рабочем столе?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="206"/>
+        <location filename="../webenginepage.cpp" line="221"/>
         <source>Allow %1 to read your clipboard? This is needed to paste images into a chat.</source>
         <translation>Разрешить %1 читать буфер обмена? Это нужно для вставки изображений в чат.</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="209"/>
+        <location filename="../webenginepage.cpp" line="224"/>
         <source>Allow %1 to see the fonts installed on your system?</source>
         <translation>Разрешить %1 видеть шрифты, установленные в системе?</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="229"/>
-        <location filename="../webenginepage.cpp" line="443"/>
+        <location filename="../webenginepage.cpp" line="244"/>
+        <location filename="../webenginepage.cpp" line="489"/>
         <source>Permission Request</source>
         <translation>Запрос разрешения</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="366"/>
-        <location filename="../webenginepage.cpp" line="375"/>
+        <location filename="../webenginepage.cpp" line="412"/>
+        <location filename="../webenginepage.cpp" line="421"/>
         <source>Certificate Error</source>
         <translation>Ошибка сертификата</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="395"/>
+        <location filename="../webenginepage.cpp" line="441"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Введите имя пользователя и пароль для «%1» на %2</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="425"/>
+        <location filename="../webenginepage.cpp" line="471"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Подключиться к прокси «%1», используя:</translation>
     </message>
     <message>
-        <location filename="../webenginepage.cpp" line="444"/>
+        <location filename="../webenginepage.cpp" line="490"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Разрешить %1 открывать все ссылки %2?</translation>
     </message>
     <message>
+        <location filename="../webenginepage.cpp" line="322"/>
         <source>The video could not be downloaded. (Click to dismiss.)</source>
         <translation>Не удалось загрузить видео. (Нажмите, чтобы закрыть.)</translation>
     </message>
@@ -4928,546 +5722,6 @@ Do you want to reload the page ?</source>
         <location filename="../webview.cpp" line="309"/>
         <source>Too large to attach (limit %1 MB): %2</source>
         <translation>Слишком большой для вложения (предел %1 МБ): %2</translation>
-    </message>
-</context>
-<context>
-    <name>MessageProposalDialog</name>
-    <message>
-        <source>An AI client wants to send this message as you. Check the chat and the text before you accept.</source>
-        <translation>ИИ-клиент хочет отправить это сообщение от вашего имени. Проверьте чат и текст, прежде чем подтвердить.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t send (%1)</source>
-        <translation>Не отправлять (%1)</translation>
-    </message>
-    <message>
-        <source>From account: %1</source>
-        <translation>Из аккаунта: %1</translation>
-    </message>
-    <message>
-        <source>Send</source>
-        <translation>Отправить</translation>
-    </message>
-    <message>
-        <source>Send this message?</source>
-        <translation>Отправить это сообщение?</translation>
-    </message>
-    <message>
-        <source>To: %1</source>
-        <translation>Кому: %1</translation>
-    </message>
-</context>
-<context>
-    <name>MediaTestDialog</name>
-    <message>
-        <source>Test camera, microphone and screen</source>
-        <translation>Проверить камеру, микрофон и экран</translation>
-    </message>
-    <message>
-        <source>Test camera</source>
-        <translation>Проверить камеру</translation>
-    </message>
-    <message>
-        <source>Test microphone</source>
-        <translation>Проверить микрофон</translation>
-    </message>
-    <message>
-        <source>Test speakers</source>
-        <translation>Проверить динамики</translation>
-    </message>
-    <message>
-        <source>Test screen sharing</source>
-        <translation>Проверить демонстрацию экрана</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Остановить</translation>
-    </message>
-    <message>
-        <source>It works.</source>
-        <translation>Работает.</translation>
-    </message>
-    <message>
-        <source>Speak: the bar should move.</source>
-        <translation>Говорите: полоса должна двигаться.</translation>
-    </message>
-    <message>
-        <source>You should hear a sound.</source>
-        <translation>Вы должны услышать звук.</translation>
-    </message>
-    <message>
-        <source>Nothing was found. Check that it is connected.</source>
-        <translation>Ничего не найдено. Проверьте, подключено ли устройство.</translation>
-    </message>
-    <message>
-        <source>Access was refused.</source>
-        <translation>В доступе отказано.</translation>
-    </message>
-    <message>
-        <source>Another program may be using it.</source>
-        <translation>Возможно, устройство используется другой программой.</translation>
-    </message>
-    <message>
-        <source>It is on, but nothing is arriving. Check that it is not muted or covered.</source>
-        <translation>Устройство включено, но сигнал не поступает. Проверьте, не отключён ли звук и не закрыта ли камера.</translation>
-    </message>
-    <message>
-        <source>It did not work: %1</source>
-        <translation>Не удалось: %1</translation>
-    </message>
-    <message>
-        <source>WhatsApp is not allowed to use it. Change that in Settings, Permissions.</source>
-        <translation>У WhatsApp нет разрешения на использование. Измените это в разделе «Настройки», «Разрешения».</translation>
-    </message>
-    <message>
-        <source>Nothing is recorded or sent.</source>
-        <translation>Ничего не записывается и не отправляется.</translation>
-    </message>
-</context>
-<context>
-    <name>AwaitingReplyDialog</name>
-    <message>
-        <source>Chat</source>
-        <translation>Чат</translation>
-    </message>
-    <message>
-        <source>Chats waiting: %1</source>
-        <translation>Чаты в ожидании: %1</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <source>Days without an answer:</source>
-        <translation>Дней без ответа:</translation>
-    </message>
-    <message>
-        <source>Include groups</source>
-        <translation>Включая группы</translation>
-    </message>
-    <message>
-        <source>Nobody owes you a reply.</source>
-        <translation>Никто не должен вам ответа.</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Открыть чат</translation>
-    </message>
-    <message>
-        <source>Reading your chats…</source>
-        <translation>Чтение ваших чатов…</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Напомнить завтра</translation>
-    </message>
-    <message>
-        <source>Waiting for a reply</source>
-        <translation>Ожидают ответа</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp не предоставил список чатов. Дождитесь его загрузки.</translation>
-    </message>
-    <message>
-        <source>Your last message</source>
-        <translation>Ваше последнее сообщение</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExportDialog</name>
-    <message>
-        <source>%1: %2 messages</source>
-        <translation>%1 (сообщений: %2)</translation>
-    </message>
-    <message>
-        <source>Change…</source>
-        <translation>Изменить…</translation>
-    </message>
-    <message>
-        <source>Chats</source>
-        <translation>Чаты</translation>
-    </message>
-    <message>
-        <source>Chats exported: %1. New messages: %2.</source>
-        <translation>Экспортировано чатов: %1. Новых сообщений: %2.</translation>
-    </message>
-    <message>
-        <source>Choose a folder for the exported chats</source>
-        <translation>Выберите папку для экспортированных чатов</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <source>Each chat goes to its own folder. The chats are not opened or marked as read. Messages that WhatsApp keeps only on your phone are left out.</source>
-        <translation>Каждый чат сохраняется в отдельную папку. Чаты не открываются и не отмечаются как прочитанные. Сообщения, которые WhatsApp хранит только на вашем телефоне, не включаются.</translation>
-    </message>
-    <message>
-        <source>Export</source>
-        <translation>Экспортировать</translation>
-    </message>
-    <message>
-        <source>Export several chats</source>
-        <translation>Экспортировать несколько чатов</translation>
-    </message>
-    <message>
-        <source>Filter chats</source>
-        <translation>Фильтр чатов</translation>
-    </message>
-    <message>
-        <source>Folder</source>
-        <translation>Папка</translation>
-    </message>
-    <message>
-        <source>Include photos, videos, audio and documents</source>
-        <translation>Включить фото, видео, аудио и документы</translation>
-    </message>
-    <message>
-        <source>Not exported:</source>
-        <translation>Не экспортированы:</translation>
-    </message>
-    <message>
-        <source>Only what is new since the last export</source>
-        <translation>Только новое с последнего экспорта</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Открыть папку</translation>
-    </message>
-    <message>
-        <source>Select all</source>
-        <translation>Выбрать все</translation>
-    </message>
-    <message>
-        <source>Select none</source>
-        <translation>Снять выделение</translation>
-    </message>
-    <message>
-        <source>Stop</source>
-        <translation>Остановить</translation>
-    </message>
-    <message>
-        <source>WhatsApp did not give the list of chats. Wait until it has loaded.</source>
-        <translation>WhatsApp не предоставил список чатов. Дождитесь его загрузки.</translation>
-    </message>
-</context>
-<context>
-    <name>BulkExporter</name>
-    <message>
-        <source>The account was closed.</source>
-        <translation>Аккаунт был закрыт.</translation>
-    </message>
-    <message>
-        <source>The files could not be written.</source>
-        <translation>Не удалось записать файлы.</translation>
-    </message>
-    <message>
-        <source>The folder could not be created.</source>
-        <translation>Не удалось создать папку.</translation>
-    </message>
-    <message>
-        <source>The previous export could not be read, so it was left alone.</source>
-        <translation>Не удалось прочитать предыдущий экспорт, поэтому он оставлен без изменений.</translation>
-    </message>
-    <message>
-        <source>WhatsApp was reloaded.</source>
-        <translation>WhatsApp был перезагружен.</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadFolders</name>
-    <message>
-        <source>Audio</source>
-        <translation>Аудио</translation>
-    </message>
-    <message>
-        <source>Documents</source>
-        <translation>Документы</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Изображения</translation>
-    </message>
-    <message>
-        <source>Videos</source>
-        <translation>Видео</translation>
-    </message>
-</context>
-<context>
-    <name>MediaFetch</name>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <source>Open with the system player</source>
-        <translation>Открыть в системном плеере</translation>
-    </message>
-    <message>
-        <source>Opening…</source>
-        <translation>Открытие…</translation>
-    </message>
-    <message>
-        <source>This video cannot be played here.</source>
-        <translation>Это видео нельзя воспроизвести здесь.</translation>
-    </message>
-</context>
-<context>
-    <name>UnreadInboxDialog</name>
-    <message>
-        <source>Unread in all accounts</source>
-        <translation>Непрочитанные во всех аккаунтах</translation>
-    </message>
-    <message>
-        <source>Search by name…</source>
-        <translation>Поиск по имени…</translation>
-    </message>
-    <message>
-        <source>Account</source>
-        <translation>Аккаунт</translation>
-    </message>
-    <message>
-        <source>All accounts</source>
-        <translation>Все аккаунты</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Чат</translation>
-    </message>
-    <message>
-        <source>Unread</source>
-        <translation>Непрочитанные</translation>
-    </message>
-    <message>
-        <source>Last message</source>
-        <translation>Последнее сообщение</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Открыть чат</translation>
-    </message>
-    <message>
-        <source>Mark as read</source>
-        <translation>Отметить как прочитанное</translation>
-    </message>
-    <message>
-        <source>Remind me tomorrow</source>
-        <translation>Напомнить завтра</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <source>%1 (muted)</source>
-        <translation>%1 (без звука)</translation>
-    </message>
-    <message>
-        <source>Unread chats: %1</source>
-        <translation>Непрочитанные чаты: %1</translation>
-    </message>
-    <message>
-        <source>Nothing unread.</source>
-        <translation>Нет непрочитанного.</translation>
-    </message>
-    <message>
-        <source>Accounts not loaded show what they last reported: %1</source>
-        <translation>Для незагруженных аккаунтов показаны последние полученные данные: %1</translation>
-    </message>
-</context>
-<context>
-    <name>Speech</name>
-    <message>
-        <source>Balanced (190 MB)</source>
-        <translation>Сбалансированная (190 МБ)</translation>
-    </message>
-    <message>
-        <source>Fast (60 MB)</source>
-        <translation>Быстрая (60 МБ)</translation>
-    </message>
-    <message>
-        <source>Most accurate, slow (575 MB)</source>
-        <translation>Самая точная, медленная (575 МБ)</translation>
-    </message>
-</context>
-<context>
-    <name>SpeechSettings</name>
-    <message>
-        <source>Adds a button to each voice note. The audio never leaves this computer, and the other person is not told that you heard it. Only the model is downloaded, once, from huggingface.co. The text can contain mistakes.</source>
-        <translation>Добавляет кнопку к каждому голосовому сообщению. Звук никогда не покидает этот компьютер, а собеседник не узнает, что вы его прослушали. Скачивается только модель, один раз, с huggingface.co. В тексте возможны ошибки.</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation>Отмена</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation>Удалить</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation>Скачать</translation>
-    </message>
-    <message>
-        <source>Model</source>
-        <translation>Модель</translation>
-    </message>
-    <message>
-        <source>The downloaded file is damaged. Try again.</source>
-        <translation>Скачанный файл повреждён. Попробуйте ещё раз.</translation>
-    </message>
-    <message>
-        <source>The model could not be downloaded. Try again.</source>
-        <translation>Не удалось скачать модель. Попробуйте ещё раз.</translation>
-    </message>
-    <message>
-        <source>There is not enough free space on the disk.</source>
-        <translation>На диске недостаточно свободного места.</translation>
-    </message>
-    <message>
-        <source>This processor or this build of Whatly cannot do it.</source>
-        <translation>Этот процессор или эта сборка Whatly не поддерживает такую возможность.</translation>
-    </message>
-    <message>
-        <source>Transcribe voice notes on this computer</source>
-        <translation>Расшифровывать голосовые сообщения на этом компьютере</translation>
-    </message>
-    <message>
-        <source>Voice notes to text</source>
-        <translation>Голосовые сообщения в текст</translation>
-    </message>
-</context>
-<context>
-    <name>VoiceNotes</name>
-    <message>
-        <source>It could not be downloaded.</source>
-        <translation>Не удалось скачать голосовое сообщение.</translation>
-    </message>
-    <message>
-        <source>It could not be transcribed.</source>
-        <translation>Не удалось расшифровать голосовое сообщение.</translation>
-    </message>
-    <message>
-        <source>It is longer than %1 minutes.</source>
-        <translation>Голосовое сообщение длиннее %1 мин.</translation>
-    </message>
-    <message>
-        <source>No speech was recognised.</source>
-        <translation>Речь не распознана.</translation>
-    </message>
-    <message>
-        <source>Transcribe</source>
-        <translation>Расшифровать</translation>
-    </message>
-    <message>
-        <source>Transcribing…</source>
-        <translation>Расшифровка…</translation>
-    </message>
-    <message>
-        <source>Transcribing… %1%</source>
-        <translation>Расшифровка… %1%</translation>
-    </message>
-</context>
-<context>
-    <name>ChatSearchDialog</name>
-    <message>
-        <source>All chats</source>
-        <translation>Все чаты</translation>
-    </message>
-    <message>
-        <source>Any date</source>
-        <translation>Любая дата</translation>
-    </message>
-    <message>
-        <source>Chat</source>
-        <translation>Чат</translation>
-    </message>
-    <message>
-        <source>Chats: %1. Messages: %2. Only what you have exported is searched.</source>
-        <translation>Чаты: %1. Сообщения: %2. Поиск ведётся только по тому, что вы экспортировали.</translation>
-    </message>
-    <message>
-        <source>Choose the folder with the exported chats</source>
-        <translation>Выберите папку с экспортированными чатами</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <source>Date</source>
-        <translation>Дата</translation>
-    </message>
-    <message>
-        <source>Found: %1.</source>
-        <translation>Найдено: %1.</translation>
-    </message>
-    <message>
-        <source>Found: %1. The newest %2 are shown.</source>
-        <translation>Найдено: %1. Показаны самые новые: %2.</translation>
-    </message>
-    <message>
-        <source>From</source>
-        <translation>С</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>Последние 12 месяцев</translation>
-    </message>
-    <message>
-        <source>Last 30 days</source>
-        <translation>Последние 30 дней</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>Последние 7 дней</translation>
-    </message>
-    <message>
-        <source>Message</source>
-        <translation>Сообщение</translation>
-    </message>
-    <message>
-        <source>Open chat</source>
-        <translation>Открыть чат</translation>
-    </message>
-    <message>
-        <source>Open folder</source>
-        <translation>Открыть папку</translation>
-    </message>
-    <message>
-        <source>Reading the exported chats…</source>
-        <translation>Чтение экспортированных чатов…</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation>Результаты</translation>
-    </message>
-    <message>
-        <source>Search exported chats</source>
-        <translation>Поиск в экспортированных чатах</translation>
-    </message>
-    <message>
-        <source>Search in all chats</source>
-        <translation>Поиск во всех чатах</translation>
-    </message>
-    <message>
-        <source>Search in another folder…</source>
-        <translation>Искать в другой папке…</translation>
-    </message>
-    <message>
-        <source>The message and those around it</source>
-        <translation>Сообщение и соседние с ним</translation>
-    </message>
-    <message>
-        <source>There are no exported chats in %1. Use &quot;Export several chats&quot; first.</source>
-        <translation>В %1 нет экспортированных чатов. Сначала воспользуйтесь командой «Экспортировать несколько чатов».</translation>
-    </message>
-    <message>
-        <source>You</source>
-        <translation>Вы</translation>
     </message>
 </context>
 </TS>
