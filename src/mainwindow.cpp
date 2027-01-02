@@ -757,6 +757,7 @@ void MainWindow::askToReloadPage() {
 
 void MainWindow::closeEvent(QCloseEvent *event) {
   saveWindowGeometry();
+  SettingsManager::instance().settings().sync();
   getPageTheme();
   QTimer::singleShot(500, m_settingsWidget,
                      [=]() { m_settingsWidget->refresh(); });
@@ -807,6 +808,7 @@ void MainWindow::quitApp() {
       win->deleteLater();
     }
   saveWindowGeometry();
+  SettingsManager::instance().settings().sync();
   getPageTheme();
   // Give the async getPageTheme() call above time to land before quitting.
   QTimer::singleShot(500, this, [=]() { qApp->quit(); });

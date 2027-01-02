@@ -350,6 +350,7 @@ void SettingsWidget::on_languageComboBox_currentIndexChanged(int index) {
     return;
 
   settings.setValue("language", code);
+  settings.sync();
   // Qt would need every widget to be rebuilt to retranslate in place, so ask
   // for a restart rather than leave half the interface in the old language.
   emit notify(tr("The interface language will change when you restart %1.")
