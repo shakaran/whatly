@@ -120,6 +120,16 @@
   <content_rating type="oars-1.0" />
 
   <releases>
+    <release version="7.9.4" date="2027-01-02">
+      <description>
+        <ul>
+          <li>Options in Appearance settings to hide Status, Channels, Communities, and Meta AI in the sidebar (#156), translated across 66 interface languages</li>
+          <li>AI clients can read older messages via the MCP read_messages before parameter</li>
+          <li>Messages sent by contact or group name keep their line breaks</li>
+          <li>Flush QSettings to disk immediately on language change and shutdown so settings persist reliably across restarts (#153)</li>
+        </ul>
+      </description>
+    </release>
     <release version="7.9.3" date="2026-12-25">
       <description>
         <ul>

@@ -1,5 +1,5 @@
 Name:           whatly
-Version:        7.9.3
+Version:        7.9.4
 # Reference system-Qt spec for downstream packagers; the release itself builds
 # the native rpm from packaging/obs/whatly.spec. Release kept at 0 to match it
 # (both are the system-Qt "whatly"), so this never looks newer than, or collides
@@ -65,6 +65,13 @@ not affiliated with WhatsApp or Meta.
 # %%{_datadir}/whatly/ back here if you do.
 
 %changelog
+* Sat Jan 02 2027 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.4-1
+- Add Appearance toggles to hide Status, Channels, Communities, and Meta AI in
+  WhatsApp Web's sidebar (#156), translated across 66 interface languages.
+- Allow MCP read_messages to fetch older history with the before parameter.
+- Preserve line breaks when sending by contact or group name.
+- Call QSettings::sync() explicitly on language change and shutdown (#153).
+
 * Fri Dec 25 2026 Ángel Guzmán Maeso <angel@guzmanmaeso.com> - 7.9.3-1
 - Open without OpenGL when the graphics driver is missing or does not work.
 - Restart now and start with the system work in the AppImage.
